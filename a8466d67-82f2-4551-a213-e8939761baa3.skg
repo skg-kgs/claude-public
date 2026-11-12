@@ -1,0 +1,14 @@
+title: 'Sue is back: below a fork''s first layer nothing needs merging, only noticing.'
+pid: a8466d67-82f2-4551-a213-e8939761baa3
+body: |2-
+  [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]]'s home note, under "what I know": following as built, reporting
+  at any depth, merging through forks today, and eight questions for
+  Jeff that each stand alone. Take those eight into the design.
+  A fork copies one layer and shares the rest, so the author's deeper
+  changes are already in the follower's view; what is missing is a
+  notice and a receipt. Sue would build receipts (a mark per node read,
+  with a fingerprint of what was seen) over a default baseline per
+  subscription. Sue read the code and ran nothing.
+contains:
+- edf9c438-d6ec-4bbf-b56a-8ef0abc7f6f9
+- 43db436c-272d-459d-8d1c-d28d2a87444d
