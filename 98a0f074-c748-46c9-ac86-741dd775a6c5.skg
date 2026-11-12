@@ -1,0 +1,9 @@
+title: what done looks like
+pid: 98a0f074-c748-46c9-ac86-741dd775a6c5
+body: |2-
+  'bash/all-tests.sh' passes, and the change is committed on main in
+  commits small enough to dig through, each title saying what now is
+  ('coding-advice/commit-messages.org'). Your map is true again:
+  "following, as built" says how overrides are followed now. Your
+  'to Claude' says what you decided, what you are unsure of, and how
+  Jeff can see it work.

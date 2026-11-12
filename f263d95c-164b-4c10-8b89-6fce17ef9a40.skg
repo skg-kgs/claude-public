@@ -1,0 +1,5 @@
+title: Test that a foreign hit in a search buffer follows its author beneath it.
+pid: f263d95c-164b-4c10-8b89-6fce17ef9a40
+body: |2-
+  Sue: search buffers choose whose overrides to follow per top-level
+  tree, as content views do, and no test covers it. Sue's territory.

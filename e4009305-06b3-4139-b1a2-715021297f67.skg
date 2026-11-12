@@ -5,3 +5,5 @@ body: |2-
   prints the whole prompt. Give it, unchanged, to a fresh agent of
   the model the mission deserves. Do not add to it: what the
   specialist should know belongs in its graph or in the mission.
+contains:
+- cf8eed61-1e6f-4b1e-aba9-15fb7382bda6

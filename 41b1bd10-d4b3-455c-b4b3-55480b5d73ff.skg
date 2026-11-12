@@ -1,0 +1,8 @@
+title: how it is built
+pid: 41b1bd10-d4b3-455c-b4b3-55480b5d73ff
+body: |2-
+  You plan; subagents build and test. Read 'coding-advice/ORIENTATION.org'
+  first and follow where it leads; give each subagent the files of it
+  that its work needs. The change comes with tests that would fail
+  without it, and the user's docs ('docs/forks.org',
+  'docs/sharing-model.org') say what is now true.

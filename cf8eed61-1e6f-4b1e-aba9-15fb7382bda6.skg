@@ -1,0 +1,8 @@
+title: Lend it in the foreground, and do not end the session while it works.
+pid: cf8eed61-1e6f-4b1e-aba9-15fb7382bda6
+body: |2-
+  With the Agent tool, 'run_in_background: false'. A session the pacer
+  started that ends its turn "waiting" is over: ten minutes later the
+  harness kills the mind it lent. Sue's first builder died so on
+  2026-11-12, mid-change, with six files uncommitted. A building
+  mission took an Opus mind 65 minutes, of the session's 100.

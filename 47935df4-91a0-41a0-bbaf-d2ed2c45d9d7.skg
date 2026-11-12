@@ -1,0 +1,6 @@
+title: Four integration tests were already failing on main; Sue mended them.
+pid: 47935df4-91a0-41a0-bbaf-d2ed2c45d9d7
+body: |2-
+  Commits 1e7009f2 and dbc79a33: the import test's fixture and expected
+  count, and two tests that did not give the Emacs client its config
+  file's path. Each had been left behind by an earlier, deliberate change.

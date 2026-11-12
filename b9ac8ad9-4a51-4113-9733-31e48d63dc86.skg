@@ -1,0 +1,12 @@
+title: what is wanted
+pid: b9ac8ad9-4a51-4113-9733-31e48d63dc86
+body: |2-
+  A view whose root is a foreign note draws, wherever a note below it
+  would appear as content, what its root's author would see there:
+  that author's overriding fork if they have one, and not the viewer's.
+  A view rooted at one's own note, a fork included, behaves as it does today.
+  What Jeff's sentence leaves open is yours to decide, by what is
+  simplest and by his words; write each such decision and its reason
+  in your graph. Two that I can see: what "that author" means where
+  the view passes into a third author's notes, and whether the view
+  says anywhere that it is following another's overrides.

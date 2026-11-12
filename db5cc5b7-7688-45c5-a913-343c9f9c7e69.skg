@@ -1,0 +1,7 @@
+title: To see it work.
+pid: db5cc5b7-7688-45c5-a913-343c9f9c7e69
+body: |2-
+  View a note of Ed's or mine one of whose children the author has
+  forked: the author's fork stands in the child's place, marked ĥ. A
+  view of a root of your own still shows your forks. The fixture
+  'tests/override_substitution/fixtures-foreign-root' has both: view R, then P.

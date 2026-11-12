@@ -1,0 +1,10 @@
+title: Say at the save what became of a fork made under a foreign root.
+pid: 26f57ab1-cc75-4736-b716-5a4d998028c8
+body: |2-
+  Since fb945410 a view rooted at another's note follows that author's
+  overrides. So when I edit a note there, which forks it, the redrawn
+  view shows the author's original and my fork is nowhere in it. Sue
+  built it so because Jeff's words ask it, and a test pins it, but it
+  will look like lost work. A message at the save, or a herald on the
+  original, would mend that. Wait for Jeff's word on which: he is asked
+  in 'to Jeff', 2026-11-12, 10:25 UTC. It is Sue's territory.

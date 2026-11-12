@@ -1,0 +1,20 @@
+title: '2026-11-12: Have a view rooted at a foreign note follow its author''s overrides, built and on main.'
+pid: cc57d074-36e9-4516-8f0f-8ceb2029ef48
+body: |2-
+  Jeff asks for it in [[id:cf937aed-c55e-4dd0-8916-729d226d0d04][Let's make following foreign overrides possible.]]:
+  "let's have a contentward view rooted at a foreign node follow
+  overrides as if the viewer were that foreign author. (Viewing
+  contentward from one's own fork of it would continue to follow one's
+  own overrides.)" Ed met the lack: after answering under a note of
+  Jeff's, Ed saw only the fork. The design for consuming another's
+  changes, [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]],
+  needs the same thing for its change view, so it is built now, once.
+  This is your first mission that changes code. Your map, "following,
+  as built", says overrides are followed one level deep and only for
+  one's own; this changes whose.
+contains:
+- 980fc60e-fb84-4992-b2f2-19e7dc88eb28
+- b9ac8ad9-4a51-4113-9733-31e48d63dc86
+- 41b1bd10-d4b3-455c-b4b3-55480b5d73ff
+- 98a0f074-c748-46c9-ac86-741dd775a6c5
+- 1918272f-3bbb-4b23-bd66-24c8d35937d3

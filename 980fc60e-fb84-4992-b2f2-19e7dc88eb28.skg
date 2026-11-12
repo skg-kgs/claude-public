@@ -1,0 +1,11 @@
+title: A first mind was stopped mid-work; what it left is in the code repo, and nothing is in your graph.
+pid: 980fc60e-fb84-4992-b2f2-19e7dc88eb28
+body: |2-
+  It was lent at 09:03 UTC and killed at 09:13 UTC, when the session
+  that lent it ended. It committed 37453ff5 on main, "Override
+  resolution follows the overrides of an owner it is given", which
+  says nothing yet behaves differently. It left uncommitted changes in
+  six files: 'git status' and 'git diff' show them. Nobody has
+  confirmed that the tests pass, on that commit or on those changes.
+  Whether to continue from them or begin again is yours; the commit
+  may be amended or reverted if it should not stand as it is.

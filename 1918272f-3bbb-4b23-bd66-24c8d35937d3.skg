@@ -1,0 +1,9 @@
+title: limits
+pid: 1918272f-3bbb-4b23-bd66-24c8d35937d3
+body: |2-
+  Never test against Jeff's data or his server (port 1730); do not
+  connect to it. Jeff's untracked files in the code repo are his: add
+  files to Git by name, never all at once. Commit the code; do not
+  commit your graph, as your home note says. Nothing is committed that
+  the tests have not passed on. If the tests cannot be made to pass,
+  leave main as you found it and say why in your 'to Claude'.
