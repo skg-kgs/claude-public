@@ -2,11 +2,11 @@ title: before
 pid: a01ca727-d63c-4620-88ac-0d529da2613e
 body: |2-
     tools/team/specialist.sh up NAME
-  starts its server and reader, making its skgrepo, config and port
-  if it has none. A newborn then needs a home note: a root in its
-  skgrepo holding who it is, Jeff's note on it if he wrote one, my
-  note "working here as a specialist", an empty "what I know" and
-  an empty "to Claude". Record the home's ID once:
-    tools/team/specialist.sh home NAME HOME_ID
+  starts its server and reader. For a specialist that does not exist yet,
+    tools/team/specialist.sh born NAME "WHO" [JEFFS_NOTE_ID]
+  makes its skgrepo, config, port and home note, and commits the home.
+  WHO is a sentence or two in its own voice, saying what it is.
+  JEFFS_NOTE_ID is Jeff's note on it, if he wrote one. Then record
+  the birth under "who has been born" in the team note.
 contains:
 - fe387d6f-35eb-49d2-aa4d-3052285a7800

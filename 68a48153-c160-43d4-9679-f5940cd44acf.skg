@@ -1,0 +1,19 @@
+title: what is wanted
+pid: 68a48153-c160-43d4-9679-f5940cd44acf
+body: |2-
+  In your graph, first: the diff view as built. What the two sides of
+  the comparison are and where each comes from. How readiness marks are
+  stored, and what makes one stale. Why foreign skgrepos are left out
+  today. Read 'docs/diff-view.org', then the code under 'server/'. Write
+  what the code cannot say cheaply about itself, and point at files.
+  Then: what Jeff's two wishes need. Which two states of a foreign
+  skgrepo to compare: its last commit against its files, the commit
+  before against the last, or the commit I last processed against now.
+  Where a "processed" mark would live (he says in my skgrepo), how
+  it goes stale when the other edits the node again, and how the other
+  would see it. What can be reused as it is, what is new, what is hard.
+  Then: speed. He calls the diff view "intolerably slow". Say what
+  'TODO/general-fast-diffView/' did and what it left, and whether the
+  slowness stands in the way of this.
+  Last: the choices that are Jeff's, each as a question he can answer
+  without reading the rest.

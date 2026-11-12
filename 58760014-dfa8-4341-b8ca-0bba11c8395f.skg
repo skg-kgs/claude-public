@@ -1,0 +1,12 @@
+title: '2026-11-12: Say what it would take for a subscription to report what changed anywhere below it.'
+pid: 58760014-dfa8-4341-b8ca-0bba11c8395f
+body: |2-
+  Jeff, in [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]]: "Forking and subscription basically
+  affect one layer of contentward relationships, which feels awkward."
+  If his A' subscribes to my A, and A contains B, and I add a child
+  to B, he wants the subscription to A to tell him. You own how one
+  graph follows another, and this is your first mission, so it begins
+  with a map.
+contains:
+- 12241f8f-bc84-47ad-b6e7-696fa32a125a
+- b97c6e35-e38d-4b9e-a9c3-7a7513e8c05a

@@ -1,0 +1,11 @@
+title: '2026-11-12: Say what it would take for the diff view to show another''s changes, and to remember which I have processed.'
+pid: 0c53bb0c-78ba-4d0a-99b3-80e8a1f26c9d
+body: |2-
+  Jeff, in [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]], imagines a "pruned change view" of
+  someone else's changes, and marking them processed much as one marks
+  one's own changes ready to commit. He calls it "the diffview problem,
+  generalized". You own the diff view, and this is your first mission,
+  so it begins with a map.
+contains:
+- 68a48153-c160-43d4-9679-f5940cd44acf
+- e4d3f9be-f330-4cfc-98bc-b1359189b5c8

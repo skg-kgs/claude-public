@@ -1,0 +1,17 @@
+title: what is wanted
+pid: 12241f8f-bc84-47ad-b6e7-696fa32a125a
+body: |2-
+  In your graph, first: how following works as built. The clone,
+  and what 'subscribes', 'overrides' and 'hides' each record. How
+  unintegrated content is computed, and how it is drawn. Read
+  'docs/forks.org' and 'docs/sharing-model.org', then the code under
+  'server/'. Write what the code cannot say cheaply about itself, and
+  point at files instead of copying them.
+  Then: what reporting changes at any depth would need. The hard part
+  is likely the baseline. A fork remembers the original's children by
+  holding them, but it holds nothing of the grandchildren, so "new
+  below" is new relative to what? Lay out the options and what each costs.
+  Then: how one merges another's changes into one's own notes today,
+  through forks, and why Jeff calls that awkward.
+  Last: the choices that are Jeff's, each as a question he can answer
+  without reading the rest.

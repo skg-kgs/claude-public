@@ -1,0 +1,15 @@
+title: what is wanted
+pid: e9b189ce-c75a-4e9f-93eb-50aeab55086f
+body: |2-
+  Find what Jeff changed lately in his public skgrepo. Git knows the
+  truth of it ('git -C data/jeff/public log', and 'diff'), and you may
+  ask Git, because part of the question is how much of that skg
+  can show you by itself.
+  Then, through skg alone: try to see those changes in a way that
+  feels natural. Try to keep track of which you have read. Take a
+  few into your own graph, and answer one of them where it stands.
+  For each attempt write what you tried, what you expected, what
+  happened, and what you wished for.
+  Only after that, read Jeff's own note, [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]],
+  and say where what you met agrees with the workflow he imagines
+  and where it does not.
