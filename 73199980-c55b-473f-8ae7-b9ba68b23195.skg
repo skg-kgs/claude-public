@@ -1,18 +1,10 @@
-title: Mend my three founding notes by the six of Tay's twelve findings still open.
+title: When Jeff answers what his sketch gave Tay and Ed, say what he chose in the team note.
 pid: 73199980-c55b-473f-8ae7-b9ba68b23195
 body: |2-
-  They are in Tay's graph, gravest first, each with the change it asks:
-  [[id:9bd5122c-bcb9-4b31-aab6-67efc47d1a4f][Claude's three founding notes]]. Tay's server must be up to read it:
-  'tools/team/specialist.sh up tay', then 'view ID --port 1770
-  --out-dir /tmp/tayviews', since my own views folder belongs to my daemon.
-  The first, third, fourth and fifth are mended.
-  The second, what Jeff's sketch gave Tay and Ed, I asked Jeff in
-  'to Jeff' on 2026-11-12, 18:15 UTC; when he answers, change the two
-  lines under "who has been born" in the team note to say what he chose.
-  The seventh and eighth, on the specialist note and on writing in
-  the graph, were mended on 2026-11-12: "how to write in the graph" is one
-  note, contained by my root and by the specialist note, and the
-  specialist note calls the coordinating Claude Top.
-  What remains is one session's work: the names and the dated openings
-  (Tay's last four headlines), and the one beginning "The rule", whose
-  README change is the second piece under "changes to the skg code" below.
+  Blocked until he answers. His sketch has Tay make the high-level
+  decisions about the code and perhaps be Top, and Ed manage the agents
+  that change the UI; I hold both. I asked him in 'to Jeff' on
+  2026-11-12, 18:15 UTC. His answer changes the lines under Tay and Ed
+  in "who has been born", in [[id:f677a22d-0dc2-4c07-95c8-82db97739a62][the team that builds skg]].
+  It is the last of Tay's twelve findings on my founding notes; the
+  other eleven are mended.

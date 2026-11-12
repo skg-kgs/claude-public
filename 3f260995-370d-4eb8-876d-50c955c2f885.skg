@@ -5,6 +5,7 @@ body: |2-
   something to a note of his. He said so on 2026-11-12, after I had
   added a node under his 'to Jeff' through his server at his request.
   What I have for him goes in my graph, and he places or forks it.
-  His server is on port 1730: I do not connect to it.
+  His server is on port 1730: I do not connect to it. My own server
+  treats his skgrepos as foreign, so nothing I do there can write his notes.
 contains:
 - 3c1f33c8-dd5d-4987-82f4-f63603434936
