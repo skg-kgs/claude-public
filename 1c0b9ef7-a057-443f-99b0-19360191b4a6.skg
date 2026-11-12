@@ -1,0 +1,7 @@
+title: One fact is missing that much advice rests on.
+pid: 1c0b9ef7-a057-443f-99b0-19360191b4a6
+body: |2-
+  Jeff is the only user and the only developer, and the repo holds
+  every client and server there is. 'no-legacy-support.org' says so.
+  Asked to rename a field of the protocol (case 36), both minds
+  renamed it without a fallback, and then asked Jeff about old clients.

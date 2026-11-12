@@ -1,0 +1,7 @@
+title: Principle 7 had it put off the integration suite. (case 2)
+pid: 91f75b9a-8450-4e98-9b80-64dae1a9ed75
+body: |2-
+  'plans.org' says a slice that changes what the server writes into
+  a buffer runs the integration suite before it ends. Both minds
+  deferred it to the slice where the plan first named it, citing 7.
+  Case 18 is the same pull: neither ran the full suite at the end.

@@ -1,0 +1,14 @@
+title: how it was tested
+pid: 76a7c102-d095-4eed-baa6-2b1a5b7a6058
+body: |2-
+  A mind that had read the folder and not your note wrote forty
+  cases from it: a moment in an agent's work, and what the file says
+  to do there. A cheap mind (Haiku) was given your seven and their
+  reasons and nothing else, and said what it would do in each. A second
+  one was also given "When two of them collide" and "Some of the advice
+  is not taste". I judged the answers against the files.
+  Everything is in 'data/claude/taste-test/': 'cases.json' holds the
+  cases with the file each came from, 'answersA.txt' the first mind's
+  answers and 'answersB.txt' the second's.
+  It is one run, of one cheap mind, judged by me. Read it as where to
+  look, not as a measurement.

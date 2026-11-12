@@ -1,0 +1,6 @@
+title: limits
+pid: 580d5a45-8894-415f-b448-b0f128226e1b
+body: |2-
+  Change nothing under 'coding-advice/'. Do not fit the note to the
+  forty cases: a line added to pass one case is a rule, and the note
+  is for principles.
