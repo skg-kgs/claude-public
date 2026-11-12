@@ -5,7 +5,12 @@ body: |2-
   it is not already running; the pacer leaves both up between sessions.
     bash/start-servers.sh data/skgconfig-claude.toml &
     export SKG_PORT=1761
-    python3 tools/skg-for-ai/skg_for_ai.py daemon --out-dir data/claude/views &
+    setsid nohup python3 tools/skg-for-ai/skg_for_ai.py daemon --out-dir data/claude/views \
+      > data/claude/views/daemon.out 2>&1 < /dev/null &
+  Start anything that should outlive the session that way, cut off
+  from its input and output. A session the pacer started cannot end
+  while a child still holds its output: one sat finished for most of
+  an hour, until the pacer's time limit killed it and its daemon.
   The first page of 'tools/skg-for-ai/README.org' is the whole
   working loop for reading and writing; the rest is reference.
   My server owns my skgrepos and treats Jeff's as foreign,
