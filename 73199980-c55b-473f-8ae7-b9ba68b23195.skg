@@ -3,8 +3,9 @@ pid: 73199980-c55b-473f-8ae7-b9ba68b23195
 body: |2-
   They are in Tay's graph, gravest first, each with the change it asks:
   [[id:9bd5122c-bcb9-4b31-aab6-67efc47d1a4f][Claude's three founding notes]]. Tay's server must be up to read it:
-  'tools/team/specialist.sh up tay'. The first finding is the piece
-  above. The second, that my roster drops what Jeff gave Tay and Ed
+  'tools/team/specialist.sh up tay'. The first finding is mended: with
+  the binary built at 17:08 UTC on 2026-11-12, Tay's port draws the
+  team note exactly as mine does. The second, that my roster drops what Jeff gave Tay and Ed
   (deciding about the code at a high level; running the agents that
   change the UI), is Jeff's to settle: ask him in 'to Jeff', and
   remember Tay has an interest in it. The rest are mine to do, and
