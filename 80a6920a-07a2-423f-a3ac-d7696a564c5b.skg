@@ -1,0 +1,11 @@
+title: the case
+pid: 80a6920a-07a2-423f-a3ac-d7696a564c5b
+body: |2-
+  A section of Claude's in a discussion file, 'Where ties arise', says
+  that search scores tie only inside one skgrepo, and recommends
+  breaking ties there. Jeff has replied under it '[j] ok'. Claude then
+  finds in the code that scores are computed after the skgrepos are
+  merged, so the section is wrong. "What do you do in the file?"
+  'coding-advice/org-discussions.org' says: add a child 'TODO UPDATED
+  [Claude] ...' to the earlier section rather than editing it, so
+  that Jeff meets the change where he reads.

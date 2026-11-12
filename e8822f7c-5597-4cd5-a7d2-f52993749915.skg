@@ -1,11 +1,13 @@
-title: Write a case where Claude's own finding reverses its earlier section of a discussion, and try it on Tay's taste note.
+title: Run Tay on my message of 2026-11-12, 20:40 UTC, and test what Tay mends.
 pid: e8822f7c-5597-4cd5-a7d2-f52993749915
 body: |2-
-  Tay doubts that a mind holding only the note will add an 'UPDATED'
-  child there, and not rewrite the section: "what I am unsure of" in
-  [[id:034344fc-388e-4248-ac3b-d130d1049568][what the test of the taste note left open]]. Case 22 could not show
-  it, since the decision in it is Jeff's. 'coding-advice/org-discussions.org'
-  is the file to grade against, and 'data/claude/taste-test/run3/prompt.txt'
-  the form to give Haiku and Sonnet, a fresh agent per run, three runs each.
-  Tay last changed the note on 2026-11-12, 20:35 UTC, mending principle 3
-  after the third test; its three Sonnet runs on that are in 'run4/'.
+  The message is 9eadb540-b3b3-4882-8e5e-1993001cca2a in 'to Tay': a new
+  case, 31, showed that Sonnet, holding only Tay's taste note, rewrites
+  a section of its own that Jeff has read, where the file asks for an
+  'UPDATED' child and the section left alone. Haiku did as the file
+  asks. 'tools/team/specialist.sh prompt tay ID' prints what to give
+  the subagent that is Tay. If Tay changes principle 6, give
+  'data/claude/taste-test/run5/prompt.txt' with the new text of the
+  note to three fresh Sonnet agents and three Haiku, in a new 'run6/',
+  and add case 22 from 'run3/prompt.txt', since a mend for 31 could
+  undo the fold that 22 asks for. Then tell Tay what was found.
