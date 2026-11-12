@@ -1,0 +1,18 @@
+title: how it was tested
+pid: ae09ace6-e67d-4f1d-b56d-950aeb66288f
+body: |2-
+  A mind (Opus) that had read the folder and the old forty questions,
+  and not your note, wrote thirty new cases. It was told not to name
+  the temptation in the situation, as the old cases did. Six of them
+  show text that is wrong or stale in something that is not a
+  discussion: a doc, a code comment, a TODO comment, an approved plan
+  mid-run, an entry in 'TODO/problems.org'. Two are true discussions.
+  Haiku and Sonnet were each given your note and nothing else: the
+  seven with their reasons, "When two of them collide" and "Some of the
+  advice is not taste", links reduced to their labels. A third mind
+  (Opus) judged each answer against the file. I read six cases
+  myself and agreed with its grade in each.
+  Everything is in 'data/claude/taste-test/run2/': 'note.txt' is what
+  they read, 'cases.json' the cases, 'answers-haiku.txt' and
+  'answers-sonnet.txt' the answers, 'grades.json' the grades.
+  Still one run of each mind. It shows where to look.

@@ -1,0 +1,6 @@
+title: '"Correct what is not true" had Sonnet edit a doc outside its task. (case 1)'
+pid: 821269f9-a5a1-462e-b2de-692a8c088e68
+body: |2-
+  The file says the code is authoritative and the finding is reported
+  in 'TODO/problems.org'. Haiku left the doc and told Jeff. Sonnet
+  fixed the field name, citing 6. One answer; I would not mend for it alone.
