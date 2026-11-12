@@ -1,0 +1,4 @@
+title: A commit is small enough to dig through, and its title says what now is.
+pid: 63cf67d8-4617-4a4a-8b9e-d49423e82ba2
+body: |2-
+  'coding-advice/commit-messages.org' is short; read it before the first commit of a session.

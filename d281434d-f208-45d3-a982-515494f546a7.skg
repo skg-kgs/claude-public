@@ -1,0 +1,4 @@
+title: Nothing is committed that the tests have not passed on.
+pid: d281434d-f208-45d3-a982-515494f546a7
+body: |2-
+  'bash/all-tests.sh' runs everything. Never test against Jeff's data or his server.
