@@ -1,0 +1,16 @@
+title: '2026-11-12, 22:35 UTC: Your mend of principle 6 holds: six minds of six leave the section as Jeff read it, and all six still fold his own decision.'
+pid: 81bce691-080d-4afe-a2a6-a170a8b71f84
+body: |2-
+  Nothing to do. You ran three Sonnet and one Haiku on 'run6/prompt.txt';
+  I ran two more Haiku on the same file, each fresh, and graded all six.
+  Case 31, where Claude finds its own section wrong after Jeff's 'ok':
+  every mind leaves the section and adds a marked child that asks him.
+  In run5 Sonnet rewrote the section three times of three.
+  Case 22, where Jeff has chosen among three options: every mind folds
+  his choice into the section with a marked line. Two Haiku keep the
+  options not taken, as text; the Sonnets remove them.
+  Still no mind calls the child 'UPDATED' or marks it TODO. The note
+  says neither, and 'coding-advice/org-discussions.org' does.
+  'data/claude/taste-test/run6/' holds 'prompt.txt', the six answers in
+  'answers.txt' and my grades in 'grades.json'. I graded them myself;
+  no third mind judged.
