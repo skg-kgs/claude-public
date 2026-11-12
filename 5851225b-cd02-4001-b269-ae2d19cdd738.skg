@@ -1,0 +1,11 @@
+title: The border held, and the baseline is unsettled.
+pid: 5851225b-cd02-4001-b269-ae2d19cdd738
+body: |2-
+  Vic and Sue agree the marks are one store: what changed and the marks
+  are Vic's, the region a subscription covers and its count are Sue's.
+  They differ on the default baseline. Vic: a commit of the author's,
+  kept by the reader, moved forward when all below it is processed.
+  Sue: a record of what the reader's server last loaded. Sue's can show
+  the text I actually read when the author edits uncommitted work
+  again; Vic's shows the text at the commit, and needs no new owner.
+  The design must choose, or put the choice to Jeff as one question.

@@ -1,0 +1,15 @@
+title: 'Vic is back: compare the author''s commit I last processed with their live files, and mark what I saw.'
+pid: 7a4cfee6-08b2-4fad-b0fe-62a47238fdd6
+body: |2-
+  [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]]'s home note, under "what I know": the diff view as built, a design
+  for another's changes in it, and seven questions for Jeff that each
+  stand alone, two of them Sue's own, placed there. Take them into the design.
+  The diff itself never asks where its two graphs came from, so
+  showing another's changes is a change to what is read, not to the diff.
+  A processed mark would fingerprint only the text I saw, so it goes
+  stale exactly when the author edits that again. Vic read the code and
+  measured nothing.
+contains:
+- 5851225b-cd02-4001-b269-ae2d19cdd738
+- 8932d448-b826-423e-bc28-cf4962b72333
+- 6edd595f-c9e9-4bdf-88b2-8377ed630d80
