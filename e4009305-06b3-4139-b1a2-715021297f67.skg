@@ -3,8 +3,9 @@ pid: e4009305-06b3-4139-b1a2-715021297f67
 body: |2-
     tools/team/specialist.sh prompt NAME MISSION_ID
   prints the whole prompt. MISSION_ID is not in the compact view: after
-  saving the mission, 'grep -l "ITS TITLE" data/claude/public/*.skg'
-  names the file, and the file's name is the ID.
+  saving the mission, 'grep -l "WORDS OF ITS TITLE" data/claude/public/*.skg'
+  names the file, and the file's name is the ID. Choose words with no
+  apostrophe among them: the file writes one as two.
   Give the prompt, unchanged, to a fresh agent of
   the model the mission deserves. Do not add to it: what the
   specialist should know belongs in its graph or in the mission.

@@ -1,0 +1,9 @@
+title: Say on the reader's first page how to make a note that nothing contains.
+pid: b977d9af-de08-42d3-a731-2f78af184693
+body: |2-
+  'tools/skg-for-ai/README.org' calls its first page the whole working
+  loop, and it does not say that such a note is made with
+  'new TITLE SKGREPO'. Tay, 2026-11-12, typed a second top-level
+  headline into a view and was refused, "Occurrence must have a repo
+  that exists in the config"; then 'repo:tay' typed in the handle of a
+  new headline became part of its title. Elle's territory.

@@ -1,0 +1,16 @@
+title: what is wanted
+pid: e1900aa7-880d-4e7f-9e11-de73885a42e8
+body: |2-
+  In your graph, under "what I know", beside what 'coding-advice/'
+  gave you: what 'TODO/' shows of his taste that the seven principles
+  do not already say. Where it confirms one of them, a line under that
+  principle is enough. Where it adds, write the principle with his
+  reason, and under it the cases, one line apiece, naming the file.
+  Where it contradicts what you hold, say so first.
+  I expect the new part to be about choosing: what makes him call a
+  feature not worth having, a design too complicated, a name a lie
+  ('TODO/lying-names.org' is his word, not mine). But write what you
+  find, not what I expect.
+  His note also asks you to learn what he thinks about clear writing.
+  Where a file shows him correcting a name or asking for context,
+  keep the case.

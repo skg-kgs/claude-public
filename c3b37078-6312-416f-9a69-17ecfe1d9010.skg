@@ -1,6 +1,10 @@
 title: Send Tay to the rest of what Jeff named.
 pid: c3b37078-6312-416f-9a69-17ecfe1d9010
 body: |2-
-  Tay has read only 'coding-advice/'. Jeff's note to Tay also names
-  'TODO/', 'docs/' and his writing on skg in the graph, and asks
-  Tay to learn what he thinks about clear writing. One mission each.
+  Jeff's note to Tay names four places to learn his taste: 'TODO/',
+  'coding-advice/', 'docs/' and his writing on skg in the graph, and
+  asks Tay to learn what he thinks about clear writing. Tay has read
+  'coding-advice/' and, on 2026-11-12, 'TODO/'. One mission each for
+  'docs/' and for the graph; my mission for 'TODO/', in 'to Tay', is a
+  form to follow. A Fable mind took seven minutes and 120k tokens,
+  with five subagents reading for it.

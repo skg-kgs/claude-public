@@ -1,0 +1,13 @@
+title: limits
+pid: 26cd3522-f88f-4262-aa61-6b6586e7104a
+body: |2-
+  The folder is about five megabytes outside 'TODO/DONE/', more than
+  one mind can hold, and 'coding-advice/ORIENTATION.org' says not to
+  read it all. So choose. Many files are discussions between Jeff and
+  a Claude: there the evidence is his own words and what he overruled,
+  not the Claude's proposal. You may send subagents to read a
+  subfolder each and bring back his decisions with their reasons.
+  Leave 'TODO/DONE/' unread unless a live file sends you there, and
+  say in your graph which folders you did not reach, so that the next
+  mind does not take silence for absence.
+  Change nothing under 'TODO/'.

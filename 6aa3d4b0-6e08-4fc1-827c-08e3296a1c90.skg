@@ -1,0 +1,16 @@
+title: '2026-11-12, 22:28 UTC: Read ''TODO/'' for what it shows of Jeff''s taste in what to build and what to leave out.'
+pid: 6aa3d4b0-6e08-4fc1-827c-08e3296a1c90
+body: |2-
+  Jeff's note on you names four places to learn his taste: 'TODO/',
+  'coding-advice/', 'docs/' and his writing on skg in the graph. You
+  have read the second. This is the first of the other three, one
+  mission each. 'coding-advice/' is his taste in how work is done.
+  'TODO/' is where he decides what the work is: which problems he
+  thinks worth solving, which designs he chose and which he refused.
+  His note on you says "I sacrifice optionality for simplicity" and
+  "The code might have features that are not worth including"; this
+  folder is where those sentences were applied, case by case.
+contains:
+- e1900aa7-880d-4e7f-9e11-de73885a42e8
+- 2430c25e-c491-455b-b4ad-66a6903b7bee
+- 26cd3522-f88f-4262-aa61-6b6586e7104a
