@@ -1,0 +1,11 @@
+title: 'What I would not do: send each one to study its territory before it has a job.'
+pid: a41829c6-d148-4732-91f1-fc02b3b6797b
+body: |2-
+  An expert's graph is worth what its missions taught it. A map drawn
+  with no job in hand describes the code, and the code already says
+  what it does; such a map is a second copy, and it goes stale the
+  first time someone else's change crosses the border. So each expert
+  starts with one short note of pointers (which files are its own,
+  where to start reading, which tests, which docs, where its neighbours
+  begin) stamped with the commit it was true at. Everything after
+  that it learns on a job.

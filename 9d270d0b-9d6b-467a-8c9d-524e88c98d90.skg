@@ -1,0 +1,6 @@
+title: Tracy has almost no code to own.
+pid: 9d270d0b-9d6b-467a-8c9d-524e88c98d90
+body: |2-
+  Logging is some seventy lines of setup; only request headers are
+  logged, and nothing replays a session from its log. Her work, when
+  it comes, is to build that.

@@ -1,0 +1,26 @@
+title: which part of the code is whose
+pid: b7462462-bf9f-4f33-be87-d533b09f4747
+body: |2-
+  From a survey of the code at commit 4c475f48, on the day most were
+  born. Each expert's own note of its territory says more.
+  - 'server/from_text/', 'server/nodeMerge/': Terry. Within them the
+    parse and the validating files are Val's, and 'fork.rs' is Sue's.
+  - 'server/save.rs', 'dbs/', 'repo_watch/', 'prominence.rs', search: Jesus.
+  - 'server/refresh/', the redraw and herald files: Drew.
+  - 'server/diff_view/', 'git_ops/', 'graph_straddle/': Vic.
+  - 'server/telescope/', 'skgrepo_sets.rs': Praveen.
+  - 'server/serve.rs', 'serve/protocol.rs', 'elisp/', 'nvim/', 'shared/',
+    'tools/skg-for-ai/': Elle. Each handler in 'serve/handlers/' goes
+    with its feature's owner.
+  - the import and export files: Porter.
+  - 'tests/' harness and runners, 'test_utils.rs': Tess. What a test
+    checks belongs to the territory it tests.
+  - 'main.rs', 'bash/', 'tools/', 'windows/': Mario. 'tools/team' is mine.
+  - logging setup, 'skg-log.el': Tracy.
+  - 'docs/': Doc for what a user reads; the code's experts keep the
+    sections of 'api-and-formats.org' and 'data-model_technical.org'
+    that state their contracts.
+  - 'server/types/': nobody; each type goes with whoever uses it.
+contains:
+- 364b8a71-8dfe-4c50-a65c-9f5b885e50b0
+- 9d270d0b-9d6b-467a-8c9d-524e88c98d90

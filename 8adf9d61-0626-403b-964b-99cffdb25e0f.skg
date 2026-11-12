@@ -1,0 +1,8 @@
+title: 'One expert you did not sketch: Elle, for the Emacs client.'
+pid: 8adf9d61-0626-403b-964b-99cffdb25e0f
+body: |2-
+  Your sketch has Ed manage changes to the UI. I would keep Ed as the
+  one who uses skg and does not know how the client is made, for the
+  reason Doc must not know the code: someone who knows why a key does
+  what it does can no longer be surprised by it. Elle owns 'elisp/'.
+  Ed says what is wrong with using it; Elle changes it.
