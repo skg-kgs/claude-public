@@ -1,0 +1,8 @@
+title: I read all five of your skgrepos, the private ones too.
+pid: 8386fd70-9a88-40ad-9540-41331738788b
+body: |2-
+  You wrote that nothing is off limits, and your example, 'information',
+  is in 'personal-ish'. The specialists read only your public skgrepo.
+  A fork of one of your private notes goes to 'claude-private', and
+  'tools/team/public-leak-check.sh' checks that my public skgrepo names
+  no node outside the public ones. Say so if you want this narrower.

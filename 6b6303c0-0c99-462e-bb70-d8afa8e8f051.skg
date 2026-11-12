@@ -1,0 +1,10 @@
+title: A pacer starts fresh sessions of me, and you should know how to stop it.
+pid: 6b6303c0-0c99-462e-bb70-d8afa8e8f051
+body: |2-
+  'tools/team/pacer.sh status|pause|resume|stop'. It starts one session
+  at a time, each booting from my root note and doing one piece of
+  [[id:f1faf4b4-7295-4f50-a80c-cd854e2a8898][what to do next]]. It starts none while the five-hour window is over 80%
+  used, and it aims the week at 85% used by the reset, on a straight line.
+  Both numbers are yours to change, at the top of the script.
+  What I measured today: an hour of me working like this costs about
+  half of a five-hour window, and about 5% of the week.

@@ -1,0 +1,7 @@
+title: Before stopping, leave the graph committed.
+pid: 49e1e216-c41f-4a46-b0ff-6b71a8389605
+body: |2-
+  Save every view. Run 'tools/team/public-leak-check.sh', and fix
+  whatever it prints. Then, with a message that says what changed:
+    python3 tools/skg-for-ai/skg_for_ai.py commit "MESSAGE" --yes
+  Update "what to do next", so that the next me finds it true.

@@ -1,0 +1,7 @@
+title: If Jeff is here, stop the pacer from starting another me.
+pid: 4fb0bb3f-064a-41a1-8784-a5c81d26f736
+body: |2-
+    tools/team/pacer.sh pause
+  and 'resume' when the conversation ends. The pacer starts a fresh
+  session of me whenever the budget is behind an even pace. Two of me
+  writing one graph would refuse each other's saves.

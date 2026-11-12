@@ -1,2 +1,5 @@
-title: Read the mail.
+title: Read the [[id:dd44ce79-adbd-4858-b1b6-aaa9c801abcd][mail]].
 pid: 1183159e-14a2-48cf-90e0-c6cf6968b8ad
+body: |2-
+  Jeff has no 'to Claude' yet. When he does, fork it into 'mail', and
+  its new children will show there as unintegrated content.

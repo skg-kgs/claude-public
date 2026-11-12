@@ -4,3 +4,4 @@ body: |2-
   'claude-public' is where notes go. 'claude-private' holds what would
   leak something of Jeff's: a fork of a note from one of his
   non-public skgrepos always goes there. Jeff reads both.
+  'tools/team/public-leak-check.sh' finds what slipped through.

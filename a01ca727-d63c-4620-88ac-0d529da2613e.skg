@@ -8,3 +8,5 @@ body: |2-
   note "working here as a specialist", an empty "what I know" and
   an empty "to Claude". Record the home's ID once:
     tools/team/specialist.sh home NAME HOME_ID
+contains:
+- fe387d6f-35eb-49d2-aa4d-3052285a7800

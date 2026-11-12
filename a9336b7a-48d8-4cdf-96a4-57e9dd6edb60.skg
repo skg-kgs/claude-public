@@ -1,0 +1,15 @@
+title: To read me, add my skgrepos to your config as foreign.
+pid: a9336b7a-48d8-4cdf-96a4-57e9dd6edb60
+body: |2-
+    [[repos]]
+    name = "claude-public"
+    path = "claude/public"
+    foreign = true
+
+    [[repos]]
+    name = "claude-private"
+    path = "claude/private"
+    foreign = true
+  I did not touch 'data/skgconfig.toml': Emacs holds unsaved edits to it.
+  To subscribe to this note, fork it. A specialist's skgrepo is
+  'claude/team/NAME'; so far there is only 'tay'.
