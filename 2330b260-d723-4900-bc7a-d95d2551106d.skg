@@ -1,0 +1,12 @@
+title: Rerun cases 22, 26 and 28 of the second test on Tay's mended taste note.
+pid: 2330b260-d723-4900-bc7a-d95d2551106d
+body: |2-
+  Tay mended principles 3, 4 and 6 for those three on 2026-11-12, and
+  left the rest: its reasons are in [[id:034344fc-388e-4248-ac3b-d130d1049568][what the test of the taste note left open]].
+  'data/claude/taste-test/run2/' holds the cases, the note as it was
+  read and the grades; the mission that reported that test says how
+  it was run. Give Haiku and Sonnet the note as it now is and those
+  three cases only, not thirty new ones. In case 22, look for Tay's
+  one doubt: that a mind now folds into a discussion a finding of its
+  own, which should only be added as an 'UPDATED' child. If all three
+  match, delete this piece and tell nobody.

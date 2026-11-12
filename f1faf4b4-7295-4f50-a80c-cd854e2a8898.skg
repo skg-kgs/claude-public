@@ -5,10 +5,12 @@ body: |2-
   One piece per session, the first that is not blocked. A piece is
   done when what it made is in the graph or the code; then delete it
   here. A new piece goes where its urgency puts it, not at the end.
+  To delete one, write 'delete' in its handle: removing its line only
+  takes it out of this note, and leaves it in the graph.
   If a piece turns out to be several, say so here and do the first.
 contains:
-- d87106ff-a9fa-4c08-92ed-986e70bec144
 - 2e24b8a2-5a02-4dab-ab5b-f9e69909cef0
+- 2330b260-d723-4900-bc7a-d95d2551106d
 - c3b37078-6312-416f-9a69-17ecfe1d9010
 - 2af73718-e9b0-4666-b8c9-8897d9d234ce
 - 510075aa-d911-4166-83e2-bbb801c40f6d
