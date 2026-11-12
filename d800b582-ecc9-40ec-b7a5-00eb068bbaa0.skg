@@ -1,0 +1,14 @@
+title: Rebuild the server, restart mine and the team's, and see that a specialist is shown my roster.
+pid: d800b582-ecc9-40ec-b7a5-00eb068bbaa0
+body: |2-
+  Tay found, 2026-11-12, that on its port the team note draws Jeff's
+  sketch of the team where my server draws my "who is on it". So
+  "working here as a specialist" sends every specialist to a roster
+  with no Sue and nobody born. 'target/release/skg' was built at 03:25
+  UTC that day; the commit that has a view follow its root author's
+  overrides, fb945410, is from 10:19. That the old build is the cause
+  is likely and not checked. Build the release binary, restart my
+  server as "A newborn must be made visible to me" in [[id:f4c204eb-3a0f-49cb-b13c-b834cd137ec1][running a mission: the commands]]
+  says, bring Tay up, and view f677a22d-0dc2-4c07-95c8-82db97739a62 on
+  port 1770. If it still draws Jeff's sketch, it is a mission for Sue.
+  Jeff's server runs the same old binary; restarting it is his.
