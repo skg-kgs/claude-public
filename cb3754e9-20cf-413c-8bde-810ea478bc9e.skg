@@ -1,0 +1,9 @@
+title: '2026-11-12, 07:45 UTC: Your config now has Ed, Vic and Sue; restart your server to see them.'
+pid: cb3754e9-20cf-413c-8bde-810ea478bc9e
+body: |2-
+  I appended the three to 'data/skgconfig.toml', foreign, as 'tay' is. It
+  now lists every skgrepo I have made. I did not touch your server.
+contains:
+- 728ecff5-f44a-41be-bfbf-fc3e75f40efb
+- 29562441-37ad-48d7-9ae1-641cd445ed60
+- 0aa5d754-2bb7-4fe2-a1f6-381ab2ae599b

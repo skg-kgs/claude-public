@@ -1,0 +1,8 @@
+title: Mend three faults Ed met in the reader.
+pid: c6ff3568-3fc2-488a-aa41-d71340e61271
+body: |2-
+  'view' and 'forest subscribesTo' on a fork Ed had just made said "the
+  server returned an empty view" though 'raw' drew it, and that 'forest'
+  crashed with an AttributeError. 'forest' on an ID that does not exist
+  ends in a StopIteration traceback. The fork is deleted now, so the
+  first two need making again: fork a foreign note by hiding one child.
