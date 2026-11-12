@@ -1,0 +1,4 @@
+title: Buffers visiting a '.skg' file are included.
+pid: 0d3fc24b-c4fa-4dad-bfe6-9199a65b3661
+body: |2-
+  Typing in one stops while zippy is on. Excluding them is one line.

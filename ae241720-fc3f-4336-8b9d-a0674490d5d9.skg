@@ -1,0 +1,11 @@
+title: Zippy mode is on main. 'M-x skg-reload' loads it.
+pid: ae241720-fc3f-4336-8b9d-a0674490d5d9
+body: |2-
+  'C-c z' turns it on in every skg buffer, 'z' turns it off in all.
+  While on, typing K runs what 'C-c K' runs. It is described in
+  'docs/COMMANDS.org'. Four things you might not expect:
+contains:
+- a38d91d4-df3e-45cf-9ebf-5c490f6423db
+- 7ffb6c80-c198-4309-9102-12168e8c3506
+- 0d3fc24b-c4fa-4dad-bfe6-9199a65b3661
+- 3152068d-9d22-4d5b-a3a7-2a6bb2053428

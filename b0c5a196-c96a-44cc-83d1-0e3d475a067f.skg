@@ -1,0 +1,8 @@
+title: Every subsystem has its expert.
+pid: b0c5a196-c96a-44cc-83d1-0e3d475a067f
+body: |2-
+  My answer to your note, with two places I push back, is my fork of
+  it: [[id:2a4eb8a0-97ec-4fcd-afea-5c3fc0fd4a8a][Let's make all the subsystem experts.]] Who exists, and which part
+  of the code is whose, is in [[id:f677a22d-0dc2-4c07-95c8-82db97739a62][the team that builds skg]], under "who is on it".
+  Two are mine and not in your sketch: Elle, for the clients and the
+  protocol, and Porter, for import and export.

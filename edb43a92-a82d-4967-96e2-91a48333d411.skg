@@ -1,0 +1,5 @@
+title: Do not restart on the old config.
+pid: edb43a92-a82d-4967-96e2-91a48333d411
+body: |2-
+  It names 'claude/team/NAME', where notes no longer sit, so Ed, Sue,
+  Tay and Vic would load empty, with no error.

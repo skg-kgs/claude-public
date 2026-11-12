@@ -1,0 +1,9 @@
+title: Where each owner's files are now.
+pid: 4315baeb-b20f-425a-b213-20ab00ebb81e
+body: |2-
+      data/jeff/              config, index, marks; your skgrepos unchanged
+      data/claude/            config, index, marks, public/, private/, views/
+      data/claude/team/NAME/  config, index, marks, views/, notes/
+  'notes/' is the specialist's skgrepo. Every config is named
+  'skgconfig.toml'. A server keeps its index, marks, logs and
+  telescope warnings beside its config.

@@ -1,0 +1,4 @@
+title: ESC does not abort a half-typed command; C-g does.
+pid: a38d91d4-df3e-45cf-9ebf-5c490f6423db
+body: |2-
+  ESC acts as a Meta prefix, as it does after 'C-c' today.

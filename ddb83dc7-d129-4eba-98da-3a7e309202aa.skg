@@ -1,0 +1,16 @@
+title: 'Yours to do: switch your server to your new config.'
+pid: ddb83dc7-d129-4eba-98da-3a7e309202aa
+body: |2-
+  Your config is now 'data/jeff/skgconfig.toml'. It parses and every
+  path in it exists, but no server has started on it. To switch:
+      data/skgconfig.toml.running/stop-servers.sh
+      cp -p data/readiness-marks-skgconfig.json data/jeff/
+      bash/start-servers.sh &
+  The copy is repeated because your running server still writes the
+  old marks file. 'bash/start-servers.sh' now defaults to the new
+  config. In Emacs, wherever your init calls it:
+      (skg-client-init "/home/ubuntu/host/data/jeff/skgconfig.toml")
+contains:
+- edb43a92-a82d-4967-96e2-91a48333d411
+- a864b1c2-0935-4049-bacd-46d24f71083e
+- 1bf79b2d-fc01-401f-b9cf-ba9ce10f6b4d

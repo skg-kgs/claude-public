@@ -1,0 +1,8 @@
+title: After the switch you may delete these from 'data/'.
+pid: a864b1c2-0935-4049-bacd-46d24f71083e
+body: |2-
+  'skgconfig.toml', 'skgconfig.toml~', '#skgconfig.toml#',
+  '.index.tantivy/', 'readiness-marks-skgconfig.json',
+  'telescope-warnings.org', 'skgconfig.toml.running/'.
+  Also stale, from before today: '.skg_init_marker', and 'logs/',
+  about 290 MB that nothing has written since November 9.

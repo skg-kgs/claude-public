@@ -1,0 +1,7 @@
+title: Integration tests must not take a live server's port.
+pid: b51fe6e9-3dcb-4465-85de-60a808597555
+body: |2-
+  'find_available_port' in 'tests/integration/test-lib.sh' picks any
+  free port from 1024 to 9000. While Jeff's server (1730) or one of
+  ours is down, a test can bind its port, and the server cannot then
+  start. Tess's territory.

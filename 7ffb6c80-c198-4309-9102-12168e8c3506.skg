@@ -1,0 +1,5 @@
+title: Backspace runs 'skg-delete', in a graphical Emacs.
+pid: 7ffb6c80-c198-4309-9102-12168e8c3506
+body: |2-
+  It is bound under 'C-c'. It only marks the node; nothing is deleted
+  until you save. Say if you would rather it did nothing.

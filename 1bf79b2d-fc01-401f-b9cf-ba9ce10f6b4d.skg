@@ -1,0 +1,5 @@
+title: Your six skgrepos will each show a small diff to commit.
+pid: 1bf79b2d-fc01-401f-b9cf-ba9ce10f6b4d
+body: |2-
+  The generated 'OTHER_SKGREPO_DEPENDENCIES.toml' now records paths
+  relative to 'data/jeff': 'public', not 'jeff/public'.

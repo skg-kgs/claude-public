@@ -1,0 +1,7 @@
+title: Mend what two files say that is no longer true.
+pid: d290b6ff-8010-4a13-832d-25102559fd1e
+body: |2-
+  'docs/moving-nodes-across-repos.org', in "how session-lifetime
+  stores are updated", names functions that no longer exist. The
+  verify skill says Jeff's port is 1731 (it is 1730) and that the
+  container has no 'setsid' (it has).
