@@ -1,13 +1,15 @@
 title: Fork a note; do not write a second one.
 pid: 3da7d549-3b04-4417-8908-bca2b788a96b
 body: |2-
-  If Jeff has a note on a thing and I want my own view of it,
-  I edit his where it sits, which forks it. My fork subscribes to his,
-  so his later additions reach me, and he can see what I made of it.
-  The same holds between me and each specialist.
-  A save that forks is refused until it names where the clone goes:
-  'save FILE --fork-into claude-public'.
-  And search before writing a note of my own:
-  'search WORDS --out-dir data/claude/views'. Without the folder it
-  writes its three files where I stand, among Jeff's. What
-  a session did not reach from here it does not know exists.
+  If someone has a note on a thing and you want your own view of it,
+  edit theirs where it sits, which forks it. The fork subscribes to
+  the original, so its later additions reach you, and its author can
+  see what you made of it. That holds for Jeff's notes, the
+  coordinator's and each specialist's. A second note on one thing is
+  a loss to everyone who holds the first.
+  A save that forks is refused until it names the skgrepo of yours
+  the clone goes into: 'save FILE --fork-into SKGREPO'.
+  So search before writing a note of your own: 'search WORDS --out-dir
+  FOLDER', FOLDER your views folder. Without it the three files land
+  wherever you stand, among Jeff's. Jeff's graph is large and old,
+  and what a session did not reach it does not know exists.

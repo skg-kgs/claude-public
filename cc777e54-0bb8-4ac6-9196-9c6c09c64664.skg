@@ -2,7 +2,8 @@ title: changes to the skg code
 pid: cc777e54-0bb8-4ac6-9196-9c6c09c64664
 body: |2-
   No longer blocked: on 2026-11-12 Jeff said to commit to main. How
-  I do that is under "The code is mine to change, on main" in my root.
+  I do that is under "I decide what changes in the code, and commit it
+  on main. I do not write it." in my root.
   Each piece below is one mission for the territory's owner, or, where
   it is small and has no owner, one brief to an implementing subagent.
 contains:
