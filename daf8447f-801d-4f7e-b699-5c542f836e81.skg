@@ -1,10 +1,17 @@
-title: 'See: the diff view shows another''s skgrepo from the commit I last finished to their live files.'
+title: 'See: the diff view shows another''s skgrepo from a commit of theirs that my server keeps to their live files.'
 pid: daf8447f-801d-4f7e-b699-5c542f836e81
 body: |2-
   Today it leaves foreign skgrepos out by one choice in the code that
   reads the two sides. The diff itself never asks where its two graphs
-  came from. So for each skgrepo I follow, my server keeps one commit
-  of the author's, the baseline, and reads the before side there. The
+  came from. So for each foreign skgrepo in my config, my server keeps
+  one commit of the author's, and reads the before side there. The
   after side is the live graph, which already has their uncommitted work.
+  That commit is not a new thing. 'TODO/general-fast-diffView/1_discussion.org',
+  under "The diff view is rigid", has Jeff asking to choose an old and
+  a new foot for every skgrepo, foreign ones included. This is the
+  old foot of a foreign skgrepo, with a default that the server
+  remembers, and the chooser, once built, shows and moves it. In one
+  thing it reverses that file: there I proposed (Q9) that the server
+  never remember a foot between requests. For this one it must.
   What comes out is a tree of changes, which can be walked depth
   first, as "many ideas" above asks.

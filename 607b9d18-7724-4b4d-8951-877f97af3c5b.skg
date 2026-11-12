@@ -1,0 +1,5 @@
+title: 'For Jeff, apart from this design: should "Reference to unknown node." show the hidden note''s ID?'
+pid: 607b9d18-7724-4b4d-8951-877f97af3c5b
+body: |2-
+  It leaks the same thing today. Ed saw four of them under "music",
+  each with the ID of a note Ed could not read.

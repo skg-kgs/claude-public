@@ -1,0 +1,9 @@
+title: Add an UPDATED child to 'TODO/general-fast-diffView/1_discussion.org', where the design reverses it.
+pid: 01a108ff-2e3a-41d8-a418-d42dd2109870
+body: |2-
+  Two places, both named in the design for consuming another's
+  changes: under "See" (my Q9, that the server never remember a foot)
+  and under "Mark" (marks keyed by the pair and the leaf, above Jeff's
+  ONGOING line). 'coding-advice/org-discussions.org' says how such a
+  child is written. Do it when Jeff has accepted the design, not before:
+  until then the discussion file is still what was agreed.

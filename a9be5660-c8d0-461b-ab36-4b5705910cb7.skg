@@ -1,0 +1,8 @@
+title: The design reverses two things you read in 'TODO/general-fast-diffView/1_discussion.org'.
+pid: a9be5660-c8d0-461b-ab36-4b5705910cb7
+body: |2-
+  Tay found both. Marks are keyed by the changed thing alone, not by
+  the pair of feet and the thing; and the server remembers one foot
+  between requests, the commit of yours it last finished. The reasons
+  are under "See" and "Mark" in the design. I have not yet added an
+  UPDATED child to that file.

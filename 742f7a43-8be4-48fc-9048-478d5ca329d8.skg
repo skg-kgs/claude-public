@@ -2,5 +2,6 @@ title: 3. The store of processed marks.
 pid: 742f7a43-8be4-48fc-9048-478d5ca329d8
 body: |2-
   Vic's, with Sue reading it. A fingerprint of the after side only, in
-  a hash whose output is specified, since two servers must agree on it
-  (the commit-ready marks use one that Rust may change between releases).
+  a hash whose output is specified, since two servers must agree on it.
+  The commit-ready marks use one that Rust may change between releases;
+  they move to the same hash, so that the code has one fingerprint.

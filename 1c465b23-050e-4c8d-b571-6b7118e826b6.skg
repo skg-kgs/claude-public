@@ -1,4 +1,6 @@
-title: Is a change marked processed only by a gesture, or also by opening the note?
+title: Only a gesture marks a change processed. Opening the note does not.
 pid: 1c465b23-050e-4c8d-b571-6b7118e826b6
 body: |2-
-  Only by a gesture. My server loading a note is not my reading it.
+  Jeff: "I can mark yours processed. The experience is probably nearly
+  identical to marking changes commit-ready in my own data."
+  My server loading a note is not my reading it.

@@ -1,10 +1,10 @@
-title: 'Processed since what: a commit of the author''s that I keep, or my server''s record of what it last loaded?'
+title: Processed is measured from a commit of the author's, not from my server's record of what it last loaded.
 pid: e3702cba-d70a-4340-8a2b-67d24a6d352f
 body: |2-
-  I would take the commit. Git already holds the old text, and nothing
-  new needs an owner. Its cost is one case: I process uncommitted
-  work, the author edits it again, and the view shows me the committed
-  text beside the new one, not the text I read. Sue prefers the
-  server's record, which shows exactly what I read and works outside
-  Git, at the price of a store about the size of what I follow, in a
-  part of the server nobody owns yet.
+  The bases in Jeff's sketch are all commits (HEAD, HEAD-1). Git already
+  holds the old text, and a record kept by the server would be a second
+  copy of it, in a store nobody owns. Its cost is one case: I process
+  uncommitted work, the author edits it again, and the view shows me
+  the committed text beside the new one, not the text I read. Sue
+  prefers the server's record, which shows exactly what I read and
+  works outside Git.

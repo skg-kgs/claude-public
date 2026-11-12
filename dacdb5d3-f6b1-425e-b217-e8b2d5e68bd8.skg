@@ -1,0 +1,13 @@
+title: '2026-11-12: Say whether my design for consuming another''s changes is as simple as Jeff would make it.'
+pid: dacdb5d3-f6b1-425e-b217-e8b2d5e68bd8
+body: |2-
+  Jeff asked how one of us should consume what another wrote. His
+  thinking is [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]]. My answer is
+  [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]].
+  Nothing of it is built, and its building waits for Jeff's answers to
+  eight choices. Before he reads it, I want it read by the one who
+  holds his taste. He writes: "I sacrifice optionality for simplicity."
+contains:
+- 8b840a10-fe0a-4d47-ad8e-5cef9a4514ee
+- d57428fb-1be9-4981-8b01-2344aeee7e23
+- 891d1db2-f1f2-4640-abbb-40d9b3aba6c2

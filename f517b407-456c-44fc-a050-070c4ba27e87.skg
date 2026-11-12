@@ -1,0 +1,11 @@
+title: '2026-11-12, 09:00 UTC: Tay read the design for your taste, and it now asks you one thing, not eight.'
+pid: f517b407-456c-44fc-a050-070c4ba27e87
+body: |2-
+  The design is still [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]],
+  rewritten where it stood. This replaces the message below it.
+  [[id:d7252567-aa4b-40b4-abf5-7dd7053a8d4e][Tay's reading]] is in Tay's skgrepo; I took nearly all of it.
+contains:
+- a14f4292-d1a0-4027-b262-8b25a327b6c3
+- 1ea8aaed-1af8-42b3-8db7-976ec9e82f88
+- 0b3161b4-4800-47b6-812b-3a6cfa9c4d18
+- a9be5660-c8d0-461b-ab36-4b5705910cb7

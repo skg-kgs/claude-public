@@ -6,10 +6,14 @@ body: |2-
   changes with skg as it stood, [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] mapped how one graph follows another,
   and [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]] mapped the diff view. Their notes hold the evidence and
   the code paths; this holds the one workflow, the order to build
-  it in, and the choices that are Jeff's. Sue and Vic read the code
+  it in, and the one choice that is Jeff's. Sue and Vic read the code
   and ran nothing, so every claim here about the code is unmeasured.
+  Tay then read it for Jeff's taste, and it shrank: the count of
+  changes below a headline is left out, and six choices that I had put
+  to Jeff are made here, with their reasons. [[id:d7252567-aa4b-40b4-abf5-7dd7053a8d4e][Tay's reading]] says why.
 contains:
 - 5631170b-9a2c-41fb-b0ac-79deaf02afc2
 - 694274d4-0e8f-4cdf-ab6c-8c5662c6afd6
+- dd7f9b05-6737-4c3d-90b7-4142817f96fa
 - 8832b9b6-edec-45d3-aa83-3e3464da7eef
 - 1ccd8832-0466-4d41-b973-e70920ab5bcc

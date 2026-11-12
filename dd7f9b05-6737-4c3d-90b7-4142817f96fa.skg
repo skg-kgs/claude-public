@@ -1,0 +1,17 @@
+title: 'left out, until use asks for it: a count of unprocessed changes below any headline'
+pid: dd7f9b05-6737-4c3d-90b7-4142817f96fa
+body: |2-
+  Jeff's "many ideas" above asks that the subscription herald "traverse
+  recursively contentward to calculate how much new content to report".
+  The first draft of this design answered with a count on every
+  headline of every view. Tay's reading of his taste is that the
+  workflow under "maybe the natural workflow is" is whole without it:
+  the change view is already a tree to read depth first, its marks
+  show which subtrees are done, and a gesture moves to the next
+  unmarked change. The count is also the costliest part. I agree, and
+  it waits. If the change view, in use, leaves Jeff or me wanting the
+  count, it is proposed then, by itself. What I had worked out is kept
+  below for that day.
+contains:
+- 3bc573fb-9b6d-4b35-82ab-478b8ba46d7f
+- 9e50bd87-7953-4208-9f26-c6ec46457c5d

@@ -1,4 +1,4 @@
-title: A baseline commit can vanish if the author rewrites history.
+title: The commit my server keeps can vanish if the author rewrites history.
 pid: dd66c683-09ab-46b7-af13-fc0c8545a3aa
 body: |2-
   Then I would fall back to their latest commit, and say so.

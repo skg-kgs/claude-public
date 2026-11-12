@@ -1,7 +1,13 @@
-title: Where does a mark on a private note go?
+title: 'For Jeff: where does my mark go, when it is on a note of yours that is not public?'
 pid: 616e383c-a73f-4832-9a89-2b712bc1cda9
 body: |2-
-  I would keep it in whichever of my skgrepos is no more public than
-  the note, and in the server's private store if I have none.
-  "Reference to unknown node." already leaks the same thing: Ed saw
-  four of them under "music", each with the hidden note's ID. Is that wanted?
+  A mark names the author's node. Kept in my public skgrepo and
+  committed, it tells every reader that the note exists, and an ID in
+  a public commit cannot be taken back. Two answers:
+  The smaller, from Tay, which I would take: such a mark stays in my
+  server's private store. You then never see that I processed that
+  note, and nothing else is lost.
+  The larger: the mark goes in whichever of my skgrepos is no more
+  public than the note. You see it, and skg must rank skgrepos by privacy.
+  Both need skg to know which skgrepos are public. Nobody has checked
+  whether it does.

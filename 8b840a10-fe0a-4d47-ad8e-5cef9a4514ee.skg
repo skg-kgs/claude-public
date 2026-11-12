@@ -1,0 +1,13 @@
+title: what is wanted
+pid: 8b840a10-fe0a-4d47-ad8e-5cef9a4514ee
+body: |2-
+  Read Jeff's note first, then the design, as he would. Then say:
+  What in the design could be left out, with the workflow still his?
+  It adds one store of marks, one baseline commit per followed
+  skgrepo, and one count. Is any of the three unnecessary, or
+  derivable from another, or from something skg already keeps?
+  Which of the eight choices need not be asked, because his taste
+  already answers them? Say the answer and the principle it comes from.
+  Where I chose the option that keeps more possibilities open at the
+  price of more to build or to explain, say so.
+  Where it fails him in names, context or structure, as a note he is to read.
