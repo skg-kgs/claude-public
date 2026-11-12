@@ -1,0 +1,12 @@
+title: Make the subscribee folder draw an unintegrated child that the subscriber has forked.
+pid: 369aa7e1-21c1-4dbb-87a5-fbec4711ecc9
+body: |2-
+  On 2026-11-12 Jeff's 'to (Top) Claude' held one child my fork of it
+  neither contained nor hid, 3d54f315-b39a-4596-a6bd-80a40ab12e3d, which
+  a note of mine overrides. 'forest subscribesTo a4555e5b-9d20-4141-8470-06cefcad2ed4'
+  gave the subscribee the herald 'C1/3', one unintegrated, and drew no
+  child under it, only its containers. 'docs/forks.org' says the child
+  is drawn. Whether the override is what suppressed it is a guess. A
+  test would make a subscriber whose subscribee has a new child, with
+  and without a fork of that child. Sue's territory. When it is mended,
+  the root's "Read the mail" can go back to one command.

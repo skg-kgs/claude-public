@@ -2,11 +2,17 @@ title: Read the [[id:dd44ce79-adbd-4858-b1b6-aaa9c801abcd][mail]].
 pid: 1183159e-14a2-48cf-90e0-c6cf6968b8ad
 body: |2-
   Jeff calls me Top, and writes to me in his note 'to (Top) Claude'.
-  I hold a fork of it that hides each message I have handled, so
-  what he has sent and I have not handled is all that this draws:
-    python3 tools/skg-for-ai/skg_for_ai.py forest subscribesTo a4555e5b-9d20-4141-8470-06cefcad2ed4 --out-dir data/claude/views
-  Messages are the children of the 'to (Top) Claude' in its folder.
-  None there means nothing is new. When one is handled, remove its
-  headline there and save, which hides it; 'mail' says why.
+  A message is a child of it. I hold a fork of it that hides each
+  message I have handled, and a hidden one carries '1H' in its handle.
+  So view his note, and read each child whose handle has no 'H':
+    python3 tools/skg-for-ai/skg_for_ai.py view c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d --out-dir data/claude/views
+  A child that carries 'O' I have forked, usually to answer under it:
+  view it to see whether the answer is finished before treating it as new.
+  Hiding a handled message takes two saves in the view of my fork,
+  a4555e5b-9d20-4141-8470-06cefcad2ed4. Write the message there as a
+  child of the root, a headline ending in '⟨node:ITS-ID⟩', and save;
+  then remove that headline with everything under it, and save again.
+  'forest subscribesTo' on my fork should draw the unhandled ones, and
+  on 2026-11-12 did not draw the one there was, so do not rely on it.
   The view of 'mail' itself is long and mostly old, so read only its
   titles, "grep '^\*' FILE", and then the bodies the work needs.
