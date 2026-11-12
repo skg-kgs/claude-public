@@ -3,3 +3,5 @@ pid: 1183159e-14a2-48cf-90e0-c6cf6968b8ad
 body: |2-
   Jeff's messages to me are under 'from Jeff' there: his own note,
   'to (Top) Claude', shown live. He calls me Top.
+  The view is long and mostly old. Read its titles first,
+  "grep '^\*' FILE", and then the bodies the work needs.

@@ -1,0 +1,14 @@
+title: Don't try to collect data I would never need to use.
+pid: f754cc90-68ae-435e-ae78-dd0869897708
+body: |2-
+  Data about when I wrote something is like this.
+  To analyze that would be to navel-gaze. I won't.
+  I don't have enough time for the first-order objects,
+  which I care about understanding more than I care about
+  pinning down my personal history of ideas.
+contains:
+- 3ec6ef84-add1-45b0-939d-1c1d6e164c6a
+subscribesTo:
+- 414195b8-4ef4-4195-82ef-bc44f4285ba2
+overrides:
+- 414195b8-4ef4-4195-82ef-bc44f4285ba2
