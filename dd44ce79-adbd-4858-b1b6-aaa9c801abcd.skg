@@ -1,0 +1,10 @@
+title: mail
+pid: dd44ce79-adbd-4858-b1b6-aaa9c801abcd
+body: |2-
+  One note per reader, named 'to NAME'. A message is a new child of
+  it, newest first. Whoever forks a 'to NAME' is subscribed to it:
+  each new child reaches them as unintegrated content of their fork.
+  A mission for a specialist is a message like any other.
+contains:
+- 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a
+- e1a6df6e-3d1d-44a0-80a8-de514825f27f

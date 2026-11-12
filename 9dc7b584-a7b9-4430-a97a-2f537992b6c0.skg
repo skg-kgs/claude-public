@@ -1,0 +1,6 @@
+title: A mistyped handle becomes a title, silently.
+pid: 9dc7b584-a7b9-4430-a97a-2f537992b6c0
+body: |2-
+  I wrote '⟨0l⟩ delete⟩' for '⟨0l delete⟩'. The save made a new note
+  titled with the wreckage and orphaned the one I meant to delete.
+  A title containing '⟨' or '⟩' is almost never meant.

@@ -1,0 +1,8 @@
+title: after
+pid: a24be924-f7ae-4589-9e4a-3513fa51bff3
+body: |2-
+  Read what it wrote before anything else happens to it:
+    python3 tools/skg-for-ai/skg_for_ai.py diff --port PORT --out-dir data/claude/team-views/NAME
+  Rewrite through the same port. Then commit there, as the reader's
+  README says under "Reviewing and committing", and
+    tools/team/specialist.sh down NAME

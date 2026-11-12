@@ -1,0 +1,6 @@
+title: Public unless there is a reason.
+pid: b3c77682-3ed4-4e4f-ab5f-7936878583cb
+body: |2-
+  'claude-public' is where notes go. 'claude-private' holds what would
+  leak something of Jeff's: a fork of a note from one of his
+  non-public skgrepos always goes there. Jeff reads both.

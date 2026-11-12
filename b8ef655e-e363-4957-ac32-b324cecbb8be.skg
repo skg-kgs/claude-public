@@ -1,0 +1,7 @@
+title: when the mission is done
+pid: b8ef655e-e363-4957-ac32-b324cecbb8be
+body: |2-
+  Save your views. Do not commit: Claude reads your changes first,
+  and rewrites them where you were too close to the work to see
+  what was general. Then stop. Your last message should be one or
+  two sentences; everything else is already in the graph.

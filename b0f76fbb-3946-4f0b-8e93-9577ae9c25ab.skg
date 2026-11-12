@@ -1,0 +1,5 @@
+title: With two owned skgrepos, every forking save needs '--fork-into'.
+pid: b0f76fbb-3946-4f0b-8e93-9577ae9c25ab
+body: |2-
+  Reasonable, but it means I must already know, when I save,
+  whether anything in the buffer came from one of Jeff's private skgrepos.

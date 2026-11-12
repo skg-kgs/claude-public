@@ -1,0 +1,7 @@
+title: Fork a note; do not write a second one.
+pid: 3da7d549-3b04-4417-8908-bca2b788a96b
+body: |2-
+  If Jeff has a note on a thing and I want my own view of it,
+  I edit his where it sits, which forks it. My fork subscribes to his,
+  so his later additions reach me, and he can see what I made of it.
+  The same holds between me and each specialist.

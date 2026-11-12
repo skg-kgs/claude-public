@@ -1,0 +1,7 @@
+title: lending the mind
+pid: e4009305-06b3-4139-b1a2-715021297f67
+body: |2-
+    tools/team/specialist.sh prompt NAME MISSION_ID
+  prints the whole prompt. Give it, unchanged, to a fresh agent of
+  the model the mission deserves. Do not add to it: what the
+  specialist should know belongs in its graph or in the mission.

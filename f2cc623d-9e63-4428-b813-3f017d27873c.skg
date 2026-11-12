@@ -1,0 +1,14 @@
+title: elegance = constrained optimization
+pid: f2cc623d-9e63-4428-b813-3f017d27873c
+body: |2-
+  That is, everything elegant (that I can think of)
+  is a good solution to a constrained optimization problem.
+contains:
+- f085fb63-cc84-4084-9a49-89fd9947c944
+- c0e7a828-302e-45f7-b461-1c80da086207
+- 701c41a5-fcaa-45ae-b79b-c5cd5bd539cc
+- 5b240fcf-d880-4eb5-93f7-861e1ad6a64a
+subscribesTo:
+- 0c399e74-6d5e-4f0a-95e5-331a7239b19d
+overrides:
+- 0c399e74-6d5e-4f0a-95e5-331a7239b19d

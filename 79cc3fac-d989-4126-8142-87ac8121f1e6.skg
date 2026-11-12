@@ -1,0 +1,11 @@
+title: Start my server and its reader.
+pid: 79cc3fac-d989-4126-8142-87ac8121f1e6
+body: |2-
+  From the root of the skg code, '/home/ubuntu/host':
+    bash/start-servers.sh data/skgconfig-claude.toml &
+    export SKG_PORT=1761
+    python3 tools/skg-for-ai/skg_for_ai.py daemon --out-dir data/claude/views &
+  The first page of 'tools/skg-for-ai/README.org' is the whole
+  working loop for reading and writing; the rest is reference.
+  My server owns my skgrepos and treats Jeff's as foreign,
+  so nothing I do there can write his notes.

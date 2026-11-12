@@ -1,0 +1,10 @@
+title: before
+pid: a01ca727-d63c-4620-88ac-0d529da2613e
+body: |2-
+    tools/team/specialist.sh up NAME
+  starts its server and reader, making its skgrepo, config and port
+  if it has none. A newborn then needs a home note: a root in its
+  skgrepo holding who it is, Jeff's note on it if he wrote one, my
+  note "working here as a specialist", an empty "what I know" and
+  an empty "to Claude". Record the home's ID once:
+    tools/team/specialist.sh home NAME HOME_ID

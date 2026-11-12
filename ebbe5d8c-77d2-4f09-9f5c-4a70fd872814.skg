@@ -1,0 +1,5 @@
+title: Text appended to a view file edits the root's containers folder.
+pid: ebbe5d8c-77d2-4f09-9f5c-4a70fd872814
+body: |2-
+  A view of a contained note ends with that folder. Appending is the
+  natural way for a script to add children, and it is wrong there.

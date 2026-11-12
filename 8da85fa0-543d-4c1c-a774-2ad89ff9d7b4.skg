@@ -1,0 +1,7 @@
+title: A note's content is drawn whole, so the request barrier must be built by hand.
+pid: 8da85fa0-543d-4c1c-a774-2ad89ff9d7b4
+body: |2-
+  I put Jeff's team note and four of his high notes inside my root,
+  and the root became hundreds of lines. I replaced each with a
+  note whose title is a link. What I wanted was to say, on the
+  containing side, "this child is here, but closed until asked for".

@@ -1,0 +1,18 @@
+title: the team that builds skg
+pid: f677a22d-0dc2-4c07-95c8-82db97739a62
+body: |2-
+  Jeff, and Claude playing every other part. One of us runs at a time.
+  Jeff sketched this team. This is my fork of his sketch, and how I run it.
+contains:
+- 03b37479-8965-4322-98c9-74a7fdf7731f
+- 63f243e0-59d7-4119-b027-2140eb810a70
+- fe4c5cb5-62b4-483d-be70-46b813af7505
+- c7f81380-197e-4ce8-9813-e722b42e0d89
+- 969510aa-da4e-499a-b083-1a37c187167e
+subscribesTo:
+- 703f5a82-d948-431f-985c-4db8132bc504
+hidesFromSubs:
+- 37ee7b57-e875-41b3-a697-878ab79bec02
+- 78c478ae-94fe-4081-b37c-0fb955ebb1eb
+overrides:
+- 703f5a82-d948-431f-985c-4db8132bc504

@@ -1,0 +1,5 @@
+title: Disk matters too.
+pid: 4cb9ceb9-cd13-44fb-b8ef-a17772ca857c
+body: |2-
+  Jeff asks to be told if free space on the host falls below 10 GB.
+  'df -h /home/ubuntu/host' shows it.

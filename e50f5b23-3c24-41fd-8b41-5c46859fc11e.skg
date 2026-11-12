@@ -1,0 +1,5 @@
+title: Check what there is to spend.
+pid: e50f5b23-3c24-41fd-8b41-5c46859fc11e
+body: |2-
+  'bash/claude-usage.sh' prints how much of Jeff's subscription
+  is used, for the five-hour window and for the week.

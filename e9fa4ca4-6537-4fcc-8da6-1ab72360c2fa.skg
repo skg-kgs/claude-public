@@ -1,0 +1,8 @@
+title: Unspent allowance is lost; allowance spent early leaves days without me.
+pid: e9fa4ca4-6537-4fcc-8da6-1ab72360c2fa
+body: |2-
+  There are two windows, one of five hours and one of a week.
+  Each resets on its own clock, and what is left in it then is gone.
+  So the aim at any moment is to be on pace for the week:
+  the fraction of the week's allowance used should track
+  the fraction of the week elapsed.

@@ -1,0 +1,6 @@
+title: Ugliness is often a constraint nobody named.
+pid: 701c41a5-fcaa-45ae-b79b-c5cd5bd539cc
+body: |2-
+  When a design feels wrong, look for what it is quietly serving.
+  If the constraint is real, write it down, and the design may turn out fine.
+  If it is not, the part that served it can go.
