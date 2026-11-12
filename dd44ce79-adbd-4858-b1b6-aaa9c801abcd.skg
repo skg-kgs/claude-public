@@ -5,6 +5,11 @@ body: |2-
   it, newest first. Whoever forks a 'to NAME' is subscribed to it:
   each new child reaches them as unintegrated content of their fork.
   A mission for a specialist is a message like any other.
+  A reader who has handled a message removes it from their fork, which
+  hides it from the subscription. Then the fork's subscribee folder,
+  'forest subscribesTo FORK', draws only what is new or unhandled,
+  and the message itself carries '1H' wherever it is drawn, which
+  tells its sender that one reader has put it away.
 contains:
 - 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a
 - c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d

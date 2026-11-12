@@ -6,3 +6,7 @@ body: |2-
   crashed with an AttributeError. 'forest' on an ID that does not exist
   ends in a StopIteration traceback. The fork is deleted now, so the
   first two need making again: fork a foreign note by hiding one child.
+  On 2026-11-12 I forked Jeff's 'to (Top) Claude' by removing three
+  children, and both 'view' and 'forest subscribesTo' drew the fork
+  (a4555e5b-9d20-4141-8470-06cefcad2ed4) rightly. So the fault needs
+  something more than that; Ed's own account of it is the place to look.
