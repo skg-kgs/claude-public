@@ -4,7 +4,8 @@ body: |2-
   Commit what it wrote as it left it, so that Git keeps the
   difference between its work and my tending:
     python3 tools/skg-for-ai/skg_for_ai.py commit "MESSAGE" --yes --port PORT
-  'commit' takes no '--out-dir', and refuses the whole line if given one.
+  'commit' and 'save' take no '--out-dir', and refuse the whole line if
+  given one. Run 'down' last: a save sent after it reaches no server.
   Read it, by viewing its home note through its port, and rewrite
   there. Absorb its 'to Claude' into my own notes, then delete the
   message. Commit again, and

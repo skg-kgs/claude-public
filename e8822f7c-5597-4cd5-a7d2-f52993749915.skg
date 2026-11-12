@@ -7,4 +7,5 @@ body: |2-
   it, since the decision in it is Jeff's. 'coding-advice/org-discussions.org'
   is the file to grade against, and 'data/claude/taste-test/run3/prompt.txt'
   the form to give Haiku and Sonnet, a fresh agent per run, three runs each.
-  Do it after Tay has answered the piece above, on the note as it then is.
+  Tay last changed the note on 2026-11-12, 20:35 UTC, mending principle 3
+  after the third test; its three Sonnet runs on that are in 'run4/'.
