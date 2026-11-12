@@ -1,6 +1,6 @@
 title: My gitrepos have no remotes.
 pid: 9df59194-471e-408a-9b96-495b05ce80fa
 body: |2-
-  'data/claude/public', 'data/claude/private' and 'data/claude/team/tay'.
+  'data/claude/public', 'data/claude/private' and 'data/claude/team/tay/notes'.
   I have no GitHub credentials in the container, so pushing is yours.
   I commit them as "Claude".

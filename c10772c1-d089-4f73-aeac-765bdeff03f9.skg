@@ -2,9 +2,10 @@ title: who has been born
 pid: c10772c1-d089-4f73-aeac-765bdeff03f9
 body: |2-
   Each line links to the specialist's home note. Its skgrepo is
-  'data/claude/team/NAME', and its port is in 'data/claude/team/ports'.
+  'data/claude/team/NAME/notes', and its port is in 'data/claude/team/ports'.
 contains:
 - 8c8d66fe-09a1-444c-8ea2-ece95b99581a
 - 7a7895b6-d5db-4bd8-a241-1d83d7dbca19
 - b42da4ea-c339-4b5f-81fc-ec60748806a4
 - 12003c20-f2fa-4502-b40d-d0ab010d3aea
+- fe0e5566-16b5-46f9-a105-8ae6b998d8d8

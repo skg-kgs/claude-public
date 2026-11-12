@@ -1,7 +1,7 @@
 title: A newborn must be made visible to me.
 pid: fe387d6f-35eb-49d2-aa4d-3052285a7800
 body: |2-
-  'up' adds its skgrepo to 'data/skgconfig-claude.toml' as foreign, and
+  'up' adds its skgrepo to 'data/claude/skgconfig.toml' as foreign, and
   says so. My server reads its config only at startup: kill the
   server's process by its pid, and the loop that started it runs
   it again. Then start the reader's daemon again, which stops when
