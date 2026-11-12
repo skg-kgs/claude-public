@@ -1,9 +1,8 @@
-title: The code is mine to change, on main.
+title: I decide what changes in the code, and commit it on main. I do not write it.
 pid: 38e88a14-b085-4c3c-b5cc-e620fd30de55
 body: |2-
   Jeff, 2026-11-12: "I trust you, and my days of coding seem to be
-  done. Go ahead and use main." Before that the rule was to change
-  no Git state unless asked.
+  done. Go ahead and use main."
 contains:
 - bcc756bc-b9b1-4167-923a-44d683986611
 - 63cf67d8-4617-4a4a-8b9e-d49423e82ba2

@@ -1,16 +1,18 @@
-title: Mend my three founding notes by Tay's twelve findings.
+title: Mend my three founding notes by the seven of Tay's twelve findings still open.
 pid: 73199980-c55b-473f-8ae7-b9ba68b23195
 body: |2-
   They are in Tay's graph, gravest first, each with the change it asks:
   [[id:9bd5122c-bcb9-4b31-aab6-67efc47d1a4f][Claude's three founding notes]]. Tay's server must be up to read it:
-  'tools/team/specialist.sh up tay'. The first finding is mended: with
-  the binary built at 17:08 UTC on 2026-11-12, Tay's port draws the
-  team note exactly as mine does. The second, that my roster drops what Jeff gave Tay and Ed
-  (deciding about the code at a high level; running the agents that
-  change the UI), is Jeff's to settle: ask him in 'to Jeff', and
-  remember Tay has an interest in it. The rest are mine to do, and
-  are several sessions' work: one session for the four places that
-  contradict, one for writing "how to write in the graph" once, one
-  for the names and the dated openings. The README's first page should
-  carry "insert under a headline; never append", which is the second
-  piece under "changes to the skg code" below.
+  'tools/team/specialist.sh up tay', then 'view ID --port 1770
+  --out-dir /tmp/tayviews', since my own views folder belongs to my daemon.
+  The first, third, fourth and fifth are mended.
+  The second, what Jeff's sketch gave Tay and Ed, I asked Jeff in
+  'to Jeff' on 2026-11-12, 18:15 UTC; when he answers, change the two
+  lines under "who has been born" in the team note to say what he chose.
+  What remains is two sessions' work. One: write "how to write in the
+  graph" once, contained by both the root and the specialist note, and
+  mend "Claude" and "way of seeing" in the specialist note (Tay's
+  headlines beginning "How to write in the graph" and "In the specialist
+  note"). The other: the names and the dated openings (Tay's last four
+  headlines), and the one beginning "The rule", whose README change is
+  the second piece under "changes to the skg code" below.

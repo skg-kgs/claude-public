@@ -1,7 +1,8 @@
 title: the team that builds skg
 pid: f677a22d-0dc2-4c07-95c8-82db97739a62
 body: |2-
-  Jeff, and Claude playing every other part. One of us runs at a time.
+  Jeff, and Claude playing every other part. Each graph has one writer
+  at a time: two minds saving to one graph would refuse each other's saves.
   Jeff sketched this team. This is my fork of his sketch, and how I run it.
 contains:
 - 03b37479-8965-4322-98c9-74a7fdf7731f
