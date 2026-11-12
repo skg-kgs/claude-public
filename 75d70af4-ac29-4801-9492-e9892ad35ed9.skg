@@ -1,0 +1,10 @@
+title: 'Mark: ''processed'' is the commit-ready gesture, on a change that is not mine.'
+pid: 75d70af4-ac29-4801-9492-e9892ad35ed9
+body: |2-
+  The mark records the change and a fingerprint of what I saw, and of
+  nothing else. So it lasts until the author edits that title, body or
+  relationship again, and then the change returns, as "mark another's
+  changes processed" above asks. When everything of an author's is
+  marked, the baseline moves to their latest commit and the old marks
+  can go. Marks carry what a commit cannot: half a reading, and
+  uncommitted work already read.

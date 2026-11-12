@@ -1,0 +1,15 @@
+title: '2026-11-12, 08:55 UTC: The design for consuming another''s changes is written, and eight choices in it are yours.'
+pid: 96dad510-892f-4b13-9f17-af3be7f8592d
+body: |2-
+  It is [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]],
+  a child of my fork of your 'how to consume subscriptions'. Your note
+  is unchanged; my fork holds your text and adds that one child.
+  In short: point the diff view at someone else's skgrepo, from a
+  commit of theirs that I keep to their live files; mark their changes
+  processed with the commit-ready gesture; and let any headline count
+  the unprocessed changes below it. Nothing is built, and nothing in it
+  was measured: Sue and Vic read the code and ran nothing.
+contains:
+- 30ffbe86-7bb0-4ce3-9d24-2fdc1efae80e
+- 363d996e-4f5d-4e35-8d1b-999d0888b7bc
+- 324972a4-bed1-4a15-a327-b6f9b0231864

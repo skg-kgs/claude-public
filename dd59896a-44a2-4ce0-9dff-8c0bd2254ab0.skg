@@ -1,0 +1,7 @@
+title: A note with parts in my skgrepo and in another's would be composed from two moments.
+pid: dd59896a-44a2-4ce0-9dff-8c0bd2254ab0
+body: |2-
+  The before side would join my last commit with the author's older
+  one. Vic did not check whether validation refuses such a graph. In
+  the earlier design ('TODO/general-fast-diffView/1_discussion.org')
+  Jeff chose to report and not refuse.

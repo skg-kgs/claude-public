@@ -1,0 +1,10 @@
+title: 'See: the diff view shows another''s skgrepo from the commit I last finished to their live files.'
+pid: daf8447f-801d-4f7e-b699-5c542f836e81
+body: |2-
+  Today it leaves foreign skgrepos out by one choice in the code that
+  reads the two sides. The diff itself never asks where its two graphs
+  came from. So for each skgrepo I follow, my server keeps one commit
+  of the author's, the baseline, and reads the before side there. The
+  after side is the live graph, which already has their uncommitted work.
+  What comes out is a tree of changes, which can be walked depth
+  first, as "many ideas" above asks.

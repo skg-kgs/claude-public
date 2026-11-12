@@ -1,0 +1,6 @@
+title: Does every change the diff view can show count, or only new children?
+pid: 209c060c-a67d-49be-a9b0-104e4d602283
+body: |2-
+  I would count them all: edited titles and bodies, children gained,
+  lost and moved. It is what the diff view already computes, so
+  counting fewer is the extra work.

@@ -1,5 +1,0 @@
-title: Marks kept in a public skgrepo name the author's nodes.
-pid: 8932d448-b826-423e-bc28-cf4962b72333
-body: |2-
-  A mark on a private note would leak its ID, as "Reference to unknown
-  node." does below. Both are Praveen's questions, if Praveen is born.

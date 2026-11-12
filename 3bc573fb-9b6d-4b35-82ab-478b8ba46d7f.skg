@@ -1,0 +1,14 @@
+title: 'Notice: any headline in any view can count the unprocessed changes below it.'
+pid: 3bc573fb-9b6d-4b35-82ab-478b8ba46d7f
+body: |2-
+  This is the one place I depart from the sketch above, which has the
+  subscription herald do the recursive count. Sue found that a fork
+  copies one layer and shares the rest: below the first layer the
+  author's changes are already in my view, and all that is missing is
+  the notice. A notice needs no subscription. Walk from each
+  unprocessed change toward its containers, crediting every headline
+  on the way. Changes are few (Jeff's week was 23 files) and subtrees
+  are large, so that direction is the cheap one. Then a reader
+  descends by the numbers, and a fork's own headline shows its count
+  without being opened. It is also most of "Need skg-diff mode from
+  any view."

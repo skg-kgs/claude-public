@@ -1,0 +1,13 @@
+title: 'Merge: the first layer as today, and below it there is nothing to merge.'
+pid: 714f10ca-aa7c-4474-a686-b967347f7ae1
+body: |2-
+  A new child of a note I forked is taken by containing it or dismissed
+  by hiding it. What was missing was a third answer, "seen; leave it
+  where it is", and the processed mark is that answer. An edit the
+  author makes to the text of a note I forked is silent today; in the
+  change view it is a change like any other, provided that view draws
+  the author's note itself and not my fork in its place.
+  I have nothing better for "merge another's changes into one's own
+  data" than that. Nothing records which version I forked from, so a
+  three-way merge of text is not possible, and I do not know that it
+  is wanted.

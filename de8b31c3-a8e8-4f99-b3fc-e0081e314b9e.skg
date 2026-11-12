@@ -1,0 +1,7 @@
+title: Do the marks live in my skgrepo, committed with my next commit?
+pid: de8b31c3-a8e8-4f99-b3fc-e0081e314b9e
+body: |2-
+  You asked that the author see them, so yes: one file beside the
+  notes, not a node per mark. But a mark names the author's node. A
+  mark on a note in a private skgrepo, kept in my public one, tells
+  every reader that the note exists.

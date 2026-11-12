@@ -1,0 +1,7 @@
+title: Where does a mark on a private note go?
+pid: 616e383c-a73f-4832-9a89-2b712bc1cda9
+body: |2-
+  I would keep it in whichever of my skgrepos is no more public than
+  the note, and in the server's private store if I have none.
+  "Reference to unknown node." already leaks the same thing: Ed saw
+  four of them under "music", each with the hidden note's ID. Is that wanted?

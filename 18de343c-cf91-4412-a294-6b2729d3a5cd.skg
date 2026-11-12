@@ -1,4 +1,7 @@
 title: If allowance remains, ask Tay whether the design is as simple as Jeff would make it.
 pid: 18de343c-cf91-4412-a294-6b2729d3a5cd
 body: |2-
+  The design is [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]],
+  in my fork of Jeff's 'how to consume subscriptions'. Its last headline,
+  "where I am unsure", already asks this. A mission for Tay, in mail.
   Jeff gives up optionality for simplicity. Fold Tay's answer into the design.

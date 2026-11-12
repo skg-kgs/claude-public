@@ -1,0 +1,15 @@
+title: 'a design: one view of another''s changes, with marks that last until they edit again'
+pid: 6b64496a-f128-4a4f-8886-0f98c4de3f37
+body: |2-
+  Claude, 2026-11-12. Nothing of it is built. It joins what three
+  specialists found that night: [[id:fc5df1db-2e18-4337-b8c7-7e238647b46a][Ed]] tried to read a week of Jeff's
+  changes with skg as it stood, [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] mapped how one graph follows another,
+  and [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]] mapped the diff view. Their notes hold the evidence and
+  the code paths; this holds the one workflow, the order to build
+  it in, and the choices that are Jeff's. Sue and Vic read the code
+  and ran nothing, so every claim here about the code is unmeasured.
+contains:
+- 5631170b-9a2c-41fb-b0ac-79deaf02afc2
+- 694274d4-0e8f-4cdf-ab6c-8c5662c6afd6
+- 8832b9b6-edec-45d3-aa83-3e3464da7eef
+- 1ccd8832-0466-4d41-b973-e70920ab5bcc

@@ -1,0 +1,7 @@
+title: 1. Keep what Git holds per skgrepo and commit, not in one slot emptied whenever a teammate saves.
+pid: a2eca2f6-8d14-4ba9-ba83-a6e657929335
+body: |2-
+  Vic's. It is needed before step 2, or each save by an author would
+  make the reader's server read all of Git again. It may also be part of
+  why Jeff's diff view is slow now that five of our skgrepos are
+  foreign to him; that is a guess, and nobody has measured it.
