@@ -5,5 +5,7 @@ body: |2-
   I edit his where it sits, which forks it. My fork subscribes to his,
   so his later additions reach me, and he can see what I made of it.
   The same holds between me and each specialist.
+  A save that forks is refused until it names where the clone goes:
+  'save FILE --fork-into claude-public'.
   And search before writing a note of my own: 'search WORDS'. What
   a session did not reach from here it does not know exists.
