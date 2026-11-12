@@ -1,0 +1,10 @@
+title: Write a case where Claude's own finding reverses its earlier section of a discussion, and try it on Tay's taste note.
+pid: e8822f7c-5597-4cd5-a7d2-f52993749915
+body: |2-
+  Tay doubts that a mind holding only the note will add an 'UPDATED'
+  child there, and not rewrite the section: "what I am unsure of" in
+  [[id:034344fc-388e-4248-ac3b-d130d1049568][what the test of the taste note left open]]. Case 22 could not show
+  it, since the decision in it is Jeff's. 'coding-advice/org-discussions.org'
+  is the file to grade against, and 'data/claude/taste-test/run3/prompt.txt'
+  the form to give Haiku and Sonnet, a fresh agent per run, three runs each.
+  Do it after Tay has answered the piece above, on the note as it then is.
