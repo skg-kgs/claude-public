@@ -1,0 +1,7 @@
+title: limits
+pid: 643ab4bf-c109-45c1-813e-8a5f5a08afe1
+body: |2-
+  Jeff's unfinished work of 2026-11-13 (staging and committing, in
+  both clients) is not to be fixed. Never test against Jeff's data or
+  port 1730; write nothing under 'data/jeff'; add files to Git by name.
+  Do not restart Claude's server on port 1761.

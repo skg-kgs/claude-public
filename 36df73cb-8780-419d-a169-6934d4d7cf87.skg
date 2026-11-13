@@ -1,0 +1,18 @@
+title: what is wanted
+pid: 36df73cb-8780-419d-a169-6934d4d7cf87
+body: |2-
+  Jeff asked that marking be done by direct commands and not by
+  cycling: 'm', then 'n', 'r' or 'b' for the node, its relationship,
+  or both, then 'p' or 'u' for processed or unprocessed; with C-u
+  recursing contentward and C-u C-u across all relationships in the
+  owned direction. His words: [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]], under "rather than
+  cycling commit readiness".
+  The plan is Vic's: [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Plan: leave a node's view-ancestors out of its containers folder ...]]. Parts 1 to 3 are
+  built. Yours is part 4, and the decisions on the keys and on the
+  toggles' removal govern it. The plan calls you Elle in places
+  written before 2026-11-13.
+  The server's side is built, and Vic tells you what the plan does
+  not: [[id:15fbb15e-828d-4bac-b532-8c9c14397462][Part 3 is built: the server marks node, rel or both ...]]. Three things there are
+  yours to settle: how to count a wide unmark before asking; whether
+  a walk's start also names its own relationship; and client tests
+  that still send the old form.
