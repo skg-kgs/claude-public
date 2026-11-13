@@ -1,0 +1,96 @@
+title: diff view
+pid: bcda0cdf-e4c0-4ffb-a9a2-f7bcf7f660c1
+body: |2-
+  Jeff's notes that bear on skg's diff view, found on 2026-11-13 by
+  searching his skgrepos for 'diff', 'version control', 'VCS', 'git
+  diff', 'magit', 'TDV', 'phantom' and 'RemovedHere', then judged by
+  title and a glance at the body. Notes about git in general, and
+  notes whose title is only a link to one listed here, are left out.
+
+  What it is, and the plans for it:
+  - [[id:96b1ca65-3afd-4840-8d84-a0642b1a1b4e][diffs in skg]]
+  - [[id:383f24c2-e5b0-4187-b2db-bba0a9a1a1ab][version control and the diff view ("Vic")]]
+  - [[id:1afd9e16-4328-47a1-9ba6-f862b82cf3d8][git diff view]]
+  - [[id:0ec9c018-e375-4d05-8ab0-2837b008dfca][git diff view and not]]
+  - [[id:05381bf8-40ad-4f1f-a8cf-69155ed98fc8][diff view of an existing node]]
+  - [[id:d7e823a9-79fe-4724-b2cb-f1b41b34e660][diff view of something deleted]]
+  - [[id:a4743ec9-479e-441d-bd7b-d0b3bc4c1c7f][deleted content justifications for a diff]]
+  - [[id:3268c542-9c7d-4df1-9ef1-a34539abd7c1][AWAITS TODO/total-diff-view/]]
+  - [[id:2cc2de9d-ea53-49aa-b7fb-d7bde52a7d70][git diff : minimal change-spanning forest]]
+  - [[id:561d16cd-6efc-4be9-815b-a92c0aa7655a][views to navigate a diff of someone's graph]]
+  - [[id:80bb9e71-1b4b-47b0-9745-43ac3f75411c][smarter diff traversal]]
+  - [[id:f35b1df5-0a76-4186-807b-4eb76e576e93][? make a partial diff-mode]]
+  - [[id:68989f41-ef5a-4ac9-a303-adc7aa9bcdb5][Need skg-diff mode from any view.]]
+  - [[id:2666bda9-12a6-4de6-880f-184bc497959b][TODO C-c v d : skg-view-diff-mode]]
+  - [[id:b88d7f03-0e53-45e1-b80b-fe137412a97b][views : id stack, metadata, diff, heralds]]
+
+  What a change is shown as: statuses, heralds, phantoms:
+  - [[id:f685c934-d688-4b85-945f-c5e0e52a6543][two base diff herald dimensions]]
+  - [[id:f5cce0ea-0744-4753-92c7-83c82136dbb7][Awkward or good ? Exactly some viewnodes can have diffs.]]
+  - [[id:a8ea6cd5-e888-49bd-b55a-06a1790c52b2][the git diff view's X and M would be better as A (atom) and M (membership)]]
+  - [[id:aef90d66-2dd2-4fb3-a57e-69ff693d092c][green "{+" and red "{-" for content changes, just like git]]
+  - [[id:6c4c4465-408d-4f3d-9057-a74cfc42ff0c][Make TextChanged more informative.]]
+  - [[id:755953d4-062d-4f0b-9897-449bacf420cb][DONE, I think : distinguish HiddenHere from RemovedHere, etc.]]
+  - [[id:6c7144ea-e161-4073-9c0e-fa0e4629e2da][edge case: undone phantom]]
+  - [[id:0602491e-edf8-49e1-af1f-72f41d0eae73][TODO be able to visit phantoms]]
+  - [[id:651e7d36-64ec-44cd-9564-3c8bc1adffaa][The 'unknown node' phantom can't always say 'parent references'.]]
+  - [[id:2071ebff-56f8-4397-abe5-9e160784471d][show current positions under each RemovedHere node]]
+  - [[id:4331c8a6-7638-482f-980f-5702cdc2d1cb][TODO show containerward role trees under removed-here phantoms]]
+  - [[id:3cb6428a-e22e-404f-a5a1-4e593de9b3fe][Graphstats is no longer used by active nodes, but it is for phantoms.]]
+  - [[id:b88fb905-f4f5-4f64-b8eb-340da1afc433][When deleted siblings went to a new common place,]]
+  - [[id:f6f71b2b-1190-469c-99cd-6aa2c218ebd7][Should read the git diff and make it possible to see easily where a node was moved of it was deleted from a file]]
+  - [[id:e52151a3-e5ad-43cf-b600-d131eea7dc7f][Show the git diff in order of edits, but able to jump to the corresponding element(s) of any (line added or dropped).]]
+  - [[id:1e415099-0435-4f2d-83d2-c06ac8f4d8f0][Other relevant changes should easy to view from one change.]]
+  - [[id:622b7504-8d05-4892-938a-aeb0b3870d33][should permit the user to see where they were]]
+
+  Working through a diff: marking, staging, committing:
+  - [[id:1a8a9f70-b0c0-4c06-a012-72878a399e42][what is diff-work-cycleable]]
+  - [[id:fe4f6e7a-a131-4e39-b5cd-07da3a72feea][Commitment status propgagates across representations of the same object.]]
+  - [[id:be5ae85f-29d2-4ff2-96e1-dba9598624f4][user can mark nodes well-placed]]
+  - [[id:2e7f3d2f-77ba-43f9-851a-44725ca3edd1][staging should refresh views]]
+  - [[id:202c1159-5d50-4421-b1e8-5a29a44aad54][the diff report includes]]
+  - [[id:7dbacec3-5e88-434d-b9e5-acb28282df21][the diff report is hard to read because it's non-skg]]
+  - [[id:c6f8bd2f-10cc-4393-9903-24fa42e872b9][the diff report should]]
+
+  Faults and speed:
+  - [[id:4eda8d52-f2ee-4801-92b2-e341c90062cc][git diff view is intolerably slow]]
+  - [[id:d4c9a6d5-1560-45a2-8970-0e92046aff40][TODO URGENT : diff mode is too slow]]
+  - [[id:f95ad464-adf8-4b6f-897e-8c666aae5240][a false branch appears offering a diff view of its title text before and after]]
+  - [[id:077c5e98-584e-4094-a01b-9986bf4a8314][some git diff view code I was uncertain about]]
+  - [[id:5b8292e3-2413-4438-b847-646e3e6b9ad8][to be more sure of the git diff analysis]]
+  - [[id:c66ec3e2-321f-4dfd-b90f-f5b719661e00][skg : test buffer update & git diff]]
+
+  Magit:
+  - [[id:e73aa2e0-f956-4b2d-b126-57b2b6c9b154][janky magit integration]]
+  - [[id:1c264e69-6c4f-4aef-ba48-da9009562a24][for better magit integration]]
+  - [[id:48252101-6d6b-44cf-890b-abe3a48a69c0][TODO C-c g m : skg-view-magit]]
+  - [[id:99566141-5837-4cdb-92e3-bc57229e43ab][magit should show that a file is not the telescope's home]]
+  - [[id:58a7f530-bcb4-4933-8e3d-aa1028083000][Telescope sections are confusing from magit.]]
+  - [[id:fde0a1d5-426b-4bb0-bf39-c40fe834bf30][When staging a change in magit, should update any view with that node.]]
+  - [[id:9a77c866-325d-4933-bce0-88b13851d104][In magit, discarding changes should reload that node.]]
+  - [[id:08325ca4-9dd0-4d91-b472-59a9267e3e9c][from magit, discarding changes to a file should reload just it into skg]]
+  - [[id:41f7d4bc-5000-4af3-8363-98ee475fb9aa][Each save should incrementally update the magit map from id to title]]
+  - [[id:3a1ea319-64b6-4e99-89ca-cbfadf70cc03][magit takes too long to reload overlays after each staging event]]
+  - [[id:01a91b6a-a2e0-4f77-83cf-fef46274782c][would like to be able to see what a deleted (in magit) node's containers, other relatives were]]
+  - [[id:829ead58-017b-4bcc-ac4f-9c360fec69c8][Magit is dangerous!]]
+  - [[id:39d675f5-92d0-4777-a55f-8fbdc3c1543b][magit (Emacs mode)]]
+
+  Diffs between people, and wider ideas:
+  - [[id:ff004886-481e-46ad-bc83-21bca0d6f9fe][? diff-sharing interaction]]
+  - [[id:94c39214-9bdb-4a8d-a3f6-a1c132830d19][? diff : social v. personal]]
+  - [[id:ecd50397-0277-4dfe-9821-b511fbc4d063][Permit two users' views of a topic to diverge, yet still share diffs involving it.]]
+  - [[id:31e2c902-ef9c-4fc8-b147-ece779da8e7b][make aware of git diff]]
+  - [[id:8a27bd91-f6c7-40c7-81ea-b9106deabb8b][track the last-read commit]]
+  - [[id:3eda0169-b0ef-4c56-8f9d-c398b3729574][many ideas]]
+  - [[id:8fc920fd-a302-4b2c-bcda-f105620657e5][it integrates with version control]]
+  - [[id:635a2a66-13f6-40e3-a5f3-ead78eb1e7b9][diff modulo base]]
+  - [[id:d2e5e95c-58bd-4d19-a2ae-3f7525faec46][a data differ]]
+
+  Keeping the files' own git diffs readable:
+  - [[id:d0d72bb0-f308-4fa0-9e7f-e0d78a22b118][Make git diffs readable by including empty lines.]]
+  - [[id:098bbd69-ba3a-4237-a43d-8d839f726e5d][Make the diff readable.]]
+  - [[id:fee16509-d85d-4c2c-9ab0-e49b735580e0][Diffs, esp. of pull requests, should be readable.]]
+  - [[id:54cd30f3-b696-4017-a02e-4e5b17ab1553][a format friendlier for reading diffs than org-roam's]]
+
+  On the team's side:
+  - [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]], who owns version control and the diff view
