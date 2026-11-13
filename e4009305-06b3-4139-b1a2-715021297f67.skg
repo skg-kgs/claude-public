@@ -1,8 +1,11 @@
 title: lending the mind
 pid: e4009305-06b3-4139-b1a2-715021297f67
 body: |2-
-    tools/team/specialist.sh prompt NAME MISSION_ID
-  prints the whole prompt. MISSION_ID is not in the compact view: after
+    tools/team/specialist.sh prompt NAME MISSION_ID KIND
+  prints the whole prompt. KIND is one of plan, reading, build and
+  tending, whichever most of the mission's cost will be: the account
+  of what is spent sums by it, and without it the command prints nothing.
+  MISSION_ID is not in the compact view: after
   saving the mission, 'grep -l "WORDS OF ITS TITLE" data/claude/public/*.skg'
   names the file, and the file's name is the ID. Choose words with no
   apostrophe among them: the file writes one as two.

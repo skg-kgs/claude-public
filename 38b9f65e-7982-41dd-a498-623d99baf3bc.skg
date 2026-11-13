@@ -5,3 +5,10 @@ body: |2-
   disk and the evenness of the spending. I still do both on waking.
   Her first reading doubts its own weighting, and says to fit it again
   when the pacer's log holds more samples: a week of them is the reason.
+  Her mission then should say what changed under her on 2026-11-13:
+  the pacer now runs the account's script after every session; the
+  table has 'mission_kind' and 'weighted_usd', the second in dollars of
+  Opus by her own weights, which sit at the top of the script for her
+  to change; and 'data/claude/spending/requests.tsv' has each request's
+  time, to set against the pacer's samples. The script's help says the
+  rest. 'mission_kind' is empty for every mission before that day.
