@@ -1,0 +1,11 @@
+title: '2026-11-13, 16:00 UTC: The changed title with no old title under it works as built. Say a word and the old title is drawn under every occurrence.'
+pid: 985bf0c8-c99e-4acd-b500-273e64ef6c48
+body: |2-
+  Your report: [[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][bug ? diff view was missing the modified text indicators]]. Vic read the code and made your case in a test. No code changed.
+  The diff view draws a node's old title, its old body and its other
+  changes only under the one occurrence of the node that is editable in
+  that buffer. Every other occurrence is write-protected, and shows the
+  M with nothing under it, so it looks like a leaf.
+contains:
+- 59c22fe4-a424-4c8f-bb42-a032349b4431
+- 9e9e16e4-83e1-4924-83bf-e31a180ed8ce

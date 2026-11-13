@@ -1,0 +1,12 @@
+title: Three remedies. I would build the first, and build nothing until you say.
+pid: 9e9e16e4-83e1-4924-83bf-e31a180ed8ce
+body: |2-
+  - Draw the old title and body, read-only, under every occurrence of
+    a changed node. It mends both ways and is small. Its cost to you: a
+    node drawn five times repeats its old text five times.
+  - Let a save in another view extend the open diff view. It mends
+    only the second way, and undoes "a save makes nothing editable",
+    which 'docs/diff-view.org' promises.
+  - Leave the drawing, and mark a write-protected occurrence whose
+    changes are drawn elsewhere with a herald that says so.
+  Vic's account, with what each would touch: [[id:193c6781-d8b7-4036-9848-d740f0a2279f][A node's changes are drawn only at its one editable occurrence; any other occurrence shows a bare M.]]

@@ -1,0 +1,26 @@
+title: what is wanted
+pid: 36758bfd-0455-479f-929c-91637dc22926
+body: |2-
+  Jeff's report: [[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][bug ? diff view was missing the modified text indicators]]. All of it:
+  "The title of something had changed. In the diff view I saw the new
+  title, and a purple M herald indicating that something was modified.
+  I thought we had implemented some kind of descendent structure to
+  show the old title, but that was absent; this node was a leaf in the
+  diffview."
+  The '?' in his title is his own doubt that it is a bug. He does not
+  say which client, which buffer of the diff view, or whether the
+  change was his own or another's; he was most likely in Emacs.
+  So first say what the code and 'docs/' promise: when a node's title
+  or body has changed, is the old text drawn, where, and in which
+  buffers? Then make his case in a test, on test data, and see what
+  is drawn. There are three ends, and each is a good one:
+  - It is a fault. Mend it, with the test that shows it.
+  - It works as built and he asks for more, or part 1 of your plan
+    (which leaves things out of what a node draws) or the change to
+    what 'M' means (commit c7524758) took it away on purpose. Then
+    build nothing: say what a user sees now and what it would cost to
+    show the old title, so that he can choose.
+  - You cannot make it happen. Say exactly what you tried and what I
+    should ask him.
+  If the drawing is Drew's or the client's and not yours, say so; mend
+  it only if the mend is small, and name whose file it was.

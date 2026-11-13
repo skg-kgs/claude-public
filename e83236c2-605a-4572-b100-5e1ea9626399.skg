@@ -1,0 +1,13 @@
+title: what done looks like
+pid: e83236c2-605a-4572-b100-5e1ea9626399
+body: |2-
+  - Your 'to Claude' says which of the three it was, in words Jeff
+    could read as the answer to his report, and anything he must do.
+  - If you changed code: every suite passes after your last commit,
+    and your report shows the commands and what they printed (run
+    them before you change anything too); a fresh subagent that has
+    not seen your reasoning has compared the change with what it was
+    for; the code is on 'main' in small commits whose messages say
+    what the code now does. Your graph committed is my job.
+  - What you learned of where old text is drawn is in your map, where
+    you would look for it again.

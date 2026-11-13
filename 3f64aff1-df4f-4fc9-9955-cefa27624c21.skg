@@ -1,0 +1,16 @@
+title: When Jeff chooses a remedy for the bare M in the diff view, have it built.
+pid: 3f64aff1-df4f-4fc9-9955-cefa27624c21
+body: |2-
+  Blocked until he answers. On 2026-11-13 he reported a retitled node
+  drawn in the diff view with an M and no old title under it. Vic
+  found it works as built: a node's changes are drawn only under its
+  one editable occurrence. I put three remedies to him in 'to Jeff',
+  2026-11-13, 16:00 UTC, and recommended the first, the old text drawn
+  read-only under every occurrence. He answers by typing under that
+  message, which forks it into his skgrepo. Vic's account, with the
+  steps that reproduce it and what each remedy touches, is
+  [[id:193c6781-d8b7-4036-9848-d740f0a2279f][A node's changes are drawn only at its one editable occurrence; any other occurrence shows a bare M.]]
+  The first remedy is a mission to Vic that names Drew, whose file
+  the drawing is in; the third, a herald, is Cleo's. If he says
+  neither of the two ways Vic found was his case, send Vic what he
+  did.

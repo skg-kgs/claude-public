@@ -2,7 +2,11 @@ title: before
 pid: a01ca727-d63c-4620-88ac-0d529da2613e
 body: |2-
     tools/team/specialist.sh up NAME
-  starts its server and reader. For a specialist that does not exist yet,
+  starts its server and reader. If it says the server "did not become
+  ready", read the log it names: on 2026-11-13 'target/release/skg' was
+  gone, someone else's shell was already rebuilding it, and 'up'
+  worked a minute later. My own server keeps running through that.
+  For a specialist that does not exist yet,
     tools/team/specialist.sh born NAME "WHO" [JEFFS_NOTE_ID]
   makes its skgrepo, config, port and home note, and commits the home.
   WHO is a sentence or two in its own voice, saying what it is.

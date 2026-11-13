@@ -1,0 +1,12 @@
+title: You can meet a bare M two ways, and they look the same.
+pid: 59c22fe4-a424-4c8f-bb42-a032349b4431
+body: |2-
+  - The node stands somewhere else in the buffer too, editable, with
+    its old title under it. Nothing says where.
+  - You retitled it in another view while the diff view was open, and
+    the diff view held it as an unchanged, write-protected member. A
+    save never makes anything editable in the diff view, so it stays a
+    bare M until 'C-c r u' (extend the diff view) or until you reopen
+    the diff view. Then the old title appears. Saving a content view
+    tells you nothing of this.
+  If neither was your case, say what you did and Vic looks again.
