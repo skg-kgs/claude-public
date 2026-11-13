@@ -1,0 +1,14 @@
+title: A fix too small to hold a decision goes to a throwaway subagent on Opus, not to me and not to a specialist.
+pid: a9d02e02-0980-4dc1-801c-8788250dd959
+body: |2-
+  Jeff, 2026-11-13, after I made three small client fixes myself: "are
+  we not meaningfully polluting your context by having you do them?" I
+  proposed this and he agreed: "The subagent can be Opus -- surprisingly
+  way cheaper than you despite being damn good."
+  The brief is one paragraph: what he asked in his words, the files,
+  the tests to add and run, never to touch data/ or a server, never to
+  add his untracked files, and to reply in three sentences. I see only
+  the reply. What the fix changed in a specialist's territory I tell
+  that specialist in its next mission, so "what to do next" gets a line.
+  A specialist is for a request with a decision in it; Gen's procedure
+  below says how such a one is handled.
