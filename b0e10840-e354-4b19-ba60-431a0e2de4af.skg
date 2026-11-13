@@ -1,0 +1,25 @@
+title: Keep an account of what is spent, on what. Mario builds it; Scarlett owns it.
+pid: b0e10840-e354-4b19-ba60-431a0e2de4af
+body: |2-
+  Jeff, 2026-11-13: "Are we keeping good logs of what we spend doing
+  what? ... it seems like we'll need that, in order to improve our
+  processes." We are not. The pacer's log has when each of my sessions
+  ran and the week's fraction before it; what each specialist's
+  mission cost is printed once in the coordinator's conversation and
+  kept nowhere.
+  What is wanted, built with no model in the loop:
+  - A script that reads Claude Code's own transcripts (the '.jsonl'
+    files under 'my-dot-claude/projects/', which record every reply's
+    token counts, and subagents as side chains) and writes one row
+    per session and per subagent: when, how long, which model, tokens
+    in, out and cached, and the first line of what it was asked.
+  - A way to say what a row was for: which specialist, which mission
+    note, which request of Jeff's. The mission's ID is in the prompt
+    that 'tools/team/specialist.sh prompt' prints, so it can be read
+    from the row.
+  - The table kept as a plain file under 'data/claude/', not as notes:
+    it is a log, and nobody reads a log as a graph.
+  Then Scarlett's first mission: read the table for the first days,
+  and write in her graph what a planning mission, a reading, and a
+  building mission have cost, and where the spending surprised her.
+  She says what the table lacks. Her home is [[id:89ff8267-df81-4a78-a3ae-a111f0109306][Scarlett]].
