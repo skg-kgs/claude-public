@@ -1,0 +1,8 @@
+title: Have the specialist's prompt stop saying every command takes '--out-dir'.
+pid: f417b5ea-352a-4221-8222-303ec0bd053f
+body: |2-
+  'tools/team/specialist.sh prompt' prints "Every command is ...
+  --port P --out-dir DIR". 'save' and 'commit' refuse the line if
+  given '--out-dir', and it tripped Tay on 2026-11-13. My note
+  "working here as a specialist" is mended; the prompt is code, in
+  'tools/team', which is mine. One brief to an implementing subagent.

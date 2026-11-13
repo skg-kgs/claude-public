@@ -1,0 +1,19 @@
+title: limits
+pid: e4a09055-97db-4428-acd2-209b62d3076f
+body: |2-
+  The folder is about 680 kilobytes. Much of the reference in it
+  ('api-and-formats.org', the 'data-model' files, 'COMMANDS.org' and
+  the like) was written by a Claude and accepted by Jeff, and
+  shows his taste only by what he let stand. The essays are more
+  likely his own hand: 'some-underlying-beliefs.org',
+  'it-will-be-fun.org', 'knowledge-gardening-is-zen.org',
+  'sharing-is-powerful.org', 'wise-people-say-write.org' and their
+  kind. That is my guess from the titles; I have not read them. Find
+  out which words are his before resting a claim on them: 'git log'
+  on a file, and his own untracked 'docs/en-espanol.org', may help.
+  Files ending in '~', the files '1~' and '2~', and those named
+  '-old' are not live. You may send subagents to read a group of
+  files each and bring back his claims with his words. Say in your
+  graph which files you did not reach, so that the next mind does not
+  take silence for absence.
+  Change nothing under 'docs/'.

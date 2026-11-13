@@ -1,0 +1,12 @@
+title: 'Give Doc a first mission: say what a stranger cannot do from ''docs/'' alone.'
+pid: 4e5f324d-8ac9-4832-bd5e-352455e1082f
+body: |2-
+  Doc is born and has not worked. Tay, reading 'docs/' on 2026-11-13,
+  saw work there that is Doc's: four pages in 'docs/orphaned/' that
+  nothing links to, 'usage.org' and 'setup.org' saying the same thing
+  twice, and pages a Claude wrote that carry the history of a term.
+  Jeff's own README says "documentation is fragmented" and that skg
+  is usable only with an AI's help. Link the mission to Tay's "How he
+  explains to a stranger: eight habits", under "what I know" in Tay's
+  home note, a14e17a7-4e30-49c0-8669-5e22c4156284: it is the measure
+  for a page. Doc proposes; what changes in 'docs/' Jeff co-owns.
