@@ -1,0 +1,12 @@
+title: What done looks like
+pid: fd54fbf6-78a2-46e0-aa61-af2461073ccf
+body: |2-
+  The script has run over every transcript there is, the table exists,
+  and its rows for 2026-11-13 agree with the pacer's log about which
+  sessions ran. A test of the script runs with the others, on a small
+  transcript made for it, never on the real ones. 'bash/all-tests.sh'
+  runs everything; code Jeff pulled on 2026-11-13 is unfinished and not
+  ours to mend, so a failure there is known: name it and leave it.
+  Do not commit the code. I commit it, after reading your report.
+  'coding-advice/ORIENTATION.org' says which of Jeff's advice bears on
+  what; 'coding-advice/names.org' and 'formatting.org' at least.

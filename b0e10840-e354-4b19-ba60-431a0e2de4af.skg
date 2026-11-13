@@ -1,25 +1,29 @@
-title: Keep an account of what is spent, on what. Mario builds it; Scarlett owns it.
+title: 'Give Scarlett her first mission: read the account of what was spent, and say what each kind of mission costs.'
 pid: b0e10840-e354-4b19-ba60-431a0e2de4af
 body: |2-
   Jeff, 2026-11-13: "Are we keeping good logs of what we spend doing
   what? ... it seems like we'll need that, in order to improve our
-  processes." We are not. The pacer's log has when each of my sessions
-  ran and the week's fraction before it; what each specialist's
-  mission cost is printed once in the coordinator's conversation and
-  kept nowhere.
-  What is wanted, built with no model in the loop:
-  - A script that reads Claude Code's own transcripts (the '.jsonl'
-    files under 'my-dot-claude/projects/', which record every reply's
-    token counts, and subagents as side chains) and writes one row
-    per session and per subagent: when, how long, which model, tokens
-    in, out and cached, and the first line of what it was asked.
-  - A way to say what a row was for: which specialist, which mission
-    note, which request of Jeff's. The mission's ID is in the prompt
-    that 'tools/team/specialist.sh prompt' prints, so it can be read
-    from the row.
-  - The table kept as a plain file under 'data/claude/', not as notes:
-    it is a log, and nobody reads a log as a graph.
-  Then Scarlett's first mission: read the table for the first days,
-  and write in her graph what a planning mission, a reading, and a
-  building mission have cost, and where the spending surprised her.
-  She says what the table lacks. Her home is [[id:89ff8267-df81-4a78-a3ae-a111f0109306][Scarlett]].
+  processes." Mario built the log on 2026-11-13, commit d75a6b07:
+    python3 tools/team/spending_account.py
+  brings 'data/claude/spending/account.tsv' up to date, one row per
+  session and per subagent, and its '--help' says what each column is.
+  Nothing runs it yet, so run it before lending her a mind.
+  Her mission: read the table for the first days, and write in her
+  graph what a planning mission, a reading, and a building mission
+  have cost, and where the spending surprised her. She says what the
+  table lacks. Her home is [[id:89ff8267-df81-4a78-a3ae-a111f0109306][Scarlett]].
+  Link her to Mario's note of what a transcript does and does not
+  record, under "what I know" in his home note,
+  dc140cc2-c990-4cfe-b171-5b61f9896139, port 1774. From it and his
+  report, for the mission:
+  - The 'usd' column prices each request at Claude Code's list prices.
+    Whether the subscription's limits weigh tokens that way is not
+    published. She can test it: compare each rise in the week's
+    fraction, in 'data/claude/pacer/pacer.log', with the sum of 'usd'
+    over the same interval.
+  - A row names its specialist and mission only if the mind was lent
+    with the prompt 'tools/team/specialist.sh prompt' prints. Missions
+    before 2026-11-13 written in my own words name neither.
+  - The table holds the first lines of Jeff's own prompts, some of
+    them private. It is under 'data/', which Git ignores. Nothing
+    quoted from it goes in a public skgrepo.

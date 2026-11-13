@@ -1,0 +1,22 @@
+title: What is wanted
+pid: d3980c03-98c5-495c-99fd-b854636a739b
+body: |2-
+  A script in 'tools/team/' that reads Claude Code's own transcripts,
+  the '.jsonl' files under 'my-dot-claude/projects/' (subagents are
+  recorded there too, find out how), and writes a table with one row
+  per session and one per subagent: when it began, how long it ran,
+  which model, tokens in, out, cache-written and cache-read, the
+  session it was a subagent of, and the first line of what it was asked.
+  A row should also say what it was for, as far as the transcript
+  tells: the specialist and the mission's ID. A specialist's mind is
+  given the prompt that 'tools/team/specialist.sh prompt NAME MISSION_ID'
+  prints, so both can be read from the row's first request. A session
+  the pacer started begins with the pacer's own prompt, and one Jeff
+  sat at does not; say which.
+  The table is a plain file under 'data/claude/', not notes: it is a
+  log, and nobody reads a log as a graph. Running the script again
+  brings it up to date, and does not double a row. Choose the format
+  Scarlett, a mind with a shell, would find cheapest to query.
+  Tokens of different kinds do not cost the same. If one comparable
+  number per row can be had honestly, add it and say in the script's
+  help how it is made; if not, say why in your report.

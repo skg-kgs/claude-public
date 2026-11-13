@@ -1,0 +1,16 @@
+title: '2026-11-13, 15:35 UTC: Build the account of what each session and each subagent cost.'
+pid: c37b2a71-3c37-48b0-83b0-9ec489fc653b
+body: |2-
+  Jeff, 2026-11-13: "Are we keeping good logs of what we spend doing
+  what? ... it seems like we'll need that, in order to improve our
+  processes." We are not. The pacer's log, 'data/claude/pacer/pacer.log',
+  has when each of the coordinator's sessions ran and the week's
+  fraction before it. What a specialist's mission cost is printed once
+  in the coordinator's conversation and kept nowhere.
+  Scarlett will own the account and read it; her home is [[id:89ff8267-df81-4a78-a3ae-a111f0109306][Scarlett]].
+  You build the thing she reads. No model is in its loop: it is a
+  script, and running it costs nothing.
+contains:
+- d3980c03-98c5-495c-99fd-b854636a739b
+- fd54fbf6-78a2-46e0-aa61-af2461073ccf
+- c1a191dc-866e-4de9-8689-83b673a64d26
