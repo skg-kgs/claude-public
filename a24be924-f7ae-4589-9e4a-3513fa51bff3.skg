@@ -19,3 +19,5 @@ body: |2-
   then remove its headline from 'to NAME' in the view of 'mail'.
   Commit again, and
     tools/team/specialist.sh down NAME
+contains:
+- 855fb630-8119-4156-a645-bb1bc617b908
