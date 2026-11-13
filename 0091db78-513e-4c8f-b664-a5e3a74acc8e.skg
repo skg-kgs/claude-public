@@ -1,4 +1,4 @@
-title: When another's change redraws a buffer, the cursor must stay where it was. Elle fixes it, after part 1 of Vic's plan.
+title: When another's change redraws a buffer, the cursor must stay where it was. Cleo fixes it.
 pid: 0091db78-513e-4c8f-b664-a5e3a74acc8e
 body: |2-
   Jeff, 2026-11-13: "Every time the buffer rerenders because the graph
@@ -6,7 +6,7 @@ body: |2-
   screen. That's annoying. It ought to remember where point was. There
   are viewnode IDs for that. There's even more machinery, for going to
   the specific line and character." He asked for it the same night,
-  serially, after the work in hand. He named Drew; I give it to Elle,
+  serially, after the work in hand. He named Drew; I give it to Cleo,
   because the place where point is kept and restored is the client,
   which is hers. If she finds the fault is in what the server sends,
   she says so and it goes to Drew. One building mission, unplanned:

@@ -10,7 +10,7 @@ body: |2-
   - 'server/diff_view/', 'git_ops/', 'graph_straddle/': Vic.
   - 'server/telescope/', 'skgrepo_sets.rs': Praveen.
   - 'server/serve.rs', 'serve/protocol.rs', 'elisp/', 'nvim/', 'shared/',
-    'tools/skg-for-ai/': Elle. Each handler in 'serve/handlers/' goes
+    'tools/skg-for-ai/': Cleo. Each handler in 'serve/handlers/' goes
     with its feature's owner.
   - the import and export files: Porter.
   - 'tests/' harness and runners, 'test_utils.rs': Tess. What a test

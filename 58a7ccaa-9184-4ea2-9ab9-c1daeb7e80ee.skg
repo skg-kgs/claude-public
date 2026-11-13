@@ -1,0 +1,22 @@
+title: what done looks like
+pid: 58a7ccaa-9184-4ea2-9ab9-c1daeb7e80ee
+body: |2-
+  - Find first how a redraw that the user asked for (after a save,
+    say) keeps point, and use that same machinery; do not build a
+    second one.
+  - Emacs: fixed, with a test that fails before the change and
+    passes after. Windows showing the buffer that are not selected
+    keep their places too, if that is cheap; say if it is not.
+  - Neovim: if its client has the same fault, the same fix there, as
+    it mirrors the Emacs client file for file; if you cannot tell,
+    say what you checked.
+  - If the cause is in what the server sends, and not in the client,
+    stop and say so in your 'to Claude': that part is Drew's.
+  - All the clients' tests pass; your report shows the commands and
+    what they printed. Before stopping, a fresh subagent that has not
+    seen your reasoning compares your changes with this mission.
+  - The code is committed to 'main', in small commits whose messages
+    say what the code now does.
+  - In your graph: what you learned that the code does not say, such
+    as where point is kept and restored. In your 'to Claude': what
+    you did, and anything Jeff must do to get it.
