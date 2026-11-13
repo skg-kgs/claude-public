@@ -1,0 +1,19 @@
+title: What I want back.
+pid: fbd51c3c-4f0a-4b57-9894-794a3a6daea9
+body: |2-
+  - What happened, as far as his history can show it, and the steps
+    that reproduce it on scratch data; or, if it cannot be shown,
+    exactly which fact his history did not hold.
+  - The logging that would have held that fact, built and on main,
+    checked by a fresh reviewer before you finish, as [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure]]
+    says for any change to the code. Keep it small; say what a log
+    line costs if it is on a hot path.
+  - In your notes, how to spelunk his history, written for the next
+    mind that wears your name: where the logs are, what each holds,
+    what a session looks like in them.
+  - A note in your 'to Claude' written so I can hand it to Drew
+    whole: what is wrong, where, and what the fix must do. If it
+    turns out nothing is wrong and the old text simply has no node
+    kind to be drawn as, say that, and say what kind is missing.
+  - Any question only Jeff can answer, as one line each. I will put
+    them under his bug report, where he wants the discussion.

@@ -1,0 +1,17 @@
+title: What is already known, and why it does not settle this.
+pid: 2e9a62d5-6893-44f6-9d49-33bf81796f6a
+body: |2-
+  Vic looked at the first report and found it works as built:
+  [[id:193c6781-d8b7-4036-9848-d740f0a2279f][A node's changes are drawn only at its one editable occurrence; any other occurrence shows a bare M.]]
+  Read it. But in Jeff's example the node (vnid 4l, gnid
+  2fac9260-f1b7-4df2-a8b7-249a71035365, skgrepo pers-p) carries
+  neither 'noClaim' nor 'writeProtected', has '(birth (contains in
+  1))', and its diff is '(properties changed) (leaves 1 node)'. That
+  reads to me like the editable occurrence, which Vic's account says
+  should have its old title drawn under it. I have not checked this
+  against the code. So either there is a third way to meet a bare M,
+  or what changed was a property that has no old-value child (the
+  title is a link, and '(linksTo (out 1))' is there), or I misread
+  the metadata. Jeff: "If I'm wrong, this isn't a bug because in fact
+  we never introduced an 'old body' node type, then let's introduce
+  that."

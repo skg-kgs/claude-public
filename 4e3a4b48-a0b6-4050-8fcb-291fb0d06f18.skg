@@ -1,0 +1,13 @@
+title: What you may touch.
+pid: 4e3a4b48-a0b6-4050-8fcb-291fb0d06f18
+body: |2-
+  Jeff's server (port 1730) is his: never connect to it. Everything
+  under 'data/jeff/' is his: read his server's logs and his .skg
+  files and their git history as much as you like, write nothing
+  there. Some of his skgrepos are private; quote from them in your
+  notes only what the finding needs, and nothing from them goes in a
+  commit message or the code. Reproduce on scratch data with a
+  scratch server, as the 'verify' skill and your notes describe. Do
+  not change the code he pulled on 2026-11-13 that is still being
+  worked on (the untracked files in the code repo are his; never add
+  them).

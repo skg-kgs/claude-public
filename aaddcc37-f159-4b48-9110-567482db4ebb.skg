@@ -1,0 +1,13 @@
+title: '2026-11-13: Find from Jeff''s history why a changed node stood in his diff view with nothing under it, and add what logging was missing.'
+pid: aaddcc37-f159-4b48-9110-567482db4ebb
+body: |2-
+  Jeff caught it and copied what he saw: [[id:c57a3db4-3962-4f1b-8bb0-4c557dad2ffe][example!]], under his report
+  [[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][bug ? diff view was missing the modified text indicators]]. He
+  wants you to work out what happened from his own history, as
+  training in doing that, and to put in place any logging whose
+  absence made it harder. Drew will make the fix afterwards; you do
+  not fix the drawing.
+contains:
+- 2e9a62d5-6893-44f6-9d49-33bf81796f6a
+- 4e3a4b48-a0b6-4050-8fcb-291fb0d06f18
+- fbd51c3c-4f0a-4b57-9894-794a3a6daea9
