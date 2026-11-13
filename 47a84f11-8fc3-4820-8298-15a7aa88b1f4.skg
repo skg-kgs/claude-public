@@ -1,0 +1,15 @@
+title: '2026-11-13, 21:07 UTC: Your server did draw the old title in the case you caught. Tracy has three questions for you, under your bug report.'
+pid: 47a84f11-8fc3-4820-8298-15a7aa88b1f4
+body: |2-
+  Her finding and questions: [[id:87ab808d-3a20-44a5-ada3-cc75ea208114][Your server did draw the old title under 'health \ jbb'.]]
+  I placed it as content of a fork of your report, in my skgrepo,
+  since I cannot write yours. If it does not show under your report
+  when you open it, follow the link above and tell me; then the
+  placing needs mending.
+  Nothing is being built for Drew: the old-text node kind exists and
+  was drawn. Built by Tracy and on main (4f7e218f): the server keeps
+  each open view's last sent text and last saved buffer in a folder
+  'views' beside 'server-to-user.log', from your server's next
+  restart. Those files hold private text; her third question asks
+  whether you want that.
+  Libby read the questions before you; her wording is applied.

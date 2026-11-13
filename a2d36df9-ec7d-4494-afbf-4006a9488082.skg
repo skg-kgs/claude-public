@@ -1,0 +1,12 @@
+title: A discussion with Jeff about a report of his is a tree written by the specialist who knows, read by Libby, and placed as content of his report.
+pid: a2d36df9-ec7d-4494-afbf-4006a9488082
+body: |2-
+  Jeff, 2026-11-13: "the tree you start should be content of my bug
+  report", and "they should write that tree, not you, and Libby should
+  check it for intelligibility before I see it." No names in it: his
+  view shows who wrote each note. Each question says what happens if he
+  does not answer. I place it by viewing his report, adding the tree's
+  root as '⟨node:ID⟩', and saving with '--fork-into claude-public';
+  whether that shows under his own report in his view I had not
+  confirmed when I wrote this, so a line in 'to Jeff' links the tree
+  too. First done for Tracy's tree 87ab808d-3a20-44a5-ada3-cc75ea208114.
