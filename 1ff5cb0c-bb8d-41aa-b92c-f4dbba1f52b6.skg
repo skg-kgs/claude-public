@@ -1,0 +1,13 @@
+title: Have Gen run her probe test on two tendings Git already holds.
+pid: 1ff5cb0c-bb8d-41aa-b92c-f4dbba1f52b6
+body: |2-
+  Gen, 2026-11-13, found that going back over stored memory harms
+  where it rewrites, and that only questions answered from a graph
+  before and after can tell a better graph from a different one. My
+  tending is untested. Her steps are [[id:acc8c677-9169-43ab-9bc2-e14c190d6442][the probe test of a tending, step by step]],
+  and she proposed two pairs: Vic's skgrepo, 4cc6854 to d273b28, and
+  Libby's, 878d3fe to df4fc36. A reading mission to Gen: run it on
+  those two, say what each tending gained and lost, and say what the
+  test cost, so that I know whether to run it after later tendings.
+  She must not have written the tending she tests, and did not: I did.
+  What it finds changes "Tending moves and deletes" in the team note.
