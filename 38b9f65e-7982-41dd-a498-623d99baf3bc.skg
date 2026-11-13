@@ -12,3 +12,8 @@ body: |2-
   to change; and 'data/claude/spending/requests.tsv' has each request's
   time, to set against the pacer's samples. The script's help says the
   rest. 'mission_kind' is empty for every mission before that day.
+  One more thing for that mission: Gen's note "Tending pays by the
+  errors it prevents ..." prices a tending at about one wake of mine,
+  $1.60 of Fable. Libby tends now, on Opus, in four minutes. Ask
+  Scarlett for the figure, and write it into Gen's note through Gen's
+  port.
