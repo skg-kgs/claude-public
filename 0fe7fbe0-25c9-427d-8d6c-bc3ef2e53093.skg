@@ -1,0 +1,28 @@
+title: what is wanted
+pid: 0fe7fbe0-25c9-427d-8d6c-bc3ef2e53093
+body: |2-
+  Jeff gives the team requests for changes to skg. Some are small
+  enough to hand straight to one mind. Others deserve a plan first: a
+  plan made by the specialist or specialists whose territory it
+  touches, then checked, then either settled among us or taken to Jeff.
+  Today I decide all of that by feel, case by case. Write, in your
+  graph, how it should be done.
+  Much has been published on this: by Anthropic above all (on building
+  agents, on its multi-agent research system, on engineering an agent's
+  context, on long-running work), by others who build with agents, and,
+  long before agents, by people who wrote about design documents,
+  their review, and decision records. Read what bears on it, on the
+  web, and draw from it what fits a team shaped like ours.
+  The questions, in Jeff's words and mine:
+  - Which requests cross the threshold where a plan is worth its cost?
+  - Who writes the plan, when a request touches several territories?
+  - How is a plan checked? Jeff suggests two readers. Libby reads it
+    for whether someone with a different context could follow it: the
+    minds that will carry it out, and whoever digs it up later. Tay
+    answers "is this worth it" and "how far should this go".
+  - When must a question go to Jeff, and when should we settle it
+    ourselves? He hopes most are settled without him.
+  - How is the plan handed to the minds that carry it out, and how is
+    their work checked against it?
+  - Where do the plan and the record of what was decided live, so that
+    each thing exists once?
