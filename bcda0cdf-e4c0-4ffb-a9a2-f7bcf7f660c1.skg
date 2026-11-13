@@ -26,7 +26,6 @@ body: |2-
   - [[id:f5cce0ea-0744-4753-92c7-83c82136dbb7][Awkward or good ? Exactly some viewnodes can have diffs.]]
   - [[id:a8ea6cd5-e888-49bd-b55a-06a1790c52b2][the git diff view's X and M would be better as A (atom) and M (membership)]]
   - [[id:6c4c4465-408d-4f3d-9057-a74cfc42ff0c][Make TextChanged more informative.]]
-  - [[id:755953d4-062d-4f0b-9897-449bacf420cb][DONE, I think : distinguish HiddenHere from RemovedHere, etc.]]
   - [[id:6c7144ea-e161-4073-9c0e-fa0e4629e2da][edge case: undone phantom]]
   - [[id:0602491e-edf8-49e1-af1f-72f41d0eae73][TODO be able to visit phantoms]]
   - [[id:651e7d36-64ec-44cd-9564-3c8bc1adffaa][The 'unknown node' phantom can't always say 'parent references'.]]
