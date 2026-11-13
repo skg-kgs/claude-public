@@ -12,7 +12,8 @@ body: |2-
     what today's 'node' and 'all' objects become. Write it out as a
     decision. Say who renames 'elisp/skg-readiness.el'.
   - Drew built part 1 and tells you what to record: it is in Drew's
-    'to Claude', [[id:c3fdf20e-9f25-455d-b6e6-69f3b1cba054][Part 1 of Vic's diff-view plan is built and committed]].
+    'to Claude', a message titled "Part 1 of Vic's diff-view plan is built and
+    committed", which I deleted when it was absorbed, on 2026-11-13.
     Mark part 1 built.
   - Jeff's second question is settled without him, by Tay: marking
     "both" stops marking the children's containment changes, and C-u
