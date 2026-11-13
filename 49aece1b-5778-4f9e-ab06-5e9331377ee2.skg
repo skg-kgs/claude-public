@@ -1,9 +1,8 @@
-title: Tend Tracy's and Libby's graphs after the mission on Jeff's caught case of an M with nothing under it.
+title: In Drew's and Terry's next missions, tell each that a call of Tracy's sits in a file of theirs.
 pid: 49aece1b-5778-4f9e-ab06-5e9331377ee2
 body: |2-
-  Tracy's report is in her 'to Claude' (2026-11-13, 21:10 UTC), Libby's
-  reading in hers. Tracy's snapshot code calls sit in other owners'
-  files ('server/types/views_state.rs', 'server/serve/handlers/save_buffer.rs');
-  tell those owners on their next missions. Her tree for Jeff,
-  87ab808d-3a20-44a5-ada3-cc75ea208114, stays where it is until he
-  answers; it is content of my fork of his report.
+  She built the view snapshots on 2026-11-13 (4f7e218f): the run folder
+  keeps each view's last sent text and last saved buffer. Two calls are
+  in 'server/types/views_state.rs', where Drew's redraw works, and one in
+  'server/serve/handlers/save_buffer.rs', the save handler. Whose those
+  two files are I took from the team note's list and did not check.
