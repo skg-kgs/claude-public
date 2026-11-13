@@ -1,52 +1,20 @@
-title: Test the four claims Tay trusts least in its note on what Jeff builds.
+title: When Jeff answers the ten questions about his taste, give Tay his answers as a mission.
 pid: 18247df9-b5de-41f9-b863-76f29816c3fc
 body: |2-
-  Tay has now read all four places Jeff named, his graph last, on
-  2026-11-13. Each doubted claim below has a paragraph in Tay's notes
-  beginning "His graph", saying what his graph shows for or against
-  it: read those first, and ask him only what they leave open.
-  Tay's "Jeff's taste in what to build, as 'TODO/' shows it", under
-  "what I know" in its home note, a14e17a7-4e30-49c0-8669-5e22c4156284
-  on port 1770, was written from quotations that subagents brought
-  back; Tay checked that sixty stand in their files and read the
-  thread around five. Tay named the claims to doubt:
-  - "A design that is hard to reason about is dropped for a cruder
-    one" rests mostly on 'TODO/total-diff-view/' and
-    'TODO/dup-ids-maybe-bad/', and pulls against the claim that he
-    takes a natural shape at once whatever it costs. Tay's guess at
-    what tells them apart: he pays for a shape that makes the code
-    smaller in ideas and refuses one that adds cases.
-  - "He defers what will announce itself" has three cases and one against.
-  - That he keeps what skg already does, against "Remove before you
-    add", comes mostly from 'TODO/from-dot-claude/', which is older;
-    his taste may have moved toward cutting since.
-  - That he corrects in silence where no data is lost, and warns only
-    where an act cannot be undone, is Tay's inference from one thread.
-  The cheap test is to ask Jeff: each is a sentence he can answer
-  with a word. Put the four to him in 'to Jeff' as one message, and
-  give Tay his answers as a mission. Tay also added one sentence to
-  principle 4 of the note tested earlier, "What goes is mechanism and
-  rule, never a guard on his data"; the tests of that note predate it.
-  From 'docs/', 2026-11-13, Tay trusts least, and Jeff could answer
-  each with a word, so put them in the same message:
-  - that he would cut from a reference page a Claude wrote: a command
-    listed before the reader knows what it is for, the history of a
-    term, a list of terms sent to other files before one is used, and
-    an opening on the implementation. Tay read 45 lines of each page.
-  His graph settled two more that Tay had doubted, so do not ask them:
-  he still writes with a voice, and sharing is in daily use, with us.
-  From his graph, 2026-11-13, for the same message:
-  - whether the counts and rewards of his own reading that he wishes
-    for are meant, since half carry his '?'.
-  - whether 'more expressivity', last touched in June, survives "I
-    sacrifice optionality for simplicity", written in October.
-  - whether skg stays free: he has two notes on what he might charge for.
-  - whether he would remove a headline whose only content is one link,
-    putting the link in the parent's text. Tay infers it from his habit
-    of cutting a middle step, and trusts it least. If yes, our home
-    notes each have several to fold, Tay's "the cases" first.
-  - whether reading another mind as a map is what he most wants from
-    skg now. Tay ranks it first on what he wrote in one week.
+  Blocked until he answers. I put them to him in 'to Jeff' on
+  2026-11-13, 04:25 UTC, one child per question, each a claim Tay
+  trusts least after reading 'coding-advice/', 'TODO/', 'docs/' and his
+  graph. He answers by typing under a question, which forks it into
+  his skgrepo: view the message in 'mail' and look for his forks.
+  The first five link to the note of Tay's that holds the claim; the
+  other five are in Tay's reading of his graph, under "what I know"
+  in its home note, a14e17a7-4e30-49c0-8669-5e22c4156284, port 1770
+  ('tools/team/specialist.sh up tay').
+  If he would fold a headline whose only content is one link, our
+  home notes each have several to fold, Tay's "the cases" first.
+  Tay also added one sentence to principle 4 of its note on his
+  taste, "What goes is mechanism and rule, never a guard on his
+  data"; the tests of that note predate it.
   When Ed next judges heralds or what a view shows, and when Praveen
   first works, link each to Tay's cases on those: Tay said they would
   suit them better.

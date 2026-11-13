@@ -1,0 +1,8 @@
+title: Would you cut these three from a reference page a Claude wrote?
+pid: 8264702f-3354-4e18-bee9-0e8f31e58201
+body: |2-
+  A command listed before the reader knows what it is for. The history
+  of a term or an option. A list of terms that sends the reader to
+  other files before one of them is used. You let all three stand in
+  'docs/', and Tay read only the first 45 lines of each page.
+  [[id:9ed37e90-cda6-4f71-8201-e55204866b01][Tay's note]].

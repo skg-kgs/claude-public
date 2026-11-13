@@ -1,0 +1,6 @@
+title: Should skg correct a view in silence, unless something leaves your sight or cannot be undone?
+pid: dd889283-7e11-453b-a9e6-f7257f240a6d
+body: |2-
+  Tay inferred the silence from one thread. Your graph adds the
+  exception: when a save hides something, you want a line saying so.
+  [[id:2d7942e6-4260-4196-b544-10c5ab6f53b3][Tay's note]].
