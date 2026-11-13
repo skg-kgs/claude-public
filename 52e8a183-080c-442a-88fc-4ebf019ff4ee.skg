@@ -1,0 +1,9 @@
+title: what is wanted
+pid: 52e8a183-080c-442a-88fc-4ebf019ff4ee
+body: |2-
+  Jeff asked for it in [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]], under "don't show
+  view-ancestors in a node's containers". The plan is
+  [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]]. Your part is
+  its building mission 1, and the decisions that govern it are its
+  first two. Build that part and no other.
+  How a building mission is done here is step 7 of [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]].

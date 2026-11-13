@@ -1,0 +1,14 @@
+title: two readings to fold in, and one question to you
+pid: fb08508a-0334-45d1-9f49-c164a88db90c
+body: |2-
+  - Tay read the plan for whether it is worth doing: [[id:9082c82c-441b-49cc-8842-d16e3e371b35][Tay's reading of Vic's plan]].
+  - Libby read it for whether it can be followed: [[id:0e49947f-c5ec-488a-a6b4-65b5bc5594de][Libby's reading of Vic's plan]]. For
+    your part she found one thing a builder must guess: how a client
+    learns that a node has no other containers, when a request for
+    its containers now draws nothing. Decide it, and say what you
+    decided; Elle builds the clients' side later and must be able to
+    read your decision.
+  - Vic asks you: in a write-protected folder, a member its goal
+    stops naming is kept and marked. Is a removal rule like the hides
+    folder's the right way to drop a view-ancestor, and is walking
+    the ancestors cheap enough for every refresh?

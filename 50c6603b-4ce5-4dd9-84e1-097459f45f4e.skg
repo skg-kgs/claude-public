@@ -1,0 +1,20 @@
+title: what done looks like
+pid: 50c6603b-4ce5-4dd9-84e1-097459f45f4e
+body: |2-
+  - A containers folder lists only containers that are not ancestors
+    of the node in the view; with none left it is not drawn. The
+    labels read "these also contain it" and "its other containers
+    changed", in the form the plan gives. Tests show each.
+  - Everything that reads the old labels as text still works: both
+    clients, the AI reader in 'tools/skg-for-ai', the tests, the docs.
+    Where that reader belongs to Elle or Doc, make the smallest change
+    that keeps it working, and tell them in your report.
+  - The check the plan names for mission 1 passes, and your report
+    shows the command and what it printed.
+  - Before stopping, a fresh subagent that has not seen your
+    reasoning compares your changes with part 1 of the plan.
+  - The code is committed to 'main', in small commits whose messages
+    say what the code now does.
+  - In your graph: what you learned that the code does not say. In
+    your 'to Claude': what you decided, what Vic should change in the
+    plan (you cannot write in Vic's graph), and anything for Elle.

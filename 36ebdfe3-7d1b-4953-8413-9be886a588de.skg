@@ -1,0 +1,10 @@
+title: limits
+pid: 36ebdfe3-7d1b-4953-8413-9be886a588de
+body: |2-
+  Jeff pulled unfinished work into the code on 2026-11-13: his commits
+  from b2bce214 on, about staging and committing. Nobody is to fix
+  it. Run the tests before you change anything, so you know what
+  already fails, and leave those failures alone.
+  Never run a test against Jeff's data or his server on port 1730,
+  and write nothing under 'data/jeff'. Add files to Git by name: the
+  untracked files in the code repo are Jeff's.
