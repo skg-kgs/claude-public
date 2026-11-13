@@ -6,8 +6,9 @@ body: |2-
   diff', 'magit', 'TDV', 'phantom' and 'RemovedHere', then judged by
   title and a glance at the body. Notes about git in general, and
   notes whose title is only a link to one listed here, are left out.
-  Seven that were listed he deleted within the hour, and they are
-  gone from here too; the list is of that morning, and his graph moves.
+  He has been deleting notes since, and a session takes a deleted one
+  out of here when 'tools/team/public-leak-check.sh' names it:
+  fourteen by 05:40 UTC. The list is of that morning, and his graph moves.
 
   What it is, and the plans for it:
   - [[id:96b1ca65-3afd-4840-8d84-a0642b1a1b4e][diffs in skg]]
@@ -16,8 +17,6 @@ body: |2-
   - [[id:0ec9c018-e375-4d05-8ab0-2837b008dfca][git diff view and not]]
   - [[id:3268c542-9c7d-4df1-9ef1-a34539abd7c1][AWAITS TODO/total-diff-view/]]
   - [[id:2cc2de9d-ea53-49aa-b7fb-d7bde52a7d70][git diff : minimal change-spanning forest]]
-  - [[id:561d16cd-6efc-4be9-815b-a92c0aa7655a][views to navigate a diff of someone's graph]]
-  - [[id:80bb9e71-1b4b-47b0-9745-43ac3f75411c][smarter diff traversal]]
   - [[id:f35b1df5-0a76-4186-807b-4eb76e576e93][? make a partial diff-mode]]
   - [[id:68989f41-ef5a-4ac9-a303-adc7aa9bcdb5][Need skg-diff mode from any view.]]
   - [[id:2666bda9-12a6-4de6-880f-184bc497959b][TODO C-c v d : skg-view-diff-mode]]
@@ -34,7 +33,6 @@ body: |2-
   - [[id:2071ebff-56f8-4397-abe5-9e160784471d][show current positions under each RemovedHere node]]
   - [[id:4331c8a6-7638-482f-980f-5702cdc2d1cb][TODO show containerward role trees under removed-here phantoms]]
   - [[id:3cb6428a-e22e-404f-a5a1-4e593de9b3fe][Graphstats is no longer used by active nodes, but it is for phantoms.]]
-  - [[id:b88fb905-f4f5-4f64-b8eb-340da1afc433][When deleted siblings went to a new common place,]]
   - [[id:f6f71b2b-1190-469c-99cd-6aa2c218ebd7][Should read the git diff and make it possible to see easily where a node was moved of it was deleted from a file]]
   - [[id:e52151a3-e5ad-43cf-b600-d131eea7dc7f][Show the git diff in order of edits, but able to jump to the corresponding element(s) of any (line added or dropped).]]
   - [[id:1e415099-0435-4f2d-83d2-c06ac8f4d8f0][Other relevant changes should easy to view from one change.]]
@@ -71,11 +69,7 @@ body: |2-
   - [[id:39d675f5-92d0-4777-a55f-8fbdc3c1543b][magit (Emacs mode)]]
 
   Diffs between people, and wider ideas:
-  - [[id:ff004886-481e-46ad-bc83-21bca0d6f9fe][? diff-sharing interaction]]
-  - [[id:94c39214-9bdb-4a8d-a3f6-a1c132830d19][? diff : social v. personal]]
   - [[id:ecd50397-0277-4dfe-9821-b511fbc4d063][Permit two users' views of a topic to diverge, yet still share diffs involving it.]]
-  - [[id:31e2c902-ef9c-4fc8-b147-ece779da8e7b][make aware of git diff]]
-  - [[id:8a27bd91-f6c7-40c7-81ea-b9106deabb8b][track the last-read commit]]
   - [[id:3eda0169-b0ef-4c56-8f9d-c398b3729574][many ideas]]
   - [[id:8fc920fd-a302-4b2c-bcda-f105620657e5][it integrates with version control]]
   - [[id:635a2a66-13f6-40e3-a5f3-ead78eb1e7b9][diff modulo base]]
