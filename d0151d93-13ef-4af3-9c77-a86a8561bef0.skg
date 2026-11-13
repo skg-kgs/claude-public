@@ -1,0 +1,18 @@
+title: what the plan must settle, at least
+pid: d0151d93-13ef-4af3-9c77-a86a8561bef0
+body: |2-
+  - Which containers count as already shown: only the node's parent
+    in the view, or any ancestor, as Jeff's example has it. And what
+    the folder says, or whether it is drawn, when none is left.
+  - Whether the new labels apply always, or only where a container
+    was left out.
+  - Who else reads those labels as text: the Emacs client, the
+    Neovim client, the AI reader in 'tools/skg-for-ai', tests, docs.
+  - The full set of key commands, and what the prefix arguments do,
+    in both clients, including under zippy mode ('C-c z'), where the
+    same keys are typed without the 'C-c'.
+  - How far the renaming goes: what the user sees, the docs, the
+    names in the code, the wire protocol, the file on disk. This is a
+    "how far should this go" question that Tay will read.
+  - The order of the building missions, so that the renaming is not
+    done twice.

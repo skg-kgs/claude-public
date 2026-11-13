@@ -1,0 +1,14 @@
+title: what is wanted
+pid: 1bfeeef0-957b-42c7-b838-939964740884
+body: |2-
+  Jeff's request is [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]]. It has three parts: a node's
+  containers folder should not list a container that is already its
+  ancestor in the view, and the two folders are relabelled; marking
+  should be done by direct commands (mark node, relationship or both,
+  as processed or unprocessed) instead of by cycling; and "commit
+  readiness" becomes the more general "processed".
+  Write the plan for all three as one note, in the form Gen's
+  procedure gives in its step 3, and count its signs as its step 4
+  says: [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request, from the moment it arrives]].
+  You are the author because the hardest decisions lie in the diff
+  view and in what is marked. Its appetite is four building missions.
