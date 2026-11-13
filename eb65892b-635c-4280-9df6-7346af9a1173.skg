@@ -1,0 +1,5 @@
+title: Tracy has almost no code to own. Should her first work be a tool that replays a session from its log?
+pid: eb65892b-635c-4280-9df6-7346af9a1173
+body: |2-
+  Logging is some seventy lines; only request headers are logged.
+  If unanswered: nothing is built until a session needs explaining.

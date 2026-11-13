@@ -1,6 +1,0 @@
-title: On a changed node, should marking "both" (the node and its relationship) stop marking its children's containment changes?
-pid: d0409687-5650-482a-9808-70c4e9658f47
-body: |2-
-  Today's toggle marks those along with the node. Recommended, and
-  the default: yes, it stops, and C-u marks them as part of the
-  contentward recursion.

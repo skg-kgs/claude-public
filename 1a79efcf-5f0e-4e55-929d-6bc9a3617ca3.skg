@@ -1,0 +1,4 @@
+title: Marking "both" on a changed node stops marking its children's containment changes; C-u marks them.
+pid: 1a79efcf-5f0e-4e55-929d-6bc9a3617ca3
+body: |2-
+  Tay judged that your taste says yes, and it is easy to undo.

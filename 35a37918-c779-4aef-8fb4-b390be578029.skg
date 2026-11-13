@@ -1,0 +1,5 @@
+title: In zippy mode, Backspace runs 'skg-delete'. Should it do nothing there?
+pid: 35a37918-c779-4aef-8fb4-b390be578029
+body: |2-
+  If unanswered: it stays. It only marks the node; nothing is deleted
+  until you save.

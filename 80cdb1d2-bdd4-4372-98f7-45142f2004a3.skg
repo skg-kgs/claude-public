@@ -1,0 +1,4 @@
+title: In zippy mode, typing in a buffer that visits a '.skg' file is also stopped. Should those buffers be left out?
+pid: 80cdb1d2-bdd4-4372-98f7-45142f2004a3
+body: |2-
+  If unanswered: they stay in.

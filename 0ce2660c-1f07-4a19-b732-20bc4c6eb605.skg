@@ -1,0 +1,5 @@
+title: 'The cursor that jumps when another''s change redraws a buffer: I gave it to Elle, not Drew. Is that all right?'
+pid: 0ce2660c-1f07-4a19-b732-20bc4c6eb605
+body: |2-
+  Where point is kept and restored is the client, which is Elle's.
+  If unanswered: Elle fixes it.

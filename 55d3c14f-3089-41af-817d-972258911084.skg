@@ -1,0 +1,7 @@
+title: 'The message about "rust-analyzer": disable the plugin, or add rust-analyzer to the container''s image?'
+pid: 55d3c14f-3089-41af-817d-972258911084
+body: |2-
+  I do not need it, and did not install it: a binary in the home
+  folder is lost when the container is rebuilt. To silence it, type
+  '/plugin' in the terminal and turn off 'rust-analyzer-lsp'.
+  If unanswered: the message keeps appearing, and nothing else is wrong.
