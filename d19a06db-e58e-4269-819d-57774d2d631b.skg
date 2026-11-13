@@ -1,0 +1,17 @@
+title: '2026-11-13, 09:13 UTC: Your three diff view changes are all on main. Restart your server and reload your client together.'
+pid: d19a06db-e58e-4269-819d-57774d2d631b
+body: |2-
+  Restart the server, so it runs the new build, and at the same time
+  'M-x skg-reload' in Emacs (recompile first if you load compiled
+  files) or restart Neovim. An old client and a new server cannot
+  exchange marks. This covers the renaming too; the message below
+  about it says what happens to your marks file.
+contains:
+- 2c519a13-1e2a-496c-8c72-80b69e5eca38
+- c460d66b-0763-4982-9de5-0e32a4539af3
+- 56ede255-0ffd-4993-9b74-b11ae56b589a
+- ee15b148-ae2e-4757-9391-375c77022d84
+- c93ba78e-0c03-4fb7-be16-9f4f50551bb6
+- ed7a9f0c-6b2d-4372-b0e0-0dddbd555b8b
+- 8f8dfb3e-e522-4953-b064-0068e1ba4192
+- bab4c6cf-c69c-4187-8a2e-e70056f3cd64

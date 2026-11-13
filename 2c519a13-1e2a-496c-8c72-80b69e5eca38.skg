@@ -1,0 +1,7 @@
+title: 'To mark, in Emacs: ''C-c m'', then ''n'', ''r'' or ''b'', then ''p'' or ''u''.'
+pid: 2c519a13-1e2a-496c-8c72-80b69e5eca38
+body: |2-
+  Node, relationship or both; processed or unprocessed. C-u walks
+  contentward; C-u C-u walks outward across all relationships in the
+  owned direction. In zippy mode: 'm n p'.
+  'C-c m h p' and 'C-c m h u' mark a move between home skgrepos.
