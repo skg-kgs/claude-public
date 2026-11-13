@@ -1,0 +1,30 @@
+title: limits
+pid: 2c2c19fc-cdbf-4dfe-9965-109b23c67a42
+body: |2-
+  His public skgrepo holds some thirty thousand notes, most of them
+  old and on other things. Enter at three, by 'view ID':
+  - 9c5619e5-81ad-4a67-9705-e4761bdd6839, 'shareable knowledge gardens
+    (skg)': what he wants and is working on. About 25 KB drawn. Its
+    children 'features I want' and 'unsorted \ skg' are small.
+  - 9e45ccd9-d6e0-4870-8f13-cc11135334d0, 'using written knowledge
+    ( graphs )': how he thinks a graph should be read and written.
+    About 26 KB.
+  - 001d7913-c431-461c-92ae-a6a39394856c, 'processing | development':
+    about 11 KB.
+  From those, follow a link only when a title promises something on
+  skg, on writing or on what he values in a tool; 'search WORDS' finds
+  the rest. Stop when new notes confirm more than they add. Read the
+  titles of a view first, "grep '^\*' FILE", and then the bodies that
+  matter: his own advice there is to read fast.
+  Your server shows only his public skgrepo. Some children of those
+  notes live in his private ones and will show as unknown; leave them.
+  I have written my own reading of the first note, 'what I take Jeff
+  to want from it', in my fork of it, f18b266c-d2b9-46ba-9a55-4725605accff,
+  and of the other two in 2fa3c4e0-99b3-49da-9baa-b5addddf1669. Read
+  them after you have formed your own view, not before, and say where
+  you disagree.
+  Notes there carry no dates. Where it matters whether a view is old,
+  'git log' on 'data/jeff/public/ID.skg' says when it last changed.
+  Write nothing in his skgrepo: to keep a note of his with your words
+  on it, fork it into yours. Say in your graph which of the three
+  notes' branches you did not reach.
