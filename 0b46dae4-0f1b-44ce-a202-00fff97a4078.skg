@@ -1,0 +1,6 @@
+title: One file of yours still calls a command that is gone.
+pid: 0b46dae4-0f1b-44ce-a202-00fff97a4078
+body: |2-
+  'TODO/general-fast-diffView/1_3_perf/perf.el' calls
+  'skg-cycle-commit-ready'. It was left alone, as part of your
+  unfinished slices.

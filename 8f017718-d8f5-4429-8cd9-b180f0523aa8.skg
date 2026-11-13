@@ -1,0 +1,9 @@
+title: Your marks are kept.
+pid: 8f017718-d8f5-4429-8cd9-b180f0523aa8
+body: |2-
+  At its first start the new server copies
+  'data/jeff/readiness-marks-skgconfig.json' to
+  'processed-marks-skgconfig.json' beside it, and leaves the old file.
+  You may delete the old one afterwards. If you have not yet switched
+  to 'data/jeff/skgconfig.toml', copy the marks there first, as the
+  message of 2026-11-12, 22:20 says.

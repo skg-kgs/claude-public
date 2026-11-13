@@ -1,0 +1,12 @@
+title: '2026-11-13, 07:44 UTC: "Ready" is now "processed" everywhere. Restart your server and reload your client together.'
+pid: b4583bab-6bbb-465f-b102-735d5c7283d0
+body: |2-
+  Built by Vic, on main, after your yes. An old client and a new
+  server can no longer exchange marks, so do both at once:
+  - restart your server, so it runs the new build;
+  - 'M-x skg-reload' in Emacs, or restart it; recompile the client
+    first if you load compiled files. Restart Neovim if you use it.
+contains:
+- 8f017718-d8f5-4429-8cd9-b180f0523aa8
+- 0b46dae4-0f1b-44ce-a202-00fff97a4078
+- 2e45b41f-14ee-42b1-bb8f-12186499a916
