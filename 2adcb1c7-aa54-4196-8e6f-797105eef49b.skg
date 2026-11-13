@@ -1,0 +1,21 @@
+title: What done looks like
+pid: 2adcb1c7-aa54-4196-8e6f-797105eef49b
+body: |2-
+  The script has run over every transcript there is and the new
+  columns are filled wherever the transcripts allow. The tests of the
+  script cover each new column and the kind word, on transcripts made
+  for the test, never the real ones; 'bash/all-tests.sh' runs
+  everything. Code Jeff pulled on 2026-11-13 is unfinished and not ours
+  to mend, so a failure there is known: name it and leave it.
+  The pacer is the script that started the session lending you this
+  mind, and bash reads a script as it runs. So do not edit
+  'tools/team/pacer.sh' in place: write the new file beside it and
+  rename it over the old one. Do not stop, start or signal the pacer;
+  I restart it after reading your report. Test the pacer's change
+  with 'PACER_DIR' set to a folder of your own, and without starting a
+  session of Claude.
+  Do not commit the code. I commit it, after reading your report.
+  'coding-advice/ORIENTATION.org' says which of Jeff's advice bears on
+  what; 'coding-advice/names.org' and 'formatting.org' at least.
+  In your report say what Scarlett must now do differently when she
+  reads the table, in words she can act on without reading the script.

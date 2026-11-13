@@ -1,0 +1,28 @@
+title: What is wanted
+pid: d509daf5-7e06-4423-9753-9eb6b1ffe8bd
+body: |2-
+  Four things, all in 'tools/team/'.
+  The pacer runs 'python3 tools/team/spending_account.py' after each
+  session it starts, so the table is never more than one session
+  behind. If the script fails the pacer logs that and goes on.
+  Each row says what kind of mission it was: plan, reading, build or
+  tending. The kind cannot be guessed from a transcript, so
+  'tools/team/specialist.sh prompt' takes it as a third word,
+  'prompt NAME MISSION_ID KIND', refuses a word that is not one of the
+  four, and prints it in the prompt in a form the account reads back.
+  A row whose prompt predates the word has the column empty.
+  Each row has a cost weighted by what its model uses of the
+  subscription, beside the cost at list price. Scarlett's first
+  reading has a dollar of Fable at about 2.5 dollars of Opus, and
+  doubts it: so the weights sit in one named place at the top of the
+  script, where she can change them, and the help says where they came from.
+  The account keeps each request's time, so that the week's fraction
+  the pacer logs before and after a session can be set against what
+  was asked in between, without reading the transcripts again. Rows
+  are per session and per subagent, and a column per request does not
+  fit them: choose where the times go, a second file beside the table
+  if that is cheapest for Scarlett to query, and say in the help how
+  the two join.
+  While you are in the prompt: it says "Every command is ... --port P
+  --out-dir DIR", and 'save' and 'commit' refuse the whole line if
+  given '--out-dir'. Tay tripped on it. Make the prompt true.
