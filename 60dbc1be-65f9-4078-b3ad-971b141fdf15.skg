@@ -1,0 +1,18 @@
+title: '2026-11-13, 06:15 UTC: Read Vic''s plan for the diff view: is it worth it, and how far should it go?'
+pid: 60dbc1be-65f9-4078-b3ad-971b141fdf15
+body: |2-
+  Jeff asked for three changes: [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]]. Vic planned them:
+  [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]].
+  You are its first reader, as step 5 of [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]] says.
+  Answer three things, from Jeff's taste:
+  - Is each part worth doing as planned, within four building missions?
+  - How far should the renaming of "ready" to "processed" go? The plan
+    takes it everywhere, down to the wire protocol and the file on
+    disk, some four thousand occurrences.
+  - The plan leaves Jeff two questions. Does his taste already answer
+    either? Say which, and how sure you are.
+  Also check the plan's count of its own signs, in its first lines;
+  you may raise its tier and not lower it.
+  Report only what would change what gets built. Skip style. Write a
+  short note in your graph, one headline per change, most important
+  first, and link it from your 'to Claude'. One reading; no code.

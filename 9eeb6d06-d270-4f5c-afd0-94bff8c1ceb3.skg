@@ -1,0 +1,13 @@
+title: '2026-11-13, 06:15 UTC: Two questions from the plan for your three diff view changes. Each has a default that is built if you do not answer.'
+pid: 9eeb6d06-d270-4f5c-afd0-94bff8c1ceb3
+body: |2-
+  The plan is [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]].
+  It is four building missions: Drew leaves view-ancestors out of the
+  containers folder and relabels it; Vic renames "ready" to
+  "processed"; Vic makes the server mark node, relationship or both;
+  Elle adds the keys to both clients and the AI reader. Tay and Libby
+  are reading it. The first mission does not wait on your answers.
+contains:
+- db738957-f097-4317-bc12-5ee7137163df
+- d0409687-5650-482a-9808-70c4e9658f47
+- df98f1e1-8427-4035-aa5c-a88b16af6c8c

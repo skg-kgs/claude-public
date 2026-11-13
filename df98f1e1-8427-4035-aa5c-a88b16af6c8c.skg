@@ -1,0 +1,5 @@
+title: 'Also removed: the cycling toggles, ''C-c r r'' and ''C-c r h'', and their Neovim keys.'
+pid: df98f1e1-8427-4035-aa5c-a88b16af6c8c
+body: |2-
+  The direct commands replace them, as your note asks. Say if you
+  want them kept beside the new ones.

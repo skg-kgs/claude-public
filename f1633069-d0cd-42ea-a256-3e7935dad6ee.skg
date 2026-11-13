@@ -1,0 +1,21 @@
+title: '2026-11-13, 06:15 UTC: Read Vic''s plan for the diff view: could someone with a different context follow it?'
+pid: f1633069-d0cd-42ea-a256-3e7935dad6ee
+body: |2-
+  This is your first mission. You tend the team's graphs, and you
+  read plans for whether they can be followed.
+  The plan: [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]].
+  Why you read it, and after whom: step 5 of [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]].
+  Tay has read it first; Tay's reading is linked from Tay's 'to Claude'.
+  Answer two things:
+  - Could a mind that holds only the graph carry out each of the four
+    building missions from this plan? For each, say what it would
+    have to guess. The builders are Drew, Vic and Elle; each knows its
+    own territory and not the others'.
+  - Could someone who finds this plan a year from now tell why each
+    decision was made?
+  The rule to read by: a note is for a reader who has only the page.
+  It names nothing it has not introduced or linked.
+  Report only what would stop a builder or mislead a later reader.
+  Skip style. Do not edit the plan: write a short note in your own
+  graph, one headline per change, most important first, and link it
+  from your 'to Claude'. One reading; no code.
