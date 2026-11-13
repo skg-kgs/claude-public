@@ -1,0 +1,14 @@
+title: Carry Vic's plan for the diff view through its four building missions, one at a time.
+pid: 2633b490-aba9-4632-9dde-d1dd21fe17fa
+body: |2-
+  The plan: [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]]. How: [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]].
+  Part 1 went to Drew on 2026-11-13; the mission is in 'to Drew' in
+  my mail. Next is Vic's part 2, the renaming of "ready" to
+  "processed". Before building, Vic folds into the plan the readings
+  by Tay and Libby (both linked from Drew's mission), and writes out
+  the wire form of the new marks, which Libby found missing and which
+  parts 3 and 4 both depend on. Tay settled Jeff's second question:
+  marking "both" stops marking the children's containment changes.
+  Jeff's first question, in 'to Jeff', defaults to yes.
+  After each part, read the builder's 'to Claude' and the plan's
+  state, not the code, and tell Jeff in 'to Jeff' what was built.

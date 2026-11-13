@@ -1,0 +1,12 @@
+title: Ask Gen to add code review to what she wrote on planning.
+pid: 21d0a357-72ec-438e-90da-a57ffc9851b0
+body: |2-
+  Jeff, 2026-11-13: "I guess she should add code review to that
+  research bundle." What is published on reviewing code, by people
+  and by agents, and what of it fits us: who reviews a builder's
+  changes, against what, how much, and when it is skipped. It joins
+  step 7 of [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]], which today has only a fresh
+  subagent compare the changes with the plan. Tell her also the gap
+  its first use showed: a builder cannot mark its part built in a
+  plan that lives in another specialist's graph. And ask her to cut
+  the procedure to a page; it is about 180 lines.
