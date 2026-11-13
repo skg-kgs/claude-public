@@ -1,0 +1,5 @@
+title: Next is the renaming of "ready" to "processed", by Vic, except the two parts that wait for your answer.
+pid: 706ae531-d83d-4a78-96dd-1adeef35ab4f
+body: |2-
+  The wire protocol's words and the marks file's name are left until
+  you answer the question in the list above this message.

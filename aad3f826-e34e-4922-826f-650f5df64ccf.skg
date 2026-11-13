@@ -1,0 +1,10 @@
+title: limits
+pid: aad3f826-e34e-4922-826f-650f5df64ccf
+body: |2-
+  Jeff pulled unfinished work into the code on 2026-11-13: his commits
+  from b2bce214 on, about staging and committing. Rename words in
+  those files and change nothing else in them. The slices left in
+  'TODO/general-fast-diffView/' are his; do not build them.
+  Never run a test against Jeff's data or his server on port 1730,
+  and write nothing under 'data/jeff'. Add files to Git by name: the
+  untracked files in the code repo are Jeff's.

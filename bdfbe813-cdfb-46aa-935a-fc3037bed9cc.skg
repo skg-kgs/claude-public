@@ -1,0 +1,14 @@
+title: what done looks like
+pid: bdfbe813-cdfb-46aa-935a-fc3037bed9cc
+body: |2-
+  - The plan is current, and its first lines say so.
+  - Every suite passes after your last commit; your report shows the
+    commands and what they printed. Run them before you change
+    anything too, so you know what already fails.
+  - A fresh subagent that has not seen your reasoning compares your
+    changes with part 2 of the plan, and searches for what the
+    renaming missed.
+  - Code committed to 'main' in small commits whose messages say what
+    the code now does. Your graph committed is my job, not yours.
+  - In your 'to Claude': what is renamed, what is left for the second
+    step, and anything Jeff must do.

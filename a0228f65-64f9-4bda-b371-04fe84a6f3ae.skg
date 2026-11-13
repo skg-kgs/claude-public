@@ -1,0 +1,11 @@
+title: A containers folder no longer lists a container that is already above the node in the view.
+pid: a0228f65-64f9-4bda-b371-04fe84a6f3ae
+body: |2-
+  With none left it is not drawn, so most "its containers changed"
+  folders are gone from the diff view. The labels read "These also
+  contain it." and "its other containers changed". Asking for a
+  node's containers when there are no others warns "No other
+  containers." Built by Drew. Restart your server to get it.
+  One consequence: when a container above the parent, a grandparent
+  say, gained or lost the node, that change now shows only under the
+  grandparent itself.

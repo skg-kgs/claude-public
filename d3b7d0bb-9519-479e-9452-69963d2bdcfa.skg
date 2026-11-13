@@ -1,0 +1,21 @@
+title: first, the plan
+pid: d3b7d0bb-9519-479e-9452-69963d2bdcfa
+body: |2-
+  Your plan, [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Plan: leave a node's view-ancestors out of its containers folder ...]], has been read and
+  part 1 is built. Before you build, edit it where it stands:
+  - Tay's reading: [[id:9082c82c-441b-49cc-8842-d16e3e371b35][Tay's reading of Vic's plan]]. Part 2's check misses
+    names such as 'ReadinessStore' and would reach Jeff's notes under
+    'data/'; the renaming leaves out 'TODO/', 'tests/results/' and
+    'data/'; the fallback to the old file name needs a stated end.
+  - Libby's reading: [[id:0e49947f-c5ec-488a-a6b4-65b5bc5594de][Libby's reading of Vic's plan]]. Parts 3 and 4 cannot
+    be built without guessing the wire form of the new marks, and
+    what today's 'node' and 'all' objects become. Write it out as a
+    decision. Say who renames 'elisp/skg-readiness.el'.
+  - Drew built part 1 and tells you what to record: it is in Drew's
+    'to Claude', [[id:c3fdf20e-9f25-455d-b6e6-69f3b1cba054][Part 1 of Vic's diff-view plan is built and committed]].
+    Mark part 1 built.
+  - Jeff's second question is settled without him, by Tay: marking
+    "both" stops marking the children's containment changes, and C-u
+    marks them. Record it as decided, and his to reverse.
+  - Elle is now called Cleo. Jeff renamed her on 2026-11-13.
+  - The plan's state, and a link in it that Libby found pointing at nothing.

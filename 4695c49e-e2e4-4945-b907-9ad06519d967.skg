@@ -1,0 +1,9 @@
+title: A redraw you did not ask for keeps point and scroll where they were.
+pid: 4695c49e-e2e4-4945-b907-9ad06519d967
+body: |2-
+  In both clients. Point stays on the same viewnode, line and column;
+  if that viewnode is gone, it goes to the nearest headline left.
+  Built by Cleo, who was Elle until you renamed her. 'M-x skg-reload'
+  gets it; no server restart.
+  Not fixed, and recorded in 'TODO/problems.org': such a redraw still
+  undoes folds you changed since your last save.

@@ -1,0 +1,13 @@
+title: then, part 2, in two steps, because Jeff has not answered
+pid: ad94de96-fc0d-4b0b-87b7-53f3186ae5db
+body: |2-
+  His one open question is whether "processed" also replaces "ready"
+  in the wire protocol and in the marks file's name. That cannot
+  easily be undone, so it waits for him; everything else does not.
+  - Build now: the renaming in what the user sees, the docs, and the
+    names in the code, in both clients, the server and the AI reader.
+  - Leave for the second step, and say exactly what is left: the
+    words on the wire, and the marks file's name with its fallback.
+    Arrange the first step so that the second is small.
+  If the whole does not fit one session, your plan gives the split;
+  stop at a point where every suite passes and say where you stopped.
