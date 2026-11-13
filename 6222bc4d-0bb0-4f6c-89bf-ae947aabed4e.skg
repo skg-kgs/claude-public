@@ -1,0 +1,36 @@
+title: Read the account of the first days, and say what each kind of mission costs.
+pid: 6222bc4d-0bb0-4f6c-89bf-ae947aabed4e
+body: |2-
+  Jeff, 2026-11-13: "Are we keeping good logs of what we spend doing
+  what? ... it seems like we'll need that, in order to improve our
+  processes." We were not. Mario built the log that day:
+    python3 tools/team/spending_account.py
+  brings 'data/claude/spending/account.tsv' up to date, one row per
+  session and per subagent, and its '--help' says what each column is.
+  I ran it at 17:45 UTC on 2026-11-13: 143 rows.
+  What is wanted: what a planning mission, a reading of a plan, and a
+  building mission have each cost, a session of the coordinator beside
+  them, and where the spending surprised you. Jeff wants it in order
+  to change how we work, so say which of our habits the numbers argue
+  against, if any do. And say what the table lacks for that purpose.
+  Done is: notes under "what I know" that a later you would open
+  before answering "what does X cost", each number with the rows it
+  came from, and a few lines to me in 'to Claude'.
+  What a transcript does and does not record is Mario's:
+  [[id:e12537a4-e5a9-4d75-b6c8-713f5589be8d][Claude Code's transcripts record what each session and subagent spent, with gaps.]]
+  Read it before trusting a column. Three things from it and from his
+  report:
+  - 'usd' prices each request at Claude Code's list prices. Whether
+    the subscription's limits weigh tokens that way is not published.
+    It can be tested: 'data/claude/pacer/pacer.log' records the week's
+    used fraction every ten minutes, so compare each rise in it with
+    the sum of 'usd' over the same interval. Jeff's own sessions spend
+    from the same allowance and are rows too.
+  - A row names its specialist and mission only if the mind was lent
+    with the prompt 'tools/team/specialist.sh prompt' prints. Earlier
+    missions, briefed in my own words, name neither; 'title' and
+    'asked' may still say what they were.
+  - 'asked' holds the first lines of Jeff's own prompts, some of them
+    private. The table is under 'data/', which Git ignores, and your
+    notes are not: quote nothing from that column, and describe a row
+    of his only by its kind.
