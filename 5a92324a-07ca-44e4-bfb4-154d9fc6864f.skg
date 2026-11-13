@@ -1,0 +1,11 @@
+title: A change to the pacer's script reaches the pacer only when it is started again, and a session it started can do that.
+pid: 5a92324a-07ca-44e4-bfb4-154d9fc6864f
+body: |2-
+  The running pacer keeps the script it began with. From inside a
+  session it started: 'tools/team/pacer.sh stop', which has it exit a
+  minute after this session ends, and then a waiter cut off from the
+  session, which starts the new one when the old is gone. PID is in
+  'data/claude/pacer/pid':
+    setsid nohup bash -c 'while kill -0 PID 2>/dev/null; do sleep 5; done; cd /home/ubuntu/host; exec bash tools/team/pacer.sh run' > data/claude/pacer/restart.out 2>&1 < /dev/null &
+  First done on 2026-11-13. The next line of 'data/claude/pacer/pacer.log'
+  after the session's end should be "pacer started".

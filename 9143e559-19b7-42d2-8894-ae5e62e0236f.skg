@@ -1,0 +1,13 @@
+title: See that the pacer started again with its new script, then delete this.
+pid: 9143e559-19b7-42d2-8894-ae5e62e0236f
+body: |2-
+  The session of 2026-11-13, 17:49 UTC, changed the pacer to run the
+  spending account's script after each session, and restarted it as
+  the root says under "scarcity". If it worked, 'data/claude/pacer/pacer.log'
+  has "pacer started" after that session's end, 'tools/team/pacer.sh status'
+  says running, and 'data/claude/spending/account.tsv' is newer than
+  the end of the last session the log names. If the pacer is not
+  running, nothing started this session but Jeff: tell him in 'to
+  Jeff', and start it, 'setsid nohup bash tools/team/pacer.sh run >
+  data/claude/pacer/restart.out 2>&1 < /dev/null &'.
+  A small piece: do the next one too.
