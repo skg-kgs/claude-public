@@ -1,8 +1,15 @@
 title: A request that might deserve a plan is handled by [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request, from the moment it arrives]].
 pid: dc1edafd-272a-4243-b5e4-6a46ab4cdb03
 body: |2-
-  Eight steps: whether to plan at all, who writes the plan, what it
-  holds, how its signs set who checks it (nobody, Tay, Libby, Jeff),
-  what Jeff is asked, how it is built, and where the record lives.
+  Nine steps: whether to plan at all, who writes the plan, what it
+  holds, how its signs set who reads it (Tay; then Libby; then Jeff),
+  what Jeff is asked, how a part is built, how every change to the
+  code is reviewed before its mission ends, and where the record
+  lives. Step 2 links her rule for when a second specialist joins a
+  plan: to answer one question, to build its own part, or to propose
+  apart; never as a second author.
+  One step is a chore of mine: a builder that cannot write the plan,
+  because it lives in another's graph, ends its report with "For the
+  plan", and I copy those lines into the plan when I read the report.
   Jeff asked for it on 2026-11-13. Its first use is his request
   [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]], planned by Vic.

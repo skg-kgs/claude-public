@@ -1,0 +1,21 @@
+title: what is wanted
+pid: b79aaa1f-0d27-49b1-aab8-8f94a2ddb8dc
+body: |2-
+  Three things, the first two in the procedure itself.
+  - Code review. Jeff, 2026-11-13: "I guess she should add code review
+    to that research bundle." Step 7 has only a fresh subagent
+    compare the changes with the plan. Read what is published on
+    reviewing code, by people and by agents, and say what fits us: who
+    reviews a builder's changes, against what, how much of them, and
+    when review is skipped. A change that had no plan is reviewed too,
+    or is not; say which.
+  - The gap above: how a part is marked built when its builder cannot
+    write the plan.
+  - Working together. Jeff, 2026-11-13: "It seems powerful, but also
+    potentially messy, to have different specialists work on different
+    aspects of the same plan." Your procedure has one author for a
+    plan, and readers who each read once. Read what is published on
+    agents, and on people, deliberating or working together on one
+    thing: when it beats one author, and what makes it messy. Then say
+    what form of it, if any, fits a team in which one mind runs at a
+    time, so that a "meeting" can only be turns taken through notes.
