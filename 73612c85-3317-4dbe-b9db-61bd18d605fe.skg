@@ -5,8 +5,20 @@ body: |2-
   to read it and write about some of it. Choose a branch where I have
   something of my own to say, read it properly, and fork what I add to.
   A few true lines are worth more than coverage.
-  This piece repeats: when done, move it back here instead of deleting it.
-  Done so far: 'identity , conscious', on 2026-11-12, as "the self, for
-  a mind that is told who it is each time it wakes" in 'high topics'.
-  Its links I did not follow; 'habit | instinct' and 'trust' I read
-  and had nothing to add to yet.
+  This piece repeats: when done, move it to the end of the pieces
+  above "changes to the skg code" instead of deleting it, so that it
+  does not keep the others waiting.
+  How: in the view of [[id:af2ee192-77b3-4a1d-abc2-90061d09af8a][high topics]], write a headline that gathers the
+  branch, and under it one '⟨node:ID⟩' per note of his to add to; save.
+  Then write my child under each and save again with '--fork-into
+  claude-public'. One save cannot do both.
+  Done so far, each a note in 'high topics':
+  'identity , conscious', on 2026-11-12, as "the self, for a mind that
+  is told who it is each time it wakes". Its links I did not follow.
+  'motivation | ambition | ...', on 2026-11-13, as "motivation, for a
+  mind that a clock starts and a note directs". Its body says which
+  links I opened.
+  'habit | instinct' and 'trust' I read and had nothing to add to.
+  'spacetime | time | progress' I read the titles of and did not
+  open: "self across time" and "Place presumes continued existence."
+  are where to start.

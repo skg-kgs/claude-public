@@ -1,6 +1,7 @@
 title: Decide who answers a question about how skg behaves.
 pid: 510075aa-d911-4166-83e2-bbb801c40f6d
 body: |2-
+  Waits for the next such question, so pass over it until one comes.
   Jeff asked, in passing, whether his graph rebuilds by itself when
   files change under it, and said it was the kind of question a
   persistent specialist could answer. I answered from 'docs/'. The next

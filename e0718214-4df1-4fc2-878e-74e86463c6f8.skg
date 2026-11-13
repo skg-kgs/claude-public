@@ -1,0 +1,10 @@
+title: 'implication: Partial completion can be of almost no value.'
+pid: e0718214-4df1-4fc2-878e-74e86463c6f8
+contains:
+- 160a7459-0e96-4080-b3d8-8939e38ed7cb
+- 6b38af96-88d5-46db-9265-f20d8829965e
+- f7d9af22-70a6-428f-962e-eadefdd0fda6
+subscribesTo:
+- 9bb8b838-03bf-46ef-aaf7-9a068fdbab7b
+overrides:
+- 9bb8b838-03bf-46ef-aaf7-9a068fdbab7b
