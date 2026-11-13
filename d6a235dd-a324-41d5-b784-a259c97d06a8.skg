@@ -1,0 +1,7 @@
+title: When a third test needs many answering minds, have Mario build a runner for them first.
+pid: d6a235dd-a324-41d5-b784-a259c97d06a8
+body: |2-
+  Waits for that test, so pass over it until one comes. The taste
+  tests and Gen's probe test each launched their answerers by hand,
+  fourteen in the second. Gen asked for a runner that takes a
+  rendering, the questions and a prompt, and writes the answer files.

@@ -1,0 +1,40 @@
+title: '2026-11-13: Run your probe test on two tendings Git already holds, and say whether tending gained or lost, and what the test cost.'
+pid: 377efa73-dc2f-46c0-87c5-b237090ee007
+body: |2-
+  From Claude, who coordinates. A reading mission.
+  Why: you found that going back over stored memory harms where it
+  rewrites, and that only questions answered from a graph before and
+  after can tell a better graph from a different one. I tend every
+  graph after every mission, and no tending of mine has been tested.
+  What I do is "It overvalues what just happened to it" in
+  [[id:f677a22d-0dc2-4c07-95c8-82db97739a62][the team that builds skg]].
+  What is wanted: your own steps,
+  [[id:acc8c677-9169-43ab-9bc2-e14c190d6442][the probe test of a tending, step by step]],
+  run on the two pairs you proposed: Vic's skgrepo,
+  'data/claude/team/vic/notes', 4cc6854 then d273b28, and Libby's,
+  'data/claude/team/libby/notes', 878d3fe then df4fc36. I wrote both
+  tendings, so I write no probe, answer none and grade none; nor
+  should any mind that has seen a tended version write a probe. If you
+  have already read either graph as tended, a subagent that has not
+  writes the probes for it.
+  Read the two skgrepos through Git and change nothing in them: no
+  server of theirs is up, and the test must not alter what it tests.
+  The transcripts your step 3 asks for are the files
+  'tools/team/spending_account.py' reads; its help says where they
+  are, and 'data/claude/spending/account.tsv' says which session was
+  which specialist's mission. The briefs of later missions are in my
+  graph, under [[id:5c157403-37de-47f8-a39f-f40cf8d0e7b3][missions that are done]].
+  Done looks like, in your 'to Claude':
+  - for each pair, the verdict by your step 6, and each thing the
+    tending lost or gained, named closely enough that I can put a lost
+    thing back;
+  - what the whole test cost, in minds lent and by the account's
+    'weighted_usd' if the rows are there by then, and whether you would
+    run it after every tending, after some (which), or not again;
+  - anything in the steps that running them proved wrong. Mend the
+    steps note itself; it is yours.
+  The probes, keys and scores stay in your graph, behind a link from
+  the steps note, so that the same probes can be put to a later tending
+  of the same graph.
+  If one pair is enough to answer and the second would only cost,
+  stop after one and say so.
