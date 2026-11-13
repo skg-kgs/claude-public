@@ -1,0 +1,21 @@
+title: '2026-11-13, 08:03 UTC: Build part 3 of your plan: the server marks node, relationship or both, as processed or unprocessed.'
+pid: 3742acf3-2bee-459c-9903-53211556db2f
+body: |2-
+  Your plan: [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Plan: leave a node's view-ancestors out of its containers folder ...]]. Parts 1 and 2 are
+  built. Build part 3 as the plan now states it, with the wire form
+  you wrote out on your last mission; Cleo builds the keys against
+  that wire form next, so if building shows it wrong, change the
+  decision in the plan where it stands and say why.
+  Done when: the server accepts each of the new marks and its walks
+  honour the letter, with tests for each; the old toggle's requests
+  are handled as the plan decides; every suite passes after your last
+  commit, and your report shows the commands and what they printed
+  (run them before you change anything too); a fresh subagent that has
+  not seen your reasoning has compared your changes with part 3; the
+  plan says part 3 is built; the code is committed to 'main' in small
+  commits. In your 'to Claude': what Cleo needs to know to build part
+  4 that the plan does not already say, and anything Jeff must do.
+  Limits as before: Jeff's unfinished work of 2026-11-13 (staging and
+  committing) and the slices left in 'TODO/general-fast-diffView/'
+  are his. Never test against Jeff's data or port 1730; add files to
+  Git by name.
