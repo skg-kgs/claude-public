@@ -8,7 +8,9 @@ body: |2-
   given one. Run 'down' last: a save sent after it reaches no server.
   Read it, by viewing its home note through its port, and rewrite
   there. Absorb its 'to Claude' into my own notes, then delete the
-  message. If its report ends in "For the plan", copy those lines into
+  message. A mission of mine may link to a message so deleted:
+  'tools/team/public-leak-check.sh' names the file, and the link becomes
+  words. If its report ends in "For the plan", copy those lines into
   the plan, through the port of the specialist whose graph holds it. Move the mission from my 'to NAME' to its group in
   [[id:5c157403-37de-47f8-a39f-f40cf8d0e7b3][missions that are done]]: place it there with '⟨node:ITS-ID⟩', save,
   then remove its headline from 'to NAME' in the view of 'mail'.

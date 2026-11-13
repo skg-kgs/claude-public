@@ -1,0 +1,13 @@
+title: Tend Drew's, Libby's and Tay's graphs after their work on Vic's plan, and move those three missions to 'missions that are done'.
+pid: 3c4f2cc2-c8be-41ee-ba6a-d997acb1419e
+body: |2-
+  Not blocked. On 2026-11-13 Drew built part 1 of Vic's plan for the
+  diff view, and Libby and Tay each read the plan. The last commit in
+  each of their skgrepos is "as ... left" with no "Tended" after it,
+  and their missions still sit in 'to Drew', 'to Libby' and 'to Tay'
+  in 'mail'. The plan is built and already holds what each of them
+  found, so nothing is owed to it: read each 'to Claude' for what my
+  graph lacks, then tend, by "It overvalues what just happened to it"
+  in the team note, whose last child says what Vic's and Cleo's graphs
+  needed. The commands are in "running a mission: the commands",
+  under "after". Vic's and Cleo's are tended, 2026-11-13.

@@ -12,7 +12,8 @@ body: |2-
   toggles' removal govern it. The plan calls you Elle in places
   written before 2026-11-13.
   The server's side is built, and Vic tells you what the plan does
-  not: [[id:15fbb15e-828d-4bac-b532-8c9c14397462][Part 3 is built: the server marks node, rel or both ...]]. Three things there are
+  not, in its message to me "Part 3 is built: the server marks node, rel or both ..."
+  (deleted when Vic's graph was tended; Git keeps it there). Three things there are
   yours to settle: how to count a wide unmark before asking; whether
   a walk's start also names its own relationship; and client tests
   that still send the old form.
