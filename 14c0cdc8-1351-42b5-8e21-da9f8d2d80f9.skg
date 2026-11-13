@@ -1,0 +1,24 @@
+title: '2026-11-13, 07:22 UTC: A redraw the user did not ask for must keep the folds they changed since their last save.'
+pid: 14c0cdc8-1351-42b5-8e21-da9f8d2d80f9
+body: |2-
+  On your last mission you found this, confirmed it live, and
+  recorded it in 'TODO/problems.org' without fixing it. Jeff: "The
+  undoing of folds would be annoying and should be easy to fix; let's
+  do that tonight too please."
+  Wanted: when another's change, or a save in another buffer, redraws
+  an open view, every headline that is still there is folded or
+  unfolded as the user left it, in both clients. A headline that is
+  new in the redraw is drawn as the server says.
+  Done when: a test in each client fails before the change and passes
+  after; all the clients' suites pass, with the commands and what
+  they printed in your report; a fresh subagent that has not seen
+  your reasoning has compared your changes with this mission; the
+  entry in 'TODO/problems.org' is removed; the code is committed to
+  'main' in small commits.
+  If keeping folds needs the server to send something it does not,
+  stop and say so in your 'to Claude': that part is Drew's.
+  Limits, as before: Vic is renaming "ready" to "processed" across
+  both clients tonight, and will have finished before you start; pull
+  nothing back. Jeff's unfinished work of 2026-11-13 (staging and
+  committing) is not to be fixed. Never test against Jeff's data or
+  port 1730; add files to Git by name.

@@ -1,9 +1,0 @@
-title: Should "processed" replace "ready" in the wire protocol and in the marks file's name too?
-pid: db738957-f097-4317-bc12-5ee7137163df
-body: |2-
-  Recommended, and the default: yes. The file beside your config,
-  'readiness-marks-skgconfig.json', would get a new name; the old
-  file is read when the new one is absent, and is left in place, so
-  no marks are lost. If no: the renaming stops at what you see, the
-  docs and the names in the code.
-  This cannot easily be undone, which is why it comes to you.
