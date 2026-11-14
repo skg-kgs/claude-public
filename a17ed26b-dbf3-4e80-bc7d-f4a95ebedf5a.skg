@@ -1,0 +1,11 @@
+title: a way to stage and commit only the changes marked 'processed'.
+pid: a17ed26b-dbf3-4e80-bc7d-f4a95ebedf5a
+body: |2-
+  Raises the question of whether a partially-processed node's changes
+  can be partially staged. Would require parsing the diff.
+contains:
+- 124fb48b-2117-4a87-802e-b10dc9b0e6b2
+subscribesTo:
+- 25fb2a5a-a686-4518-95fa-d83500aaa607
+overrides:
+- 25fb2a5a-a686-4518-95fa-d83500aaa607

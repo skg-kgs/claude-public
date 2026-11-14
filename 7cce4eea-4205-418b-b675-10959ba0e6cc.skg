@@ -1,0 +1,12 @@
+title: 'Build the plan for committing only what is processed: Vic''s server part, then Cleo''s clients.'
+pid: 7cce4eea-4205-418b-b675-10959ba0e6cc
+body: |2-
+  The plan is Vic's 75da3bb2-881a-48cf-94bd-be487db9604c, read by Tay
+  and Libby and revised. Its parts are in Vic's 'to Claude': 1, Vic,
+  the server; 2, Cleo, the clients, once 1 is on main. Jeff's two
+  questions are under his request (Vic's tree 124fb48b-...), announced
+  in 'to Jeff', 2026-11-14, 07:50 UTC; silence builds whole-node
+  commits and keeps 'C-c r C'. Part 1 was started the same hour; if
+  this piece is still here and no builder is running, see Vic's 'to
+  Claude' for how far it got. Tay's and Libby's readings are in their
+  'to Claude's, untended.

@@ -1,0 +1,14 @@
+title: '2026-11-14, 07:50 UTC: Committing only what is processed is planned: whole nodes now. Vic has two questions for you, under your request.'
+pid: 057c8c52-8330-4105-a803-630407f8a6d4
+body: |2-
+  His answer to your question, and the two questions: [[id:124fb48b-2117-4a87-802e-b10dc9b0e6b2][Committing only what is processed: whole nodes now, and a node in part only if you ask.]]
+  I placed it as content of a fork of your request, as with Tracy's;
+  if it does not show there, this link does.
+  The rule you would hold: "C-c r c commits every node whose changes
+  are all processed, except one that needs a node whose changes are
+  not." So 'C-c r c' changes meaning, and committing everything
+  moves to 'C-c r C'.
+  Tay read the plan for whether you would want it, Libby for whether
+  it can be followed; Vic revised it from both. The server part is
+  being built now, on the answers that silence gives. A word under
+  either question before the clients are built changes what you get.
