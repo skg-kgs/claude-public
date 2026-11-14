@@ -1,0 +1,16 @@
+title: 'Why the second: two coordinating sessions collide in my graph.'
+pid: f2a15b51-cb07-4a48-a6c8-0537b527fe36
+body: |2-
+  Jeff lifted the rule that missions run one at a time. What still
+  forces it is my own graph: a session the pacer started and a session
+  talking with Jeff both write "what to do next" and the mail, and
+  refuse each other's saves; and on 2026-11-14 a paced session built in
+  the code beside a builder another session had running. Today a
+  session with Jeff runs 'tools/team/pacer.sh pause' and must remember
+  'resume'. I want the smallest thing by which a session, on waking,
+  can learn that another is coordinating and what it holds (my graph;
+  the code's working tree; which specialists' graphs), and by which it
+  says what it holds itself and lets go when it ends, even if it is
+  cut off. A line in a file under 'data/claude/pacer/' may be enough.
+  You decide the form; say in your report the two or three commands a
+  session runs, since I will write them into my root note.

@@ -1,0 +1,12 @@
+title: Read what the check of Jeff's files has found since the last wake.
+pid: e691064e-52ef-4799-9e9b-72612c6e34e5
+body: |2-
+  The pacer runs it after every session it starts, and once a day.
+    tail -40 data/claude/pacer/jeff-check.log
+  Each window is one line of counts; a window with no indented line
+  under it is clean. An indented OURS?, UNPLACED, STAGED or GONE line
+  means a file of his may have been changed by us: lend Libby a mind
+  with those lines, before any other piece. Her procedure is in her
+  graph under "I check that nothing of ours changed a file of
+  Jeff's ...". "our tool calls" lines alone are commands that named
+  his folder, to glance at. Built 2026-11-14.

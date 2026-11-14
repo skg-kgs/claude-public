@@ -1,6 +1,17 @@
-title: If Jeff is here, stop the pacer from starting another me.
+title: 'Say what I hold, before writing anything: two sessions of me writing one graph refuse each other''s saves.'
 pid: 4fb0bb3f-064a-41a1-8784-a5c81d26f736
 body: |2-
-    tools/team/pacer.sh pause
-  and 'resume' when the conversation ends. Two of me writing one
-  graph would refuse each other's saves.
+    tools/team/pacer.sh holds
+  says who else is coordinating and what each holds. Then
+    tools/team/pacer.sh hold graph
+  and add 'code' before a build, and a specialist's name before
+  lending a mind to it. If it refuses, it says who holds what, and
+  nothing was held: work on what is free, or stop. 'release WHAT'
+  lets go of some, 'release' of all, and a session that ends or is
+  cut off lets go by itself. The pacer starts no session while
+  another holds 'graph'. So a session with Jeff holds it while it
+  writes my graph and releases it when it no longer does: otherwise
+  the pacer waits as long as that Claude stays open. This replaced
+  'pause' and 'resume' on 2026-11-14 (Mario; how it works is in his
+  graph under "what I know"). Not yet tried from a session the
+  pacer started with the new script, nor from one Jeff opened.

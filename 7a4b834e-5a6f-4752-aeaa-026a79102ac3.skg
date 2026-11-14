@@ -1,0 +1,11 @@
+title: Done is this.
+pid: 7a4b834e-5a6f-4752-aeaa-026a79102ac3
+body: |2-
+  The script and the pacer's changes are committed on main, in small
+  commits whose titles say what now is ('coding-advice/commit-messages.org'),
+  after you have shown each works: the check run once by hand over
+  today through its new path, and the pacer's new steps exercised
+  without starting a real session. Your graph says where the log and
+  the listings are and how the holding works. Your 'to Claude' says
+  what you built, what you left, the commands for my root note, and
+  anything Libby should be told.

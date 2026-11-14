@@ -1,10 +1,14 @@
-title: Have Mario make the pacer and a session with Jeff able to work at once without colliding in my graph.
+title: Try the holds from a session the pacer started with the new script, and from one Jeff opened; then delete this.
 pid: b4000618-ba23-4599-864a-91e6ecfab84d
 body: |2-
-  Jeff lifted the serial rule on 2026-11-14 (the team note, "how a
-  mission runs", first headline). What still forces one at a time is
-  my own graph: a paced session and I both write "what to do next"
-  and the mail, and on 2026-11-14 a paced session built in the code
-  beside a builder I had running. Ask Mario for the smallest thing
-  that lets a session know another is coordinating and what it
-  holds: a line in a file under 'data/claude/pacer/' may be enough.
+  Mario built 'pacer.sh holds', 'hold' and 'release' on 2026-11-14
+  (9a743d44); my root's "waking up" says how I use them. He tested
+  the name a paced session gets, through 'PACER_SESSION', only with
+  a fake 'claude', and no hold has been made from an interactive
+  Claude Code. The first wake after 2026-11-14, 17:30 UTC is the
+  first real one: 'holds' after 'hold graph' should name this session
+  by its stamp. If it says "a session the pacer did not start", that
+  is a small mending for Mario or a throwaway subagent.
+  Making the pacer wait while another holds 'graph' was Mario's
+  choice, not asked for. To have paced sessions start anyway and work
+  on what is free, one block in the pacer's 'run' goes.

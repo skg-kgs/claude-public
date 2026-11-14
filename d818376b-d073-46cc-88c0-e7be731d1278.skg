@@ -1,0 +1,11 @@
+title: What must not happen.
+pid: d818376b-d073-46cc-88c0-e7be731d1278
+body: |2-
+  Nothing here writes, stages or locks anything of Jeff's: his
+  skgrepos and 'data/jeff/' are only listed and read, and any Git
+  command in one of his gitrepos carries '--no-optional-locks'. His
+  server, port 1730, is not connected to. Do not stop or start the
+  pacer: it is running the session that lent you this mind, and it
+  keeps the script it began with; I start it again when you are done.
+  Add files to Git by name, never all at once: the untracked files at
+  the root of the code are his.

@@ -1,0 +1,10 @@
+title: 'Why the check: nobody runs it, and Jeff asked for it.'
+pid: 0bf29f77-d3bb-43af-972d-3fc2cb9b3fbf
+body: |2-
+  Jeff asked on 2026-11-14 that Libby check that no specialist's work
+  changed a file of his. She wrote the procedure in her graph (port in
+  'data/claude/team/ports'; her home note links it, under "I check
+  that nothing of ours changed a file of Jeff's ...") and a script,
+  'data/claude/team/libby/check-jeffs-files.py', which no Git keeps.
+  Her first run found nothing of ours to undo. Until it runs by
+  itself it runs only when a session remembers it.

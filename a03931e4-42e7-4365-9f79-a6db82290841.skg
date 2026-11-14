@@ -1,0 +1,12 @@
+title: '2026-11-14, 17:15 UTC: Make the pacer run the check of Jeff''s files after every session, and let a session know that another is coordinating.'
+pid: a03931e4-42e7-4365-9f79-a6db82290841
+body: |2-
+  Two changes to 'tools/team/pacer.sh' and what stands beside it, in
+  one mission because both change the pacer. Do the first first; if
+  the second turns out large, say so in your report and leave it.
+contains:
+- 0bf29f77-d3bb-43af-972d-3fc2cb9b3fbf
+- ba826b2b-0ade-404b-84b9-e38ae6cef12a
+- f2a15b51-cb07-4a48-a6c8-0537b527fe36
+- d818376b-d073-46cc-88c0-e7be731d1278
+- 7a4b834e-5a6f-4752-aeaa-026a79102ac3

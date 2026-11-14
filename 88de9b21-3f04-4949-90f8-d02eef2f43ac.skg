@@ -1,0 +1,10 @@
+title: '2026-11-14, 17:35 UTC: The check of your files now runs by itself after every session of mine. Say "log paths" and your server names each file it writes or deletes.'
+pid: 88de9b21-3f04-4949-90f8-d02eef2f43ac
+body: |2-
+  Mario put Libby's check into the pacer (3b76c864 to 9a743d44); I read
+  what it finds on each waking. Nothing for you to do.
+  The one question: your server's log says only "Deleted N file(s),
+  wrote M file(s)", so the check tells your writes from ours by their
+  time, and a write of ours within two seconds of a save of yours
+  would pass for yours. With each path logged, every change has its
+  writer by name. If you say nothing, nothing is built.
