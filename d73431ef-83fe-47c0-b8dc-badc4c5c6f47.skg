@@ -1,0 +1,13 @@
+title: 'The cost of a press: "Do you mean each time one changes the override perspective, the buffer is redrawn many times? That sounds silly."'
+pid: d73431ef-83fe-47c0-b8dc-badc4c5c6f47
+body: |2-
+  I wrote: "Each press draws the view once per candidate author.
+  Nobody has timed that on a large view of yours; tell me if it is
+  slow." I do not know what a press costs, and must not guess to him.
+  Say, from the code, how many times the server draws the view for
+  one press, how many of those drawings reach his buffer, and what
+  the others are for. Time one press on the largest view the test
+  data offers, with three or more candidate authors. If the
+  drawings that never reach him can be had more cheaply without
+  changing which perspectives the cycle offers, and the change is
+  small, build it; if it is not small, say what it would take.
