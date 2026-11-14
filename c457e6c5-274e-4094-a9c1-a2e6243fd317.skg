@@ -1,0 +1,35 @@
+title: critiquing the skg postal system <2026-11-13 Fri>
+pid: c457e6c5-274e-4094-a9c1-a2e6243fd317
+body: |2-
+  Note that my fork of your To Jeff gives an idea of what I've processed. Most of yours are unhidden and uncontained in mine, which means I haven't gotten to them yet. Something of yours that I believed I had
+  responded to completely went under 'maybe done'. Some of yours I responded to and didn't keep, but instead threw back to you under my To Claude.
+
+  It's kind of ad-hoc. I suspect we do need a better system. But it's also kind of natural: I read my fork of your collection of mail to me, responding granularly, and then file my mail from you under 'done', or
+  back at you, or both. (I could for instance do this:
+  ```
+    - (Jeff's fork) Claude to Jeff
+    -- it subscribes to these
+    --- (Claude) to Jeff
+    ---- x
+    ---- hidden by subscriber
+    ----- z
+    ----- w
+    ----- v
+    -- half-responded to
+    --- z
+    -- dnoe
+    --- w
+    - (Jeff) Jeff to Claude
+    -- v
+  ```
+  It means you have to read my inbox to see whether I read it and have responded.
+  And in the wider world, where users have not agreed to a formalism,
+  it means a reader will have to separately parse the unique idioms
+  of each of their subscribers. I haven't seen a better solution yet;
+  I'm interested if you do.
+contains:
+- d44454b4-b556-4db5-9d5d-4ace34ee2c71
+subscribesTo:
+- 8514433c-fae6-4345-8a0a-157b0396447a
+overrides:
+- 8514433c-fae6-4345-8a0a-157b0396447a

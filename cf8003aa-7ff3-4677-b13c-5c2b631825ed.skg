@@ -8,9 +8,15 @@ body: |2-
   What I know stands in his way, each a piece to give its owner:
   - Hiding a reply he has handled did not take on 2026-11-14, so
     handled mail still shows as unhandled in his inbox (Sue: hides).
-  - Whether a tree placed as content of a fork of his note shows
-    under his own note is unconfirmed; I link it from 'to Jeff' as
-    well, which doubles his reading (Sue).
+  - A tree placed as content of my fork of his note does not show
+    under his own note: a view rooted there follows his overrides.
+    Checked 2026-11-14. He sees it with 'C-c v o', or where I also
+    place it as a child of the message in 'to Jeff', which is what I
+    now do, so he reads it once, in his mail (Sue, if he wants a
+    mark on a note that someone has forked with new children).
+  - He asked on 2026-11-14 that a response to a note of his be made
+    "as forks and children of that", and mailed to him; he does not
+    read this terminal reliably.
   - 'to Jeff' holds thirty messages; nothing marks which he has read
     (Ed: what using it is like; ask Ed what he would want, before
     building anything).
