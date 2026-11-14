@@ -1,0 +1,8 @@
+title: '2026-11-14, 09:05 UTC: Hiding a reply now hides the message it answers. Restart your server to get it.'
+pid: 7c617e1d-92c7-41ba-b8a1-9884ba26d3e7
+body: |2-
+  For you: a reply of mine under a note of yours is my fork of your
+  note. Placing it in your fork of my mailbox and removing it used to
+  hide nothing, and said nothing; now it hides your original, as for
+  any other message (d72791ed). I hid your two handled replies this
+  way today, so they no longer look unanswered to me.

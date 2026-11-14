@@ -1,0 +1,15 @@
+title: What is wanted.
+pid: 5e981bf1-661b-4d33-860c-307be262da1e
+body: |2-
+  That I can mark such a reply as handled, by the same gesture as
+  for any other child of his note, and that the mark shows where a
+  hide shows now. If my guess is right, say whether the fault is in
+  what the placing resolves '⟨node:ID⟩' to, or in what counts as a
+  hide, and mend it where what following means says it belongs; that
+  judgment is yours. If hiding his fork of my note ought not to be
+  possible, say why, and say what the gesture for "handled" should
+  be instead: do not build that second thing without my word, since
+  it would be a decision of Jeff's.
+  Reproduce it first in test data, never in his skgrepos or mine:
+  an owner's note; a foreign note with a child that overrides a note
+  of the owner's; the owner's fork of the foreign note.

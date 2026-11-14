@@ -14,10 +14,13 @@ body: |2-
   then remove that headline with everything under it, and save again.
   A reply he types under a message of mine is his fork of that
   message: it sits in his note under my title, with 'Oĥ1' in its
-  handle. Such a one cannot be hidden. On 2026-11-14 I placed two in
-  my fork and removed them, both saves succeeded, and neither gained
-  '1H'; mending that is a piece in "what to do next". Until then it is
-  handled if 'to Jeff' holds a later message that answers it.
+  handle, and never gains '1H' itself. Hide it by the same two saves,
+  placing the reply's own ID: the hide lands on my original, which is
+  drawn under the reply's "It subscribes to these" and then carries
+  '2H' where he has hidden it too, '1H' where he has not. The 'H'
+  count on my fork's root grows by one. So such a reply is handled
+  if my fork's view lists my original under what it hides. Sue
+  mended this on 2026-11-14 (d72791ed).
   'forest subscribesTo' on my fork should draw the unhandled ones, and
   on 2026-11-12 did not draw the one there was, so do not rely on it.
   The view of 'mail' itself is long and mostly old, so read only its

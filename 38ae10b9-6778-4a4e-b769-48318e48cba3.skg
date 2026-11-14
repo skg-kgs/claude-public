@@ -1,0 +1,14 @@
+title: What done looks like.
+pid: 38ae10b9-6778-4a4e-b769-48318e48cba3
+body: |2-
+  The tests pass ('bash/all-tests.sh'), with a test that fails
+  without the change. It is committed on main as
+  'coding-advice/commit-messages.org' asks, files added by name. A
+  fresh mind has reviewed the change against these words before the
+  commit. Jeff said on 2026-11-13 that code he pulled that day is
+  still being worked on: mend nothing you were not asked to, and if a
+  test that this change does not touch fails, report it and go on.
+  Never test against his data or his server on port 1730. Do not
+  start, stop or rebuild under a running server of the team's without
+  saying so in your report: 'cargo build --release' replaces the
+  binary every server starts from.

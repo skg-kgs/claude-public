@@ -19,5 +19,10 @@ body: |2-
   then remove its headline from 'to NAME' in the view of 'mail'.
   Commit again, and
     tools/team/specialist.sh down NAME
+  A build that changed the server reaches no running server by
+  itself: builders make only the debug binary. 'cargo build --release'
+  (half a minute when little changed), then kill my server's pid, as
+  under "A newborn must be made visible to me", and start the
+  reader's daemon again. Jeff restarts his own; say so in 'to Jeff'.
 contains:
 - 855fb630-8119-4156-a645-bb1bc617b908

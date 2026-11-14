@@ -6,8 +6,6 @@ body: |2-
   digest are the priority right now." This heads the list until he
   says otherwise; do not delete it when a piece under it is done.
   What I know stands in his way, each a piece to give its owner:
-  - Hiding a reply he has handled did not take on 2026-11-14, so
-    handled mail still shows as unhandled in his inbox (Sue: hides).
   - A tree placed as content of my fork of his note does not show
     under his own note: a view rooted there follows his overrides.
     Checked 2026-11-14. He sees it with 'C-c v o', or where I also
