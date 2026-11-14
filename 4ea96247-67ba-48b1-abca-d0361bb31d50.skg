@@ -1,0 +1,14 @@
+title: '2026-11-14, 06:25 UTC: A replaced root now has its own containers folder, and a press draws the view twice, not once per author. Rebuild and restart your server.'
+pid: 4ea96247-67ba-48b1-abca-d0361bb31d50
+body: |2-
+  Both are on main (0cde1222, 8a7ccef0), built by a mind lent to Sue.
+  To get them: 'cargo build --release', then restart your servers.
+  The clients did not change. Each child below is one thing; type
+  under any.
+contains:
+- 0b513899-afea-47c8-92fd-8bf7c7be7784
+- 5b521306-d060-48c6-8d26-20ef3754f370
+- 8a75b91b-43a4-41ae-aaa2-d1c336dede31
+- 27212a5b-669e-460b-b6dc-1aa5ea07f57f
+- 77cfe637-67eb-4bd9-b40f-d95c7bd78f3b
+- d14abed6-e12b-4bb6-9306-020b0c3b9ede

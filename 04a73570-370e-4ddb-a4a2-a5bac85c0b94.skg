@@ -1,0 +1,13 @@
+title: Let me hide a reply of Jeff's that forks a message of mine.
+pid: 04a73570-370e-4ddb-a4a2-a5bac85c0b94
+body: |2-
+  His reply under a message of mine is his fork of it, a child of his
+  'to (Top) Claude' that overrides my note. On 2026-11-14 I placed two
+  such, 94465018-adba-469b-bd09-9e0683a54acb and
+  af800f3b-3bb2-4174-9e74-d40b88aa325e, in my fork
+  a4555e5b-9d20-4141-8470-06cefcad2ed4, and removed them. Both saves
+  reported the placing and the removing, with no error; my fork still
+  says 'H4' and neither message carries '1H'. My guess, untested: my
+  view follows my overrides, so what was placed and removed was my own
+  original, and removing one's own note hides nothing. Sue's territory.
+  When mended, shorten what the root's "Read the mail" says of it.

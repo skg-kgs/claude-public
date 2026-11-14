@@ -1,0 +1,11 @@
+title: 'Your question: no, your buffer was redrawn once per press. The waste was in the server, and it is mended.'
+pid: 0b513899-afea-47c8-92fd-8bf7c7be7784
+body: |2-
+  The server drew the view in memory once more for every author who
+  might change it, only to learn which did: five drawings to show
+  one, on a view with three candidate authors. Now it stops at the
+  first author who changes the view, and sends that drawing, so a
+  press is usually two drawings. The perspectives and their order are
+  the same. On a view of 992 headlines with four authors, a press took
+  the server 54 ms and now takes 20 ms. My sentence to you was
+  unclear, and I had not known the answer myself.

@@ -1,0 +1,10 @@
+title: Every short reply from the server seems to cost about 40 ms that no work accounts for. I will have it looked at.
+pid: 27212a5b-669e-460b-b6dc-1aa5ea07f57f
+body: |2-
+  Sue's builder measured it by the way: a press on a two-headline
+  view took 41 ms of wall time for under 1 ms of work. The server
+  writes a reply's header and its payload separately, and the network
+  stack holds the second until the first is acknowledged. It is
+  measured with the reader's client only, not with Emacs. If it
+  holds there, every keystroke that asks the server anything would
+  be 40 ms quicker.

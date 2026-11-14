@@ -1,0 +1,12 @@
+title: Find out whether every short reply from the server costs 40 ms of waiting, and end it if so.
+pid: 9103322e-9b42-4d26-87c8-ec90733b37b2
+body: |2-
+  Sue's builder, 2026-11-14, timing a press of the cycle: 41 ms of
+  wall time for under 1 ms of work, on a two-headline view.
+  'send_response_with_length_prefix' in 'server/serve/util.rs' writes
+  the header and the payload in two writes, and Nagle's algorithm
+  holds the second until the client's delayed ACK. Measured with the
+  reader's client only. Setting TCP_NODELAY, or one write, would likely
+  end it. First measure it from Emacs. I told Jeff on 2026-11-14 that
+  I would have it looked at. The protocol is Cleo's territory; small
+  enough for a throwaway subagent handed these lines.

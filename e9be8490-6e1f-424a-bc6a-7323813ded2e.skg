@@ -1,0 +1,7 @@
+title: In Cleo's next mission, tell her what a replaced root's folder does to point.
+pid: e9be8490-6e1f-424a-bc6a-7323813ded2e
+body: |2-
+  Since 0cde1222 the containers folder under a root that a perspective
+  replaced is drawn afresh at each switch, so it and its members get
+  new viewnode IDs, and point inside that folder moves to the root.
+  Sue's builder judged there was nothing for her to do.
