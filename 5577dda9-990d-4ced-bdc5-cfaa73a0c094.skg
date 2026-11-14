@@ -1,0 +1,10 @@
+title: Reading list.
+pid: 5577dda9-990d-4ced-bdc5-cfaa73a0c094
+body: |2-
+  - Your own graph: "what I know" on the marks, on what a leaf is
+    (node, relationship), and on stage-and-commit; and your plan for
+    his three diff-view changes, f50a9d64-4d8d-45f9-ae97-d855853876d5,
+    for how processed-ness was generalized.
+  - 'docs/diff-view.org' on marks and on commit.
+  - The code of stage-and-commit and of how a mark's leaves map to
+    the '.skg' file's fields; you know where.

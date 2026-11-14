@@ -1,0 +1,21 @@
+title: What the plan must settle.
+pid: 1b7a3ec1-b065-47a5-aea0-31a81e29946f
+body: |2-
+  - His question first: can a node's changes be staged in part, when
+    only some of its leaves are processed? A '.skg' file is one
+    node; a mark names a leaf of it. Say what a partial stage of one
+    file would be, whether it needs the diff parsed or whether the
+    file's fields can be composed from HEAD's and the worktree's by
+    leaf, and what a relationship's two ends in two files do to it.
+  - What is committed when a processed change depends on an
+    unprocessed one (a new node contained by a parent whose
+    containing is not processed, say), so that no commit holds a
+    graph that does not parse or validate.
+  - What the user does and sees: one command or a choice on the
+    existing one, its key, what it reports, what it leaves marked.
+  - What stays out. Jeff, the same day, on another request: "aim for
+    simplicity in the code and simplicity to the user. The rule must
+    be easy for the user to grok." If whole-file-only is the rule a
+    user can predict and partial staging is not, say so and plan the
+    simple one, with the other as a named later step.
+  - The parts, and who builds each.

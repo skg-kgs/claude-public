@@ -1,0 +1,15 @@
+title: '2026-11-14: Plan a way to stage and commit only the changes marked processed.'
+pid: b61ceadd-85ae-438d-bc7d-decd03f95dad
+body: |2-
+  Jeff's note, whole: [[id:25fb2a5a-a686-4518-95fa-d83500aaa607][a way to stage and commit only the changes marked 'processed'.]]
+  Its body: "Raises the question of whether a partially-processed
+  node's changes can be partially staged. Would require parsing the
+  diff." It stands in his 'to do , definitely'.
+  This is a plan mission, by [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]]: you
+  write the plan as one note whose headlines are decisions, count its
+  signs to set who reads it, and build nothing. Tay and Libby read it
+  after you; Jeff is asked only what the procedure says he is asked.
+contains:
+- 5577dda9-990d-4ced-bdc5-cfaa73a0c094
+- 1b7a3ec1-b065-47a5-aea0-31a81e29946f
+- a6cf2230-c596-4eb3-b0a9-81ca22d1a388
