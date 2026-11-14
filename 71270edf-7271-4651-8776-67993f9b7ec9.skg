@@ -1,0 +1,16 @@
+title: 'A second, smaller thing: file what others learned about your territory.'
+pid: 71270edf-7271-4651-8776-67993f9b7ec9
+body: |2-
+  Several changes were made in the clients on 2026-11-13 and 14
+  without you. Read them and put what is worth keeping where your
+  graph predicts it; do not copy what the code or Git already says.
+  - The six motions land at the start of the headline's line
+    (6ac7ff29). The ancestry view shows heralds when its source does
+    (9701f6ff), is 'C-c v a' (b588fd3a), and its buffer is named
+    "*Ancestry (vnid X): TITLE*" (78a3dae8). 'skg-reload' keeps the
+    port, config path and linkstack (ce319be4). 'skg-set-editable' is
+    'C-c s e' (90c142f2).
+  - Sue's 'to Claude' has two reports of 2026-11-14, each with a
+    section "For Cleo" written for you. Read both through her server
+    (port 1773, views folder 'data/claude/team/sue/views', read only;
+    her home note is deb5f0e5-6abe-436e-85bd-d9e7d0d41238).

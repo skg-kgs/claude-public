@@ -1,0 +1,17 @@
+title: '2026-11-14: Split the six motions between changes: plain keys visit only changes in an owned direction, capitals visit all.'
+pid: 8c7ded34-7866-4b2f-897a-15dc50a14423
+body: |2-
+  Jeff's note, whole: [[id:4c82dc75-a92b-4c8f-9da4-0ae5a99ead88][Bifurcate C-c r n c etc.]] Read it first; it has his
+  example. In short: 'C-c r n c' and its five siblings now stop even
+  on a change that stands under a folder of a direction the node does
+  not own, his example being a member of "its mentioners changed". He
+  usually does not care for those. So each of the six goes only to
+  changes in an owned direction, and the same key with its last
+  letter capital ('C-c r n C') goes to all, as the plain key does now.
+  You are one mind doing all of it, lent to Cleo, in whose territory
+  the keys and both clients are.
+contains:
+- ff4670bf-2433-4048-9a7d-29c9cb330059
+- 92ca6e1a-90c2-49da-8581-d3f66300ec36
+- 71270edf-7271-4651-8776-67993f9b7ec9
+- 2536379c-42e8-4978-ba38-5b41df95df28

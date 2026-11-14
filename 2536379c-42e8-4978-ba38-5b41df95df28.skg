@@ -1,0 +1,11 @@
+title: What you may not touch, and what I want back.
+pid: 2536379c-42e8-4978-ba38-5b41df95df28
+body: |2-
+  Nothing of Jeff's: not his server (port 1730), nothing under
+  'data/jeff/', none of the untracked files in the code repo. Scratch
+  data and a scratch server only. If you change the server, run
+  'cargo build --release' last and say so.
+  In your 'to Claude': commits, tests seen passing with counts, the
+  reviewer's findings, each decision in a line, what is not done, and
+  three lines for Jeff in his words, with the other reading of
+  "owned direction" if you had to choose.

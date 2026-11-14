@@ -1,0 +1,24 @@
+title: What is decided, and what is yours.
+pid: 92ca6e1a-90c2-49da-8581-d3f66300ec36
+body: |2-
+  Decided by Jeff: the six plain keys skip changes not in an owned
+  direction; the capital of the last letter includes them. In Neovim
+  do the matching thing with '<localleader>rn' and 'rp'.
+  Yours, each written as a decision in Cleo's graph with its reason:
+  - Exactly which headlines the plain keys skip, stated so a user can
+    predict it. His words are "the first change in an owned
+    direction", and his example is one level under a mentioners
+    folder. Decide what happens deeper: a change that stands in an
+    owned direction below a node that was itself reached through an
+    unowned one. Say which you chose and what the other reading was.
+  - Whether the client can tell this from the buffer alone or the
+    server must say it in the metadata. Prefer the buffer alone if it
+    is exact.
+  - What the "No further change" messages say now that a plain key
+    can report none while a capital would find some.
+  - Zippy mode: its keys are the same letters, so check a capital
+    works there.
+  Tests in both clients, the docs ('docs/COMMANDS.org',
+  'docs/COMMANDS-nvim.org', and 'docs/diff-view.org' if it names the
+  motions), a fresh subagent's review before you finish, commit on
+  main.
