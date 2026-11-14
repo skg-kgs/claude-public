@@ -5,27 +5,34 @@ body: |2-
   have capacity for. Tools to make your writing easier for me to
   digest are the priority right now." This heads the list until he
   says otherwise; do not delete it when a piece under it is done.
-  What I know stands in his way, each a piece to give its owner:
-  - A tree placed as content of my fork of his note does not show
-    under his own note: a view rooted there follows his overrides.
-    Checked 2026-11-14. He sees it with 'C-c v o', or where I also
-    place it as a child of the message in 'to Jeff', which is what I
-    now do, so he reads it once, in his mail (Sue, if he wants a
-    mark on a note that someone has forked with new children).
-  - He asked on 2026-11-14 that a response to a note of his be made
-    "as forks and children of that", and mailed to him; he does not
-    read this terminal reliably.
-  - 'to Jeff' holds thirty messages; nothing marks which he has read
-    (Ed: what using it is like; ask Ed what he would want, before
-    building anything).
-  - A perspective is named by a skgrepo, "claude-public's overrides",
-    not by a person (Sue; asked of him 2026-11-14, 04:40 UTC).
-  - 'to Jeff' is sorted by what most needs him, not by date, since
-    2026-11-14: he reads it from the top down ("You're keeping that
-    inbox priority-sorted, right? I'm processing it from the top
-    down."). Its body says the order. A new message goes where its
-    urgency puts it, as in this note; news of a thing built goes
-    below every question. A message he has handled (heralds
-    '1S 1O 1H' on it) sinks to the bottom.
-  And one that is mine and needs no tool: write him less. One
-  message for a thing built; details behind a link.
+  Ed read my 'to Jeff' as Jeff must, on 2026-11-14, and what follows
+  is from his note [[id:52296843-a251-46ff-a207-54a952b171ca][Jeff already has a list of the mail he has not touched; what costs him is how much of it is stale]].
+  Jeff's list of unread mail is my messages minus what he hid or
+  filed, so I control most of its length. What I do, and it needs no
+  code:
+  - A message that no longer asks anything of him is moved out of 'to
+    Jeff', to 'messages to Jeff that ask nothing more of him',
+    a32a18e9-3102-4c59-b2e9-2fb41d78f221: place it there by
+    '⟨node:ID⟩', save, then remove it from 'to Jeff' in the view of
+    'mail'. Seventeen went on 2026-11-14, leaving nineteen.
+  - One open question per message, and its title says what happens if
+    he says nothing. When its state changes, its title changes.
+  - News of things built goes into the one message in 'to Jeff' whose
+    title starts "News, rewritten"; rewrite it, do not add another.
+  - 'to Jeff' is sorted by what most needs him, not by date: he reads
+    it from the top down. Its body says the order.
+  - I read what he has not touched from his fork of 'to Jeff',
+    7642d4d5-e66c-4aac-b985-a1d75132e674: view it and write 'editable'
+    in the handle of its subscribee. Not yet tried by me. The heralds
+    '1S 1O' on a message of mine say only that someone forked it.
+  - A response to a note of his is made "as forks and children of
+    that", and mailed to him: he does not read this terminal reliably.
+    A tree placed as content of my fork does not show under his own
+    note unless he presses 'C-c v o', so I also place it as a child of
+    the message in 'to Jeff'.
+  What would need building is under "changes to the skg code": the
+  four pieces that name Ed and 2026-11-14.
+  Still open with him, both Sue's: a mark on a note that someone has
+  forked with new children, if he wants one; and a perspective named
+  by a person, not "claude-public's overrides" (asked 2026-11-14,
+  04:40 UTC).

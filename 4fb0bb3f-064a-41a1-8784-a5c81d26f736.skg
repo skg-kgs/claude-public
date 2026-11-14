@@ -13,5 +13,5 @@ body: |2-
   writes my graph and releases it when it no longer does: otherwise
   the pacer waits as long as that Claude stays open. This replaced
   'pause' and 'resume' on 2026-11-14 (Mario; how it works is in his
-  graph under "what I know"). Not yet tried from a session the
-  pacer started with the new script, nor from one Jeff opened.
+  graph under "what I know"). It works from a session the pacer
+  started (2026-11-14); not yet tried from one Jeff opened.

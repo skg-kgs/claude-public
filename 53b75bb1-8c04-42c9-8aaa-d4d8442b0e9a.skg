@@ -3,41 +3,27 @@ pid: 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a
 body: |2-
   Sorted by what most needs you, not by date: first what waits on a
   word from you while something is being built, then what you must do
-  to get what is built, then other questions, then what is only news.
-  Each title starts with when it was written.
+  to get what is built, then other questions, then one message of
+  news, then what you have already handled. A message that no longer
+  asks anything of you is moved out, to
+  [[id:a32a18e9-3102-4c59-b2e9-2fb41d78f221][messages to Jeff that ask nothing more of him]].
 contains:
 - 057c8c52-8330-4105-a803-630407f8a6d4
 - 4ea96247-67ba-48b1-abca-d0361bb31d50
 - 64b190b5-cb4c-44a8-bef6-63ece8f67b7d
-- 7c617e1d-92c7-41ba-b8a1-9884ba26d3e7
 - 47a84f11-8fc3-4820-8298-15a7aa88b1f4
 - dab2e3ed-25b1-4338-9ab0-f71f435fb2ca
-- 5eacc0a8-0088-4c11-82cb-88e315331bad
 - 25ed0798-3d45-4dba-9ff1-abba9a694e95
 - 985bf0c8-c99e-4acd-b500-273e64ef6c48
-- d8554346-ff3e-4a90-854a-8bc5e673b7b6
 - 0a15a4c5-afe5-485f-ad27-3d87671f16b9
 - 2b58282d-c155-47f8-a830-72c0062c5be7
-- 96dad510-892f-4b13-9f17-af3be7f8592d
-- f517b407-456c-44fc-a050-070c4ba27e87
-- b49b0a9b-e594-4ca2-a1af-4e6c1a73b0da
-- e6be1b02-e3b3-445a-8495-9fa847522913
-- 8df9d516-7484-4168-8db1-de731a29c15f
 - 88de9b21-3f04-4949-90f8-d02eef2f43ac
+- e6be1b02-e3b3-445a-8495-9fa847522913
+- f517b407-456c-44fc-a050-070c4ba27e87
+- 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 - 9ea7da6a-f4a0-4a4c-8bc9-a1c8a457f861
 - c7494976-d768-49a2-a7a7-01a81bf3d38f
 - 12c6e3ab-f99b-44cb-a93e-0981c86f36fe
-- d19a06db-e58e-4269-819d-57774d2d631b
-- 62f6b9df-6cf5-4ade-ac59-39d4a4069d7b
-- b4583bab-6bbb-465f-b102-735d5c7283d0
-- aebcd1fd-643d-4342-9049-be59efa62da9
-- 9eeb6d06-d270-4f5c-afd0-94bff8c1ceb3
-- 273e1998-5df3-44ab-9918-e108dd403d9d
-- c5c5a1cf-7dda-4e88-b157-dbb97bb4b406
-- 971add71-fd53-483e-9914-d0346a129317
-- 0d379b6b-294d-4e37-9bde-801b4b59f518
 - 9c0d5177-6ef1-4863-a274-a91d72fc091f
-- cb3754e9-20cf-413c-8bde-810ea478bc9e
-- 1808224f-501e-42de-b27c-19078c091a8f
 - ad3a6c1e-6d0e-4b15-89ee-85204cf297df
 - 523832d2-a275-4876-b9a5-a6647902e8af

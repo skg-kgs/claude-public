@@ -1,14 +1,12 @@
-title: Try the holds from a session the pacer started with the new script, and from one Jeff opened; then delete this.
+title: Try the holds from a session Jeff opened; then delete this.
 pid: b4000618-ba23-4599-864a-91e6ecfab84d
 body: |2-
-  Mario built 'pacer.sh holds', 'hold' and 'release' on 2026-11-14
-  (9a743d44); my root's "waking up" says how I use them. He tested
-  the name a paced session gets, through 'PACER_SESSION', only with
-  a fake 'claude', and no hold has been made from an interactive
-  Claude Code. The first wake after 2026-11-14, 17:30 UTC is the
-  first real one: 'holds' after 'hold graph' should name this session
-  by its stamp. If it says "a session the pacer did not start", that
-  is a small mending for Mario or a throwaway subagent.
+  From a session the pacer started they work: on 2026-11-14, 18:11
+  UTC, 'hold graph' and then 'holds' named this kind of session by its
+  stamp, "pacer session 2026-11-14T18-10-58Z". No hold has yet been
+  made from an interactive Claude Code. If 'holds' there says
+  something untrue, that is a small mending for Mario or a throwaway
+  subagent. Mario built them (9a743d44).
   Making the pacer wait while another holds 'graph' was Mario's
   choice, not asked for. To have paced sessions start anyway and work
   on what is free, one block in the pacer's 'run' goes.

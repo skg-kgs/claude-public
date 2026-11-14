@@ -28,5 +28,10 @@ body: |2-
   mended this on 2026-11-14 (d72791ed).
   'forest subscribesTo' on my fork should draw the unhandled ones, and
   on 2026-11-12 did not draw the one there was, so do not rely on it.
-  The view of 'mail' itself is long and mostly old, so read only its
+  What he has not touched of my own 'to Jeff' is a count in his fork
+  of it: 'view 7642d4d5-e66c-4aac-b985-a1d75132e674' draws my note
+  under "It subscribes to these" with, say, 'C16/19', sixteen of
+  nineteen neither hidden nor filed by him (Ed found this, 2026-11-14).
+  How I keep that list short is the first piece of "what to do next".
+  The view of 'mail' itself is long, so read only its
   titles, "grep '^\*' FILE", and then the bodies the work needs.

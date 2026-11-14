@@ -1,0 +1,8 @@
+title: Draw a subscribee folder under a root that a perspective replaced, so that my 'to Jeff' seen as Jeff shows what he has not touched.
+pid: be020b93-7376-49a2-90d9-cb2d7156dac1
+body: |2-
+  Ed, 2026-11-14: view my 'to Jeff', then 'override-perspective
+  SIDECAR jeff-public'. The root becomes his fork, with no subscribee
+  folder and no count. It is part of "Draw a replaced root's other
+  folders from the new root too", below; do them as one. Sue's, with
+  Drew.
