@@ -9,3 +9,8 @@ body: |2-
   clear such a choice" lists them. Cleo's territory; small. She would
   also record the choice when the redraw lands, not when the answer
   arrives, and rates that low.
+  Cleo again on 2026-11-14, after the cycle: it still stands.
+  'skg--set-override-perspective' (Neovim 'set_override_perspective')
+  clears the perspective's pair and nothing else, and
+  'skg-diffView-buffer-kind' is set after a buffer opens and cleared
+  nowhere.

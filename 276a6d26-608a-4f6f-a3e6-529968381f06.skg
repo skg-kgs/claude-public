@@ -1,9 +1,14 @@
-title: Test that a privacy challenge stopping a switch of whose overrides a view follows leaves the old choice in place.
+title: Test in Emacs the retry after a privacy challenge stops a switch of perspective, and in the server "owner of X" for a skgrepo that is not its owner's first.
 pid: 276a6d26-608a-4f6f-a3e6-529968381f06
 body: |2-
-  The server's restore of the old choice, and the Emacs retry after
-  the challenge, were read and not tested when the switch was built
-  (07e3719d..5ee1e438); the reviewer asked for both. Neovim's retry is
-  tested. Tess's territory, with Sue's note "A view follows the
-  overrides of its root's author, unless it is switched to follow the
-  user's" on the reading list.
+  The server's side has its test since ad9877b9
+  ('a_privacy_challenge_stops_a_perspective_switch_until_approved'),
+  and Neovim's retry has one. Emacs has none. Cleo, 2026-11-14, says
+  it is hers and not Tess's: a unit test in 'tests/elisp/', beside
+  'test-skg-override-perspective.el', modelled on Neovim's
+  'override_perspective_spec.lua' ("retries with the approved pids
+  after a privacy challenge"). Small enough for a throwaway subagent
+  handed her note "A command answered by a message and then a rerender
+  stream ...", which names the gap. The same reviewer asked for a test
+  of a perspective named "owner of X" where X is not the first skgrepo
+  of a foreign owner; that one is the server's, Sue's territory.

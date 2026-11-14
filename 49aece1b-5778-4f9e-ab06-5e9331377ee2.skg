@@ -6,3 +6,10 @@ body: |2-
   in 'server/types/views_state.rs', where Drew's redraw works, and one in
   'server/serve/handlers/save_buffer.rs', the save handler. Whose those
   two files are I took from the team note's list and did not check.
+  For Drew alone: on 2026-11-14 a mind lent to Sue built
+  'substitute_roots' (ad9877b9), which replaces a view's root from
+  another author's perspective. Sue judged it drawing, so more Drew's
+  than hers, and built it because it was small and sat beside the
+  substitution she knew. Why it is as it is, is in Sue's note "the
+  perspective switch as built: each choice, why it was made, and which
+  were Jeff's", port 1773.

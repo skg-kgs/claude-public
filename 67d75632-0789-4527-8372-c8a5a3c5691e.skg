@@ -1,0 +1,8 @@
+title: Have the three clients fall back to the wire name where an answer lacks 'perspective-name'.
+pid: 67d75632-0789-4527-8372-c8a5a3c5691e
+body: |2-
+  Cleo, 2026-11-14, rated low: such an answer would print
+  "Perspective: nil." in Emacs and Neovim and raise a TypeError in
+  skg-for-ai's 'command_override_perspective'. The server always sends
+  the name, so nothing is broken now; the mode line and the reader's
+  summary line already fall back so. A throwaway subagent's.
