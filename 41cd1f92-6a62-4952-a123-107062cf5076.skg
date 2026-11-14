@@ -1,0 +1,11 @@
+title: Give each client one function that sets up a fresh view's buffer and clears every choice the buffer carries.
+pid: 41cd1f92-6a62-4952-a123-107062cf5076
+body: |2-
+  Cleo, 2026-11-14: the one bug the review of the switch found was a
+  place where Emacs reuses a buffer for a fresh view and the choice was
+  not cleared (a search run again). As built there is a clear at each
+  such place, and the next choice added will meet the same places. Her
+  note "Every place a client reuses a buffer for a fresh view must
+  clear such a choice" lists them. Cleo's territory; small. She would
+  also record the choice when the redraw lands, not when the answer
+  arrives, and rates that low.

@@ -1,0 +1,9 @@
+title: Test that a privacy challenge stopping a switch of whose overrides a view follows leaves the old choice in place.
+pid: 276a6d26-608a-4f6f-a3e6-529968381f06
+body: |2-
+  The server's restore of the old choice, and the Emacs retry after
+  the challenge, were read and not tested when the switch was built
+  (07e3719d..5ee1e438); the reviewer asked for both. Neovim's retry is
+  tested. Tess's territory, with Sue's note "A view follows the
+  overrides of its root's author, unless it is switched to follow the
+  user's" on the reading list.

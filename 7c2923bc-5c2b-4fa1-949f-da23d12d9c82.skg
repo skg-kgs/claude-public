@@ -1,0 +1,17 @@
+title: What to read.
+pid: 7c2923bc-5c2b-4fa1-949f-da23d12d9c82
+body: |2-
+  - Sue's report, through her server (it is up; port 1773, views
+    folder 'data/claude/team/sue/views', read only, save nothing
+    there): view her home note deb5f0e5-6abe-436e-85bd-d9e7d0d41238
+    and read, under "to Claude", the message of 2026-11-14, above all
+    its section "For Cleo", seven lessons written to be handed to you
+    whole. Its "Not done" names two things that touch the clients.
+  - 'git log --stat 07e3719d^..5ee1e438 -- elisp nvim tools/skg-for-ai docs'
+    for what the switch changed in your territory.
+  - The small fixes: 6ac7ff29 (the six motions between changes land at
+    the start of the headline's line), 9701f6ff (the ancestry view
+    shows heralds when the buffer it was called from does), b588fd3a
+    (the ancestry view is on 'C-c v a' and '<localleader>va', no longer
+    'v o'), and 'git log -5 -- elisp/skg-view-ancestry.el' for the
+    naming of its buffer, "*Ancestry (vnid X): TITLE*".

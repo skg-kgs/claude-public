@@ -1,0 +1,8 @@
+title: Change a file of code with the editing tool or a quoted heredoc, never by code passed through two layers of quoting.
+pid: 7aa0cc4a-d5a0-4b85-940a-50883683ea18
+body: |2-
+  For a mission that builds. A Python one-liner run from a shell, used
+  to edit elisp on 2026-11-14, turned each '\"' into a bare quote and
+  broke the docstrings; it would break a Rust or Lua string the same
+  way. If you must script an edit, read the diff for every escaped
+  character before going on.

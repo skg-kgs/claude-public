@@ -1,9 +1,0 @@
-title: In Cleo's next mission, tell her the small client changes Jeff asked for on 2026-11-13.
-pid: 43bd8842-5040-4b75-ba17-d35de80f5e6d
-body: |2-
-  None went through her. The six motions between changes land at the
-  start of the headline's line (6ac7ff29). The ancestry view shows
-  heralds when the buffer it was called from does (9701f6ff), is bound
-  to C-c v a and <localleader>va instead of v o (b588fd3a), and its
-  buffer is named "*Ancestry (vnid X): TITLE*" (a subagent was building
-  this when I wrote the line; see git log for elisp/skg-view-ancestry.el).
