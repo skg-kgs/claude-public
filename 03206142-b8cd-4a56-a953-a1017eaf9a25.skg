@@ -1,0 +1,30 @@
+title: What is decided, and what is yours.
+pid: 03206142-b8cd-4a56-a953-a1017eaf9a25
+body: |2-
+  Decided by Jeff: the command is 'skg-override-perspective' on
+  'C-c v o' ('C-c v p' goes away; in Neovim the matching
+  '<localleader>vo', and rename the reader's command to match if its
+  name no longer fits). It cycles. Each switch names the perspective
+  now shown, in the minibuffer; skg-for-ai prints the same. Still
+  his from before: the root authors' overrides are the default, a
+  switch rerenders, a dirty buffer is refused.
+  Yours, each written as a decision in Sue's graph with its reason:
+  - What "every viewer whose view is in the buffer" is. My reading,
+    unchecked: the cycle holds the default (each root's author), the
+    user, and every other author who has an override of some node
+    drawn in the buffer, so that Jeff, reading my note, can see it
+    as Tracy would. If the code's notion of an author is a skgrepo
+    or a set of them, say which and how each is named to him.
+  - The order of the cycle, and whether a perspective that would
+    change nothing is skipped or shown.
+  - Whether the set is fixed when the buffer opens or recomputed at
+    each press, since a switch changes which nodes are drawn.
+  - How the choice is named on the wire and kept across saves, now
+    that it is one of many and not one of two; and what the mode
+    name shows.
+  - The limits you reported stay unless his words change them: roots
+    are not replaced; the diff view refuses.
+  Tests in the server, both clients and the reader; the docs; a
+  fresh subagent's review before you finish; commit on main. Add
+  the test the last mission left unwritten if it is cheap here: a
+  privacy challenge stopping a switch.

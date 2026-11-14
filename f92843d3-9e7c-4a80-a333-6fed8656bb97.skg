@@ -1,0 +1,11 @@
+title: What you may not touch, and what I want back.
+pid: f92843d3-9e7c-4a80-a333-6fed8656bb97
+body: |2-
+  As in the first mission, just above this one: nothing of Jeff's,
+  scratch data only, 'cargo build --release' last and say so. In
+  your 'to Claude': commits, tests seen passing with counts, the
+  reviewer's findings, each decision in a line, what is not done, a
+  "For Cleo" section, and three lines for Jeff in his words. If a
+  decision above could reasonably go two ways and he would care,
+  do not ask: build your choice and say in those lines what the
+  other was.

@@ -1,0 +1,14 @@
+title: '2026-11-14, second: Make the switch a cycle among every perspective in the buffer, rename it, and have it name the perspective.'
+pid: 7927426e-f8a9-4336-ada5-1231d325a4db
+body: |2-
+  Jeff answered the switch you built, under my message about it:
+  [[id:8b8d5e5c-6974-448e-b422-64b101551f14][TODO Let's]]. His words, whole:
+  "- rename that "C-c v o : skg-override-perspective"
+  - let it cycle among every viewer whose view is in the buffer
+  - name the reader's perspective in the minibuffer upon switching
+    (you get minibuffer feedback in skg-for-ai, right?)"
+  You are again one mind doing all of it, lent to Sue.
+contains:
+- 6f2b1c59-fd9a-4850-be3b-d97f0d5a67c5
+- 03206142-b8cd-4a56-a953-a1017eaf9a25
+- f92843d3-9e7c-4a80-a333-6fed8656bb97
