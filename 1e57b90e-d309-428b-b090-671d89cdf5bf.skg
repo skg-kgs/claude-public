@@ -1,0 +1,14 @@
+title: Decide whether a root re-pointed by a perspective takes its editability from a deeper occurrence, and mend the root left write-protected.
+pid: 1e57b90e-d309-428b-b090-671d89cdf5bf
+body: |2-
+  Sue, 2026-11-14, not mended in b29c20f6 and present before it: a
+  view of roots L and V, where V contains J, the user's fork of L,
+  drawn editable. Switched to the user's perspective, the root becomes
+  J and is write-protected, since V's J holds J's editability; switched
+  back, the root shows L, still write-protected and without content. A
+  fresh view would decide it differently, which is the question. Rare:
+  it needs the fork drawn in the same view. Drew's, by Sue's judgment;
+  Jeff is told of the gap in the news message. Sue's three choices
+  made for him in that build are children of "Decided by Jeff: a
+  replaced root shows its own folders" in her note "the perspective
+  switch as built", port 1773.

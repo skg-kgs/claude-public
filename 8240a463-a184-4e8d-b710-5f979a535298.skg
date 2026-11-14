@@ -1,0 +1,11 @@
+title: What is wanted.
+pid: 8240a463-a184-4e8d-b710-5f979a535298
+body: |2-
+  When a perspective replaces a view's root, every folder under the
+  new root is what a fresh view of that note would draw: containers,
+  as now, and also subscribee (with its count), mentioners, aliases,
+  and whichever other folders a root gets by default. Cycling back
+  draws the original's again. If one of them cannot be had the same
+  way, build the others and say why that one differs.
+  Drawing folders is Drew's territory: [[id:995c2277-685b-4399-bfb5-fa7fa81dda75][Drew]] is its home note, to
+  read for where a folder is made and no further.

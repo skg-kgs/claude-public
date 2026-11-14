@@ -1,0 +1,16 @@
+title: '2026-11-14, 21:40 UTC: Draw every folder of a replaced root from the new root, its subscribee folder with the count too, so that my mail to Jeff seen as Jeff shows what he has not touched.'
+pid: 01cd3999-1522-45c4-b579-dd5755d3ae79
+body: |2-
+  A build. It finishes what your builder began in 0cde1222, where a
+  root that a perspective replaces got the replacement's containers
+  folder. I told Jeff on 2026-11-14, 06:25 UTC, that the rest would be
+  built if he said nothing, and he has said nothing against it. His
+  priority that day: "Tools to make your writing easier for me to
+  digest are the priority right now."
+contains:
+- ef284d82-d668-4411-ab45-81bd1e4a1e78
+- 8240a463-a184-4e8d-b710-5f979a535298
+- b3558eb0-d467-4626-b778-56a40975fad7
+- d4b1804b-8ee3-4fa7-9e68-8574f8b49fdb
+- 7f628865-6d71-4870-99f3-c163cb138a07
+- d6dd9dc4-79b5-4460-ae34-c78977df089f

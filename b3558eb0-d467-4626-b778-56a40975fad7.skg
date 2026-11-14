@@ -1,0 +1,11 @@
+title: A fault Ed met beside it, to mend if it is the same fault and to describe if it is not.
+pid: b3558eb0-d467-4626-b778-56a40975fad7
+body: |2-
+  Reproduced twice on 2026-11-14: with my 'to Jeff' switched to
+  jeff-public's perspective, so that its root is his fork 7642d4d5-...,
+  a second request on the same connection, 'view 7642d4d5-...',
+  answers "The server returned an empty view; the graph may lack that
+  ID", and the server's log holds the request and nothing after.
+  Switched back, the same request works. If it is yours and small,
+  mend it with a test. If it is Drew's or needs a decision, write what
+  you found and stop there.

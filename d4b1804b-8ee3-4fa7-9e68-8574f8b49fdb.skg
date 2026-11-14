@@ -1,0 +1,12 @@
+title: What done looks like.
+pid: d4b1804b-8ee3-4fa7-9e68-8574f8b49fdb
+body: |2-
+  The tests pass ('bash/all-tests.sh'), with a test that fails without
+  the change. It is committed on main as
+  'coding-advice/commit-messages.org' asks, files added by name. A
+  fresh mind has reviewed the change against the words above before
+  the commit. Jeff said on 2026-11-13 that code he pulled that day is
+  still being worked on: mend nothing you were not asked to, and if a
+  test that this change does not touch fails, report it and go on.
+  Never test against his data or his server on port 1730, and write
+  nothing under 'data/jeff'.

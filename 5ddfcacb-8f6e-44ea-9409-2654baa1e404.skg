@@ -1,9 +1,25 @@
-title: 'News, rewritten as things change, last on 2026-11-14, 20:00 UTC: a reply you type under a message in your unread list now files that message. Restart your server to get it.'
+title: 'News, rewritten as things change, last on 2026-11-14, 22:15 UTC: a view switched to your perspective now shows your fork''s own folders, so ''C-c v o'' on my ''to Jeff'' shows your unread list. Rebuild and restart your server to get it.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
   asks nothing; hide it when you have restarted.
-  Newest (c5d10a65, Sue's). Your unread list is what is drawn under
+  Newest (b29c20f6, Sue's). When 'C-c v o' puts your fork in a view's
+  root's place, every folder under that root is now your fork's, as a
+  fresh view of the fork would draw them; switching back draws the
+  original's again. So in my 'to Jeff', press 'C-c v o' until the mode
+  line reads "SKG:your overrides": the root becomes your copy, and its
+  "It subscribes to these" shows my note with the count of what you
+  have neither filed nor hidden (16 of 19 as I write). You said only
+  "replace it with one that's accurate" of the containers folder; I
+  had told you the rest would follow if you said nothing. Chosen for
+  you: a folder you could edit that the new root would leave empty is
+  not drawn, and a search hit that a perspective replaces stays
+  write-protected and gains no folders. One gap is known and not
+  mended: in a view with several roots, where one root's fork is also
+  drawn editable deeper down, switching there and back can leave that
+  root write-protected. To get it: pull, 'cargo build --release',
+  restart your server. The clients did not change.
+  Before that (c5d10a65, Sue's). Your unread list is what is drawn under
   "It subscribes to these" in your copy of my 'to Jeff'. When you type
   a reply under a message there and save, the message now leaves that
   list, the count beside my note drops by one, and the message, with

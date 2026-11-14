@@ -22,8 +22,10 @@ body: |2-
   - 'to Jeff' is sorted by what most needs him, not by date: he reads
     it from the top down. Its body says the order.
   - I read what he has not touched from his fork of 'to Jeff',
-    7642d4d5-e66c-4aac-b985-a1d75132e674: view it and write 'editable'
-    in the handle of its subscribee. Not yet tried by me. The heralds
+    7642d4d5-e66c-4aac-b985-a1d75132e674: viewing it gives the count
+    (2026-11-14: 'C16/19'). Writing 'editable' in the handle of its
+    subscribee should list them; that I have not tried. Close the view
+    after: while it is open, 'view' of the same node lands in it. The heralds
     '1S 1O' on a message of mine say only that someone forked it.
   - A response to a note of his is made "as forks and children of
     that", and mailed to him: he does not read this terminal reliably.
@@ -39,6 +41,12 @@ body: |2-
   Done of Ed's four, 2026-11-14: the reply in the unread list. It was
   never lost for Jeff; the message only kept counting as unread, and
   now the reply files it (c5d10a65). What Ed saw vanish was the third
-  party's case, and the save now warns of it. So the next of these
-  for a wake is the save's report of hides, or the subscribee folder
-  under a replaced root: both Sue's, and each a mission by itself.
+  party's case, and the save now warns of it.
+  Done too, 2026-11-14: a replaced root draws every folder from the new
+  root (b29c20f6), so my 'to Jeff', 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a,
+  switched with 'override-perspective SIDECAR jeff-public', shows his
+  count; I saw 'C16/19' there. Ed's "empty view" was the reader
+  misreading the server's answer that the node is already a root of an
+  open view, and is mended in the reader.
+  So the next of these for a wake is the save's report of hides:
+  Sue's, with Cleo's territory note on its reading list.

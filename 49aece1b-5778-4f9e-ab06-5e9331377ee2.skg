@@ -24,3 +24,11 @@ body: |2-
   original's chain of containers, several lines of noise per replied
   message. Not done by Sue: a subscriber drawn write-protected, its
   editable occurrence elsewhere in the buffer, files nothing.
+  For Drew, from Sue's build b29c20f6, 2026-11-14: at a switch of
+  perspective every folder under a replaced root is drawn anew, its
+  members unfolded and with new viewnode IDs, so point inside any root
+  folder moves to the root. And the subscribee as such, in a fresh
+  view of a fork, is drawn write-protected with only its count and no
+  unintegrated children; Sue's guess why is in her map under "It is
+  drawn only where the subscribee is drawn", and she holds it to be
+  drawing, his if anyone's.
