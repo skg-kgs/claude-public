@@ -1,0 +1,13 @@
+title: Smaller things.
+pid: 97cb26c8-141b-46da-853f-86a1f633486a
+body: |2-
+  - In a buffer whose every root is yours, the switch is refused,
+    since nothing would change. The diff view refuses it too.
+  - Switching back, point moves to the nearest headline if it stood
+    on one of your overrides.
+  - Neovim shows no mark while switched; it has no status line of
+    its own.
+  - The key is 'p' for your word "perspective". Say another and it
+    is changed.
+  One mind built it, lent to Sue, with a reading list from her notes
+  and Cleo's, as you suggested.

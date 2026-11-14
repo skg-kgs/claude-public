@@ -1,0 +1,8 @@
+title: 'One thing it does not do, which you may have meant: the root itself is never replaced.'
+pid: 5c779a91-bb97-4ec2-9440-6193e0096d44
+body: |2-
+  You said "every node I override". If you forked the very note the
+  buffer is rooted at, the switched buffer still shows the original
+  root and its own children. Everything below the root is replaced.
+  Say "the root too" under this and it is built. If you do not
+  answer, it stays as it is.

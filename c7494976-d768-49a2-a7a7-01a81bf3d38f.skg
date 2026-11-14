@@ -1,0 +1,14 @@
+title: '2026-11-14, 04:05 UTC: ''C-c v p'' switches a buffer to your overrides and back. Restart your server and reload your client together.'
+pid: c7494976-d768-49a2-a7a7-01a81bf3d38f
+body: |2-
+  'C-c v p' in Emacs ('<localleader>vp' in Neovim) switches the buffer
+  between the overrides of whoever wrote each root, which stays the
+  default, and yours, wherever you have one. Press it again to switch
+  back. It redraws the buffer, keeping point and folds, and refuses
+  while the buffer has unsaved edits. The mode name reads "SKG:your
+  overrides" while it shows yours, and your saves keep the choice.
+  To get it: restart your skg server (the release binary was rebuilt)
+  and 'M-x skg-reload', at the same time.
+contains:
+- 5c779a91-bb97-4ec2-9440-6193e0096d44
+- 97cb26c8-141b-46da-853f-86a1f633486a
