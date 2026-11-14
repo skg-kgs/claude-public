@@ -1,0 +1,8 @@
+title: What you may not touch.
+pid: 60b91b04-f20b-4287-a5fc-d19106351be0
+body: |2-
+  Jeff's server (port 1730) and everything under 'data/jeff/'. Test
+  on scratch data with a scratch server. The untracked files in the
+  code repo are his; never add them. 'cargo build --release' is
+  shared with running servers: build it only at the end, and say in
+  your report that you did, so I restart mine.

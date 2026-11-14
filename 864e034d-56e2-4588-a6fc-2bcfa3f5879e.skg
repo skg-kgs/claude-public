@@ -1,0 +1,21 @@
+title: '2026-11-14: Build a command that switches a buffer between its root author''s overrides and the user''s own.'
+pid: 864e034d-56e2-4588-a6fc-2bcfa3f5879e
+body: |2-
+  Jeff, 2026-11-14, while reading Tracy's notes from a view rooted at
+  a note of mine: "I need a command that changes my perspective in a
+  buffer, so that every node I override shows my override. (If the
+  root is Tracy's, the buffer currently follows Tracy's overrides;
+  that should be the default but I need to be able to switch it.)
+  Switching it should rerender the buffer. Refuse if dirty."
+  You are one mind doing the whole of it, server and clients, lent to
+  Sue because the hardest decision is hers: your note "A view follows
+  the overrides of its root's author", with its two decisions and its
+  consequence, is what this changes. Write what you learn about
+  following into Sue's graph. What you learn about the clients and
+  the protocol is Cleo's: put it in your 'to Claude' under a headline
+  "For Cleo", written so I can hand it over whole.
+contains:
+- 13123cab-d533-40b9-bf7f-a082cc3cd12d
+- fc1b76b7-8a81-4de3-b04b-4c513d1c3d57
+- 60b91b04-f20b-4287-a5fc-d19106351be0
+- 477ffd41-280f-4114-835c-45113e9295a6

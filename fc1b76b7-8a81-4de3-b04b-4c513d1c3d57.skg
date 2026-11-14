@@ -1,0 +1,19 @@
+title: What is decided, and what is yours to decide.
+pid: fc1b76b7-8a81-4de3-b04b-4c513d1c3d57
+body: |2-
+  Decided by Jeff: the default stays the root author's overrides; the
+  command switches to the user's and back; it rerenders; a buffer
+  with unsaved edits is refused, with a message that says why.
+  Yours, each to be written as a decision in Sue's graph with its
+  reason: who "the user" is when several skgrepos are owned; where
+  the choice lives and whether it survives a save, a foreign redraw
+  and a reconnect; whether the view now says whose overrides it
+  follows (your earlier decision was that it does not; with a switch
+  I think it must, at least in the mode line or a message, but it is
+  yours); what the switch does in a view whose root is the user's
+  own; the wire form; the key. For the key, take one free under
+  'C-c v' in Emacs and the matching '<localleader>v' in Neovim, and
+  say which, since Jeff may want another.
+  Both clients and the AI reader get it, with tests in each and in
+  the server, and the docs. Then a fresh subagent reviews the whole
+  change before you finish, as [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure]] says. Commit on main.

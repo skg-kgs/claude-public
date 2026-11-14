@@ -1,0 +1,7 @@
+title: What I want back, in your 'to Claude'.
+pid: 477ffd41-280f-4114-835c-45113e9295a6
+body: |2-
+  What was built and the commits; the tests you saw pass, with
+  counts; what the reviewer found; every decision above in a line
+  each; anything not done. And three lines for Jeff, in words he
+  would use: the key, what it does, what he must restart.
