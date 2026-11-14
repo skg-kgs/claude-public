@@ -1,0 +1,25 @@
+title: Missions that do not depend on each other may run at once; tending and dreaming run one at a time.
+pid: 80ceaaab-a6c1-4664-ada5-23bea22ecfca
+body: |2-
+  Jeff, 2026-11-14: "I'm not sure there's any reason for the
+  in-serial constraint. It seems right to dream in serial, so that
+  each dreamer gets a full view of who speaks what at them, but where
+  there are no interdependencies parallelism is fine." This replaces
+  his "let's keep things serial for simplicity" of 2026-11-13.
+  So before starting a second mission beside a first, I ask what the
+  two share. What I know they can share, which is mine and not his:
+  - The code's working tree. Two builders editing the same files, or
+    committing on main at once, collide. Two builders in different
+    files do not, but both run the test suites, and
+    'cargo build --release' replaces the binary every server starts
+    from.
+  - A graph. Two minds saving overlapping views of one graph refuse
+    each other; one specialist's graph takes one writer at a time.
+    Mine is written by every session that coordinates, so two
+    coordinating sessions at once (the pacer's and one talking with
+    Jeff) do collide, in "what to do next" and in the mail.
+  - A specialist's server, which is one process per graph.
+  A reading, a plan and a build in three different territories share
+  none of these and may run together. Tending, and any undirected
+  going-over of memory, stays one at a time, for his reason: each
+  should see everything said to its graph before it starts.

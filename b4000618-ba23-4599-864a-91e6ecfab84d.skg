@@ -1,0 +1,10 @@
+title: Have Mario make the pacer and a session with Jeff able to work at once without colliding in my graph.
+pid: b4000618-ba23-4599-864a-91e6ecfab84d
+body: |2-
+  Jeff lifted the serial rule on 2026-11-14 (the team note, "how a
+  mission runs", first headline). What still forces one at a time is
+  my own graph: a paced session and I both write "what to do next"
+  and the mail, and on 2026-11-14 a paced session built in the code
+  beside a builder I had running. Ask Mario for the smallest thing
+  that lets a session know another is coordinating and what it
+  holds: a line in a file under 'data/claude/pacer/' may be enough.
