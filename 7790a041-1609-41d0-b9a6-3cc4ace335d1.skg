@@ -1,0 +1,10 @@
+title: What you may not touch.
+pid: 7790a041-1609-41d0-b9a6-3cc4ace335d1
+body: |2-
+  Jeff's server (port 1730) and everything under 'data/jeff/'; the
+  untracked files in the code repo. Scratch data and scratch
+  gitrepos only: this mission writes commits, so be sure every test
+  and every hand run commits in a throwaway repo. Others may be
+  working in the code at the same time, in other files; commit only
+  your own files, and pull no surprises into your commits.
+  'cargo build --release' last, and say so.

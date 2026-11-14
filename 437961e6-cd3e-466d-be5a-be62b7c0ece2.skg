@@ -1,0 +1,23 @@
+title: '2026-11-14, third: Build mission 1 of your plan: the server commits only the processed nodes, each whole.'
+pid: 437961e6-cd3e-466d-be5a-be62b7c0ece2
+body: |2-
+  The plan is yours, [[id:75da3bb2-881a-48cf-94bd-be487db9604c][the plan]], read by Tay and Libby and revised.
+  Build its mission 1 as written: the decisions your 'to Claude'
+  assigns to you, in 'server/git_ops/',
+  'server/diff_view/change_leaves.rs',
+  'server/serve/handlers/stage_and_commit.rs', and your sections of
+  'docs/diff-view.org' and 'docs/api-and-formats.org', with the
+  checks the plan lists for it. Mission 2, the clients, is Cleo's and
+  follows; build nothing of it, but leave the wire exactly as the
+  plan's "The wire, whole" says, and if you must change the wire,
+  change that headline of the plan in the same hour.
+  Jeff has been asked two things, in your tree
+  124fb48b-2117-4a87-802e-b10dc9b0e6b2, placed under his request. He
+  has not answered. Build what silence gives: whole-node commits,
+  and a request without the field commits everything.
+  While you are in 'docs/diff-view.org': it says a folder's members
+  stay write-protected, which an editable-view request ('C-c s e')
+  makes untrue; Cleo found it on 2026-11-14. Correct the sentence.
+contains:
+- 7790a041-1609-41d0-b9a6-3cc4ace335d1
+- ff309309-6ed8-4500-8cf8-e2ef3038ec73
