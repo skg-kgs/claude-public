@@ -1,0 +1,21 @@
+title: What is wanted.
+pid: a6138d97-28ba-4d5a-a7a8-83de2a014286
+body: |2-
+  The server sends, with what it already sends before and after a
+  save, each hide and each unhide the save infers: which subscriber,
+  which node, and of which subscribee. The AI reader's report, 'save'
+  without '--yes', prints one line for each, and prints "Hides
+  nothing." when a headline left a note that subscribes to something
+  and no hide was inferred. Emacs and Neovim say the same after a
+  save, as briefly as each says anything else about a save. Where a
+  removal hides nothing because of a rule a user could not guess (the
+  node was the subscriber's own, or was never the subscribee's
+  content), say which rule, if that costs little.
+  What the words are, where each client shows them, and whether
+  "Hides nothing." is printed for every such removal or only some,
+  are yours to decide; write each choice and the other way in your
+  graph, as you did for the perspective switch.
+  The clients and the protocol are Cleo's: read her home note,
+  [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Cleo]], and from it the note of her territory and what it says
+  of how an answer to a save reaches each client. Read no further in
+  her graph than that needs.

@@ -1,0 +1,17 @@
+title: What done looks like.
+pid: 0940eeef-9f35-474d-8036-a89ef2552fb1
+body: |2-
+  The tests pass ('bash/all-tests.sh'), with tests that fail without
+  the change: one in the server, one in each client, and one in
+  'tools/skg-for-ai/test_skg_for_ai.py', which 'all-tests.sh' does
+  not run, so run it by itself. 'docs/' says what the report now
+  holds wherever it describes a save's report or the protocol. It is
+  committed on main as 'coding-advice/commit-messages.org' asks,
+  files added by name. A fresh mind has reviewed the change against
+  the words above before the commit. Jeff said on 2026-11-13 that
+  code he pulled that day is still being worked on: mend nothing you
+  were not asked to, and if a test that this change does not touch
+  fails, report it and go on. Never test against his data or his
+  server on port 1730, and write nothing under 'data/jeff'. Do not
+  stop or start a running server of the team's; 'cargo build
+  --release' I run after you.

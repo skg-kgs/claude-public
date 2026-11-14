@@ -1,0 +1,10 @@
+title: Have a save whose redraw waits on a privacy challenge say its hides when the redraw is released.
+pid: 15cdb541-1231-4ecd-b155-3e816b133763
+body: |2-
+  Sue, 2026-11-14, left out of b534230e for its cost: such a save
+  writes its hides and says nothing of them. Mending it touches
+  'update_views_after_save' and each client's release handler. Also
+  unreported, and rarer: what merges, restores and the propagation of
+  a deletion hide. Her note "the hide report as built: each choice,
+  why, and which were Jeff's", port 1773, holds it. Sue's, with Cleo's
+  notes on its reading list; Jeff is told of the gap in the news.

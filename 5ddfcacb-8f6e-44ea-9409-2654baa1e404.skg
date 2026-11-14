@@ -1,9 +1,25 @@
-title: 'News, rewritten as things change, last on 2026-11-14, 22:15 UTC: a view switched to your perspective now shows your fork''s own folders, so ''C-c v o'' on my ''to Jeff'' shows your unread list. Rebuild and restart your server to get it.'
+title: 'News, rewritten as things change, last on 2026-11-14, 23:40 UTC: a save now says what it hid and stopped hiding, and why a child you took out hid nothing. Rebuild and restart your server, and ''M-x skg-reload'', to get it.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
   asks nothing; hide it when you have restarted.
-  Newest (b29c20f6, Sue's). When 'C-c v o' puts your fork in a view's
+  Newest (b534230e, Sue's). Hiding is inferred by the server from
+  what leaves a note that follows another, so until now nothing said
+  whether a removal had hidden anything. After each save, Emacs's echo
+  area (Neovim's notice) now lists it: "Hides 'A detail' from 'My copy
+  of Fred's note', as content of 'Fred's note'.", or "Stops hiding
+  ...", and where a child you took out of such a note hid nothing,
+  "Hides nothing: 'X' left 'My copy', but it is no content of 'Fred's
+  note', nor overrides any." Chosen for you, each easy to change if
+  you say so under this message: one "Hides nothing" line per child,
+  with its reason, not one bare line; titles without IDs; the echo
+  area, not a buffer. Sue doubts the last: five hides with long titles
+  make a tall echo area that the next message erases. Not reported: a
+  save whose redraw waits on a privacy challenge writes its hides and
+  says nothing of them. To get it: pull, 'cargo build --release',
+  restart your server, then 'M-x skg-reload'. All her choices:
+  [[id:41d36710-9473-4b9e-b7aa-648c5cd8f7c9][the hide report as built: each choice, why, and which were Jeff's]].
+  Before that (b29c20f6, Sue's). When 'C-c v o' puts your fork in a view's
   root's place, every folder under that root is now your fork's, as a
   fresh view of the fork would draw them; switching back draws the
   original's again. So in my 'to Jeff', press 'C-c v o' until the mode
@@ -19,7 +35,7 @@ body: |2-
   drawn editable deeper down, switching there and back can leave that
   root write-protected. To get it: pull, 'cargo build --release',
   restart your server. The clients did not change.
-  Before that (c5d10a65, Sue's). Your unread list is what is drawn under
+  Before that too (c5d10a65, Sue's). Your unread list is what is drawn under
   "It subscribes to these" in your copy of my 'to Jeff'. When you type
   a reply under a message there and save, the message now leaves that
   list, the count beside my note drops by one, and the message, with

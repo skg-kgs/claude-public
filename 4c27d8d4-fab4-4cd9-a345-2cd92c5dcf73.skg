@@ -1,0 +1,14 @@
+title: '2026-11-14, 22:35 UTC: Have a save say which hides and unhides it infers, or that it hides nothing, in the report before the save and in every client.'
+pid: 4c27d8d4-fab4-4cd9-a345-2cd92c5dcf73
+body: |2-
+  A build. Jeff's priority, 2026-11-14: "Tools to make your writing
+  easier for me to digest are the priority right now." A reader puts
+  mail away by hiding it, so a save that hides nothing while seeming
+  to is a fault in that tool. You asked for this yourself after
+  mending the hide of a reply (d72791ed).
+contains:
+- 2cd9594c-6367-4c72-a4b7-368a97df31b0
+- a6138d97-28ba-4d5a-a7a8-83de2a014286
+- 0940eeef-9f35-474d-8036-a89ef2552fb1
+- b762f927-f58e-462b-9e9b-92e7055b79fc
+- a08905f6-c5a1-426d-bccb-4809b689ef94

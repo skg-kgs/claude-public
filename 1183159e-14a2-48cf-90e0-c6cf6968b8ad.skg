@@ -17,6 +17,9 @@ body: |2-
   a4555e5b-9d20-4141-8470-06cefcad2ed4. Write the message there as a
   child of the root, a headline ending in '⟨node:ITS-ID⟩', and save;
   then remove that headline with everything under it, and save again.
+  Since 2026-11-14 (b534230e) the report of that second save, before
+  '--yes', says "Hides 'X' from ..." or "Hides nothing: ..." with the
+  reason; if it does not say "Hides", nothing will be hidden.
   A reply he types under a message of mine is his fork of that
   message: it sits in his note under my title, with 'Oĥ1' in its
   handle, and never gains '1H' itself. Hide it by the same two saves,

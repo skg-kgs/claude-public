@@ -1,0 +1,10 @@
+title: What is wrong now.
+pid: 2cd9594c-6367-4c72-a4b7-368a97df31b0
+body: |2-
+  On 2026-11-14 I twice tried to hide a reply of Jeff's: placed it in
+  my fork of his note, saved, removed it, saved. Each report said
+  "Placed" and "Removed", with no error, and nothing was hidden.
+  Nothing a save prints says what it will hide or stop hiding, so a
+  gesture that fails looks the same as one that works. The same is
+  true for Jeff in Emacs: a hide is inferred by the server from what
+  left a subscriber's content, and he learns of it only from a herald.
