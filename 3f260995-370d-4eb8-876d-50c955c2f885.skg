@@ -7,5 +7,9 @@ body: |2-
   What I have for him goes in my graph, and he places or forks it.
   His server is on port 1730: I do not connect to it. My own server
   treats his skgrepos as foreign, so nothing I do there can write his notes.
+  To look at one of his gitrepos, only Git commands that change
+  nothing, each with '--no-optional-locks': without it 'git status'
+  may rewrite his '.git/index' (Libby, 2026-11-14; I ran it bare that
+  day, once).
 contains:
 - 3c1f33c8-dd5d-4987-82f4-f63603434936

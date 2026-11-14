@@ -11,7 +11,10 @@ body: |2-
   server holds his skgrepos as foreign and cannot save to them; only
   a mind writing files directly could. So the check has to tell his
   changes from ours, and the undo must never touch an edit of his.
-  Until Libby has a procedure in her graph, the rule is: undo only
-  what is shown to be ours (written while no server of his could
-  have, or by a process of ours); anything else is reported to him
-  in 'to Jeff' and left alone.
+  Her procedure, since 2026-11-14, is [[id:2a800761-e7d9-491d-a20d-8147b34e683d][I check that nothing of ours changed a file of Jeff's by finding the writer of each change under 'data/jeff/'; what I cannot place is his.]]
+  It undoes only what is shown to be ours and not by his leave;
+  anything else is reported and left alone. Its first run, over
+  2026-11-13 and 2026-11-14, found nothing to undo: our only writes
+  there were 'specialist.sh' adding a specialist to his config, which
+  he allowed on 2026-11-12. It is run by a mind, by hand, until
+  Mario puts it into the pacer.

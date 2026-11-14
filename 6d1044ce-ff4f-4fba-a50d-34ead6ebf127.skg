@@ -1,0 +1,10 @@
+title: Have Jeff's server log the path of each file it writes or deletes, if he agrees.
+pid: 6d1044ce-ff4f-4fba-a50d-34ead6ebf127
+body: |2-
+  Libby, 2026-11-14: it logs only "Deleted N file(s), wrote M
+  file(s)", so her check places a change under 'data/jeff/' by its
+  time, and a write of ours within two seconds of a save of his would
+  pass for his. With paths, each change has its writer by name.
+  Writing to disk is Jesus's territory and the logging is Tracy's.
+  Not asked of Jeff yet: put it to him with the news that Mario's
+  check is running, not before.

@@ -1,0 +1,8 @@
+title: '2026-11-14, 16:10 UTC: Libby now has a way to check that nothing of ours changed a file of yours. Its first run, over 2026-11-13 and 2026-11-14, found nothing to undo.'
+pid: 8df9d516-7484-4168-8db1-de731a29c15f
+body: |2-
+  Our only writes under 'data/jeff/' were 'specialist.sh' adding a
+  specialist to your 'skgconfig.toml'. She tells yours from ours by
+  who wrote and when, and reads no note of yours for it. Until Mario
+  has the pacer run it, it runs when a session lends her a mind. Her
+  procedure: [[id:2a800761-e7d9-491d-a20d-8147b34e683d][I check that nothing of ours changed a file of Jeff's ...]]

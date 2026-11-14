@@ -1,9 +1,10 @@
-title: Tend Vic's, Cleo's, Tay's and Libby's graphs after the commit of the processed, one at a time, and carry three things to their owners.
+title: Tend Vic's, Cleo's and Tay's graphs after the commit of the processed, one at a time, and carry three things to their owners.
 pid: 16d00d65-c942-44b4-9c17-8106e8aefb4c
 body: |2-
   Both missions of Vic's plan 75da3bb2-881a-48cf-94bd-be487db9604c
   are built (3cc16444, 4b340125, b8329155, 299e60e7). Reports are in
-  each one's 'to Claude', dated 2026-11-14.
+  each one's 'to Claude', dated 2026-11-14. Libby's own graph was
+  tended on 2026-11-14, before her mission on Jeff's files.
   - For Vic, from Cleo's report: her "For the plan" lines; the
     server's write of the Git index loses Git's guard on a file
     changed in the same second, so 'git status' can call a left-out

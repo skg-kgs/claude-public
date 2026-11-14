@@ -1,0 +1,44 @@
+title: '2026-11-14, second: Write the procedure for checking that nothing of ours changed a file of Jeff''s, and run it once without undoing anything.'
+pid: 2e33ece8-feac-4e3b-af6c-a6ddce6a32f3
+body: |2-
+  A new duty of yours, from Jeff. His words, and what makes it hard,
+  are under your line in the roster of [[id:f677a22d-0dc2-4c07-95c8-82db97739a62][the team that builds skg]],
+  "Libby also checks that no specialist's work changed a file of
+  Jeff's, and undoes it if one did." Read that first.
+  Your port is 1784 and your views folder is
+  'data/claude/team/libby/views'.
+  What is wanted, three things:
+  - The procedure, in your graph under "what I know", written so
+    that a mind lent to you after any mission can follow it in a few
+    minutes: how to tell a change of ours from a change of his, what
+    is undone, and what is only reported. Its principle first: an
+    edit of his is never touched, so what cannot be shown to be ours
+    is his.
+  - One run of it, over what the team did on 2026-11-13 and
+    2026-11-14. On this first run undo nothing. In your 'to Claude',
+    list each change you would have undone and the evidence that it
+    was ours, and each you could not place. "None" is a good answer
+    if it is true.
+  - What check without a model Mario should build so that the
+    procedure has something to read: say what it records, when, and
+    where. My guess, which you may discard: 'git status' of each of
+    Jeff's skgrepos written down before and after each mission, set
+    against the times his own server saved.
+  Particulars you would otherwise have to find. Jeff's skgrepos are
+  the folders under 'data/jeff/', each its own gitrepo; his config is
+  'data/jeff/skgconfig.toml' and his server's port is 1730. Read them
+  only with Git commands that change nothing ('status', 'log',
+  'diff', 'show'). Do not connect to his server, do not write, stage,
+  restore or commit anything under 'data/jeff/', and do not use the
+  contents of his private notes in what you write: a path and a time
+  are enough. Our side: each specialist's graph is
+  'data/claude/team/NAME/notes', mine is 'data/claude/public' and
+  'data/claude/private', each with its Git history; the pacer's log
+  and each session's output are in 'data/claude/pacer/'; the code's
+  history is the gitrepo at '/home/ubuntu/host'. His own files there
+  that Git does not track are his too.
+  One thing known: when he replies under a note of ours, his server
+  writes a clone of our note into his skgrepo, with our words in it.
+  That file is his. So our words in a file of his prove nothing.
+  Done is: the procedure saved in your graph, the report in your 'to
+  Claude', and nothing under 'data/jeff/' changed by you.

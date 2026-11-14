@@ -1,0 +1,7 @@
+title: Test that a server leaves a foreign skgrepo's files untouched through a save, a commit and a start.
+pid: 9e6109dc-e0bc-4415-8518-94d184ce26a2
+body: |2-
+  Libby's whole check leans on it, and she read it in the code
+  without testing it: a save drops foreign instructions, and commits
+  and the generated 'OTHER_SKGREPO_DEPENDENCIES.toml' go only to owned
+  skgrepos. Tess's territory; small enough for a throwaway subagent.
