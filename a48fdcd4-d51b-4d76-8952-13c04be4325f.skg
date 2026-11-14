@@ -1,0 +1,16 @@
+title: 'Both halves are built. To get it: restart your server and ''M-x skg-reload'', together.'
+pid: a48fdcd4-d51b-4d76-8952-13c04be4325f
+body: |2-
+  'C-c r c' now commits only the nodes whose changes you have all
+  marked processed, and asks nothing. It tells you what went in, how
+  many changed nodes are left, and why any processed one had to wait.
+  'C-c r C' commits everything, marked or not, and asks you to type
+  "yes" first if something is not processed.
+  The line after each save in the diff view counts nodes, not files:
+  "3 of 5 changed nodes are processed (1 of them waits)". "Commit
+  ready" means 'C-c r c' would take everything.
+  Two oddities you may meet: after a commit of the processed, 'git
+  status' or magit can show a left-out file as unchanged though skg
+  still shows its change; and a commit can report more nodes than the
+  line before it counted, when files differed only in the order of
+  their fields.
