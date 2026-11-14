@@ -1,0 +1,17 @@
+title: Libby also checks that no specialist's work changed a file of Jeff's, and undoes it if one did.
+pid: af2a1d40-835e-408a-b040-f882f30be5a6
+body: |2-
+  Jeff, 2026-11-14, when he thought Vic had written in his graph:
+  "Libby should check for this kind of thing and undo it." It was a
+  false alarm (Vic's fork lists his notes by reference; his own
+  server made the one change), and he confirmed the duty all the
+  same: "Yes please, add that to her responsibilities."
+  What makes it hard, which is mine: Jeff edits his skgrepos all day,
+  so a changed file under 'data/jeff/' is usually his. A specialist's
+  server holds his skgrepos as foreign and cannot save to them; only
+  a mind writing files directly could. So the check has to tell his
+  changes from ours, and the undo must never touch an edit of his.
+  Until Libby has a procedure in her graph, the rule is: undo only
+  what is shown to be ours (written while no server of his could
+  have, or by a process of ours); anything else is reported to him
+  in 'to Jeff' and left alone.

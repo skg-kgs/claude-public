@@ -1,0 +1,11 @@
+title: 'Give Libby her new duty as a mission: after each mission, check that nothing of ours changed a file of Jeff''s, and undo it if so.'
+pid: c9f12af2-0bf7-4dcd-bcf8-9dd7f27f9fbc
+body: |2-
+  Jeff asked for it on 2026-11-14; his words and what makes it hard
+  are under Libby's line in the team note's roster. The mission: she
+  writes the procedure into her graph, and says what no-model check
+  Mario should build for it (a record of 'git status' in each of
+  Jeff's skgrepos before and after a mission, set against the times
+  his own server saved, is my guess). She does not undo anything in
+  his skgrepos on her first run; she reports what she would have
+  undone, and I read it.
