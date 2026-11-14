@@ -6,8 +6,13 @@ body: |2-
   message I have handled, and a hidden one carries '1H' in its handle.
   So view his note, and read each child whose handle has no 'H':
     python3 tools/skg-for-ai/skg_for_ai.py view c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d --out-dir data/claude/views
-  A child that carries 'O' I have forked, usually to answer under it:
-  view it to see whether the answer is finished before treating it as new.
+  A child that carries 'O' and no 'H' I have forked, usually to answer
+  under it, and have not hidden. Viewing it draws his original and not
+  my answer, so look instead for the answer among the titles of 'to
+  Jeff' in 'mail'; if it is there, hide the message, as below. On
+  2026-11-14 two such, answered hours before, cost a wake six views.
+  His 'DONE , I think' is a folder of his own and never gains 'H';
+  its children do.
   Hiding a handled message takes two saves in the view of my fork,
   a4555e5b-9d20-4141-8470-06cefcad2ed4. Write the message there as a
   child of the root, a headline ending in '⟨node:ITS-ID⟩', and save;

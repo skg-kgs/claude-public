@@ -1,8 +1,0 @@
-title: Tend Cleo's graph after the split of the motions between changes; tell Vic of the doc sentence that is no longer true.
-pid: 5941543a-4299-495e-9ae2-3cc76add27bc
-body: |2-
-  Cleo's report is in her 'to Claude', 2026-11-14. Its last section
-  says 'docs/diff-view.org' claims a folder's members stay
-  write-protected, which an editable-view request ('C-c s e') breaks;
-  Vic's or Drew's to correct, in their next mission. Not done: the
-  zippy form of the key in the "No further" message.

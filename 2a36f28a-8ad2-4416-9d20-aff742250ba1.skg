@@ -7,3 +7,14 @@ body: |2-
   Libby also found one duty left from the finished plan, which the
   plan's link names: the fallback to the old marks file is still in
   'server/types/misc.rs'. Ending it is a small build of Vic's.
+  Its three reports on the commit of the processed were absorbed and
+  deleted on 2026-11-14, and what the two builds left open is a child
+  of mission 2 in its plan, 75da3bb2-881a-48cf-94bd-be487db9604c: have
+  it read that child and say which of the open things it would mend.
+  Two are faults a user can meet: "Nothing is processed" said untruly,
+  and 'git status' calling a left-out file unchanged.
+  One sentence of 'docs/diff-view.org' is no longer true, by Cleo: it
+  says a folder's members stay write-protected, and an editable-view
+  request ('C-c s e') makes one editable. Vic's to correct, or Drew's.
+  A section move as a change that can be marked waits on Jeff's "yes"
+  under the first message of 'to Jeff'; it is Vic's mission when he says.
