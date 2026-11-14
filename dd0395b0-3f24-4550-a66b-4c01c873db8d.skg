@@ -1,0 +1,11 @@
+title: Smaller things.
+pid: dd0395b0-3f24-4550-a66b-4c01c873db8d
+body: |2-
+  - A deleted note's ghost is visited, not skipped, since its
+    relationship may be drawn nowhere else.
+  - In zippy mode the message names 'C-c r n C' though the key there
+    is 'r n C'.
+  - 'docs/diff-view.org' says a folder's members stay
+    write-protected; 'C-c s e' makes that untrue. Vic will correct
+    the doc or forbid the key there; tell me which you want if you
+    care.

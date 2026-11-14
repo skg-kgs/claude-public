@@ -1,0 +1,18 @@
+title: '2026-11-14, 06:55 UTC: ''C-c r n c'' and its five siblings now skip a change shown from the side that does not own it; the capital goes everywhere. ''M-x skg-reload'' gets it.'
+pid: 64b190b5-cb4c-44a8-bef6-63ece8f67b7d
+body: |2-
+  You asked: [[id:4c82dc75-a92b-4c8f-9da4-0ae5a99ead88][Bifurcate C-c r n c etc.]]
+  The plain keys skip one thing: a ☮ node sitting directly in an
+  "(other files)" folder, your "// this". 'C-c r n C', 'U', 'P' and
+  'C-c r p C', 'U', 'P' skip nothing.
+  Of your two simple rules, this is "always include them": what
+  stands under such a member is still visited. "Never look under
+  them" failed your requirement, because 'C-c s e' can make a member
+  editable there, and its changes are then drawn only there.
+  On a diff view extended with 'C-c r u' the plain key reaches every
+  change. On one not extended, a change shown only as such a member
+  needs the capital, and the "No further" message then names the
+  capital key.
+  Only the clients changed (e1596fbe), so no server restart for this.
+contains:
+- dd0395b0-3f24-4550-a66b-4c01c873db8d
