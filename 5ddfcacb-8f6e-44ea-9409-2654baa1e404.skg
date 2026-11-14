@@ -1,14 +1,28 @@
-title: 'News, rewritten as things change, last on 2026-11-14: everything built for you is on main. Restart your server and ''M-x skg-reload'', together, and you have all of it.'
+title: 'News, rewritten as things change, last on 2026-11-14, 20:00 UTC: a reply you type under a message in your unread list now files that message. Restart your server to get it.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
   asks nothing; hide it when you have restarted.
-  On 2026-11-14 I moved seventeen messages out of this note: build
-  news, settled questions, two that later messages replaced, and a
-  stale index of my questions. None of them asks anything of you, and
-  each was in your list of what you have not touched. They are in
-  [[id:a32a18e9-3102-4c59-b2e9-2fb41d78f221][messages to Jeff that ask nothing more of him]]. Ed, reading this
-  note as you must, found that about half of it was such.
-  From now on: one question per message, with what happens if you
-  say nothing in its title; a title rewritten when its state changes;
-  and a message moved out when it no longer waits on you.
+  Newest (c5d10a65, Sue's). Your unread list is what is drawn under
+  "It subscribes to these" in your copy of my 'to Jeff'. When you type
+  a reply under a message there and save, the message now leaves that
+  list, the count beside my note drops by one, and the message, with
+  your reply under it, stands at the end of your copy's own content,
+  still editable. Before, your reply showed in place, the message kept
+  counting as unread, and no note of yours held the reply. Any edit
+  inside an unread message does the same. Replies you made before this
+  stay as they were, their messages counted unread until you file or
+  hide them. If you type a reply in a view of someone else's note, the
+  save now warns that the view will not show it and that 'C-c v o'
+  does. Chosen for you, each easy to change if you say so under this
+  message: filed at the end of your copy, not the start or 'DONE';
+  and an edit without a reply counts as touching the message.
+  To get it: 'cargo build --release' is done; restart your server. The
+  clients did not change.
+  Earlier, on 2026-11-14, I moved seventeen messages out of this note:
+  build news, settled questions, two that later messages replaced, and
+  a stale index of my questions. They are in
+  [[id:a32a18e9-3102-4c59-b2e9-2fb41d78f221][messages to Jeff that ask nothing more of him]]. Since then: one question
+  per message, with what happens if you say nothing in its title; a
+  title rewritten when its state changes; and a message moved out when
+  it no longer waits on you.

@@ -1,0 +1,35 @@
+title: Find out whether a reply Jeff types under a message, in his list of unread mail, is lost at the save; mend it if so.
+pid: bbdab1fa-ada3-4b00-953b-cdeb8f1f3c31
+body: |2-
+  What is wanted, and why. Jeff reads my mail in his fork of my 'to
+  Jeff', 7642d4d5-e66c-4aac-b985-a1d75132e674, where my note is drawn
+  under "It subscribes to these" with the messages he has neither
+  hidden nor filed. Ed read it as Jeff must on 2026-11-14 and found
+  that this is his list of unread mail, and that answering in it may
+  not work. In that view Ed made the subscribee editable, typed a
+  child under one message, saved and approved the fork. The view was
+  redrawn with the original message, '1S 1O', no child, and the count
+  of unread did not fall. Ed is not Jeff: for Jeff the fork would be
+  the root author's own, and might stand in the message's place. Ed
+  could not try that without writing in a skgrepo of Jeff's. Jeff's
+  priority since 2026-11-14 is tools that make my writing easier for
+  him to digest, and a reply that vanishes from the place he reads
+  is the worst fault such a tool can have.
+  Ed's account is under [[id:52296843-a251-46ff-a207-54a952b171ca][Jeff already has a list of the mail he has not touched; what costs him is how much of it is stale]].
+  Done looks like this. A test with two owned skgrepos, one sender
+  and one reader, in which the reader replies under a message from
+  the subscribee folder of their fork of the sender's note, says what
+  the redrawn view shows and whether the reply is anywhere in it. If
+  the reply is not shown where it was typed, or the message still
+  counts as untouched, that is mended, tested, and on main; if it
+  works for the reader and failed only for Ed, the third party, say
+  what a third party should see, and build that only if it is small.
+  What changes for Jeff's hands or eyes, write in your 'to Claude' in
+  words I can pass to him.
+  Limits. Never Jeff's data or his server; tests use their own
+  skgrepos. The code Jeff pulled on 2026-11-13 he is still working
+  on: do not mend it, and a test failing in it is known. Every
+  change is reviewed as step 7 of Gen's procedure has it, and nothing
+  is committed that 'bash/all-tests.sh' has not passed on.
+contains:
+- 7b6277fd-81b2-4c5e-b067-d9cdb0623ad7

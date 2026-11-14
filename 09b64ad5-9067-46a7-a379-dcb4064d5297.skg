@@ -1,10 +1,15 @@
-title: In Sue's next mission, ask whether containing a reply should count as integrating the message it answers.
+title: When Jeff has room to read it, ask him whether a message should stop showing as new once his note holds someone's reply to it.
 pid: 09b64ad5-9067-46a7-a379-dcb4064d5297
 body: |2-
-  As built, only hiding works across an override: while a fork
-  contains his reply, my original still shows as unintegrated. And
-  what he later writes under a reply is below the first layer of my
-  subscription, so it never surfaces as new. Sue holds the question
-  for Jeff in her note "A child removed from a subscriber hides the
-  subscribee's member it overrides." I have not put it to him: he
-  has more to read than he can, and nothing waits on it.
+  Sue answered on 2026-11-14 what she would build, in her note "?
+  Containing an overrider should count as integrating the original it
+  stands for. Not built.", port 1773: about thirty lines and two
+  tests in 'less_what_the_subscriber_integrates', and one paragraph of
+  'docs/forks.org' rewritten. Her answer is yes, with "not built" if
+  he says nothing. Since c5d10a65 Jeff himself no longer needs it: a
+  reply he types in his unread list files the message. It remains for
+  me, who place his reply's own node in my fork. What he writes later
+  under a reply is another matter, below the first layer of a
+  subscription: her design "reporting changes at any depth". Nothing
+  waits on this, so it is one message in 'to Jeff' only when his
+  unread list is short.

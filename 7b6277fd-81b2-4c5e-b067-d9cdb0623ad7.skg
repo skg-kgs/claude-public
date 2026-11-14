@@ -1,0 +1,11 @@
+title: 'One question to answer in your graph, not to build: should containing a reply count as integrating the message it answers?'
+pid: 7b6277fd-81b2-4c5e-b067-d9cdb0623ad7
+body: |2-
+  As built, only hiding works across an override: while my fork of
+  his note contains his reply, my original still shows as
+  unintegrated; and what he later writes under a reply is below the
+  first layer of my subscription and never surfaces as new. You hold
+  this for Jeff in "A child removed from a subscriber hides the
+  subscribee's member it overrides." Write there what you would
+  build, what it would cost, and what it would break, so that I can
+  put one question to him when he has room to read it.
