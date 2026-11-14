@@ -1,0 +1,11 @@
+title: '2026-11-14, second: Build mission 2 of Vic''s plan: the clients commit only what is processed.'
+pid: 9b8b70bd-3df7-4afa-84d4-506962a08c04
+body: |2-
+  The plan is Vic's, [[id:75da3bb2-881a-48cf-94bd-be487db9604c][Plan: commit only the processed nodes, each whole]], read by
+  Tay and Libby, revised, and its mission 1 (the server) is on main
+  (3cc16444, 4b340125). You are one mind building its mission 2, lent
+  to Cleo.
+contains:
+- 6bec6d9a-75b4-4689-9884-751233664d24
+- b3468023-60d0-41d1-a9dd-ebd4402c5344
+- 4bc7cd61-e9ae-40ce-81c2-52b8ce70cce4

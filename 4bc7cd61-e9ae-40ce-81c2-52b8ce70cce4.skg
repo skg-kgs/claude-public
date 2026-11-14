@@ -1,0 +1,13 @@
+title: What you may not touch, and what I want back.
+pid: 4bc7cd61-e9ae-40ce-81c2-52b8ce70cce4
+body: |2-
+  Nothing of Jeff's: not his server (port 1730), nothing under
+  'data/jeff/', none of the untracked files in the code repo. This
+  mission commits: every test and hand run commits in a throwaway
+  gitrepo. If you change the server, 'cargo build --release' last and
+  say so.
+  A fresh subagent reviews the whole change before you finish. In
+  your 'to Claude': commits, tests seen passing with counts, the
+  reviewer's findings, each decision in a line, what is not done,
+  "For the plan" lines for Vic if anything in it is now untrue, and
+  three lines for Jeff in his words.

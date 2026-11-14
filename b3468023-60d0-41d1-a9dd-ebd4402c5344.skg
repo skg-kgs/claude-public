@@ -1,0 +1,21 @@
+title: What to build.
+pid: b3468023-60d0-41d1-a9dd-ebd4402c5344
+body: |2-
+  Mission 2 as the plan writes it: 'C-c r c' sends the field and so
+  commits only the processed nodes; 'C-c r C' commits everything
+  ('rc' and 'rC' in Neovim; the AI reader's 'commit' and
+  'commit --all'); a line for each answer the wire can give,
+  'waiting' above all, said so that Jeff can tell what was held back
+  and why; the line after a save counting nodes, not files; the dead
+  'already-staged' code and tests removed; 'docs/COMMANDS*.org', and
+  the two places in 'docs/glossary.org' Vic names.
+  Jeff was asked two things and has not answered; build what silence
+  gives, which is the above. The user's rule, to be the first
+  sentence of the command's doc: "C-c r c commits every node whose
+  changes are all processed, except one that needs a node whose
+  changes are not."
+  The team's own tools commit through the AI reader: check what
+  'tools/team/' and the specialists' home notes call, and keep
+  'commit "MSG" --yes' committing everything a specialist saved, or
+  change them in the same commits, so no specialist's "commit as
+  left" silently commits nothing. Say which you did.
