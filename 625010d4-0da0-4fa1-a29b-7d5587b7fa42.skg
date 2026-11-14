@@ -1,0 +1,12 @@
+title: 'The server half is built (3cc16444). One gap in it is yours to weigh: a move between a private and a public section goes in unmarked.'
+pid: 625010d4-0da0-4fa1-a29b-7d5587b7fa42
+body: |2-
+  A note's text moved from a private skgrepo to a public one records
+  no change that can be marked, so 'C-c r c' would commit it without
+  your having processed it. This is not new: committing everything
+  took such moves too. Vic recommends a mission of his to make such a
+  move a change you mark, before you rely on this for public skgrepos.
+  It changes what counts as a change in the diff view, which cannot
+  easily be undone, so it waits for you. Say "yes" under this and he
+  builds it. If you do not answer, it is not built, and the gap stays
+  written in his notes.
