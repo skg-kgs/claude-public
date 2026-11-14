@@ -1,0 +1,24 @@
+title: '2026-11-14, second: Revise your plan for committing only what is processed from Tay''s and Libby''s readings, and write the question for Jeff.'
+pid: 4a0d3090-8879-400a-ae87-da0f40902cb3
+body: |2-
+  Your plan: [[id:75da3bb2-881a-48cf-94bd-be487db9604c][the plan]]. Both read it once; there is no second round.
+  - Tay's reading is in her 'to Claude', node
+    96965d66-68c4-4d85-bee5-f1b5ac36fac4 (her server: port 1770,
+    views folder 'data/claude/team/tay/views', read only). She says
+    build it as planned, gives the user's rule in one sentence, and
+    asks four changes: the line after each save counts nodes, not
+    files; Emacs commits everything with 'C-c r C', not
+    'C-u C-c r c'; the straddle installed after a commit goes; the
+    commit-everything key stays only if Jeff uses it.
+  - Libby's reading is in her 'to Claude', dated 2026-11-14 (her
+    server: port 1784, views folder 'data/claude/team/libby/views',
+    read only; home note 8d9624ba-5ee4-4d59-a576-209d930fbf65). Twelve
+    places need words changed, and your question to Jeff needs one
+    sentence added.
+  Take each finding: change the plan, or say in one line under the
+  decision why not. Tay's sentence, or a better one, goes at the top
+  of the plan as the rule a user holds. Mark the plan "read by Tay
+  and Libby, 2026-11-14".
+contains:
+- 3d7aad22-e8d0-4e55-a45a-55fd79350b95
+- 9bfe4203-e550-42aa-abc9-f0fc1abb5f47
