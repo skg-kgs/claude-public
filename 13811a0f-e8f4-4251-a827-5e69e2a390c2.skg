@@ -1,0 +1,10 @@
+title: Choices made for you, each with the other way. Say a word under any to change it.
+pid: 13811a0f-e8f4-4251-a827-5e69e2a390c2
+body: |2-
+  - An author whose overrides would change nothing in the buffer is
+    skipped. The other way: list every author with a note in it.
+  - A perspective is named by its first skgrepo in your config, so I
+    am "claude-public's overrides". The other way: names of people,
+    which the config does not hold; that would need a line per owner.
+  - A replaced root keeps the buffer's name and its place; cycling
+    back restores the original.

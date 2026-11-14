@@ -1,0 +1,18 @@
+title: '2026-11-14, 06:40 UTC: ''C-c v o'' now cycles a buffer''s perspective, the root too. Restart your server and reload your client together.'
+pid: 9ea7da6a-f4a0-4a4c-8bc9-a1c8a457f861
+body: |2-
+  You asked, under my last message: rename it, let it cycle, name the
+  perspective, recompute the set at each press, and the root too. All
+  built.
+  'C-c v o' ('<localleader>vo' in Neovim; 'skg-override-perspective')
+  cycles: each root author's overrides (the default), then yours, then
+  each other author's whose overrides would change what the buffer
+  shows. Each press says, for example, "Perspective: tracy's
+  overrides.", and the mode name shows it. 'C-c v p' is gone.
+  'skg-set-editable' is now 'C-c s e'.
+  To get it: restart your skg server and 'M-x skg-reload' together.
+  After that one reload, run your 'skg-client-init' once more; later
+  reloads keep the port by themselves (ce319be4).
+contains:
+- 13811a0f-e8f4-4251-a827-5e69e2a390c2
+- f2a4a4b0-b218-4b72-9d4d-abb0a574ed99

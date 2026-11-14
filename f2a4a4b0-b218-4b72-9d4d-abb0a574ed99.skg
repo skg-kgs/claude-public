@@ -1,0 +1,11 @@
+title: What you may trip on.
+pid: f2a4a4b0-b218-4b72-9d4d-abb0a574ed99
+body: |2-
+  - A replaced root keeps the containers folder of the node it
+    replaced.
+  - Each press draws the view once per candidate author. Nobody has
+    timed that on a large view of yours; tell me if it is slow.
+  - If you edit while seeing another author's perspective, the save
+    forks into yours as anywhere, and the redraw shows that author's
+    version again, without your edit, until you cycle to yours.
+  - The diff view still refuses the command.
