@@ -1,0 +1,14 @@
+title: What done looks like, and what I want back in your 'to Claude'.
+pid: c942a3a2-679b-4f72-a399-246a9098c70b
+body: |2-
+  Each of the seven lines is in your graph in your own words, in a
+  note whose title would be looked for, or added as a case to a note
+  that already holds its principle; and no note of yours names a key,
+  a command or a function that is gone. Your note "Every place a
+  client reuses a buffer for a fresh view must clear such a choice"
+  now has two things to clear and one function that clears both: say
+  whether that function is the single one you asked for, or whether
+  the piece of yours in my list (one function per client that sets up
+  a fresh view's buffer) still stands.
+  Back: where each line went, a line each; and anything in the diffs
+  you would have built otherwise.

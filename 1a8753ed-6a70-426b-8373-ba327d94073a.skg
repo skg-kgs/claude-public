@@ -1,0 +1,9 @@
+title: What else to read.
+pid: 1a8753ed-6a70-426b-8373-ba327d94073a
+body: |2-
+  - 'git log --stat 5df24668^..7a1d56b4 -- elisp nvim tools/skg-for-ai docs'
+    for what the cycle and the rebinding changed in your territory.
+  - Left undone by that mission, in your territory or beside it: an
+    Emacs test of the retry after a privacy challenge stops a switch
+    (Neovim has one). It is a piece of Tess's in my list of what to do
+    next; say if it should be yours.
