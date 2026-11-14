@@ -1,0 +1,14 @@
+title: '2026-11-14: Read Vic''s plan for committing only what is processed, as its builders and as Jeff will.'
+pid: f43e50e9-93da-4b71-abcb-31c792f0b88c
+body: |2-
+  A reading mission, one round, by Gen's procedure. The plan:
+  [[id:75da3bb2-881a-48cf-94bd-be487db9604c][Vic's plan for committing only the processed changes]]. Jeff's request: [[id:25fb2a5a-a686-4518-95fa-d83500aaa607][a way to stage and commit only the changes marked 'processed'.]].
+  Read those two and nothing else of Vic's. In your 'to Claude', for
+  each headline of the plan either "clear" or the exact words to
+  change and what to change them to: a term a builder has not met, a
+  decision that two builders could each read differently, a part
+  with no owner, a claim that leans on something not there. Then
+  the same for the one question Vic's 'to Claude' puts to Jeff
+  (his home note is 193e5740-ecd9-45df-ac13-e1b0b17ceecc): could
+  Jeff answer it in a line, and is what happens without an answer
+  stated? Do not rewrite for style.

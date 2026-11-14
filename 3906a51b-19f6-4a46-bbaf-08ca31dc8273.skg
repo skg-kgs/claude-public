@@ -1,0 +1,18 @@
+title: '2026-11-14: Read Vic''s plan for committing only what is processed: is it worth it, and how far should it go?'
+pid: 3906a51b-19f6-4a46-bbaf-08ca31dc8273
+body: |2-
+  A reading mission, one round, by Gen's procedure. The plan:
+  [[id:75da3bb2-881a-48cf-94bd-be487db9604c][Vic's plan for committing only the processed changes]]. Jeff's request: [[id:25fb2a5a-a686-4518-95fa-d83500aaa607][a way to stage and commit only the changes marked 'processed'.]].
+  Vic recommends committing whole nodes only, holding back a
+  processed node that would leave a relationship pointing at a node
+  the commit lacks, or half a merge, and checking before the commit
+  that the result reads back, validates and leaves exactly the
+  unprocessed changes. Part-node commits are left for later.
+  Read the plan and the request, and nothing of how Vic got there.
+  From what you hold of Jeff's taste, the new note on simple rules
+  included, say in your 'to Claude': whether each decision is one he
+  would want, where the plan goes further than he asked or stops
+  short, and whether the rule a user must hold in mind ("what gets
+  committed when I press it?") can be said in one sentence; write
+  that sentence. Quote the plan's words where you would change them.
+  Do not rewrite the plan.
