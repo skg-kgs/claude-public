@@ -1,0 +1,8 @@
+title: The limits.
+pid: 9b31db43-9037-4bc1-8ba9-f04f49880f57
+body: |2-
+  No code is changed, and nothing is built. Nothing is written in a
+  skgrepo of Jeff's or of another specialist, and nothing under
+  'data/jeff/' is opened as a file; his server, port 1730, is not
+  connected to. Tests, if you run any to see a behaviour, are run as
+  your map says, against fixtures and never a live server's data.

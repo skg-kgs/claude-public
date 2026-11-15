@@ -1,0 +1,19 @@
+title: 'The first question: what "not held here" would reveal.'
+pid: 6fb7f976-a4a8-457c-833c-cc0f8e41431f
+body: |2-
+  The server answers 'link statuses' for the links a view draws, and
+  the AI reader annotates a link whose target is absent "✗ missing".
+  A specialist's server loads Jeff's public skgrepo and not his
+  private ones, so his links into private notes read as a broken
+  graph. Cleo's action changes the words to "not held here" for
+  exactly the links marked "missing" now, in the AI reader only; it
+  is the one action of [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Cleo]]'s 'action subgraph', and the note is
+  [[id:ceadbb6a-5936-495a-8ed5-096f76a8e910][the AI reader writes "not held here" where it now writes "missing"]].
+  Cleo's claim is that the new words cannot reveal more, since they
+  mark the same links. Check it against the code, not against the
+  claim: what the server's answer distinguishes, whether a link to a
+  node in a skgrepo the server loads but a restriction hides is
+  answered differently from one it does not hold at all, and so
+  whether either wording lets a reader tell "exists and is hidden
+  from you" from "does not exist". That last is the question either
+  way: if the present answer already tells them apart, say so.

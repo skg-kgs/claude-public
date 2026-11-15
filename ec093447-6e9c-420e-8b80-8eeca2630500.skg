@@ -1,0 +1,20 @@
+title: 'The second question: what a fork tells the author of the original.'
+pid: ec093447-6e9c-420e-8b80-8eeca2630500
+body: |2-
+  When someone edits a note in a skgrepo that is foreign to them, skg
+  writes a clone in a skgrepo of theirs, which subscribes to the
+  original and overrides it. On this team that is how we answer Jeff,
+  and he reads by it. Ed, reading an account of why tools for groups
+  fail, found that those which made a disagreement visible were
+  dropped, and asks whether a person can fork a colleague's note
+  without the author learning who did, or that anyone did. Ed's note:
+  [[id:08c984d6-7955-45fe-9491-50465dd0e6e8][? A fork shows its author what the forker made of the note, and among people that visibility may be what keeps them from forking]].
+  What I want is what is so, as the code and the files stand: what
+  of a fork lands where its original's author can see it, and by what
+  route (the forker's skgrepo if it is shared, a herald on the
+  original, the subscribee and overrider folders, Git history); and
+  what a forker would have to do, today, for a fork to stay unseen.
+  Forks, subscriptions and overrides are [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]]'s, and its "what I
+  know" is the map of them: read there before reading the code. Do
+  not design a remedy. If one is plainly wanted, say what it would
+  have to hide, in a line.
