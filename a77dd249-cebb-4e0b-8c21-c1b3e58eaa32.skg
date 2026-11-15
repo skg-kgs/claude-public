@@ -1,17 +1,36 @@
-title: Move the two specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
+title: Move Tay's graph, the last specialist's that is left, into mine; then sort each moved graph by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
   in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's, Cleo's, Ed's and Sue's are done, on
+  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's, Cleo's, Ed's, Sue's and Gen's are done, on
   2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: gen 159, tay 359.
-  Neither is a part of the code: Gen's is how minds like these work
-  and Tay's is Jeff's taste, so each goes the short way, as Ed's did,
-  or under 'high topics'.
+  Left, with the count of notes on 2026-11-15: tay 359. It is no part
+  of the code: Tay's is Jeff's taste, so it goes the short way, as
+  Ed's and Gen's did, or under 'high topics', whose first note is my
+  fork of his 'judgment | wisdom | taste'.
+  Gen's, moved about 23:37 UTC, took five minutes after a reading:
+  the home, eight roots it only linked, and '/tmp/gen_move.py', which
+  is the short way as two saves: "what I know" retitled "How minds
+  like these work well alone and together: ...", the 'action
+  subgraph' moved under it, the three empty headlines ('from a dream,
+  to the others', 'to Libby', 'to Claude') deleted, and then the note
+  removed from the home, whose body links it. For Tay's, copy it and
+  change the home's ID, the title, the body and the names of the
+  empty headlines. Not sorted: its bodies say "I" and "my", its one
+  plan is not built, and its four notes behind the planning procedure
+  still link each other as "what I read" and "what I am unsure of".
+  Three things it cost. The loop that waits for a 'view' after killing
+  my server ran past two minutes although the server answered within
+  one: the reader's daemon had died with the server, so wait for the
+  port, start the daemon, and then try one 'view'. '/tmp/leftover.sh'
+  printed a line for each of 125 notes: pipe it through "grep 'UNDER:
+  $'" to see only the roots. And each root's save is first refused,
+  "strandeds confirmation", and then goes through by '--strandeds
+  reset', so a "nothing was written" line before "saved" is no fault.
   Sue's, moved about 23:28 UTC, took ten minutes beside a reading: the
   home, seven subtrees it only linked, one note that a fork of mine
   subscribes to (it moved like the rest, and the fork still draws),
