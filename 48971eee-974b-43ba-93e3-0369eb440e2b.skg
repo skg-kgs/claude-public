@@ -1,0 +1,13 @@
+title: In the first two days a build cost $11 to $17, a plan $4, a reading of the plan $1.40, and a wake of the coordinator $1.60 of Fable.
+pid: 48971eee-974b-43ba-93e3-0369eb440e2b
+body: |2-
+  A mission's cost here is its subagent's row and every row under it,
+  reviewer included, found by walking 'parent'. By the subscription's
+  weight (above): a build 0.10 to 0.16 of a five-hour window, a plan
+  0.04, a reading 0.013, a coordinator's wake 0.04. So a wake of the
+  coordinator weighs three readings of a plan, or a third of a build.
+  The missions these come from, row by row, and the spread within
+  each kind: [[id:3f7b6ae5-5f8a-4d97-b58d-12ad2e04eb94][The rows behind what each kind of mission cost on 2026-11-12 and 13.]]
+  They are two days of one team's work: figures to revise, not rates.
+contains:
+- 0afb6710-f470-4b1e-9883-e8f54c7fe003

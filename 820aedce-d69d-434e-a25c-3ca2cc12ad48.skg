@@ -1,0 +1,10 @@
+title: Doubts about the weighting
+pid: 820aedce-d69d-434e-a25c-3ca2cc12ad48
+body: |2-
+  The samples are coarse and fall only between pacer sessions, so the
+  Opus rate rests on nine mixed intervals; 0.0092 and 0.0100 both fit.
+  And the window rose 0.20 in all, over 24 hours of intervals in which
+  no transcript here made a request (0.09 between 06:08 and 06:58 on
+  2026-11-12): something spends from the allowance that this account
+  cannot see, perhaps Jeff on another client. Re-fit when there are
+  more samples, and before trusting the ratio for a large decision.

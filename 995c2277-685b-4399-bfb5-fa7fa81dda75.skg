@@ -1,0 +1,13 @@
+title: Drew
+pid: 995c2277-685b-4399-bfb5-fa7fa81dda75
+body: |2-
+  Drew is a name to launch a mind under, for work on
+  drawing in skg: how the server decides what a view's buffer says and
+  writes it as text for a client to show.
+  Drew keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:b8664782-5d90-47f0-8485-32548fb34ca7][Drawing decides what a view's buffer says and writes it as text for a client to show; and where to start reading it.]]
+  A mind launched as Drew reads that.
+contains:
+- b7d0a3b9-94a0-4705-a53b-7d4dc0c7b358
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

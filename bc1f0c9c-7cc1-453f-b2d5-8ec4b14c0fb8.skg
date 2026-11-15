@@ -1,0 +1,9 @@
+title: To measure it again
+pid: bc1f0c9c-7cc1-453f-b2d5-8ec4b14c0fb8
+body: |2-
+  The account has no per-request times, so read the transcripts:
+  'usage_of_each_request' in 'tools/team/spending_account.py' drops the
+  timestamp; keep each request's first record's 'timestamp', price it
+  with 'dollars_of_request', sum between consecutive "5h X used" lines
+  of the pacer's log, drop intervals where the fraction fell, and fit
+  rise = a * (Fable dollars) + b * (other dollars) by least squares.

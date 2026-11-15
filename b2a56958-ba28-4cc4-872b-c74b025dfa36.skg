@@ -1,0 +1,12 @@
+title: A wake spends about ninety cents of Fable reading itself in, so many short wakes cost more than a few longer ones.
+pid: b2a56958-ba28-4cc4-872b-c74b025dfa36
+body: |2-
+  Every pacer session starts at 24k tokens of context and ends at 55k to
+  107k (median 78k), most of it the graph read on waking. Its first ten
+  requests cost a median $0.89, $32.66 of the $61.40 the wakes spent
+  themselves. 60% of a wake's dollars are cache writes kept an hour, at
+  twice the input price; main sessions here keep their cache an hour,
+  subagents five minutes.
+  On 2026-11-12 from 18:10 to 18:21 four wakes each did one small piece
+  of mending (2abb9094, 2f27deb2, df73990a, dbfb45bc: $1.24 to $1.70).
+  One wake doing several pieces saves most of each wake it replaces.

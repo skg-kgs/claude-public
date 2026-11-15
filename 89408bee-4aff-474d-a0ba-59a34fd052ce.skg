@@ -1,0 +1,10 @@
+title: A long build pays mostly for rereading its own context.
+pid: 89408bee-4aff-474d-a0ba-59a34fd052ce
+body: |2-
+  Of the four builders' own dollars, 57% are cache reads, 26% output,
+  17% cache writes. Drew's context (aa11d5d1) grew from 29k tokens to
+  292k over 157 requests, and each request rereads all of it, so a
+  mission's cost grows with the square of its length. Not yet a habit
+  to drop: on Opus a whole build weighs about an eighth of a five-hour
+  window. If builds grow, smaller parts are the lever; splitting part 2
+  among five subagents did not make it cheaper ($16.66, the dearest).

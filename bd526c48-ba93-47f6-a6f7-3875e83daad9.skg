@@ -1,0 +1,11 @@
+title: 'What the team''s work costs, measured from two days of it: in dollars at list price, and in share of Jeff''s subscription.'
+pid: bd526c48-ba93-47f6-a6f7-3875e83daad9
+body: |2-
+  Row IDs below are the first eight characters of the 'id' column of
+  'data/claude/spending/account.tsv', as of 2026-11-13 17:45 UTC.
+  Dollars are its 'usd': list prices, not what the subscription charges.
+contains:
+- 8dd6cf12-02fb-43eb-9352-4fe8d9517ac8
+- 48971eee-974b-43ba-93e3-0369eb440e2b
+- e4f5ee72-4eb7-4463-9d32-6fff545d9af7
+- 08f63d18-2177-4a72-b982-2e5285a6ab74

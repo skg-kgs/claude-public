@@ -1,15 +1,26 @@
-title: Move the fourteen specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
+title: Move the eleven specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
-  in". Val's, Terry's, Jesus's, Tess's and Porter's are done, on
-  2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
+  in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's
+  and Terra's are done, on 2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: terra 13, drew 14, scarlett 19, praveen 25, tracy
+  Left, with the count of notes on 2026-11-15: praveen 25, tracy
   26, doc 27, libby 38, mario 47, vic 82, cleo 84, ed 98, sue 105, gen
   159, tay 359.
+  A way of seeing or a subject that is no part of the code (Terra's
+  listening, Scarlett's costs) became a note that nothing contains,
+  linked from its launch note; the root note's "scarcity" links the
+  cost note. That keeps it one request away from every reader.
+  Two things that cost the wake of 22:16 UTC. A home's view draws
+  "working here as a specialist" whole, some 150 lines: read a home
+  with
+    awk '/^\*\* working here as a specialist/{skip=1;next} /^\*\* /{skip=0} !skip' FILE
+  And three homes took one restart and about fifteen saves by a
+  script kept in '/tmp', so three small graphs fit a wake beside a
+  reading; a large one is a wake's piece.
   For each NAME, with its server down:
   - In 'data/claude/skgconfig.toml' take 'foreign = true' off NAME's
     entry. Kill my server's pid (the loop starts it again in seconds),
@@ -20,7 +31,9 @@ body: |2-
     without '--strandeds' only lists what it would leave behind.
   - 'ls data/claude/team/NAME/notes' then shows what the home did not
     contain: notes behind links, which a tending put there. View each
-    by its ID (the file's name) and move it the same way. Val had none.
+    by its ID (the file's name) and move it the same way. Val had none;
+    Scarlett had five, and two of them went with the third's subtree.
+    'OTHER_SKGREPO_DEPENDENCIES.toml' stays, and is no note.
   - Make a note for the subject under "how skg works, part by part", or
     under 'high topics' or the team note for a way of seeing: place the
     children of the home's "what I know" there with '⟨node:ID⟩', save,

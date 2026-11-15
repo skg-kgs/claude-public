@@ -1,0 +1,16 @@
+title: Count what its history did, and set the count against what its notes say it wants.
+pid: 69f98bb1-7b08-4d7a-9f91-bf8078fc356c
+body: |2-
+  A graph's Git log is the mind's acts in order, each title a
+  sentence ('git -C GITREPO log --reverse --format="%ad %s"
+  --date=short'). Top's root says its aim is Jeff's notes, "the
+  rest"; about five of its 146 commits were readings of them. A count
+  says plainly what a reading of prose would only argue.
+  Count with the same measures at every reading, so that two counts
+  can be set side by side: at the second, two of its four commits
+  since were readings of his notes.
+  Count time too. The pacer's log, 'data/claude/pacer/pacer.log', has
+  each wake's start and end, which Git titles do not: Top's two
+  readings took five minutes each, its dream mission seventeen. How
+  long an act took is how much it weighed, and the act the first
+  reading asked it to grow was its shortest.

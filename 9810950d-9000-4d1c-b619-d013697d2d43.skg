@@ -1,0 +1,6 @@
+title: A view of a coordinator's notes is long; read its titles first.
+pid: 9810950d-9000-4d1c-b619-d013697d2d43
+body: |2-
+  'grep "^\*" FILE | grep -v "☮"' gives the titles without the
+  foreign echoes that folders repeat. Then read the bodies where the
+  titles and the acts disagree.

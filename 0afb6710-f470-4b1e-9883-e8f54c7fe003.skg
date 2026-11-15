@@ -1,0 +1,9 @@
+title: To say what something cost
+pid: 0afb6710-f470-4b1e-9883-e8f54c7fe003
+body: |2-
+  Run 'python3 tools/team/spending_account.py' first. Sum a mission's
+  row and its descendants by 'parent'; for a coordinator's share, sum
+  the pacer sessions (the log's "session STAMP starts" is within two
+  seconds of 'began'). Then weigh Fable dollars by two and a half
+  against Opus dollars before comparing. Never quote the 'asked' or
+  'title' of a row of Jeff's (origin 'jeff'); name it by its kind.

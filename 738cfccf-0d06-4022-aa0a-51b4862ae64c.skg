@@ -1,0 +1,16 @@
+title: Vic's plan, its readings and its four builds cost about $72 in all, a tenth of it for the plan.
+pid: 738cfccf-0d06-4022-aa0a-51b4862ae64c
+body: |2-
+  The work of [[id:49447e3b-65c3-4bed-b590-3aaa3a579e1a][Vic's mission to plan the diff view changes]], 2026-11-13, all on Opus but Libby:
+  - plan: Vic with two surveys (af445e92, afeb7f1b, a8f99cbc), $4.37, 8 minutes.
+  - readings: Tay (aa36a3e0) $1.36; Libby on Sonnet (ae237a97) $0.23.
+  - part 1: Drew (aa11d5d1, review ab9db482), $11.33, 28 minutes, 196 requests.
+  - part 2: Vic, updating the plan and building the rename with five
+    subagents, one per layer, and a reviewer (a7387a46 and six under it),
+    $16.66, 28 minutes, 359 requests.
+  - part 3: Vic (a24e4e56, review a123626f), $12.94, 34 minutes.
+  - part 4: Cleo (a83b21fb, review a94cee4d), $13.10, 34 minutes.
+  - coordinating: Top, in Jeff's interactive session 4fc4ae11, spent
+    $7.25 of Fable from 05:54 to 09:14 while it ran; two later wakes
+    tended what came back (bb881e67 $2.72, 37e66a4c $2.14).
+  Each review cost $1.06 to $1.83, about a tenth of its build.

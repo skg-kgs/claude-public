@@ -1,0 +1,19 @@
+title: The account cannot yet say what a kind of work costs without hand work.
+pid: 08f63d18-2177-4a72-b982-2e5285a6ab74
+body: |2-
+  - It has no kind: whether a row was a plan, a reading, a build or a
+    tending is guessed from titles.
+  - A mission's subagents must be gathered by walking 'parent', and
+    the coordinator's share of a mission (writing it, tending after)
+    sits in Top's rows, not the mission's.
+  - Missions briefed before 'tools/team/specialist.sh prompt', and
+    reviewers Top starts itself (a1a89aaf and af8fbee3, for Mario's
+    account), name no mission.
+  - It records no outcome (commits, lines, whether the work was redone),
+    so there is no cost per result, and nothing to weigh Fable against Opus.
+  - 'usd' is list price; a column weighted by the subscription (above)
+    would let rows be summed honestly.
+  - One row per transcript: no per-request times, so comparing with the
+    pacer's samples means reading the transcripts again.
+  - Spending outside these transcripts shows only as unexplained rises
+    in the pacer's log.
