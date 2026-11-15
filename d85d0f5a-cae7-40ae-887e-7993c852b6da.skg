@@ -1,0 +1,11 @@
+title: In Cleo's next mission, tell her that two things she asked for on 2026-11-15 are on main.
+pid: d85d0f5a-cae7-40ae-887e-7993c852b6da
+body: |2-
+  7495494e, a throwaway subagent's: the warning of a fork the view will
+  not show ends "(C-c v o)." with no "Emacs", and 'C-c v o' is in
+  Neovim's 'command_names_of_emacs_chords', with a spec in
+  'tests/nvim/save_spec.lua' and the chord listed in
+  'docs/nvim-client-deviations.org'. And 'docs/api-and-formats.org' has
+  her paragraph on the 'supports' guard before "So far there are these
+  endpoints". Her notes on keys the server's messages name and on the
+  guard may each say "not yet done".
