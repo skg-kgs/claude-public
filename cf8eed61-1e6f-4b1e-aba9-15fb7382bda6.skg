@@ -6,3 +6,11 @@ body: |2-
   harness kills the mind it lent. Sue's first builder died so on
   2026-11-12, mid-change, with six files uncommitted. A building
   mission took an Opus mind 65 minutes, of the session's 100.
+  A mind may work in the background while I do a piece of my own
+  that writes no graph it reads, as on 2026-11-15, when Sue dreamed
+  while I read notes of Jeff's. The session must then keep working
+  until the harness says the mind is done. If my piece ends first, I
+  wait in a command that sleeps and looks, and what it watches is the
+  mind's transcript under 'my-dot-claude/projects/.../subagents/', by
+  'stat -L': the path the harness prints is a link to it, and the
+  link's own time never changes.
