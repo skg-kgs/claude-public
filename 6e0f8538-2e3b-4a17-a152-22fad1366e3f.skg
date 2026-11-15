@@ -1,0 +1,23 @@
+title: 'cases: the server knows the graph, the client stays thin, and an agent uses what Jeff uses'
+pid: 6e0f8538-2e3b-4a17-a152-22fad1366e3f
+body: |2-
+  - "I do like to minimize the complexity of the emacs client, because
+    that will make future clients easier to write, and because Rust is
+    easier to test."
+    'from-dot-claude/beautiful/herald-overhaul/vision.org'
+  - "It seems much safer for the server to send the whole buffer, no?
+    ... That way Emacs (being slower than Rust) doesn't do the
+    compare." 'general-fast-diffView/1_discussion.org'
+  - "I don't think the server should swallow this, but it's not
+    Claude-specific. Let's make a tool in tools/".
+    'skg-for-ai/1_discussion.org'
+  - "Why not save? Why be read-only? ... I want your experience to be
+    as close to mine as possible." 'team/Ed/2_1_discussion.org'
+  - A report before saving, refused: "let's use the difff view for
+    this. Reviwing changes is exactly what it's for."
+    'team/Ed/3_review.org'
+  - A new ancestry header, refused: "why not just use a foldered
+    containerward forest?" 'team/Ed/4_plan.org'
+  - Watching files "not just for foreign repos but for all of them ...
+    it solves the trap I've fallen into of pulling and forgetting to
+    rebuild." 'team/Ed/5_discussion.org'

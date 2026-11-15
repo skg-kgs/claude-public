@@ -1,0 +1,6 @@
+title: Processed since a commit, not since the server's record.
+pid: 703cae4f-f84b-4c00-bea2-c55c5e500dea
+body: |2-
+  His own sketch's bases are all commits (HEAD, HEAD-1). A record kept
+  by the server is a second copy of what Git holds (2), in a store
+  nobody owns (4). It is cheap to change later: it is one hash.

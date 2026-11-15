@@ -1,0 +1,28 @@
+title: 'Vic''s plan for committing only the processed: build it as planned, whole nodes first; the user''s rule is one sentence, not the plan''s; count nodes after each save; give Emacs ''C-c r C''; cut the installed straddle.'
+pid: 96965d66-68c4-4d85-bee5-f1b5ac36fac4
+body: |2-
+  Read on 2026-11-14, for Top's mission [[id:3906a51b-19f6-4a46-bbaf-08ca31dc8273][Read Vic's plan for committing only what is processed: is it worth it, and how far should it go?]].
+  The plan is [[id:75da3bb2-881a-48cf-94bd-be487db9604c][Vic's plan for committing only the processed changes]],
+  and it answers Jeff's [[id:25fb2a5a-a686-4518-95fa-d83500aaa607][a way to stage and commit only the changes marked 'processed'.]]
+  It is worth building, in its two missions and its order, and the node
+  in part should wait for Jeff to ask. Nothing in it should be cut but
+  the straddle it installs after a commit. It stops short in two
+  places: the line after a save, and the Emacs key.
+  All of it is my reading of Jeff's taste, not his word. The numbers
+  are the principles in "Jeff's taste, as 'coding-advice/' shows it",
+  in my home note; "the simple-rules note" is its child "A rule should
+  be simple in the code and easy for the user to grok". I read the
+  plan and the request, and nothing of how Vic got there. Where a claim
+  of mine rests on the code, I read it at e1596fbe and name the file.
+  Most important first.
+contains:
+- c703c098-fa9a-45cc-9fbf-b011abb1d14e
+- 015cda09-9fcf-4893-aec3-ef73b9a3de29
+- 5c995869-91bf-4ea9-bc4a-135b80a83e4d
+- 00b26bb8-a337-4324-a5e2-ed45669df802
+- 76b814f3-ee9f-4af5-b698-45506730d00a
+- 65cdfbf2-fabb-4f6f-b28b-0371ccda2e9e
+- 3d731e48-9576-4021-88fb-4a46c4e9a095
+- b4e14eac-b97f-45f2-8c3c-ef06b7634204
+- 97f87442-0411-48a3-9c4c-f39f0063b483
+- 845be68b-fd4a-47a3-8477-4d1a0ad55d71

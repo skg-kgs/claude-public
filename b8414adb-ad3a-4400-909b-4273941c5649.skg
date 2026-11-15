@@ -1,0 +1,15 @@
+title: Mission 2's check would pass with "ready" still in the code, and cannot pass without touching Jeff's notes. Check only the files Git tracks, and match the word inside names too.
+pid: b8414adb-ad3a-4400-909b-4273941c5649
+body: |2-
+  'grep -rniw' matches only the whole word, so it misses
+  'ReadinessStore', 'readiness_request', 'BufferReadinessSummary' and
+  the like: in 'server/' it finds 215 occurrences, where the plan
+  counts 490. And run from the top, it reads 'data/', which Git
+  ignores and which holds 586 occurrences, 27 files of them in
+  'data/jeff/public': Jeff's own notes, besides the team's. A builder
+  told that the grep must find nothing will either fail the check or
+  "fix" those notes, and his words are his (6).
+  So the check should be 'git grep', case-insensitive, matching the word
+  inside names, with "already" excluded. Nothing under 'data/' is
+  renamed, not even a specialist's notes: Vic mends its own map, and
+  whoever tends the graphs mends the rest.

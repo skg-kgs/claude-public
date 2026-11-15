@@ -1,0 +1,4 @@
+title: A check that takes seconds comes before a build that takes minutes.
+pid: d2bad64e-9268-4011-8645-7d7d3e6afad9
+body: |2-
+  'docker.org', "The host/container split"

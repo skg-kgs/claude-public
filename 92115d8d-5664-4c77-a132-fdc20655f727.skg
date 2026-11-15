@@ -1,0 +1,10 @@
+title: The plan does not say what the noun "readiness" becomes, and two missions rename things named with it. Say it once, in the plan.
+pid: 92115d8d-5664-4c77-a132-fdc20655f727
+body: |2-
+  It gives 'ProcessedStore' for 'ReadinessStore', but not what
+  'ReadinessRequest', 'BufferReadinessSummary', 'readiness_requests.rs'
+  or 'skg-readiness.el' become. Mission 2 renames the names and
+  mission 4 the Emacs file, so two minds would choose, and might choose
+  differently: two names for one thing (2). Either the plan's own
+  pattern ("processed" wherever "readiness" stood, which coins no word)
+  or Jeff's "processed-ness" will do. What matters is that the plan picks one.

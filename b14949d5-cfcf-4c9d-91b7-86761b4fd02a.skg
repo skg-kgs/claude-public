@@ -1,0 +1,6 @@
+title: A report has a fixed shape.
+pid: b14949d5-cfcf-4c9d-91b7-86761b4fd02a
+body: |2-
+  'orchestration.org', "The report shape";
+  'when-to-stop.org', "Reporting a substantive stop";
+  'code-reviews.org', "The per-plan review".

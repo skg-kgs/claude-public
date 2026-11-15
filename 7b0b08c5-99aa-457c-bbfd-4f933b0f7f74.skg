@@ -1,0 +1,8 @@
+title: 1. Write for a reader who has only the page.
+pid: 7b0b08c5-99aa-457c-bbfd-4f933b0f7f74
+body: |2-
+  The reader is Jeff in Emacs, or an agent holding a brief.
+  Neither can ask the writer what was meant. Whatever the page
+  leaves out, the reader rebuilds, and may rebuild wrongly.
+contains:
+- 56cb4021-a007-4c9d-a781-f067fb22a057

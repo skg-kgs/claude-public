@@ -1,0 +1,20 @@
+title: 'The rule a user must hold is one sentence, but not the plan''s: "C-c r c commits every node whose changes are all processed, except one that needs a node whose changes are not."'
+pid: c703c098-fa9a-45cc-9fbf-b011abb1d14e
+body: |2-
+  The plan's sentence is "C-c r c commits each node whose changes are
+  all processed, its own and its lists'." It leaves out the waiting of
+  decisions 2 and 3, and that is the one case where a node the user
+  marked does not go in, and he cannot see why before pressing. "Needs"
+  carries all three of the plan's cases: a node needs a new node it
+  names ('names-new'), a deletion needs every name of it gone
+  ('still-named'), and the parts of a merge need each other.
+  "its own and its lists'" can go. The diff view already teaches it:
+  'processed rel' on a child's headline marks its container's change,
+  and today's summary counts it in the container's file.
+  Jeff wants the guarantee stated before the rule that meets it (the
+  simple-rules note). Here the guarantee is: what goes in is exactly
+  what you marked, a whole node at a time, and never a node that needs
+  one you did not mark. So decisions 2 and 3 should open with that,
+  and present names-new, still-named and merge as the three ways one
+  node needs another: one rule with three cases, not three rules (2,
+  and "A rule is one simple rule with a reason, or it goes.").

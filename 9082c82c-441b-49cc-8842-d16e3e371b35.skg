@@ -1,0 +1,23 @@
+title: 'Vic''s plan for Jeff''s three diff-view changes: build all three as planned, take "processed" all the way, fix mission 2''s check, and ask Jeff one question of two.'
+pid: 9082c82c-441b-49cc-8842-d16e3e371b35
+body: |2-
+  Read on 2026-11-13, for Top's mission [[id:60dbc1be-65f9-4078-b3ad-971b141fdf15][Read Vic's plan for the diff view: is it worth it, and how far should it go?]]
+  The plan is [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]],
+  and it answers Jeff's [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]].
+  Each part is worth doing as planned, in four building missions and
+  in the plan's order: the containers folder, then the word, then the
+  commands, so that the new code is written once, in the new word (7).
+  Nothing should be cut. Each headline below says what to change and
+  why Jeff would, most important first. All of it is my reading of his
+  taste, not his word. The numbers are the principles in "Jeff's taste,
+  as 'coding-advice/' shows it", in my home note. I read the plan, his
+  request, Gen's procedure and the team note. I read no code, but I
+  counted with grep at commit bf7f5a56; the counts are below.
+contains:
+- b8414adb-ad3a-4400-909b-4273941c5649
+- 92115d8d-5664-4c77-a132-fdc20655f727
+- 312b23ea-6959-4c90-9aab-ec11be5d388c
+- 76a9ee69-66ae-4bd4-a2d6-36b04631bd82
+- aba1b57a-aeb9-4886-a7b0-dc56684f4d82
+- b13b93e8-1aba-4724-9318-8099a82c054e
+- 2442a5d5-5360-4d44-98cf-394a597754ae

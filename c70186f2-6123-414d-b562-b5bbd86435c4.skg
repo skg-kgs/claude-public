@@ -1,0 +1,19 @@
+title: Leave the count out. His workflow does not ask for it.
+pid: c70186f2-6123-414d-b562-b5bbd86435c4
+body: |2-
+  Jeff's headline "maybe the natural workflow is" names three steps: a
+  pruned change view, marking processed, and merging. The recursive
+  count comes from "many ideas" above it, where he thinks aloud.
+  Without the count the workflow is still whole: the change view is
+  already a tree to read depth first, its checks show which subtrees
+  are all marked, and moving to the next unmarked change walks it (4).
+  The count is also the costliest of the three additions. The diff
+  view's own walk does not give it: that walk stops at a node with
+  several containers ("R and U" in 'docs/diff-view.org'), and a count
+  on any headline must pass through such nodes. And it makes every view
+  depend on the straddle, which today is rebuilt at every save, and
+  which Jeff calls intolerably slow in the same note (7).
+  Change: take "Notice" out of the workflow and step 4 out of the
+  order, and with them the choice about whose changes a headline
+  counts. If the change view, once in use, leaves him wanting the
+  count, propose it then, by itself.

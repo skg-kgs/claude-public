@@ -1,0 +1,104 @@
+title: 'cases: what Jeff says skg is for, in his own words from ''docs/'''
+pid: 7f87f623-583a-41c8-ab79-84cbc937d004
+body: |2-
+  Each line is his words, then the file under 'docs/'. The numbers are
+  the purposes in "What skg is for, and how Jeff explains to a
+  stranger, as 'docs/' shows them", in Tay's home note.
+  1, writing is how a person understands:
+  - "Writing is powerful. It can -- like schooling, meditation, or
+    therapy -- radically help a person." 'some-underlying-beliefs.org'
+  - "To add an idea to your web of thought is to put it into context
+    ... It is the physical embodiment of the act of understanding."
+    'it-will-be-fun.org'
+  - "Recording relationships between ideas ... is so easy that you
+    don't even need to use complete sentences." Same file.
+  - "Knowledge mapping is easier than traditional writing, but it is,
+    at root, writing." 'wise-people-say-write.org'
+  2, ideas are a web, and the user divides, joins and connects them:
+  - "The world of ideas is a web, not a line. Thinking and
+    communicating in long strings of words is a straitjacket".
+    'it-will-be-fun.org'
+  - "The freedom to divide, join, connect and traverse ideas is
+    important." 'some-underlying-beliefs.org'
+  - "the app does not constrain how a user should interpret a path
+    like eggs / health / protein". 'hyperlinks.org'
+  - "Folding ... lets you handle more data than you could otherwise,
+    by letting you see only the parts you want to see at any given
+    moment." 'tree-folding-is-powerful.org'
+  - "Following a link requires the user to jump to a different
+    context, whereas following a containment relationship need only
+    require moving your eyes." 'data-model-skg-extensions.org'
+  3, reading is chosen by the reader, slowly, and nothing is pushed:
+  - "Reading can, and sometimes should, be like meditating. Too much
+    novelty wastes a better opportunity. We should collect, arrange,
+    and traverse that which we most value, like how the ancients
+    lovingly memorized poems." 'some-underlying-beliefs.org'
+  - "You will only read what you actively choose. There is no feed."
+    'this-is-awesome.org'
+  - "we will not supply and browse streams, but rather from
+    slowly-growing pools of knowledge." Same file.
+  - "No feed algorithm will guess what to show you." And "In a world
+    of scarce attention overflowing with information, granular
+    subscription should help." 'skg-enables-deep-sharing.org'
+  - "you don't have to look, or even be notified."
+    'data-model_friendly.org'
+  - "to scale how we share our information processing, without
+    exhausting our attention." 'knowledge-gardening-is-zen.org'
+  - "technology of Inner peace ... Meditate here ... Sometimes don't
+    read it. Let an idea come to you." 'README.org', September 2026.
+  4, another's knowledge joins yours without a copy and without their leave:
+  - "Skg extends the concept of personal knowledge management ... to
+    an experience that can be shared." 'this-is-awesome.org'
+  - "I can only integrate their knowledge into my own by copying the
+    data. Copying it means their future edits will not be transmitted
+    to my copy. That puts a limit on how deeply we can share our
+    thought processes. Skg relaxes that limit." Same file.
+  - "Nobody dictates 'the' article on anything; there are only views
+    onto the collective information." Same file.
+  - "the Skg data model permits a multiverse of frameworks for the
+    same data to coexist and cooperate, without getting in each
+    others' way." 'ownership-has-been-awkward.org'
+  - "the other user, by trying to understand your idea, can help you
+    understand it yourself." 'skg-enables-deep-sharing.org'
+  - "You can thereby both learn from each other, without either
+    having to teach". 'this-is-awesome.org'
+  - "you do not subscribe as a person to another person. Instead, you
+    subscribe parts of your data to parts of other peoples' data."
+    'skg-enables-deep-sharing.org'
+  5, private and public thought sit in one place:
+  - "For most of us, there are things we will not write about if we
+    think someone else will see it." 'private-writing.org'
+  - "How many times has that separation kept an author away from an
+    insight they would have found, had their private and public
+    thoughts been in the same document?"
+    'integrate-public-and-private.org'
+  - "when you make an entire document private just to hide a small
+    part of it, you and others are both worse off."
+    'skg-enables-deep-sharing.org'
+  - "You do not, thus, have to decide whether a topic in its entirety
+    is public or private; you can decide node by node".
+    'data-model_friendly.org'
+  6, the data is the user's, on the user's disk, in plain text:
+  - "No tyrant in the cloud will control your data." And "Anonymity
+    and lurking are both fine." 'preempt.org'
+  - "Everything runs locally on your machine. You don't have to
+    share. Skg is free software, without a ghost of a path to making
+    money." 'setup.org'
+  - "How you share your data is up to you. Skg includes no network
+    protocol between people. Keeping your public notes on GitHub and
+    giving people a link to the repository would do the job for
+    free." 'data-model_friendly.org'
+  - "The software is prepared to show containment cycles, because
+    users have complete control over their data". Same file.
+  - "Does it use plaintext? ... Yes and yes."
+    'plaintext-and-interoperability.org'
+  - "Skg can't control what data the user creates. But it can warn
+    them, and it can provide finite views of infinite data".
+    'orphaned/invalid-data.org', which nothing links to.
+  What he asks for and has not got:
+  - "An algebra for graph operations would be beautiful, and might
+    make skg safer. I beg you, whoever can." 'README.org'
+  - "Skg is only currently useable with the help of AI." And
+    "documentation is fragmented". Same file.
+  - "(This should eventually be extended to include tables and other
+    presentation schemes.)" 'data-model_friendly.org'

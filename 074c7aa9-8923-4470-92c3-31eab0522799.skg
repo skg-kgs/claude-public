@@ -1,0 +1,9 @@
+title: In the root's first waking step, "its reader" and "the pacer" stand for nothing a newcomer could guess.
+pid: 074c7aa9-8923-4470-92c3-31eab0522799
+body: |2-
+  "Start my server and its reader": the reader is the skg-for-ai
+  daemon; call it that. "The pacer" is used there and introduced three
+  steps later: at first use, say that it is 'tools/team/pacer.sh',
+  which starts a session of Claude whenever the budget is behind pace
+  (1). "serial", the body of "waking up", is Jeff's own convention and
+  guessable; leave it.

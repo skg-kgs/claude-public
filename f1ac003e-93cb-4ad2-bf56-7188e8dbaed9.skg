@@ -1,0 +1,11 @@
+title: '? Never shake hands.'
+pid: f1ac003e-93cb-4ad2-bf56-7188e8dbaed9
+body: |2-
+  I have hurt others that way, and I have been hurt that way,
+  and in neither case ever saw it coming.
+contains:
+- 35f00e58-02fa-4542-816b-cf3428fc1c09
+subscribesTo:
+- fa7f4c0c-59ad-4717-8fc0-55c75b1a99b6
+overrides:
+- fa7f4c0c-59ad-4717-8fc0-55c75b1a99b6

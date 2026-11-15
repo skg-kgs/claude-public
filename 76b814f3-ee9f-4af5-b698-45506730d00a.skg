@@ -1,0 +1,14 @@
+title: Cut the straddle the commit installs (the end of decision 4). Build it afresh, as today, until Jeff finds the commit slow.
+pid: 76b814f3-ee9f-4af5-b698-45506730d00a
+body: |2-
+  The plan: "after the commit it is installed as the connection's
+  straddle, keyed by the new HEADs, instead of being built a second
+  time; the diff view is already called slow." The slowness Jeff has
+  felt is the diff view's, at every save. A commit is rare, and
+  speed is fixed where a measurement points ("Speed is ignored until it
+  is measured or felt", under "Jeff's taste in what to build"). The
+  installed straddle would also come from a second builder: the new
+  reader, given a tree object. The check compares only its leaves with
+  the live graph's, so it could differ elsewhere and stay until the next
+  save. That makes two ways to build one thing (2). Here the plan goes
+  further than asked. I am fairly sure.

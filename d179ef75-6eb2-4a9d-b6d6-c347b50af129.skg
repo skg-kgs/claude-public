@@ -1,0 +1,17 @@
+title: 'On a specialist''s port the team note draws Jeff''s sketch, not Claude''s roster: rebuild, restart the servers, and check it there.'
+pid: d179ef75-6eb2-4a9d-b6d6-c347b50af129
+body: |2-
+  Claude's "who is on it" overrides Jeff's "the team" in the team note.
+  Claude's server draws the fork: who has been born, "Claude
+  coordinates", the owners of one part of the code. My server, on port
+  1770, draws Jeff's sketch in its place: "Corey coordinates",
+  "Scarlett is scarcity-aware", no Sue, nothing about who is born. So
+  the specialist note's last link, "Who else there is, and what each is
+  for", sends every specialist to a page wrong on both counts.
+  The likely cause: every running server, mine started at 10:51, runs
+  'target/release/skg' as built at 03:25, before the commit "A content
+  view follows the overrides of its root's author". Jeff's server is as
+  old, so he probably sees his own sketch there too. I checked only the
+  times, not the cause (5). Change: rebuild, restart the team's
+  servers, and view the team note on a specialist's port before
+  trusting what a specialist is shown (1, 5).

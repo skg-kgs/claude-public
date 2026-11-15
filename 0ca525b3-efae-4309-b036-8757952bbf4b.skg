@@ -1,0 +1,11 @@
+title: History is garbage, yet the process keeps a great deal of it.
+pid: 0ca525b3-efae-4309-b036-8757952bbf4b
+body: |2-
+  The churn ledger, the cost record, 'progress.org', the 'UPDATED'
+  child in a discussion. These do not conflict with principle 3,
+  which is about code and its comments. History has places,
+  and those are its places.
+  What does conflict: "Numbers on phases are garbage", while
+  plans and slices are numbered, and the advice itself cites
+  "plan 04.1" and "slice 15 of plan 13" throughout. Those
+  citations will go stale as the rule predicts.

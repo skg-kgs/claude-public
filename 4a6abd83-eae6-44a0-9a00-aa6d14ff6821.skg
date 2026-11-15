@@ -1,0 +1,47 @@
+title: 'cases: a feature is priced by how often it is used and what the user must learn'
+pid: 4a6abd83-eae6-44a0-9a00-aa6d14ff6821
+body: |2-
+  - "if this is at all complex, skip it. I don't mind the duplication.
+    ... But if it's very little code, sure."
+    'total-diff-view/18_1_birth-and-ownership.org'
+  - "I like the idea of it surviving server-restart, if it's not
+    complex." 'total-diff-view/01_discussion.org'
+  - "Closing extraneous buffers is easier than learning three
+    commands." Same file.
+  - "That third herald would require the user to learn a new command,
+    for a relatively niche use case". Same file.
+  - "I won't pull the trigger unless dogfooding makes me really want
+    it." Same file.
+  - "retreat! Let's ignore the problem. Not important at all."
+    'simplify-refresh/02_jeff_de-novo.org'
+  - "Don't even file a plan for a fix; I don't think anyone will
+    care", but "just make sure they're documented".
+    'simplify-refresh/09_2_new-issues.org'
+  - "nah. If they care they can ask for it again. They usually won't
+    care." 'simplify-refresh/09_review.org'
+  - A one-time import: "don't bother detecting reruns"; "don't bother
+    with the configurable exclusions. The user can just move documents
+    on disk"; "All-or-nothing. No recovery handling needed, just good
+    reports on what went wrong." 'import-md-and-org/1_discussion.org'
+  - A feature he does not use gets a ceiling: footnotes, "if the
+    natural implementation any harder than" one sentence, "I'll
+    probably just ask you to not bother." Same file.
+  - "the error message alone is fine. Visiting a view from an ID is
+    already easy." 'forks/progress.org'
+  - "manual placement is fine". 'forks/1_discussion.org'
+  - "Merges are very rare."
+    'from-dot-claude/beautiful/many-and-better-node-types/many-and-better-node-types_part-b_unify-merges.org'
+  - "I can't imagine that being an issue ... let's ignore the problem
+    for now."
+    'from-dot-claude/beautiful/containerward-view-from-sources/claude-dialog/joyful-dazzling-flamingo_bk3.org'
+  - Tests of a pinned library: "This seems way too defensive ... let's
+    delete those tests entirely." 'total-diff-view/05_review.org'
+  - Kept though rare, because free: "I actually want that information.
+    Merges are rare". 'total-diff-view/03_review.org'
+  - "let's use absolute time. It's more information, and no more
+    work." 'merge-save-refused/3_review.org'
+  - The gesture, not a command: "Vetoing -- I want the gesture."
+    Editing a foreign node forks it, behind one y/n.
+    'forks/1_discussion.org'
+  - "ought to feel like edit requests ... not enough to consider them
+    a new kind of thing." 'total-diff-view/16_review.org'

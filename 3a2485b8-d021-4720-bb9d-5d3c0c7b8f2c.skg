@@ -1,0 +1,10 @@
+title: 2. Each thing exists once.
+pid: 3a2485b8-d021-4720-bb9d-5d3c0c7b8f2c
+body: |2-
+  One name for a thing and one meaning for a name. One
+  implementation. One place where a fact is written.
+  Two of a thing drift apart, and then the reader must find out
+  which one is true. Jeff once lost two days editing the unused
+  twin of a function: [[id:dbdc84fc-7cb4-4fa9-99e9-0b8b8f3f8de2][Why code duplication is dangerous.]]
+contains:
+- b7a9045a-019c-44c1-843d-59204971f657

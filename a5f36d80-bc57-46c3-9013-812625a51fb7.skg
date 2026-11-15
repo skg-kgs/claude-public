@@ -1,0 +1,4 @@
+title: A function has no empty lines.
+pid: a5f36d80-bc57-46c3-9013-812625a51fb7
+body: |2-
+  'formatting.org', "whitespace"

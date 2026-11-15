@@ -1,0 +1,10 @@
+title: Whose these are, and what I am unsure of.
+pid: 845be68b-fd4a-47a3-8477-4d1a0ad55d71
+body: |2-
+  The key in Emacs, and counting nodes in the line after a save, are
+  Cleo's and Ed's more than mine. They are about how the clients look.
+  I am least sure whether Jeff commits his own notes without marking
+  them. That decides whether the commit-everything key is worth keeping.
+  It surprised me that the plan was written at e1596fbe, the commit
+  that gave the Emacs motions their capitals, and still chose C-u for
+  Emacs.

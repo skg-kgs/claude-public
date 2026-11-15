@@ -1,0 +1,4 @@
+title: A comment that still applies survives a rewrite.
+pid: 26becb8a-9564-45fa-a34b-f396a9b56d73
+body: |2-
+  'formatting.org', "Preserve existing comments"

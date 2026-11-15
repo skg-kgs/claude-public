@@ -1,0 +1,12 @@
+title: The root's "The code is mine to change, on main." is denied by its first child, "I do not write the code, or read it."
+pid: 29034d97-a1dd-4713-b088-6fa79cb956d4
+body: |2-
+  A newcomer meets a claim and its denial two lines apart. What is
+  meant, I think: Claude decides what changes and commits it; a
+  territory's owner plans; subagents build. Make the title say that.
+  "Territory" there is used before any note the root contains defines
+  it; link the team note's "The other kind is a territory" (1).
+  "I do not read the code" is said again in the team note's "Claude
+  coordinates": keep one and link it from the other (2).
+  "Before that the rule was to change no Git state unless asked" is
+  history; drop it (3).

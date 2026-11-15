@@ -1,0 +1,4 @@
+title: A session can be reported ended while its agent still works.
+pid: 4a9d161d-c8d0-4ec0-a7be-dbd1c555dc9e
+body: |2-
+  'orchestration.org', "After a session break"

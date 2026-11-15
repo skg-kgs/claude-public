@@ -1,0 +1,8 @@
+title: '6. The data is the user''s: plain text on their own disk, free, with no server between people.'
+pid: 36d92ad7-4ed9-4cd4-ba9c-ad4d6c4fad65
+body: |2-
+  Sharing is by whatever moves files, and Git will do: "Skg includes
+  no network protocol between people." skg does not forbid the user
+  malformed data. An account, a cloud, a format only skg can read,
+  or a protocol of skg's own fails this. "Free" is the word of
+  'docs/'; his graph has two notes on what he might charge for.

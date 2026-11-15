@@ -1,0 +1,19 @@
+title: 'Claude''s design for consuming another''s changes: drop the count, keep the baseline and the marks, and ask Jeff one question of eight.'
+pid: d7252567-aa4b-40b4-abf5-7dd7053a8d4e
+body: |2-
+  Read on 2026-11-12, for Claude's mission [[id:dacdb5d3-f6b1-425e-b217-e8b2d5e68bd8][Say whether my design for consuming another's changes is as simple as Jeff would make it.]]
+  The design is [[id:6b64496a-f128-4a4f-8886-0f98c4de3f37][a design: one view of another's changes, with marks that last until they edit again]],
+  and it answers Jeff's [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]].
+  All of it is my reading of Jeff's taste, not his word. Each headline
+  says what to change in the design and why he would, most important
+  first. The numbers are the principles in "Jeff's taste, as
+  'coding-advice/' shows it", above. I read the notes of Ed, Sue and
+  Vic, 'TODO/general-fast-diffView/1_discussion.org' from "The diff
+  view is rigid" on, and "R and U" in 'docs/diff-view.org'. No code.
+contains:
+- c70186f2-6123-414d-b562-b5bbd86435c4
+- 2a779809-7313-4197-ab4e-1ee4fb170060
+- e3f1caf6-fe35-4078-b07c-e7c30b679c03
+- 748348ef-06ed-4700-9af9-88df411b192f
+- 0c3f69bc-d829-45c6-beb3-10791cad167a
+- dd25112d-3577-417f-af03-24e08fa0615d

@@ -1,0 +1,15 @@
+title: 3. Say what a thing is, not how it came to be.
+pid: 1218ba34-d195-4a55-a93e-a73d063ae2b0
+body: |2-
+  Jeff, settling a design: "let's not think about how things
+  got there, just what they are." History goes stale, and it
+  tells a reader nothing about the code in front of them.
+  Git keeps it for whoever wants it.
+  This governs what you write about the system. It is no leave
+  to rewrite what stands (6). In a discussion under way, a change
+  of mind is the news. In a plan the present is the code before it
+  runs. Whatever is to be true after it runs takes 'will', even
+  where the plan only states the end: 'the walk sorts' could be a
+  report or an order.
+contains:
+- 2e08fdf1-3893-4d17-a096-b06f11fb4fe2

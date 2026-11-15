@@ -1,0 +1,4 @@
+title: Read a field's definition, not only its users.
+pid: 487b7f6d-4007-4319-a462-8463d3682c05
+body: |2-
+  'plans.org', "A claim about a field reads the field's definition"

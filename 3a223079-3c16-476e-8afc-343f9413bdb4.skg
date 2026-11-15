@@ -1,0 +1,4 @@
+title: A slice that changes a buffer's text runs the integration tests.
+pid: 3a223079-3c16-476e-8afc-343f9413bdb4
+body: |2-
+  'plans.org'

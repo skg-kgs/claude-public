@@ -1,0 +1,4 @@
+title: A save returns before its search-index update has landed.
+pid: 6e9e2719-72f8-4697-ada3-a5c3e063cf35
+body: |2-
+  'common-gotchas.md'

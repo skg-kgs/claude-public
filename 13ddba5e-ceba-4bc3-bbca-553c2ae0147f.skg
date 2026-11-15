@@ -1,0 +1,13 @@
+title: 'cases: nobody else uses skg'
+pid: 13ddba5e-ceba-4bc3-bbca-553c2ae0147f
+body: |2-
+  - "no other users or devs exist. Until that's not true,
+    backward-compatibility is actually an anti-feature."
+    'override-chains/1_discussion.org'
+  - "I'm the only user and the only dev; we can afford to do it the
+    right way." 'simplify-refresh/02_jeff_de-novo.org'
+  - A finished migration tool: "let's bury it. That migration is
+    complete. I am the only user who would ever need it, and I've used
+    it". 'dup-ids-maybe-bad/1_discussion.org'
+  - Removing a whole protocol: "hell yeah!"
+    'merge-save-refused/2_1_principles.org'

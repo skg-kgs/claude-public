@@ -1,0 +1,12 @@
+title: 'His taste in names: a name must not promise what the thing lacks, nor hide what it does. Long is fine, until it takes half a line.'
+pid: 1188efba-fd70-47ef-a111-962ca66aff79
+body: |2-
+  'TODO/lying-names.org' is his request for every function in
+  'server/' whose name "imperfectly" says what it does. His own
+  renames there add the omitted act to the name ('wipe_then_',
+  '_AND_check_for_dup_ids') or the way it can fail ('_if_found',
+  '_or_panic'). Elsewhere he renames what implies a wrong mechanism,
+  refuses a number as a name and a word that only places a thing in
+  a sequence, and asks to be told when a term had to be coined.
+contains:
+- e9c7536b-c535-41bf-958f-9b75aed305f6

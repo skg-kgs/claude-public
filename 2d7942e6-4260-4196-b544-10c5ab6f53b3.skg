@@ -1,0 +1,22 @@
+title: The view is made true without comment, the user's arrangement of it is kept, and little is shown.
+pid: 2d7942e6-4260-4196-b544-10c5ab6f53b3
+body: |2-
+  A correction that loses no data is not reported. Folding and order
+  are the user's work, and are not undone. Heralds are short, a
+  default is not drawn, and a mark that appears everywhere must not
+  cry wolf. What the user's own text or another tool already shows
+  is left out. He asks for friction, a typed 'yes' or a warning, only
+  where an act cannot be undone or crosses the skgrepo restriction;
+  and then the user must be told what went wrong, in one place.
+  'docs/' limits it to the view. The user's data is not corrected even
+  where it is malformed: "The software is prepared to show containment
+  cycles, because users have complete control over their data"
+  ('data-model_friendly.org'). There skg shows the data and may warn.
+  His graph is for "little is shown" more than anything else I have
+  read ([[id:3973826c-7219-4865-8e45-65de709e164a][Unclutter the view.]]), and has one case against silence: when
+  a save hides something he wants a line saying so ([[id:4b0d430a-59ff-4671-9f09-f4965a86125e][Minubuffer: "Your last save HID STUFF. See message buffer for details."]]).
+  Nothing is lost there, but something leaves the user's sight. It
+  also says what a warning is: "don't save, explain where, let them
+  investigate; let them override the warning and save" ([[id:d8610f31-4f9d-4082-af68-37c16f0ada44][user warnings]]).
+contains:
+- a896bf53-335c-433f-9af4-318478dcb864

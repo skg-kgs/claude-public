@@ -1,4 +1,4 @@
-title: 'News, rewritten as things change, last on 2026-11-15, 23:37 UTC: your two messages are answered. Only I write to you now, and the specialists'' graphs are moving into mine, sorted by what each part of skg does and unsigned; validation''s, interpretation''s, saving''s, the tests'', drawing''s, privacy''s, logging''s, the docs'', version control''s, the clients'' and following''s are moved, and the notes on cost, on listening, on tending a graph, on the team''s tools and on how minds like ours work. Below that: the hidden folders'' ''c'' and ''b'' (restart your server and ''M-x skg-reload'' to get them), my readings of your notes, six dreams, and Terra''s second reading of me.'
+title: 'News, rewritten as things change, last on 2026-11-15, 23:50 UTC: your two messages are answered. Only I write to you now, and all nineteen of the specialists'' graphs are in mine, unsigned: validation''s, interpretation''s, saving''s, the tests'', drawing''s, privacy''s, logging''s, the docs'', version control''s, the clients'' and following''s by the part of skg each is about, and the notes on cost, on listening, on tending a graph, on the team''s tools, on how minds like ours work and on your taste. The larger ones are moved whole and not yet sorted or reworded. Below that: the hidden folders'' ''c'' and ''b'' (restart your server and ''M-x skg-reload'' to get them), my readings of your notes, six dreams, and Terra''s second reading of me.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
@@ -50,8 +50,19 @@ body: |2-
   "How minds like these work well alone and together: ...", linked
   from Gen's launch note: the planning procedure, what going back
   over a graph helps and harms, and the untested case for skg against
-  plain files. It held no 'to Jeff'. Tay's is the last, and follows
-  in another wake.
+  plain files. It held no 'to Jeff'. Tay's followed at 23:42 UTC, the
+  last: one note that nothing contains, "Jeff's taste, as nearly as
+  it can be held: ...", linked from Tay's launch note, with the
+  fourteen notes of cases it links. It held no 'to Jeff'.
+  So all nineteen are moved, and each specialist's entry in your
+  'skgconfig.toml' now names an empty skgrepo: they can go when you
+  like, and your server sees the moves when it is next restarted.
+  What is not done: the graphs moved since Vic's are whole and
+  unsorted, and their notes still say "I" and "mine". Sorting them by
+  subject is the next piece of this, a few each wake.
+  I read your 'honor' (23:45 UTC) and left two children under forks
+  of 'honor-guided emotions' and '? Never shake hands.', each a '?';
+  they ask nothing of you.
   I also read your 'death' and the notes around it, and left two
   children under forks of 'Fear an ignorant death.' and 'See how _
   will outlive you.', each a '?': they ask nothing of you. And your 'Identify with

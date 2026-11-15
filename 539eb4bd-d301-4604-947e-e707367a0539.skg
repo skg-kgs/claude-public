@@ -1,0 +1,99 @@
+title: 'cases: how Jeff would have a graph written and read, in the words of his own graph'
+pid: 539eb4bd-d301-4604-947e-e707367a0539
+body: |2-
+  Each line is his words, then the note of his they stand in. The
+  letters are the habits in "What Jeff wants from skg, and how he
+  would have a graph written, as his own graph shows them", in Tay's
+  home note. Nearly all of it is from 'using written knowledge
+  ( graphs )' and is older than April 2026, except where a date says
+  otherwise. Much is his reading of Andy Matuschak, whom he cites.
+  a, the title:
+  - "It increases the likelihood the note is atomic." [[id:3305442a-e435-4f84-a403-9509963497b7][Complete sentences make good titles.]]
+  - "Because a positive title (usually?) contains more information ...
+    'X doesn't work' can often be replaced with 'Y requires Z'."
+    [[id:73d172d2-cd14-432c-84d2-743cecf30636][Titles should (usually?) be positive and specific.]]
+  - "Some things you believe. These can go unqualified. But if it's a
+    suspicion, something you doubt, etc. make that clear." [[id:4dc663f4-a762-4daa-a50a-633b7a35717b][Qualify your opinions.]]
+  - "Surprisingly often, even for things I wrote, I am surprised at how
+    different following the link was from my expectation." And under
+    it [[id:d8b0b615-17a8-4ea6-a1ff-45ae209d64f0][Yet link titles should be maximally useful.]]
+  - Of names in code: "They should be easy to find and replace, which
+    implies they should not be substrings of other tokens." [[id:59478b79-70e8-4422-8ed8-78a62d801a98][Make names long enough.]]
+  b, the leaves:
+  - "They, not the categories, are (usually?) the most delicious part."
+    [[id:30c2a591-9ecc-49a5-b41e-6985aa005b49][The path from root to leaves should not obscure the leaves.]]
+  - "Wait until a note has a substantial amount of stuff before
+    subdividing it ... the categories I impose before needing them
+    will turn out not to be optimal". [[id:5b7900ff-1792-47d1-a55a-8435f8766baf][Don't build premature structure when mapping knowledge.]]
+  - "if in the ideal conceptual space you would have a chain X Y Z ...
+    sometimes it's actually better to omit Y." [[id:67cc1b2b-4ec5-4012-9756-dcaafdabb41c][Judiciously delete Platonic linking nodes.]]
+  - "two nodes 'buy -> <item>' are better as one node." [[id:adfa28ab-a4a3-49fd-b0c2-c94a54fc4b42][Single-member categories sometimes deserve fusion.]]
+  c, content, link and order:
+  - "When (on average) working on this topic, I want these ideas
+    visible in (on average) this order." And of a link: "so relevant
+    to [x] that it deserves to be easily visited from [x]".
+    [[id:61f58054-3032-4e45-bfda-dbc278c040d7][Structure (content), hyperlinks and subscriptions all express priority.]]
+  - "This is a spectrum, not a binary." [[id:0de01bb8-c6af-4f41-bf01-3a88ae04b681][ideas about being > ideas about doing]]
+  - "if X is a long passage, it's more helpful for A to link to a
+    specific part of X". [[id:46b695c5-617e-47a8-b699-ef2b7ec29e81][Often link targets deeper into a tree are better.]]
+  - "if you know you'll read from the top down and from root to
+    leaves, then your choices of what is how high, what is nested, and
+    what is behind a link are all important." Under [[id:9e45ccd9-d6e0-4870-8f13-cc11135334d0][using written knowledge ( graphs )]],
+    'a read-write equilibrium'.
+  - [[id:49e4d1b4-9583-412b-9976-5e3a65d4abd3][clarify early (at the top) to the reader how to read the file]]. [[id:6056cb31-c550-4980-88cb-612a25856eab][Place writing believing it deserves to obscure what it obscures.]]
+  - "The content targeted by the link might veer off in completely
+    unexpected directions ... and often includes counterexamples,
+    caveats, nuances." [[id:92835b43-2d0b-46d8-8f73-b9c6be8b49d8][Something's content is not always elaboration.]]
+  - "Rooty containers should be link targets, not content." [[id:740c4bc7-da18-46d3-ba79-11dc6887c176][Avoid containment cycles.]]
+  d, the unsorted child:
+  - "in each container R that I want to sort, keep an 'unsorted'
+    content branch where I can quickly put new thoughts". [[id:3e202da4-7c6b-4790-9097-54a3cc110502][unsorted folder > queue]]. 2026-10-31.
+  - "It's in there, after all." [[id:779debea-6bde-4ed9-8225-98c05a7634ff][If I find myself stuck trying to place it perfectly, move on.]]
+  - "I try to keep a 'knowledge graphs' node, but also 'skg', yet I do
+    most of my processing at 'skg'. Don't keep a separation I can't
+    afford." [[id:a56292f6-e6f5-4636-aa49-2727acfaf0ee][Don't feel obligated to universal truth when filing.]] 2026-10-31.
+  - "losing track is, in fact, critical to successful usage of a
+    knowledge graph." [[id:13dd2760-ea01-420c-8e30-1a843aabb957][Losing track of (some) notes is optimal.]]
+  - "even if you didn't curate its parents well, you can grep your
+    folder for relevant terms." [[id:6892e160-a252-4e35-aad1-a4ed2c8f166f][learn to search your notes]]
+  e, what to leave unwritten:
+  - "I don't have enough time for the first-order objects".
+    [[id:414195b8-4ef4-4195-82ef-bc44f4285ba2][Don't try to collect data I would never need to use.]] May 2026.
+  - Under 'operations that feel expensive', October 2026: "filing
+    (too well) low-value data", and "granular attribution. Instead, I
+    could just keep a list of sources". In [[id:b8c3c022-fd8a-42e2-9b23-5d80446e5d57][small, well-sorted \ skg]].
+  - [[id:541890db-71ff-4f04-8b27-d28d8c5e0d56][Some things deserve not to be written.]] [[id:ae75117b-487f-43e2-8818-dc7ff6b0e293][Notes should be surprising.]]
+  - "Don't repeat yourself. The more surprising a fact is, the more
+    likely it deserves sharing ... Communication volume is a metric we
+    should not Goodhart." [[id:1617e993-fc05-4287-8958-33caa7ed49ce][Don't waste anyone's time.]] 2026-10-31.
+  - "delete, or at least bury in unopened subfolder notes, things you
+    don't believe in." [[id:96abb912-1bf0-433d-9987-f4569757cebb][Read slow sometimes.]]
+  f, why and whence:
+  - [[id:13228c18-75c8-4340-ab27-57d77db52e74][A reader likely wants to know why you considered it worth recording.]] June 2026.
+  - "give enough detail so that a reader can probably follow your
+    train of thought." [[id:ccc1c640-f36e-47de-b417-a12ea267f0a2]["Grounded claims" are cool.]]
+  - [[id:afa033be-a4fd-4854-84e0-bc099d462652][Citation to source > citation to author > nothing.]] Filed under 'not sure'.
+  - [[id:c1ed274b-e38b-40ad-82b4-462fd2451c0a][Provide enough context.]] [[id:0779d1b8-4406-4a9a-a71b-506432153fae][Comments should encode why, because how should be readable in the definition.]]
+  - "Explain what they need to know, and omit what they don't. You
+    will not review the codebase, to be able to judge whether
+    documentation is understandable to someone who has not seen the
+    code." [[id:4d2ef129-8138-418e-b128-2cb6d234ecd6][Doc co-owns the user-facing docs with Jeff]]. November 2026.
+  g, the note that exists:
+  - "think about what category it belongs in, and whether I've already
+    written notes about that category." [[id:5cfb00c4-3302-4b47-8ee0-1814d5869937][Don't restart from scratch.]]
+  - "He might then have put a summary 'all I need to know' node at the
+    top, or simply hidden all of mine." [[id:cf915057-c858-4f19-979e-97e703ea9996][Reuse others' notes.]] 2026-11-04.
+  - [[id:2494790b-7a00-446f-845f-0d4a34c496a4][If you (habitually) write to it, revise it.]] [[id:2597d25f-e6f5-488e-aa52-277dd287526b][Remember that I like rewriting my notes.]]
+  - The bar he calls too high: [[id:c774af85-7ad0-4762-b28c-5e02d4881c8b][After filing something, know the whole note it went into.]]
+  h, reading:
+  - "a notes mere presence in your line of sight cannot force you to
+    ponder it more than briefly." [[id:c95b2dde-8b07-4275-a77c-7811324e071b][Read fast sometimes.]]
+  - "Don't try to read it all. Don't try to avoid rereading something
+    I've already read, either." "Be aware that I read fast, and that I
+    edit more slowly." [[id:23f40301-92d8-48d5-9c5a-d28b334acf02][Random, motivated, "generous" note navigation seems promising.]]
+  - "If you are about to do it, and you have a note on it, and the
+    stakes are high, you should probably read the note first."
+    [[id:be90f432-c3a7-4df3-9dd5-944918a7bebc][Recognize when review is called for.]]
+  - [[id:8b9da08a-c7e9-4e1d-be0e-483a67351c7f][Don't get sidetracked by writes of lesser value than reading.]]
+  - "The amount of reading you could do is infinite ... Choose wisely."
+    [[id:61748b4c-25f2-447a-bebe-d2f7731e1a99][Manage your context well.]] November 2026.

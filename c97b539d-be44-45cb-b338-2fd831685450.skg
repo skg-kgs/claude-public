@@ -1,0 +1,4 @@
+title: 'Know what a number counts: a byte index is not a character index.'
+pid: c97b539d-be44-45cb-b338-2fd831685450
+body: |2-
+  'pitfall_bytes-vs-characters.org', "The general rule"

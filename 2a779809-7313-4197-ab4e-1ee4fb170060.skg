@@ -1,0 +1,15 @@
+title: Keep the baseline, and call it the earlier design's "old" foot, so that it exists once.
+pid: 2a779809-7313-4197-ab4e-1ee4fb170060
+body: |2-
+  It is needed. Without it the before side is the author's HEAD, and
+  every unread change vanishes when they commit; and marks alone cannot
+  say whether an unmarked node is new. One commit per skgrepo is the
+  cheapest answer there is.
+  But Jeff already asked, in 'TODO/general-fast-diffView/1_discussion.org'
+  ("The diff view is rigid"), to choose an old and a new foot for every
+  skgrepo, foreign ones included. The baseline is that old foot, kept by
+  the server for a foreign skgrepo. Two ways to set one thing drift
+  apart (2). Change: call it the default old foot of a foreign
+  skgrepo, which the chooser, once built, shows and moves. And say that
+  the server now remembers a foot between requests, which Claude's Q9
+  in that file proposed it never do.

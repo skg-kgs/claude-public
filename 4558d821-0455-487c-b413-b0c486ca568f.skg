@@ -1,0 +1,128 @@
+title: 'cases: what Jeff wants from skg, in the words of his own graph'
+pid: 4558d821-0455-487c-b413-b0c486ca568f
+body: |2-
+  Each line is his words, then the note of his they stand in. The
+  headings are the claims of "What Jeff wants from skg, and how he
+  would have a graph written, as his own graph shows them", in Tay's
+  home note. A date is the note's last change in Git; "old" means
+  unchanged since 2026-04-22, the day his org-roam notes were imported.
+  The six purposes, each in his graph:
+  - 1: "Shuffling mindmaps is not something I do for the mindmap's
+    sake! It is how I think." [[id:357522aa-4a23-461a-b1fb-e8928d5f66b3][Be clear on the purpose.]] Old.
+  - 2: "The artistic part is the freedom one enjoys/confronts when
+    choosing the categories and other structure of a tree."
+    [[id:667bf4ea-d99d-41bb-98a9-368a86877e3e][why open knowledge graphs matter]]. And "Whether the order of content
+    matters is up to the user." [[id:4945f9e3-6d92-4b27-8fb7-a8bed1344a8e][Is order's meaning a problem?]] October 2026.
+  - 3: "Rather than only seeing their opaque algorithmic, often
+    destructive, and usually at least somewhat dumb 'feed'."
+    [[id:bac144ee-97cc-4c3c-a929-af6a4d4531d0][against The Feed Algorithm]]. Old.
+  - 4: "To keep another's note is to subscribe to and override it ...
+    Your atom and the ones it subscribes to are fused."
+    [[id:f66f22f6-595a-496d-b034-110758a35ff9][good advice \ writing knowledge graphs]].
+  - 5: "Something is safe to share if its properties and (visible)
+    out-links are safe to share, even if very private things link to
+    it". [[id:c5c6350d-5306-45f1-ac55-ef77fa421af0][Properties are the only thing that needs review for safe sharing.]] October 2026.
+  - 6: [[id:d0e71213-0ec5-4011-88bf-7f4c58bcbde7][If providing software is being a good host, implement returning to org-roam.]]
+    May 2026. And "A public notes repo should be configurable to
+    contain only one commit." [[id:215bc36a-de5d-42c5-8205-60503b4be36e][TODO plans | wishes \\ skg]].
+  He writes most toward 4, and wants the whole map:
+  - "They give me the tiniest window into what they have thought. I
+    have to think to ask it. It should just be mapped. Some of that
+    map could be labeled private, that is fine. Just let me know what
+    else there is I could know." [[id:7fbeb670-463d-442e-b90b-9817063d5465][I want to read others more deeply.]] 2026-10-31.
+  - "We waste so much information ... We could choose our deepest
+    guides ... on a per-topic basis." [[id:3f518215-aa9f-4bc0-9fb2-b21dcc25909a][I want help, guidance navigating deep ideas from others.]]
+  - [[id:dc530e7a-7aff-4b54-8e21-60ddd3f83af2][A user should be able to share which of another's data they have referred to]],
+    "even if they unwilling to share any data beyond that." Old.
+  - "You should think in writing. And you should merge your writing
+    with others's." [[id:667bf4ea-d99d-41bb-98a9-368a86877e3e][why open knowledge graphs matter]].
+  The end he names is that seeing better changes a person:
+  - "It isn't a directed process ... But the process has changed me. I
+    used to be angry and annoying. Now I'm fun." [[id:8ac69b27-3ccb-4165-9372-95a74f36e879][mindmaps and meditation]]. Old.
+  - "I treat my knowledge graph like that guy in Memento treated
+    paper. It doesn't just keep me on track; it helps me construct
+    myself." [[id:61748b4c-25f2-447a-bebe-d2f7731e1a99][Manage your context well.]] November 2026.
+  - "I believe, but also want it to be true, that letting people see
+    better will improve global ethical outcomes." [[id:58f77911-0fe6-4c88-b450-60a3d90f3bba][If Skg would not change me or others.]]
+    Under 'my doubts about skg', October 2026.
+  - "A way to integrate minds (of either kind). A way to change human
+    nature. A way for AI to feel more sense of self. Or maybe that's
+    too advanced, and we should start with productivity arguments. I
+    don't know." [[id:1f435e61-ea02-4b74-9778-6c312d4b8784][outreach ("Evan")]]. November 2026.
+  Why a note is here:
+  - "finding what links to this note gives purpose to it" and "It would
+    be nice to see a backward view, not just of this node, but of all
+    its contents." [[id:b257ab97-3011-4889-9eae-99f360dcc195][Feeling lost is a good time to look {backward, link-sourceward}.]]
+  - [[id:6a5f7b78-c9fd-424c-9489-9a8a5db2fae9][count links into an atom's recursive contents]]. A big wish, October 2026.
+  - "'What links to this' and 'what else contains this' can, together,
+    be thought of as 'why am I doing this?'" [[id:61748b4c-25f2-447a-bebe-d2f7731e1a99][Manage your context well.]]
+  - The cost: "each (in general) item in a list of backlinks requires
+    a context switch." [[id:610bb7e7-98a5-451e-90d8-3db74a648b81][Context-switching makes reading a backlinks menu hard.]]
+  Which of another's changes he has read:
+  - "I will probably read another's data depth-first, and would like
+    to be able to store which branches I have processed." And "It is
+    unnatural for me to separately mark every 'edit' I make to your
+    note ... by putting it in a mailbox." [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]]. October 2026.
+  - "those marks should stick around, in my repo, until you edit the
+    node again ... You should be able to see whether I processed
+    something of yours." Under the same note.
+  Less on the screen:
+  - "Herald as interesting if an atom has multiple containers, quietly
+    (the 'a') if just one". [[id:e5b1fa81-1e78-4002-81aa-06461f806d91][Heralds should not herald the uninteresting direction.]] October 2026.
+  - "Fold backlinks to more-private sources under a synthetic folder."
+    [[id:3973826c-7219-4865-8e45-65de709e164a][Unclutter the view.]] October 2026.
+  - [[id:8310812c-3af2-4cf4-9ada-e14b3877e6fd][Hide really can be just the one word.]] 2026-10-31.
+  - "Every view should be convenient." "The speed of every act."
+    [[id:a538cffd-40cc-42d7-b3b6-b893eb580b13][Dogfood looking for qualities.]] May 2026.
+  Writing for himself and for others in one tree:
+  - [[id:258f7ef0-760b-4407-bbb9-bf28611ce9ea][My notes for others are impeding my notes to me.]] "Maybe stuff it all
+    into a leading 'introductory material' folder graphnode." Filed
+    under 'problems, pressing', October 2026.
+  - [[id:2affcbb4-f14a-44e2-8062-cfb4d4d7a7a0][Some of the structure I'm uncertain to add is because I'm uncertain who I am writing it for, myself or another.]] 2026-10-31.
+  - "then I hypocritically can praise this freedom to write in graphs
+    without making it easy for you." [[id:d3fbb311-efb8-49cf-846e-7f51e762effc][If you are not me and reading this,]] 2026-10-31.
+  The second reader is here, and is an AI:
+  - "For instance, keep a note called 'to Jeff'. I will fork it, so
+    that I am subscribed to it ... like an inbox." [[id:3df98f01-1f75-4f95-831f-8ade1dccf780][Keep a note for each of us to read.]]
+  - "Ed could instead have forked my notes on Corey." [[id:cf915057-c858-4f19-979e-97e703ea9996][Reuse others' notes.]] 2026-11-04.
+  - "sentient processing, which I may have called human processing,
+    but which I mean to include your own". [[id:d0b1fd26-7453-4768-8465-b452f228ae2b][Ed uses an editor like Jeff does]].
+  - [[id:6cf4edf1-d1bc-45ef-aed1-33aa22ece8f0][Remove myself as a meat proxy for errors.]] A pressing bug, October 2026.
+  A count of his own reading, and a private reward:
+  - "How many times in the last week, year, ever. How many days since
+    last visited." [[id:d20fb49c-07be-4dc7-bf2a-a398c2b98872][visitation stats]]. An easy wish.
+  - "(diversity of?) area traversed", "nodes traversed". [[id:9bbc2faf-9396-408f-86c1-f4a5312a2ad3][stats to max \ skg]]. October 2026.
+  - [[id:5789e0bb-654b-4b09-a746-0ce4586fae52][Count how many times a node has been unfolded.]] [[id:ea579bc4-f4a6-4a65-aac5-146d9949a745][A simple 'like' parameter would help.]]
+  - "A private reward function: You know when two things are
+    sufficiently linked." [[id:2dd34295-a002-4e79-87f2-e469afcdab25][spiderman badge]]. 2026-10-31.
+  - With his own question marks: [[id:389a4839-834c-458a-96b1-4d2c9767d216][? make it like Candy Crush]], [[id:17c6f14e-ded8-4019-b955-42be629e8333][Optimize for serendipity?]],
+    [[id:437a5820-8a4e-4a96-ab45-c0936b390cd6][Plan tours?]], [[id:abcce7fc-92a8-4712-b1e8-ea9c3e27efe5][TODO How should your knowledge graph prompt you to read?]]
+  - Against it, of his own writing: "Data about when I wrote something
+    is like this. To analyze that would be to navel-gaze. I won't."
+    [[id:414195b8-4ef4-4195-82ef-bc44f4285ba2][Don't try to collect data I would never need to use.]] May 2026.
+  Ways for the user to say what a branch means:
+  - "varieties of lists: steps, history, ordered by {priority, ..}
+    varieties of sets: alternatives, instances". [[id:711bc25e-e980-495c-be8d-f638ffba7299][kinds of branch points | node lists]].
+  - [[id:f80cc17d-907a-45de-8223-b2de347358fc][more expressivity]], thirteen wishes under 'later', and a second
+    branch of that name in the skg note itself: relation nodes, "rename
+    'contains' to a node-decorable 'presents'".
+  - Kept cheap: "Use a mid-container with a label ... The user need
+    understand nothing but parentheses." [[id:bd0baa4c-aa14-4061-93f7-481c7ea46e6c][second-order relationships : somewhat implemented]].
+    And "A user can get most of that benefit, maybe, by writing
+    one-off 'midcontainer' ... nodes with links." [[id:aa5da952-bda1-4fd2-9437-93119bffc3e1][try hand-rolled relations]].
+  - His own doubt, filed under 'AWAITS ? user-hostile': [[id:fd836b1b-2134-45b3-9a76-65f65817a098][a relationships zoo]]. October 2026.
+  - "people using more expressivity will have trouble at best sharing
+    with people using less, which argues for consolidating them."
+    [[id:42c0417d-b530-4d90-94eb-8ca2e540de17][Notes can be shared to less expressive systems at best with difficulty.]]
+  Charging for it:
+  - [[id:57ef2100-81f7-4196-a255-feebbd76beee][monetizing skg]]: "privacy telescope ~ paywall". October 2026.
+  - [[id:0fac947a-c031-4cb9-a3b3-c290d694c2b1][What could I charge for that only businesses would care about?]] Old.
+  His doubts about skg:
+  - "Isolating? Enabling of epistemological disconnect? What if
+    everyone can write their own fork onto Wikipedia?" [[id:7b616900-656e-45bc-8710-a08de7c92f6b][Are personalized views dangerous?]]
+  - "Like being voted off the island." [[id:43c25c50-146e-4870-80ab-43df09613c35][the social experience of being hidden]]. His
+    mitigation: the hidden see how many hid them, and not at once who.
+  - "Perhaps what feels unnatural is sculpting a message to broadcast.
+    Writing one's thoughts and making some public, though, is hardly
+    more work than writing one's thoughts." [[id:952b8adf-327b-47ae-9a78-91d72bcf4402][Social media = broadcasting. Broadcasting ?= unnatural.]]
+  - [[id:8a717374-2b24-4d1f-9ebd-c8e2e5ec3474][Maybe the interesting structure on information is not in your computer but where people are.]]

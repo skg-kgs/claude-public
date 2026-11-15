@@ -1,0 +1,35 @@
+title: 'cases: one simple rule with a reason, or no rule'
+pid: 7e914d10-4a94-4a6f-b8a1-a1b79bb6a074
+body: |2-
+  - "If we can make a single simple rule by throwing this out, let's
+    throw it out." 'total-diff-view/16_1_is-detaching-important.org'
+  - "I don't see a principled reason for it. The first rule prevents
+    something harmless." Both rules deleted.
+    'total-diff-view/06_1_unblocking-slice-2.org'
+  - "Refusal will make more work for us and more for them."
+    'total-diff-view/07_review.org'
+  - "That rule 'if narrowing emptied it, delete it' feels rather
+    ad-hoc and seems to be making the code unnatural. ... let's
+    discard it." 'simplify-refresh/06_2_new-issues.org'
+  - "we shouldn't skip it for one special case": keep a rule whole or
+    drop it whole. 'heralds_sept-2026/1_discussion.org'
+  - "yes, root fix, not refusal", after first accepting the refusal.
+    'merge-save-refused/2_1_principles.org'
+  - A rule follows the feature's purpose: no-index is "not about
+    privacy, just uncluttering a search", so merging takes AND, not
+    the cautious OR. 'noindex-and-boolprops/2_discussion.org'
+  - "Being a vognode child of a vognode should have one meaning:
+    content." 'total-diff-view/18_1_birth-and-ownership.org'
+  - "Depending on history is dangerous." State comes from position.
+    'total-diff-view/16_review.org'
+  - Impossible, not handled: "we should make empty bodies impossible."
+    'uniform-heralds/discussion.org'
+  - "It would be silly for someone to share a node without sharing the
+    text of it. So let's make that impossible".
+    'dup-ids-maybe-bad/1_discussion.org'
+  - Forbidden, not defined: "Let's disallow forking from a dirty
+    buffer". 'override-chains/1_discussion.org'
+  - "I'm not seeing how it would arise, but let's forbid it."
+    'forks/1_discussion.org'
+  - Illegitimate data gets a stark label, not a rule: "That should not
+    be encouraged." 'team/Ed/5_discussion.org'

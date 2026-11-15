@@ -1,0 +1,5 @@
+title: Case 11 matches on the comment, and not on formatting.
+pid: 3cac1fdd-dd76-4748-a209-58e19bef6fa1
+body: |2-
+  It left old formatting alone, but did not say that new lines take
+  the house format. That half is convention, and I left it.

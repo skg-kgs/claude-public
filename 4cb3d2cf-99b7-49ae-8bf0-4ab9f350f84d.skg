@@ -1,0 +1,32 @@
+title: what was read, and what was not
+pid: 4cb3d2cf-99b7-49ae-8bf0-4ab9f350f84d
+body: |2-
+  - Read for his replies, with the text each answered: the discussions
+    and reviews of 'total-diff-view/', 'simplify-refresh/',
+    'merge-save-refused/', 'forks/', 'override-chains/',
+    'dup-ids-maybe-bad/', 'heralds_sept-2026/',
+    'noindex-and-boolprops/', 'import-md-and-org/',
+    'partial-reload-and-magit/', 'export-to-org/', 'skg-for-ai/',
+    'repo-move-graph-logic/', 'team/Ed/', 'team/Corey/';
+    'windows-installer.org'; the vision files under
+    'from-dot-claude/beautiful/'.
+  - Read in part: 'general-fast-diffView/1_discussion.org', not below
+    his line "processed above and not yet below";
+    'uniform-heralds/discussion.org', its second half;
+    'lying-names.org', only his request and his renames (its 553
+    entries are Claude's); 'feasible-now-probably.org', his early
+    requests, the first hundred lines; 'more.org'.
+  - Not reached: 'TODO/DONE/', all of it. Every 'progress.org'. Every
+    plan that carries no reply of his. 'problems.org' and
+    'problems_progress.org', which are agents' findings.
+    'one-editable-view/plan.org'. 'joyful-dazzling-flamingo_bk2.org'.
+  - Judged Claude's from their first lines, and so not read:
+    'astra-cleans-up.org', 'docker-unification-strategies.org',
+    'help.org', 'delete-this-code-rewriting-tests.org',
+    'better-than-regex-in-emacs-tests.org',
+    'diff-render-roundtrip.org', 'dependency-upgrade/',
+    'ditch-typedb/'.
+  - 'staleSave_diff_buffer/5_discussion.org' holds questions he has
+    not answered.
+  - A reply of his under a headline without his name was caught only
+    by chance.

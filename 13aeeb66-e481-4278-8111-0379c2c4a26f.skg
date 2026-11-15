@@ -1,0 +1,20 @@
+title: 'One constraint lies under all seven: one person''s attention.'
+pid: 13aeeb66-e481-4278-8111-0379c2c4a26f
+body: |2-
+  Fact: Jeff is the only user and the only developer, and this
+  repo holds every client and server there is. No stranger
+  depends on it, so nothing is kept working for one. The rest is
+  my reading; asked whether it is his, Jeff said "kind of".
+  Jeff holds that [[id:0c399e74-6d5e-4f0a-95e5-331a7239b19d][elegance is constrained optimization]].
+  Here the constraint is that he alone reads what many agents
+  write. So the expensive thing is whatever costs him a second
+  reading, a question, or a round of review. Tokens are cheap beside it.
+  A limit on "nothing is kept working for a stranger": it covers
+  compatibility only. The two purposes skg adds, sharing and privacy
+  ([[id:c512e2cd-4bc0-41d1-a3e7-28723667ddb4][What skg is for: six purposes]], 4 and 5), need a second
+  person, and he writes "Tell me you want to! I would work hard to
+  bring you onboard." So a feature for sharing or privacy is not rare
+  because Jeff is alone today: price it by the use he means skg to
+  have. That is my reading, and he has not said it. His graph supports
+  it: since October 2026 he shares by fork and subscription with the
+  Claudes who build skg, so he is no longer alone in it.

@@ -1,0 +1,116 @@
+title: 'cases: how Jeff explains to a stranger, from the pages of ''docs/'' in his own hand'
+pid: c4641d86-a6db-4916-a203-84f402cb058e
+body: |2-
+  Each line is a case, then the file under 'docs/'. The letters are
+  the habits in "What skg is for, and how Jeff explains to a stranger,
+  as 'docs/' shows them", in Tay's home note. Only pages in his own
+  hand are used, but where a line says otherwise.
+  a, the title is the claim, and the page stops when it is made:
+  - Titles: "Private writing is important.", "Data ownership has been
+    awkward.", "Folding branches lets you handle more data.", "Links
+    can point to any part of a document.", "Knowledge gardening is
+    Zen.", "Sharing information is good."
+  - 'private-writing.org' is whole in four lines: "The argument is
+    short:", then two bullets.
+  - 'data-model-trees-with-links.org' ends "That's the whole model."
+  - Most of his essays are under twenty lines, and several under ten.
+    Each links to the next idea and does not restate it.
+  b, he starts from what the reader already has, and names the new as a small difference:
+  - "It's not very strange. Using skg is much like ordinary reading
+    and writing ... (Although unusually, edits to that thing will
+    propogate into your data.)" 'data-model_friendly.org'
+  - "Ordinary books with citations use it. So do Wikipedia, most of
+    the rest of the internet". 'data-model-trees-with-links.org'
+  - "Every physical library of paper books is, in this sense, a
+    forest." 'this-is-awesome.org'
+  - "(If 'link' sounds weird, just think 'hyperlink'.)"
+    'data-model-skg-extensions.org'
+  - "You may have encountered it under some other name:", then
+    thirteen names. 'who-maps-knowledge.org'
+  - "Skg grafts a novel sharing model onto a familiar data model older
+    than Rome." 'data-model-skg-extensions.org'
+  - "'Sharing' makes it sound like more work than it is."
+    'data-model_friendly.org'
+  c, what a thing is for comes before how to do it:
+  - 'merging.org' opens with "what merging nodes means": the obvious
+    way (copy, then delete), "The problem with that approach", then
+    what merging does about it. Only then "how to merge two nodes".
+  - 'moving-nodes-across-repos.org' has the same three headlines:
+    what it means, how to do it, pitfalls.
+  - 'README.org', among what the docs lack: "Merge two nodes? Why
+    would I do that?"
+  d, an example is drawn as a tree, small, from ordinary life:
+  - eggs / health / protein. 'hyperlinks.org'
+  - "Go to the dentist." with "Tooth #5 hurt when I drank lemonade.",
+    then the same tree again with the new lines marked "# NEW".
+    'data-model_friendly.org'
+  - The tree '1', '1a', '1b' before and after a swap, and the two
+    diffs. 'diffs-are-clearer-in-skg.org'
+  - "living like there's no tomorrow", linked from "peace, presence
+    and mindfulness" and from "sexiness"; the secret drug idea among
+    notes on neurotransmitters. 'skg-enables-deep-sharing.org'
+  - "Einstein's study group ... was usually just three people."
+    'sharing-is-powerful.org'
+  e, a term is marked and defined where it first appears, and a simplification is admitted:
+  - "Each spot in the tree is a =node=." and so through 'root',
+    'containment', 'leaf', 'descendents'. 'vocabulary.org'
+  - "'Branch' and 'node' mean almost the same thing ... The
+    difference can often be ignored." Same file.
+  - "in this documentation I'll avoid talking about that kind of
+    selectivity, because the words public and private get the ideas
+    across." 'preempt.org'
+  - "(A node can subscribe to and override multiple other nodes, but
+    let's ignore that for now.)" 'data-model_friendly.org'
+  - "The distinction between the underlying data and the view is
+    important; I will refer to them as 'graph' and 'view'." Same file.
+  - "It bears repeating that in the graph, there is no concept of
+    parent or child." Same file. He repeats the one thing a reader
+    will get wrong.
+  - Letters for nodes, each introduced in its sentence and few at
+    once: "a puBlic note B", "a new priVate note V", "file F contains
+    two branches A and B". 'data-model-skg-extensions.org',
+    'diffs-are-clearer-in-skg.org'
+  f, he says what he does not know and what does not work yet, as himself:
+  - "(Yes, we already do those things, but poorly; please keep
+    reading.)" 'this-is-awesome.org'
+  - "Yes, I am in part merely worshipping the power of reading and
+    writing." 'it-will-be-fun.org'
+  - "I don't know how GitHub would feel about it, but ... seems
+    acceptable to me." And "My data averages 14.5 nodes per note."
+    'networking-and-scale.org'
+  - "to my knowledge, only other app to permit it".
+    'integrate-public-and-private.org'
+  - "Skg will let you", "Skg will resemble", for what is not built;
+    "Skg uses", for what is. 'this-is-awesome.org' and others.
+  - "(I might rename it 'shows' or 'presents' or something ...)"
+    'plaintext-and-interoperability.org'
+  - "(All of mine are gitrepos, for safety.)"
+    'moving-nodes-across-repos.org'. That line came in a commit of
+    Claude's that changed vocabulary, so it may not be his.
+  g, the pitch has a voice, and the instructions have none:
+  - "We're trapped in time!", "The solution is easy!", "Shelter your
+    orphan thoughts!" 'it-will-be-fun.org'
+  - "Works even via USB without internet, good for espionage."
+    'networking-and-scale.org'
+  - "the bird-idea has become a puzzle piece". 'it-will-be-fun.org'
+  - Against these, 'merging.org' and 'moving-nodes-across-repos.org'
+    are plain: second person, short lines, each step a headline.
+  h, in his later pages a line ends where a phrase ends:
+  - "A problematic solution is / to copy all the content from one to
+    the other, / and then delete the other." 'merging.org', April 2026.
+  - "If someone integrates knowledge that you made available into
+    theirs, / and they make available the context / into which they
+    integrated your knowledge, / you don't have to look, or even be
+    notified." 'data-model_friendly.org', March 2026.
+  - The essays of 2025 are one long line to a paragraph.
+  What Claude's pages do that his do not, in the first 45 lines of each:
+  - 'COMMANDS.org' opens on 'skg-save' with his four lines ("Each
+    time you save, your view is rebuilt. This is because ..."), and
+    then about forty lines of Claude's listing every refusal.
+  - 'glossary.org': "A term marked 'a term of plan 06' ... was coined
+    by that plan of the refresh's rewrite (October 2026 ...)".
+  - 'telescopes.org': "an accordion -- the term's rejected
+    predecessor". 'setup.org': "(The environment variable that used
+    to select release is gone; release is now the default.)"
+  - 'diff-view.org', second paragraph: some twenty terms named and
+    sent to four other files before the first is used.

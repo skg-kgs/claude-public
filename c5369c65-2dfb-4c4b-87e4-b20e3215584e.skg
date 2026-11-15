@@ -1,0 +1,10 @@
+title: May Claude close a TODO of Jeff's?
+pid: c5369c65-2dfb-4c4b-87e4-b20e3215584e
+body: |2-
+  'org-discussions.org': Claude marks every reply TODO, "including
+  a plain agreement", and never changes a keyword of Jeff's.
+  'jeff-should-do.org' and 'code-reviews.org': where Claude merely
+  agrees, it changes Jeff's TODO to DONE without replying.
+  These contradict flatly. By Git the first is three days the
+  newer (2026-10-24 against 2026-10-21), so I take it to stand.
+  The other two files were not brought into line.

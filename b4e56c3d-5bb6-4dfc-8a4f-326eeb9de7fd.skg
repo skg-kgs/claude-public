@@ -1,0 +1,10 @@
+title: Speed is ignored until it is measured or felt, and then fixed where the measurement points.
+pid: b4e56c3d-5bb6-4dfc-8a4f-326eeb9de7fd
+body: |2-
+  "we should optimize based on measurement, not theory". He asks
+  whether a cost grows with the graph, not what the constant is,
+  and objects to work repeated at every request. No standing
+  process watches speed: "I'll notice in my own usage." This is
+  (7) applied to performance.
+contains:
+- 5cb86c0d-9249-47cd-a5a5-4d8da730c9ec

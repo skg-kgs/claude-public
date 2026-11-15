@@ -1,0 +1,20 @@
+title: 'Decision 7 is his: the plain key commits only what is processed, whatever the marks. But keep the other key for a use, not because "no feature is removed".'
+pid: 00b26bb8-a337-4324-a5e2-ed45669df802
+body: |2-
+  The plan asks Tay whether the plain key should change its meaning.
+  Yes. The easy key should be the one that commits nothing unreviewed,
+  and "its meaning should not change with the state of the marks" is
+  the rule the user can grok that Jeff asked for (the simple-rules
+  note). When nothing is processed, the message tells him the other key
+  in one place.
+  But "so no feature is removed" is not a reason he gives: "I sacrifice
+  optionality for simplicity" (4). The reason that would stand is a use
+  of his: committing his own notes without marking them. I do not know
+  whether he does that (5). Top may know.
+  If the key stays, I would make it the same commit as the new one,
+  with every changed node in place of the processed ones. Then there is
+  one implementation of a commit, not two (2), and today's question
+  about entries already staged goes away, since decision 5 never takes
+  them. Only "not everything is processed" would still be asked. I am
+  least sure of this paragraph: what today's commit of the whole index
+  does that this would not is Vic's to weigh.

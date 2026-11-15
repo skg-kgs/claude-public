@@ -1,0 +1,21 @@
+title: what the test of the taste note left open
+pid: 034344fc-388e-4248-ac3b-d130d1049568
+body: |2-
+  The note is "Jeff's taste, as 'coding-advice/' shows it". It was
+  tested three times on 2026-11-12, each time by minds holding only it.
+  In [[id:33b17ad0-83ac-4c22-beec-a65b87a6440c][the first test]] Haiku answered forty cases drawn from the
+  folder; the note was mended where it was led wrong, and the five
+  worst cases were tried once more ('data/claude/taste-test/').
+  In [[id:9cc0f701-e0af-41b7-9bfa-717b0a5f681b][the second]] Haiku and Sonnet answered thirty new cases that do
+  not name the temptation ('data/claude/taste-test/run2/'), and the
+  note was mended for cases 22, 26 and 28. One run of each mind.
+  In [[id:800a5238-b001-4a11-92a4-490f259622eb][the third]] Claude gave both minds only those three cases, three runs
+  each ('run3/'). All held but 26 for Sonnet, which wrote a plan's
+  agreed behavior as a present-tense end state, citing 3's "say what
+  a thing is". 3 now says the end state takes 'will' too, and three
+  fresh Sonnet runs, given only the three cases, all wrote 'will' ('run4/').
+  A fourth case, 31, tried the line in 6 on folding in Jeff's
+  decision ('run5/', 'run6/'); it is told under "what I am unsure of".
+contains:
+- 1cc0a55b-3835-4b13-845e-39fe31222ee7
+- fa8659ca-e1a5-4b50-916f-4a5ed68ffa80

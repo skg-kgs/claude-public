@@ -1,0 +1,14 @@
+title: Decision 1, whole nodes now and a node in part only if he asks, is his. The question to him should stay.
+pid: 3d731e48-9576-4021-88fb-4a46c4e9a095
+body: |2-
+  His note asked whether a node's changes "can be partially staged"
+  and guessed that this "Would require parsing the diff". The plan
+  answers yes, without parsing any diff, and builds the cruder thing
+  first. He chooses the cruder thing over a clever one that is exactly
+  right (the simple-rules note, and "A design that is hard to reason
+  about while it is being made is dropped for a cruder one"). It needs
+  no composer and commits no bytes that were never on his disk.
+  Deferring is safe: a node marked in part shows among the "left" in
+  every answer, so it will make itself noticed. It is a question of
+  what is to be built, so it goes to him. I expect him to say yes, four
+  parts in five.

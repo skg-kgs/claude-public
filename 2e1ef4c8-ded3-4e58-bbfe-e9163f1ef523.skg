@@ -1,0 +1,7 @@
+title: Refactor sequential definitions into nested ones.
+pid: 2e1ef4c8-ded3-4e58-bbfe-e9163f1ef523
+body: |2-
+  'ai-agents.org'. Its examples are in 'maybe-obsolete/', which
+  I was told to leave unread. My guess is that nesting shows
+  a reader what each definition is for, which would put it
+  under principle 1. It is a guess.

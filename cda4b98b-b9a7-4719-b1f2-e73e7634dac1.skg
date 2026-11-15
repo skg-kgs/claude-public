@@ -1,0 +1,12 @@
+title: 5. Do not guess.
+pid: cda4b98b-b9a7-4719-b1f2-e73e7634dac1
+body: |2-
+  On the page a guess looks the same as a fact, so nobody
+  knows to check it. About the code: read it, and search the whole
+  tree for the part you did not know to read. About what Jeff
+  meant: ask him. About a missing value: refuse. Then say what
+  you found, so that the next reader need not guess either.
+  In the total diff view effort, each false belief about the
+  existing code cost a round of review.
+contains:
+- 32d42a86-e817-44c2-b82c-8629cc72f795

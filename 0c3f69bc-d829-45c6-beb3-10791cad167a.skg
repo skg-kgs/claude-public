@@ -1,0 +1,15 @@
+title: 'Ask him one: where a mark on a private note goes. Ask it smaller.'
+pid: 0c3f69bc-d829-45c6-beb3-10791cad167a
+body: |2-
+  It is his data's safety, and an ID in a public commit cannot be taken
+  back, so it is his to decide (6, and "Ask about what is to be built,
+  and what is hard to reverse"). The design's answer keeps marks in two
+  homes, routed by a ranking of skgrepos by privacy. A smaller answer to
+  offer beside it: a mark on a note outside a public skgrepo stays in
+  the reader's private store, and its author never sees it. That loses
+  the author's view of those marks and nothing else. Both answers need
+  skg to know which skgrepos are public; I do not know whether it does.
+  Whether "Reference to unknown node." should show the hidden ID is
+  folded into that choice, but it is about skg as it stands, not this
+  design. Ask it apart: one question, one answer (2). It suits Praveen,
+  the privacy specialist, born that evening.

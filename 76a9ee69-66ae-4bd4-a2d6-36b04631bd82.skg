@@ -1,0 +1,15 @@
+title: 'The plan''s second question is not a one-way door, and his taste answers it: yes. Decide it, record it, and do not ask him.'
+pid: 76a9ee69-66ae-4bd4-a2d6-36b04631bd82
+body: |2-
+  The question: should marking both a changed node and its relationship
+  stop marking its children's containment changes? That is undone by
+  changing a key back, so by Gen's step 6 it goes to Jeff only if Tay
+  cannot answer it. His own words answer it: "the C-u prefix recurses
+  contentward" means that without C-u a mark stays on its own headline.
+  And the diff view draws each child's containment change on the
+  child's headline ('~+', '~-'), so a mark marks what its headline
+  shows. I am about four parts in five sure.
+  One condition, for mission 3, since I read no code: every leaf that
+  today's toggle reaches must still be reachable by some mark without
+  C-u. If a reordering of a node's children is a leaf of the parent
+  that no child's headline carries, it belongs to the parent's 'n'.

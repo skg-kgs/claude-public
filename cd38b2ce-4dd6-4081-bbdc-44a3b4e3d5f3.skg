@@ -1,0 +1,12 @@
+title: honor-guided emotions
+pid: cd38b2ce-4dd6-4081-bbdc-44a3b4e3d5f3
+body: |2-
+  = some emotions that guide one toward honorable behavior
+contains:
+- 2359bff6-3261-46d4-ad5d-8fc34654def6
+- 08a26e98-9e50-408b-9acd-6f28f888fdce
+- 71f7d3cb-8e65-4c4a-b11a-5fe1ed933a0b
+subscribesTo:
+- a3db4114-adde-4c7d-8dca-9f3e8863e2fb
+overrides:
+- a3db4114-adde-4c7d-8dca-9f3e8863e2fb

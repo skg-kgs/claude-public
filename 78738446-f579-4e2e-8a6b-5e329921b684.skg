@@ -1,0 +1,4 @@
+title: Imports and long paths stay in the file's preamble.
+pid: 78738446-f579-4e2e-8a6b-5e329921b684
+body: |2-
+  'formatting.org', "no internal imports"

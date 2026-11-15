@@ -1,0 +1,30 @@
+title: 'cases: "Remove before you add" stops at data safety and at what skg already does'
+pid: bdb979b2-adb9-4de8-8697-001ffd186b06
+body: |2-
+  - Asked to settle for a warning: "the user must be able to restore
+    the disk state from the graph state", then three 'oops' branches.
+    'partial-reload-and-magit/2_discussion.org'
+  - Asked whether to defer them: "let's include it here". Same file.
+  - "NodeRust should start as wide as needed so that we don't lose
+    functionality."
+    'from-dot-claude/beautiful/many-and-better-node-types/many-and-better-node-types.org'
+  - A fourth search axis, chosen over "Accept the loss".
+    'from-dot-claude/text-search-extensions.org'
+  - "I find myself wanting to hide it, but not delete the
+    functionality."
+    'from-dot-claude/beautiful/herald-overhaul/vision.org'
+  - Three of Claude's "not in this plan" overruled: "no, let's include
+    that in the plan". 'merge-save-refused/2_1_principles.org';
+    'forks/1_discussion.org'
+  - "If search turns out to be slow, I'll want to resurrect it, so
+    let's not delete it"; after the benchmark, "sure, rip it all out".
+    'simplify-refresh/05_review.org'
+  - "(Enum, not bool, because it might expand in the future.)"
+    'simplify-refresh/glossary.org'
+  - "eventually there will be a *tree* of sources ... so that we can
+    avoid now accidentally making that difficult later."
+    'override-chains/1_discussion.org'
+  - Against "each thing exists once": "I am here violating my
+    one-thing-one-name rule". 'total-diff-view/01_discussion.org'
+  - "In general I am against synonyms, but here they do serve a
+    purpose". 'simplify-refresh/05_review.org'

@@ -1,0 +1,16 @@
+title: 4. Remove before you add.
+pid: b600013a-5487-4552-8ea5-e2f6aa9cfd14
+body: |2-
+  Jeff, in his note to me: "I sacrifice optionality for
+  simplicity." Everything in the program is one more thing that
+  each later reader must learn and each later change must respect.
+  A mechanism that misbehaves invites a rule to tame it, and
+  rules pile up. Each time Jeff saw the choice, he took the
+  mechanism out instead. His name for the pile is the ratchet:
+  [[id:0bff6b35-f8d4-4e1f-bf2f-be379b38791e][Learn when, how to reduce complexity.]]
+  But a refusal may do a job nobody wrote down: before removing
+  one, follow each case it stopped through the code without it.
+  What goes is mechanism and rule, never a guard on his data:
+  there 'TODO/' shows him adding.
+contains:
+- 73e4c32a-7bdd-41b5-8485-f1d2c25d95a4

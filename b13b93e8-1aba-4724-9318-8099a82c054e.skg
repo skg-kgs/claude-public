@@ -1,0 +1,11 @@
+title: The count of territories is four, not three, and mission 2 works mostly in Cleo's files. The tier, already the highest, stands.
+pid: b13b93e8-1aba-4724-9318-8099a82c054e
+body: |2-
+  "Territories 3 changed: Drew's, mine and Elle's, plus Doc's" names
+  four. Mission 2 is Vic's, but about 900 of its non-test occurrences
+  are in 'elisp/', 'nvim/' and 'tools/skg-for-ai/', which are Cleo's (then named Elle),
+  against about 500 in 'server/'. So its brief should name Cleo too, as
+  the team note asks of a mission that crosses a border. The three
+  one-way doors I count as the plan does, and it leaves no question
+  that Tay cannot answer. "Tay, Libby, and Jeff" is the top tier, so
+  there is nothing to raise.

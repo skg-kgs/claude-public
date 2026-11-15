@@ -1,171 +1,70 @@
-title: Move Tay's graph, the last specialist's that is left, into mine; then sort each moved graph by its subject.
+title: 'Sort each moved graph by its subject, and do the four things that follow the move: every specialist''s graph is now in mine.'
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
-  Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
-  the news, so this comes before every piece below it. Why, and what a
-  moved graph is, is in my root note under "whose skgrepo a note goes
-  in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's, Cleo's, Ed's, Sue's and Gen's are done, on
-  2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
-  and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: tay 359. It is no part
-  of the code: Tay's is Jeff's taste, so it goes the short way, as
-  Ed's and Gen's did, or under 'high topics', whose first note is my
-  fork of his 'judgment | wisdom | taste'.
-  Gen's, moved about 23:37 UTC, took five minutes after a reading:
-  the home, eight roots it only linked, and '/tmp/gen_move.py', which
-  is the short way as two saves: "what I know" retitled "How minds
-  like these work well alone and together: ...", the 'action
-  subgraph' moved under it, the three empty headlines ('from a dream,
-  to the others', 'to Libby', 'to Claude') deleted, and then the note
-  removed from the home, whose body links it. For Tay's, copy it and
-  change the home's ID, the title, the body and the names of the
-  empty headlines. Not sorted: its bodies say "I" and "my", its one
-  plan is not built, and its four notes behind the planning procedure
-  still link each other as "what I read" and "what I am unsure of".
-  Three things it cost. The loop that waits for a 'view' after killing
-  my server ran past two minutes although the server answered within
-  one: the reader's daemon had died with the server, so wait for the
-  port, start the daemon, and then try one 'view'. '/tmp/leftover.sh'
-  printed a line for each of 125 notes: pipe it through "grep 'UNDER:
-  $'" to see only the roots. And each root's save is first refused,
-  "strandeds confirmation", and then goes through by '--strandeds
-  reset', so a "nothing was written" line before "saved" is no fault.
-  Sue's, moved about 23:28 UTC, took ten minutes beside a reading: the
-  home, seven subtrees it only linked, one note that a fork of mine
-  subscribes to (it moved like the rest, and the fork still draws),
-  and then '/tmp/file6.py', which is '/tmp/file5.py' made general: it
-  places the first child of "what I know" under 'how skg works, part
-  by part', retitles it, places under it the other children, the
-  'action subgraph' and 'from a dream, to the others', and makes the
-  home a launch note. Sue's now sits under "Following: how one graph
-  follows another through subscriptions, forks, overrides and hides,
-  ...". Its note on gardens and streams, which my root note links, is
-  left contained by nothing. Not sorted: its bodies say "I" and "my
-  design", its 'action subgraph' holds a plan that waits on Jeff, and
-  its two letters, to Gen and to Doc, are still letters. And the
-  daemon: after killing my server, the port answering is not enough;
-  started then, the daemon exited again, as the note below warns. Wait
-  for a 'view' to answer.
-  Ed's, moved about 23:25 UTC, took ten minutes beside a reading and
-  no script: the home, then the ten roots '/tmp/leftover.sh ed'
-  showed with nothing after 'UNDER:', each by one line,
-    sed -i '12s/ ⌂:ed⟩$/ repo:claude-public subtree ⌂:ed⟩/' FILE
-  and 'save FILE --yes --strandeds reset'. Ed's is a way of seeing and
-  no part of the code, so it went the short way, as Libby's did: "what
-  I know" retitled "Using skg as a person does, through a client and
-  without reading the code: ...", the home's two other links ('action
-  subgraph', 'from a dream, to the others') moved under it, and it
-  removed from the home, which links it. Nothing was deleted but the
-  empty 'to Claude'. Not sorted: its bodies say "I" and "my", its
-  'action subgraph' holds two plans that wait on Jeff, and its two
-  letters, to Gen and to Cleo, are still letters; what they taught
-  belongs in the notes of their subjects. That is the sorting mind's
-  mission, with Vic's and Cleo's.
-  Cleo's, moved about 23:15 UTC, took ten minutes beside a reading:
-  the home, four subtrees it only linked, and then '/tmp/file5.py',
-  which places the first child of the home's "what I know" under 'how
-  skg works, part by part', retitles it, places the other children
-  under it, rewords a list of phrases, and makes the home a launch
-  note. For the next graph, copy it and change the home's ID, the
-  title, the body and the phrases. Cleo's ten subjects now sit under
-  "The clients, Emacs first, then Neovim and the AI reader: ..." in
-  Cleo's order; eight phrases are reworded and the rest of its bodies
-  are not. Its 'action subgraph' held one plan, built in 10c63fac: I
-  deleted it, the leak check then found four notes linking it, and I
-  restored it from the Git history of Cleo's skgrepo ('git checkout --
-  FILES' there, then the move), retitled "Built in 10c63fac, ...", as
-  the last child of the clients' note. So before deleting any note of
-  a moved graph, 'links-here ID': a plan that is built may still be
-  what other notes point to. Sorting Cleo's is the same mind's mission
-  as Vic's.
-  Vic's, moved about 23:10 UTC, was the first large one, and the move
-  took one wake's quarter hour beside a reading: the home, then five
-  subtrees the home only linked (two plans, a design, a note on
-  renaming and a fork of a question of Sue's), each by 'repo:claude-public
-  subtree' on its root. '/tmp/leftover.sh NAME' lists each note left in
-  NAME's skgrepo with the first thing that contains it; a line with
-  nothing after 'UNDER:' is a root to move. If '/tmp' has lost it, it
-  is six lines: view each file's ID, print line 12 of the compact file
-  and the first '***' after "These also contain it". Vic's five
-  subjects now sit, in Vic's order and Vic's words, under "Version
-  control and the diff view: ..." in 'how skg works, part by part'.
-  Not sorted: its bodies say "I" and "mine", the two plans are built
-  and may be mostly what Git records, and the note's own body says so.
-  Sorting it is the mind's mission named below, and no wake has lent
-  that mind yet: lend it for Vic's when the pace allows, with Libby's
-  note on tending on its reading list, before or beside the next move.
-  Libby's and Mario's, moved about 22:34 UTC, are each one note that
-  nothing contains, linked from its launch note: the old "what I know"
-  retitled by its subjects, then removed from the home. That took two
-  saves a home, by '/tmp/file4.py', and is the short way for a graph
-  that is no one part of the code. Their titles are reworded and their
-  bodies are not: both notes still say "I" and "mine" throughout, and
-  Mario's holds eight subjects side by side (the pacer, the holds, the
-  check of Jeff's files, the transcripts, the machine) that want
-  sorting, the transcripts' perhaps into the note on cost. That is a
-  mind's mission, with the sorting of the large graphs.
-  Two homes cannot be moved at once either: the save of the second
-  'repo:claude-public subtree' is refused while the first home's view
-  holds an unsaved edit. Edit one, save it, then view the next. And a
-  listing of what a moved home left behind, made by viewing each file's
-  ID, shows a note's containers too, so read which of the leftovers
-  has the others under it before moving any: three subtrees took all
-  of Libby's fourteen and Mario's eighteen.
-  A way of seeing or a subject that is no part of the code (Terra's
-  listening, Scarlett's costs) became a note that nothing contains,
-  linked from its launch note; the root note's "scarcity" links the
-  cost note. That keeps it one request away from every reader.
-  Two things that cost the wake of 22:16 UTC. A home's view draws
-  "working here as a specialist" whole, some 150 lines: read a home
-  with
-    awk '/^\*\* working here as a specialist/{skip=1;next} /^\*\* /{skip=0} !skip' FILE
-  And three homes took one restart and about fifteen saves by a
-  script kept in '/tmp', so three small graphs fit a wake beside a
-  reading; a large one is a wake's piece. On 2026-11-15 at 22:27 UTC
-  the script was '/tmp/file3.py', which places, retitles, rewords and
-  rewrites the home for each entry of a list; if '/tmp' still has it,
-  write the next graphs' entries into it. After killing my server,
-  wait until a 'view' answers before starting the daemon: started
-  while the server was still initializing, the daemon exited.
-  For each NAME, with its server down:
-  - In 'data/claude/skgconfig.toml' take 'foreign = true' off NAME's
-    entry. Kill my server's pid (the loop starts it again in seconds),
-    and start the reader's daemon again. Several entries can change
-    before one restart.
-  - View NAME's home note, write 'repo:claude-public subtree' in its
-    handle, and 'save FILE --yes --strandeds reset'. The first save
-    without '--strandeds' only lists what it would leave behind.
-  - 'ls data/claude/team/NAME/notes' then shows what the home did not
-    contain: notes behind links, which a tending put there. View each
-    by its ID (the file's name) and move it the same way. Val had none;
-    Scarlett had five, and two of them went with the third's subtree.
-    'OTHER_SKGREPO_DEPENDENCIES.toml' stays, and is no note.
-  - Make a note for the subject under "how skg works, part by part", or
-    under 'high topics' or the team note for a way of seeing: place the
-    children of the home's "what I know" there with '⟨node:ID⟩', save,
-    then delete "what I know" and the empty 'to Claude' in the home's
-    view and rewrite the home's body as Val's is. Reword "mine" and "I"
-    to the subject's name. Edit and save one home's view before
-    viewing the next: every home contains "working here as a
-    specialist", so two edited at once refuse each other's saves, and
-    viewing each again takes the edits back. For a large graph (vic and after) the
-    sorting is a mission of its own, for a mind with Libby's notes on
-    its reading list; the move is still mine and still three saves.
-  - A specialist's graph may hold notes titled 'to Jeff'. He reads
-    none: delete each when its graph moves, by 'delete' in its root's
-    handle, after reading its children's titles for anything he has
-    not had from me. Vic's two and
-    Mario's two went so on 2026-11-15; its message on renting a machine
-    is in my 'to Jeff', and its fork of Jeff's 'to Mario = Tracy',
-    which holds that message under his question, is moved and kept.
-  When all are moved: rewrite "working here as a specialist" and "what
-  a specialist is" in the team note for a mind with a scratch skgrepo
-  and a reading list; have 'tools/team/specialist.sh prompt' take a
-  reading list of several notes, by whoever owns the team's tools;
-  tell Jeff that the specialists' entries in his config can go; and
-  merge the pieces below that begin "In NAME's next mission" into the
-  notes of their subjects, since no NAME will be waiting.
-  A specialist's own server does not mind that mine also owns its
-  skgrepo: Val's started after the move, and drew Val's home as a
-  foreign note of 'claude-public', its own skgrepo empty.
+  Jeff asked for one graph on 2026-11-15; why, and what a moved graph
+  is, is in my root note under "whose skgrepo a note goes in". All
+  nineteen were moved that day, Tay's last, about 23:42 UTC. Each
+  home is now a short launch note. A part of the code became a note
+  under [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]; a way of seeing or a subject that
+  is no part of the code (Scarlett's costs, Terra's listening,
+  Libby's tending, Mario's tools, Ed's use of a client, Gen's minds,
+  Tay's taste) became one note that nothing contains, linked from
+  its launch note. [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]] is the pattern of a launch note.
+  The eleven small ones were reworded as they moved. The rest were
+  moved whole, and each is a mind's mission to sort, with Libby's
+  note on tending on its reading list (the root links it under the
+  check of Jeff's files). No wake has lent that mind yet: lend it for
+  Vic's first, when the pace allows, beside a reading. What each
+  needs:
+  - Vic's, "Version control and the diff view: ...": its bodies say
+    "I" and "mine"; its two plans are built and may be mostly what
+    Git records.
+  - Cleo's, "The clients, Emacs first, then Neovim and the AI
+    reader: ...": eight phrases are reworded and the rest is not. Its
+    built plan, retitled "Built in 10c63fac, ...", stays because four
+    notes link it.
+  - Sue's, "Following: how one graph follows another ...": "I" and
+    "my design"; a plan that waits on Jeff; letters to Gen and to
+    Doc that are still letters; and its note on gardens and streams,
+    which my root links, is contained by nothing.
+  - Ed's, "Using skg as a person does, ...": "I" and "my"; two plans
+    that wait on Jeff; letters to Gen and to Cleo.
+  - Gen's, "How minds like these work well alone and together: ...":
+    "I" and "my"; one plan, not built; four notes behind the planning
+    procedure that link each other as "what I read" and "what I am
+    unsure of".
+  - Tay's, "Jeff's taste, as nearly as it can be held: ...",
+    35ccd20d-ff6a-45b2-95d2-4ecbeead9c95, the largest, 359 notes:
+    "I" and "my" throughout; fourteen notes of cases that it links
+    and nothing contains, among them three titled "Where it confirms
+    the seven." and one "What I did not read.", which name nothing a
+    stranger knows; one action that waits on Jeff; and a letter to
+    Doc. 'high topics' begins with my fork of Jeff's 'judgment |
+    wisdom | taste', and does not yet link this note.
+  - Libby's and Mario's: titles reworded, bodies not. Mario's holds
+    eight subjects side by side (the pacer, the holds, the check of
+    Jeff's files, the transcripts, the machine); the transcripts' may
+    belong in the note on cost.
+  A letter's lesson belongs in the note of its subject, and then the
+  letter can go. Before deleting any note of a moved graph, 'links-here
+  ID': Cleo's built plan was deleted, the leak check found four notes
+  linking it, and it came back from Git.
+  The four things that follow, each small: rewrite "working here as
+  a specialist" and "what a specialist is" in the team note for a
+  mind with a scratch skgrepo and a reading list; have
+  'tools/team/specialist.sh prompt' take a reading list of several
+  notes, by whoever owns the team's tools; merge the pieces below
+  that begin "In NAME's next mission" into the notes of their
+  subjects, since no NAME will be waiting; and, done on 2026-11-15
+  in the news, tell Jeff that the specialists' entries in his config
+  can go.
+  The ports named in the pieces below, 1770 for Tay and so on, were
+  the specialists' own servers. My server, 1761, now holds every one
+  of those notes, so view them there. A specialist's server still
+  starts with its skgrepo empty: Val's did.
+  How a graph was moved, should one ever be moved again, is in the
+  body of this piece as Git holds it before 2026-11-15, 23:50 UTC:
+  'foreign = true' off its entry in my config, my server killed and
+  the reader's daemon started again once a 'view' answers, then
+  'repo:claude-public subtree' in the handle of the home and of each
+  root it only linked, saved with '--yes --strandeds reset'.

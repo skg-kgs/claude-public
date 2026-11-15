@@ -1,0 +1,11 @@
+title: The server knows the graph, the client stays thin, and an agent uses what Jeff uses.
+pid: 375eb4b3-01ab-4c4d-963b-4645043d7073
+body: |2-
+  A thin client makes the next client cheap, and Rust is easier to
+  test. What is not about the graph goes in 'tools/', outside the
+  server. A teammate's tooling is not a second way: "I want your
+  experience to be as close to mine as possible", so a need of
+  Ed's was met by the diff view and the containerward view, which
+  exist (2).
+contains:
+- ec6c2466-794d-417b-ba88-9d97011dbf78

@@ -1,0 +1,7 @@
+title: No legacy code, yet temporary adapters.
+pid: f1d8a1b9-3617-40f7-8d4a-895c24cf4a01
+body: |2-
+  'no-legacy-support.org' against 'to-save-tokens.org'. The
+  second file answers it in its own words: an adapter is staged,
+  and removed when its consumers are ready. The test is whether
+  the thing has an end.

@@ -1,0 +1,23 @@
+title: 'cases: speed is ignored until it is measured or felt'
+pid: 83cfad47-3173-4499-9feb-4b80a5489e21
+body: |2-
+  - "no, skip the optimization. we should optimize based on
+    measurement, not theory". 'merge-save-refused/3_review.org'
+  - "We can definitely ignore questions of nanoseconds for ordinary
+    knowledge graph users like myself."
+    'from-dot-claude/obsolete-skgnodemap.org'
+  - "270 ms is pretty fast." 'simplify-refresh/05_review.org'
+  - A timing rule for every slice: "It's too specific. The
+    instructions are already unwieldy. If things slow down, I'll
+    notice in my own usage." 'simplify-refresh/09_review.org'
+  - "is this an O(N) problem?" 'simplify-refresh/07_review.org'
+  - "Does it reread the whole repo for every readiness request? That
+    seems unacceptably slow." 'total-diff-view/18_review.org'
+  - "That disk lookup would have to happen for every node in every
+    save, yes? If so, let's instead" keep it in memory.
+    'from-dot-claude/obsolete-skgnodemap.org'
+  - "When would it be too big to draw? Emacs will happily display a 20
+    Mb text file". 'total-diff-view/01_discussion.org'
+  - "We're not polling, right?" 'team/Ed/5_discussion.org'
+  - "would this make saves noticeably slower?" Given timings: "let's
+    do it now". 'merge-save-refused/2_1_principles.org'

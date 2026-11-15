@@ -1,0 +1,18 @@
+title: The line after each save counts files, and the commit will count nodes. Count nodes in both.
+pid: 015cda09-9fcf-4893-aec3-ef73b9a3de29
+body: |2-
+  The plan: "The processed summary keeps counting files, in its present
+  words." Those words are the line Emacs shows after every save of the
+  diff view ('skg--processed-summary-message' in
+  'elisp/skg-processed.el'): "3 of 5 changed files are processed", or
+  "Commit ready. All 5 of 5 changed files are processed". After this
+  plan the file is not what goes in. A node with sections in two
+  skgrepos is two files that go in together, and a processed file whose
+  node has another file unprocessed stays out. So the one count the
+  user sees before pressing would not predict what pressing does, and
+  the answer after it speaks of nodes. Use one unit for one question (2).
+  Counting nodes also gives the line the job of the preview the plan
+  rightly declines to build ("Not done: A preview"). The preview is
+  already on screen if the line counts what the commit counts. Mission
+  1 already computes whether each node is processed, so this costs
+  little. Here the plan stops short. I am fairly sure.

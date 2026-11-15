@@ -1,0 +1,4 @@
+title: In a file he is editing, commit only your own hunks.
+pid: 5bdb1dd8-be2c-49f8-a5da-4ddac564f5b4
+body: |2-
+  'orchestration.org', "Files Jeff is editing during a run"

@@ -1,0 +1,5 @@
+title: When a foreign skgrepo first enters my config, everything committed in it is processed.
+pid: 697d1ad2-7d34-4a53-a7c7-72eb6cada546
+body: |2-
+  The other answer shows a whole skgrepo as new, which no reader can
+  use (7).

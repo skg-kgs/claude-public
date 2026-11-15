@@ -1,0 +1,44 @@
+title: which words in 'docs/' are Jeff's own, and which files Tay did not read
+pid: b245c944-63d6-4771-8092-24b3ff7c5e61
+body: |2-
+  Read on 2026-11-13. Every commit carries Jeff's name, so the author
+  field says nothing. What tells is the trailer 'Co-Authored-By',
+  which names a Claude from 2026-03-04 on, and not on every commit a
+  Claude made. So a line from before that day is his; a later line is
+  his only if it sounds like him and came in a commit with no trailer.
+  'git blame' at the commit before "Convert docs/*.md to Org"
+  (5580f658^) shows the old lines; that commit touched every line.
+  His, written before any Claude (2025): 'it-will-be-fun',
+  'knowledge-gardening-is-zen', 'sharing-is-powerful',
+  'wise-people-say-write', 'networking-and-scale',
+  'diffs-are-clearer-in-skg', 'integrate-public-and-private',
+  'tree-folding-is-powerful', 'preempt', 'who-maps-knowledge',
+  'data-model-trees-with-links', 'ownership-has-been-awkward',
+  'private-writing', 'vocabulary', 'hyperlinks', the four files in
+  'orphaned/', and most of 'skg-enables-deep-sharing',
+  'data-model-skg-extensions' and 'plaintext-and-interoperability'
+  (in that last one, the two paragraphs on import and export are not).
+  His by voice, in commits of 2026 with no trailer:
+  'this-is-awesome' and 'some-underlying-beliefs' (March to May),
+  'data-model_friendly' (March), the opening of 'merging' (April),
+  the first 46 lines of 'README' (September), the first lines of
+  'setup', and the untracked 'en-espanol'.
+  A Claude's, accepted by him: 'api-and-formats', 'glossary' (a few
+  unbroken paragraphs are his, such as "There are two concepts of node
+  in skg"), 'COMMANDS' but its first four lines, 'COMMANDS-nvim',
+  'diff-view', 'data-model_technical', 'heralds', 'override',
+  'telescopes', 'forks', 'sharing-model', 'nvim-client-deviations',
+  most of 'setup', 'undoing-import', 'usage', 'cool-tech-in-skg', 'FAQ'.
+  What Tay read: every file named as his, whole; 'sharing-model',
+  'setup', 'merging', 'usage', 'FAQ', 'undoing-import' and
+  'cool-tech-in-skg', whole.
+  What Tay did not read: of 'api-and-formats', 'glossary', 'COMMANDS',
+  'heralds', 'telescopes', 'diff-view' and 'data-model_technical',
+  all but the first 45 lines; of 'forks' all but the first 90, of
+  'moving-nodes-across-repos' all but the first 40; and none of
+  'COMMANDS-nvim', 'override', 'nvim-client-deviations' or
+  'troubleshooting/'. Nor the files that are not live:
+  'OVERVIEW-old', 'README-old', '1~', '2~' and those ending in '~'.
+  So nothing here says what those pages show of his taste, and no
+  claim of Tay's rests on them but the four lines that end the cases
+  on how he explains.

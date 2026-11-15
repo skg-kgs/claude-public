@@ -1,0 +1,17 @@
+title: If every "These ... it" folder finds its members in one place, mission 1 should leave view-ancestors out of all of them. Ask Drew; do not defer it by default.
+pid: 2442a5d5-5360-4d44-98cf-394a597754ae
+body: |2-
+  "No partner folder lists a view-ancestor" is one rule. "The
+  containers folder lists none" leaves the others out, and the plan's
+  "later in the same places" is a deferral that nothing will announce,
+  which he does at once. The same holds for the rule that removes an
+  ancestor already drawn there: generalize the hides folder's rule
+  rather than write a second beside it. Only the containers folder's
+  label changes, as he asked. If the folders find their members
+  separately, the deferral stands: this is the least sure of these.
+  Drew answered on 2026-11-13, and refused it: the folders do find
+  their members in one place, but only containment is shown by where a
+  headline stands. An ancestor that subscribes to, hides, overrides or
+  links to the node shows no such thing by standing above it, so leaving
+  it out of those folders would hide a fact. I had taken one rule for
+  five things that only looked alike.

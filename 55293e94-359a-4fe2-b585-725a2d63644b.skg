@@ -1,0 +1,20 @@
+title: 'cases: a design hard to reason about is dropped for a cruder one'
+pid: 55293e94-359a-4fe2-b585-725a2d63644b
+body: |2-
+  - "Code that's this hard to reason about while it's being created is
+    going to be impossible to reason about in a month. I'm thinking
+    let's just never detach." 'total-diff-view/16_review.org'
+  - "This algorithm really wants to get hairy, but nobody in future is
+    going to appreciate all that hair -- even I'll forget why it's
+    there". His answer: leave them out, report them, and give a
+    command to pull them in. 'total-diff-view/07_review.org'
+  - "an unprincipled solution, which I want ... other changes would
+    still be missed, but it will likely catch a lot of edits."
+    'total-diff-view/03_review.org'
+  - "I realize now I'm makig this too annoying." His own prompts and
+    hoists cut: ignore, list the offending IDs at load.
+    'dup-ids-maybe-bad/6_recap.org'
+  - "Coarse it is": a boolean, not stored provenance. "we can look at
+    the .skg files again." Same file.
+  - "I prefer yours, not mine! Yours is much simpler."
+    'simplify-refresh/02_jeff_de-novo.org'

@@ -1,0 +1,39 @@
+title: 'cases: where he could not follow, and what he asked for'
+pid: 7722c991-09bc-41db-b3c4-fc57b95d2a4f
+body: |2-
+  - "explain this de novo. You keep saying things like "the command"
+    as if I know what's in your head. Who's experience are you even
+    talking about, yours or mine?" 'team/Ed/11_review.org'
+  - "you started with 'In x's container' like I know what 'x' is".
+    'total-diff-view/16_review.org'
+  - "This feels like neuralese. Giving me a glossary might help."
+    'override-chains/1_discussion.org'
+  - "please explain this whole issue to me from scratch and with a
+    glossary". 'import-md-and-org/1_discussion.org'
+  - "please restate the problem and proposal without referring to any
+    other parts of this document." 'simplify-refresh/07_review.org'
+  - "This is not clear. "A member's"? Member of which? Draw an example
+    in skg format". 'simplify-refresh/09_review.org'
+  - "I need before and after pictures." 'team/Ed/5_discussion.org'
+  - "Please rewrite this to be org-mode all the way down. ... no long
+    run-on list-paragraphs." 'merge-save-refused/3_review.org'
+  - "in full sentences, please." 'total-diff-view/14_review.org'
+  - "never say "the inntegrate request" ... Say what we're
+    integrating." 'simplify-refresh/11_review.org'
+  - "Every time you say it I have to think for a while", of "promote";
+    a survey of its 228 uses followed. 'total-diff-view/07_review.org'
+  - "You're losing me at 'has become'."
+    'merge-save-refused/1_discussion.org'
+  - "Please define 'unfold', 'relation partner', and 'survive'."
+    'dup-ids-maybe-bad/6_recap.org'
+  - "What do you mean that C-c s r "answers"? I just think of it as
+    setting a value." 'team/Ed/5_discussion.org'
+  - Present tense only for the code as it is; 'will' or 'should' for a
+    plan. 'total-diff-view/16_review.org'
+  - Of his own request: "I maybe should have explained the
+    motivation." 'noindex-and-boolprops/2_discussion.org'
+  - A test: "a casual reader should be able to eyeball the input text
+    and the output text".
+    'from-dot-claude/beautiful/super-indentation.org'
+  - "But did you actually add it to the plan?"
+    'from-dot-claude/obsolete-skgnodemap.org'

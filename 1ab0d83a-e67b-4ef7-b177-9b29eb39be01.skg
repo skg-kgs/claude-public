@@ -1,0 +1,5 @@
+title: Settle a shared model before the first plan that touches it.
+pid: 1ab0d83a-e67b-4ef7-b177-9b29eb39be01
+body: |2-
+  'plans.org', "Design the shared model once, before any plan";
+  'jeff-should-do.org' asks it of Jeff.

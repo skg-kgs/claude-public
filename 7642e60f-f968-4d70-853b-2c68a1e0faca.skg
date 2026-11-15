@@ -1,0 +1,56 @@
+title: 'cases: the view is made true quietly, the user''s arrangement is kept, and little is shown'
+pid: 7642e60f-f968-4d70-853b-2c68a1e0faca
+body: |2-
+  - "what if we reported none of them? They all seem pretty
+    innocuous." The report of buffer corrections was cut.
+    'simplify-refresh/09_review.org'
+  - "Let's delete such things, without warning the user. ... The user
+    said how they want it; now it's like that, everywhere." Same file.
+  - "what's important is that what the user sees after each save be
+    true." 'total-diff-view/16_review.org'
+  - Lost folding: "This cannot stand. It's too much work,
+    reconstructing the fold structure".
+    'total-diff-view/03_review.org'
+  - "let's keep the order, whatever it is ... We can't be undoing
+    their work." 'total-diff-view/16_review.org'
+  - "It's harmless for a root to linger ... and kind of confusing for
+    it to disappear." 'total-diff-view/03_review.org'
+  - "Two levels of intermediate tombstones is fine. Collapsing them
+    could confuse the user." 'simplify-refresh/05_review.org'
+  - "wastes a precious chracter (I really want short heralds)."
+    'heralds_sept-2026/1_discussion.org'
+  - "'a' pops up everywhere, and we don't want it to cry wolf. Higher
+    ancestors are rare and deserve the extra attention." Same file.
+  - A red alarm: "let's lose it". False properties as rows: "no".
+    'uniform-heralds/discussion.org';
+    'noindex-and-boolprops/2_discussion.org'
+  - "Omit this, because it's obvious from the gnode's text."
+    'total-diff-view/01_discussion.org'
+  - Raw metadata is "to an ambitious user, user-facing, and I don't
+    want to clutter it. Asking the server is fine."
+    'noindex-and-boolprops/2_discussion.org'
+  - "For the TDV to be total, it can't get truncated."
+    'total-diff-view/01_discussion.org'
+  - "We can't have the user need to visit a separate warnings buffer
+    for each collateral view with warnings; they would get lost."
+    'simplify-refresh/04_plan-tentative_rewrite-refresh.org'
+  - "If we can't find a repo for an ID, we assume the user wants to
+    see it." 'simplify-refresh/09_2_new-issues.org'
+  - "I don't want Skg to assume I did something wrong."
+    'dup-ids-maybe-bad/6_recap.org'
+  - "We can't actually know what the user considers 'integration
+    complete' ... So we just have to take them at their word."
+    'forks/1_discussion.org'
+  - Friction where an act cannot be undone: "yes, ask, the
+    high-friciton way where you have to type 'yes', not just 'y'."
+    'total-diff-view/01_discussion.org'
+  - "You might discard a lot of hard-won information."
+    'total-diff-view/03_review.org'
+  - A delete that crosses the restriction: "make the user an offer".
+    'simplify-refresh/09_2_new-issues.org'
+  - "I want users to have to think about it before changing that
+    file." 'team/Ed/3_review.org'
+  - On refusing the fork: "abort the whole save but do not close that
+    error buffer -- the user will need it". 'forks/1_discussion.org'
+  - Bad config: "it should quit, explaining what went wrong."
+    'windows-installer.org'

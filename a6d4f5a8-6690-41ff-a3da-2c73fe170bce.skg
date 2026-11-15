@@ -1,0 +1,5 @@
+title: the guitar bug
+pid: a6d4f5a8-6690-41ff-a3da-2c73fe170bce
+body: |2-
+  'pitfall_bytes-vs-characters.org'. Nearly all of the file tells
+  of one panic. Its rule is one line, filed above under "Do not guess".

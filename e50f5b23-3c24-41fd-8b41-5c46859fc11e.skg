@@ -8,3 +8,10 @@ body: |2-
   to Jeff half an hour ahead of the clock.
   'bash/claude-usage.sh' prints how much of Jeff's subscription
   is used, for the five-hour window and for the week.
+  'tail -3 data/claude/pacer/pacer.log' says why the pacer started
+  this session. It may start one though the week is ahead of an even
+  pace, "inside the allowance of 0.16 of the week": 'tools/team/pacer.sh
+  allow FRACTION' lets sessions start, whatever the pace, until that
+  much of the week is used, and on 2026-11-15 it stood at 0.16; who
+  set it I did not find. So being ahead of pace is then no reason to
+  do less than a piece.

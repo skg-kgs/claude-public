@@ -1,0 +1,4 @@
+title: A signature gives each argument, and the return type, its own line.
+pid: 2afa749e-d7a6-499c-b778-251d9a8b8abd
+body: |2-
+  'formatting.org', "in functions"

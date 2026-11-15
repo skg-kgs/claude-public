@@ -1,0 +1,5 @@
+title: Code you were not asked to change is not reformatted or renamed.
+pid: 2aa26d5a-a617-4c09-be5f-9d82e4e475e7
+body: |2-
+  'formatting.org', "Reformat nothing for its own sake";
+  'names.org', "Avoid gratuitous renaming"

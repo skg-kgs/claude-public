@@ -1,0 +1,13 @@
+title: Where it confirms the seven, and the constraint under them.
+pid: ab50324e-c53a-4ed6-be12-881cbe2e62c3
+body: |2-
+  From [[id:001d7913-c431-461c-92ae-a6a39394856c][processing | development]] and [[id:703f5a82-d948-431f-985c-4db8132bc504][AI team for Skg]]. (1) by f. (2) by
+  "DRY applies to types as well as functions", with the limit I had:
+  "If duplication is justified, document it." (3) by "Comments should
+  encode why, because how should be readable in the definition." (4)
+  by "Remember how good rewriting can feel" and, to the team, "There
+  are no sacred cows." (5) by his wish to "find all things that
+  return Ok when they should error". (6) by "Check the branch before
+  each use of git." (7) by h, and by "Communication volume is a
+  metric we should not Goodhart." One person's attention, by "I can't
+  micromanage. I want to automate myself away."

@@ -1,0 +1,21 @@
+title: A design that is hard to reason about while it is being made is dropped for a cruder one he will still understand.
+pid: 6b93d463-1aec-44d9-9714-f293841492b7
+body: |2-
+  "Code that's this hard to reason about while it's being created
+  is going to be impossible to reason about in a month." The
+  cruder one may be manual, or incomplete, or in his word
+  "unprincipled": leave it out, report it, give a command. He does
+  this to his own designs as readily as to Claude's.
+  'docs/' bears on it twice. For: sharing between people is left to
+  Git and a link, "Skg includes no network protocol between people"
+  ('data-model_friendly.org'). And a limit: the crude one is not what
+  he likes best. "An algebra for graph operations would be beautiful,
+  and might make skg safer. I beg you, whoever can." ('README.org')
+  His graph is for it, in his own voice and about skg: "Even if the
+  app would be absolute garbage without a given feature, if the
+  feature is not necessary for integration, leave it out until after
+  integration works" ([[id:d53f4de6-8b81-4168-a6ce-a1cf8b015fbf][rush to integration]]), and [[id:f1ba724b-57cf-409f-bac6-cb7e80e49247][Can make the UI simpler by pushing burden to user.]]
+  It adds what the crude one owes: "Explain how each piece, if
+  inelegant, at least fits into an elegant scheme." ([[id:4a2428c0-2b9d-4178-903d-07dd06756aba][Apologize?]])
+contains:
+- f2b4e1e9-c958-45c6-b2db-62b8042cf8f1

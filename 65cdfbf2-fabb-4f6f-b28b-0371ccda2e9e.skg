@@ -1,0 +1,14 @@
+title: Decisions 2 and 3 should hold a node back and not refuse the commit. A refusal would push the user to mark what he has not read, or unmark what he has.
+pid: 65cdfbf2-fabb-4f6f-b28b-0371ccda2e9e
+body: |2-
+  Decision 4's check alone would catch every case they handle, and
+  refusing then would be less code. "Just pick a rule that we know will
+  always work" could be read that way. But a refusal leaves two ways
+  out: mark the needed node unread, or unmark what was read. The marks
+  exist to prevent the first. A waiting node stays marked and goes in
+  later, as a half-processed node already does under decision 1, so
+  the user meets one outcome, "left", and not a second, "refused". The
+  answer names what each node waits for, which tells him what is wrong,
+  and in one place.
+  "A new node whose container waits goes in uncontained" he would
+  accept: nothing is lost, and placement is his to trade.

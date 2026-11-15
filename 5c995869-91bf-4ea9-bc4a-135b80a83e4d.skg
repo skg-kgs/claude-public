@@ -1,0 +1,15 @@
+title: In Emacs, commit everything with 'C-c r C', not 'C-u C-c r c'. A capital already means "skip nothing" there, and C-u means "recurse".
+pid: 5c995869-91bf-4ea9-bc4a-135b80a83e4d
+body: |2-
+  The plan: "'C-u C-c r c' commits everything, asking as today", and
+  in Neovim "'<localleader>rC', as the motions use capitals". The
+  Emacs motions use capitals too: since e1596fbe, 'C-c r n C' visits
+  every change where 'C-c r n c' skips some. And in the diff view C-u
+  means recursion ("the C-u prefix recurses contentward", Jeff's words;
+  the mark commands take it so). So for one act the plan gives Emacs's
+  C-u a second meaning, and gives Neovim a capital. 'C-c r C' is
+  unbound ('elisp/skg-keymaps-and-aliases.el'). The result would be
+  one key shape in both clients, and one meaning for a capital (2). For
+  Jeff, one more use of an existing gesture costs nothing to learn. Two
+  meanings for one gesture do cost him. This is Cleo's mission 2, and
+  Ed's eye. I am about four parts in five sure.

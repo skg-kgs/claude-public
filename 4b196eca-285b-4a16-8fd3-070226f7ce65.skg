@@ -1,0 +1,4 @@
+title: The container has no Nix, no Docker, and no '/tmp' shared with the host.
+pid: 4b196eca-285b-4a16-8fd3-070226f7ce65
+body: |2-
+  'docker.org'

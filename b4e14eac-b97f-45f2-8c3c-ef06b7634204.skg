@@ -1,0 +1,19 @@
+title: Decisions 4, 5, 6, 8 and 9 are what he would want, as written.
+pid: b4e14eac-b97f-45f2-8c3c-ef06b7634204
+body: |2-
+  4 guards a one-way door, history in skgrepos that may be public,
+  and "Nothing was committed: this is a bug" says a failure plainly.
+  5 leaves his git index as he left it, except at the committed paths:
+  his Git state stays his (6).
+  6 is needed for a home skgrepo move between gitrepos. It also mends
+  today's commit that half-commits when a gitrepo has no user. That is
+  a mend the feature requires, not scope added.
+  8 is a two-way door, as Vic counts it: every client ships in this
+  repo. Its reason, "so a client not yet changed still works", is one
+  Jeff discounts, but the default it gives is harmless, since the
+  absent field is the commit-everything request.
+  9 asks for nothing to be built.
+  Checked, so nobody need ask: today's commit already stages only
+  '.skg' files ('server/git_ops/stage_and_commit.rs'), so committing
+  '.skg' paths only loses nothing. The marks file is in the data root,
+  outside every skgrepo, so no commit ever takes it.

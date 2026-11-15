@@ -1,0 +1,4 @@
+title: Dense double apostrophes can freeze Org.
+pid: 673dadd5-3629-4c1a-abad-b825e3269904
+body: |2-
+  'formatting.org'; 'ORIENTATION.org'

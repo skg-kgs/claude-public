@@ -1,0 +1,27 @@
+title: 'cases: data loss is not traded; order, exact privacy and precision are'
+pid: cdcc6fc2-2bfc-4975-973f-8a665237536c
+body: |2-
+  - "It cannot be that saving a restricted buffer loses all the
+    restricted content of every node shown. Whether their order jumps
+    arond a little is not a big deal".
+    'simplify-refresh/04_plan-tentative_rewrite-refresh.org'
+  - "perfect privacy is not critical."
+    'simplify-refresh/02_jeff_de-novo.org'
+  - "it would be a tiny leak, yes, but it's not important."
+    'total-diff-view/16_1_is-detaching-important.org'
+  - "no, simpler yet, just overcharge. That budget doesn't have to be
+    precise; it's just to avoid explosions."
+    'simplify-refresh/07_review.org'
+  - "Refuse the whole save." 'team/Ed/3_review.org'
+  - "the server should refuse. It'll be annoying ... That seems fine
+    for now; it should be rare." 'team/Ed/9_review.org'
+  - "Partial commits are dangerous, I decided": granular staging
+    deleted whole. 'total-diff-view/03_review.org'
+  - "guard against the things that are actually bad, not the thing I
+    imagined bad that isn't. That said, this should to the extent
+    possible not constitute new machinery."
+    'partial-reload-and-magit/2_discussion.org'
+  - "raise automatically (privacy errs toward private), and say so in
+    the save's warnings." 'repo-move-graph-logic/1_discussion.org'
+  - The skgrepo restriction limits what can be edited as well as seen;
+    he called it "a deep principle". 'simplify-refresh/09_review.org'

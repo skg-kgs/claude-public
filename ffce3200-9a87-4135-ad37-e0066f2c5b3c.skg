@@ -1,0 +1,13 @@
+title: A feature is priced by how often it is used and by what the user must learn.
+pid: ffce3200-9a87-4135-ad37-e0066f2c5b3c
+body: |2-
+  The rare case is skipped "if this is at all complex" and done if
+  it is "very little code". What costs nothing and tells him
+  something is kept. A case he cannot imagine is ignored, and at
+  most documented. A tool run once gets no rerun, recovery or
+  configuration. What the user can already do by other means (close
+  a buffer, move a file, read the '.skg' file, use magit) is a
+  reason not to build. A new command or herald is a cost because
+  someone must learn it; an existing gesture with one more meaning is not.
+contains:
+- 1cc023b8-089c-42f2-97d5-cf210bf090ad

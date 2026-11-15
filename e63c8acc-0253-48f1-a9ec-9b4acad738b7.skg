@@ -1,0 +1,4 @@
+title: The node a function is called at stays 'node'.
+pid: e63c8acc-0253-48f1-a9ec-9b4acad738b7
+body: |2-
+  'common-gotchas.md'. It is not renamed 'parent' among its children.

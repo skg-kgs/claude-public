@@ -1,0 +1,5 @@
+title: A plan's words are checked before it runs, and after.
+pid: fb9292a7-70b3-431c-9e29-11113d1302ae
+body: |2-
+  Before: 'names.org', "Check a plan's words before the run".
+  After: 'plans.org', "After each plan, before the next".

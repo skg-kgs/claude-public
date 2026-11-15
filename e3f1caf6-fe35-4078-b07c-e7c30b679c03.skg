@@ -1,0 +1,14 @@
+title: Keep the marks, and tell Jeff where they reverse what he read.
+pid: e3f1caf6-fe35-4078-b07c-e7c30b679c03
+body: |2-
+  Nothing else holds "until you edit the node again", so the store is
+  needed. But in 1_discussion.org, above his ONGOING line, Claude told
+  him the marks would be one store keyed by the pair and the leaf, and
+  he read it. The design has two stores keyed by the leaf alone, for a
+  good reason (Vic: keyed by the pair, a change of pair loses every
+  mark). What he has read he believes (6). Change: one line in the
+  design saying that it reverses this, and an UPDATED child under that
+  thread of 1_discussion.org.
+  The processed marks need a hash whose output is specified. Use it for
+  the readiness marks too, so that the code has one fingerprint hash,
+  not two (2).

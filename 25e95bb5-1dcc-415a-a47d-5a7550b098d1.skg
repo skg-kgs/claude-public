@@ -1,0 +1,20 @@
+title: 'skg keeps what Xanadu wanted and drops what sank it: the parts that needed everyone to agree.'
+pid: 25e95bb5-1dcc-415a-a47d-5a7550b098d1
+body: |2-
+  Ted Nelson's Xanadu, begun in 1960, wanted transclusion (one text in
+  many documents), links visible "from all endpoints", versions, and
+  "a royalty mechanism at any desired degree of granularity". An
+  incomplete version came out in 1998; Wired in 1995 called it "the
+  longest-running vaporware story in the history of the computer
+  industry". The reasons Wikipedia gives are money, a rewrite that
+  split the team, and the web growing while it did not.
+  skg has the first three: a node in many places, backlinks, Git
+  history. It has them on one person's disk, with whatever moves
+  files as the network, and no payment (purpose 6 in "What skg is
+  for: six purposes", above). What it dropped is what needed a world
+  to agree before anyone could use it. So "rush to integration" and
+  "Remove before you add" (4) are what keep skg from Xanadu's end,
+  and a feature that needs a second party's cooperation to be worth
+  anything deserves the most suspicion.
+  Sources: https://en.wikipedia.org/wiki/Project_Xanadu. Wired's
+  article (https://www.wired.com/1995/06/xanadu/) would not load.

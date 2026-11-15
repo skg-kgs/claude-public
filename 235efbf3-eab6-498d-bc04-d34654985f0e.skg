@@ -1,0 +1,4 @@
+title: Drive each behavior end to end. Suites miss what probes find.
+pid: 235efbf3-eab6-498d-bc04-d34654985f0e
+body: |2-
+  'plans.org', "After each plan, before the next"; 'code-reviews.org', "Probes"

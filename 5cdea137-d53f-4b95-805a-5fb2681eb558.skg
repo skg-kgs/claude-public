@@ -1,0 +1,64 @@
+title: 'cases: names'
+pid: 5cdea137-d53f-4b95-805a-5fb2681eb558
+body: |2-
+  - A function that also checked for duplicate IDs became
+    'read_all_skg_files_from_sources_AND_check_for_dup_ids', until he
+    could decouple the two. 'lying-names.org', "what I requested from
+    Claude"
+  - His other renames there: 'populate_typedb_from_nodes' to
+    'wipe_then_init_typedb_db'; 'id_to_pid' to 'id_to_pid_if_found';
+    'init_global_handle' to
+    'init_global_handle_for_first_time_or_panic'; 'define_schema' to
+    'read_and_use_schema'. 'lying-names.org'
+  - "Let's call it 'no search matching' instead", since a no-index
+    node can still appear among results; the label, the property and
+    the command, "all of them, yes".
+    'noindex-and-boolprops/2_discussion.org'
+  - "ah, let's use "live" rather than "worktree" then", on learning it
+    is the server's memory. 'general-fast-diffView/1_discussion.org'
+  - "prepass": "it says nothing but "this goes before something else
+    goes" ... I would prefer a much longer phrase".
+    'simplify-refresh/06_2_new-issues.org'
+  - "Never use numbers as names. ... They should say what they are,
+    not their order. Otherwise a reader has to look them up."
+    'merge-save-refused/3_2_glossary.org'
+  - "Every token in this program is a sign; that is not a sufficiently
+    descriptive name." 'total-diff-view/16_review.org'
+  - "never "node". Rather, "graphnode" or "viewnode"".
+    'simplify-refresh/07_review.org'
+  - "We can afford to say something as long as "new, as-yet
+    unregistered viewnode"". 'simplify-refresh/05_review.org'
+  - "It's wordy, but omitting any word in it could lead to confusion."
+    'total-diff-view/01_discussion.org'
+  - The limit on length: an abbreviation kept because the full name
+    was "31 characters, practically half a line", then dropped for
+    "pruned change view". 'total-diff-view/01_discussion.org';
+    '14_review.org'
+  - "Yucky is funnier, but (alas) clarity is more important."
+    'total-diff-view/01_discussion.org'
+  - "editability claim", since "editable claim" says the claim is
+    editable; "Entombstone", since "Entomb" says the thing is still
+    inside. 'total-diff-view/18_review.org'
+  - "'strands' should not be used as a noun, since it's a known verb".
+    'total-diff-view/12_total-review.org'
+  - "We can't be saying they are members when they aren't."
+    'total-diff-view/20_review.org'
+  - "Really there's no sense in which one survives and another
+    doesn't." 'simplify-refresh/05_review.org'
+  - 'all' became 'no restriction', because "a user might call a
+    skgrepo 'all'". 'simplify-refresh/09_review.org'
+  - "We should not use 'integrate' to mean two things."
+    'team/Ed/9_review.org'
+  - "No, we must distinguish them better. Call one stale, the other
+    'stale with requested edits'". 'merge-save-refused/4_1_review.org'
+  - "fields don't do stuff." "In the graph there is no concept of
+    child".
+    'from-dot-claude/beautiful/many-and-better-node-types/many-and-better-node-types_part-c_use-in-rust-memory.org';
+    'joyful-dazzling-flamingo_bk3.org'
+  - "Which is B, acquirer or acquiree?"
+    'many-and-better-node-types_part-b_unify-merges.org'
+  - Of names for the team's roles: "Those names felt cold and
+    awkward." 'team/Ed/9_review.org'
+  - "Please before inventing a term check for how it is said, and if
+    there's no precedent, inform me that you had to coin it."
+    'simplify-refresh/02_jeff_de-novo.org'

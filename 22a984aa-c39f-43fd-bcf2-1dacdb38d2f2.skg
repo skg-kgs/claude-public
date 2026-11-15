@@ -1,0 +1,4 @@
+title: A change to the container's image is a request.
+pid: 22a984aa-c39f-43fd-bcf2-1dacdb38d2f2
+body: |2-
+  'docker.org', "The host/container split"

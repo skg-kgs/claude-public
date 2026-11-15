@@ -1,0 +1,4 @@
+title: Every change counts, not only new children.
+pid: e64cba54-13cd-49f1-a184-0e45745a8e1a
+body: |2-
+  It is what the diff already computes; fewer is extra work (4).

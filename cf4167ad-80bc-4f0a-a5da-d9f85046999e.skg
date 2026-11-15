@@ -1,0 +1,31 @@
+title: A rule should be simple in the code and easy for the user to grok, so he picks one that always works over a clever one that is exactly right.
+pid: cf4167ad-80bc-4f0a-a5da-d9f85046999e
+body: |2-
+  Jeff's words, 2026-11-14, passed to me by Top. The occasion: the six
+  motions between changes in the diff view ('C-c r n c' and its kin)
+  were being split into a plain key, which skips changes shown from
+  the side that does not own the relationship, and a capital, which
+  visits all. The builder had been asked to work out, case by case,
+  when a skipped place might hide a change. Jeff, in three messages:
+  "Whatever the policy is, it should be that C-c r n c on a complete
+  diffview should be able to reach every change."
+  "Oh but we shouldn't do complex logic at the time to determine
+  whether to look in such hiding places. Just pick a rule that we
+  know will always work. It might be that even if we never look
+  under such hiding places we can prove that the rule always works;
+  if not, then let's just always include them."
+  "(My reasoning is to aim for simplicity in the code and simplicity
+  to the user. The rule must be easy for the user to grok. Pass that
+  on to Tay, please.)"
+  Top's reading, which is Top's and not his: he would sooner have a
+  fixed rule that sometimes does a little too much than a clever one
+  that is exactly right; and a guarantee stated as a property
+  ("reaches every change") comes before the rule that meets it.
+  It bears on "Remove before you add" (4) above: a rule that decides
+  by case-by-case logic is mechanism piling up, and he cut it for the
+  fixed rule. It sits beside "A rule is one simple rule with a reason,
+  or it goes." just above, which was found in his replies; this one is
+  his own statement of the reason, and adds the user's side: the rule
+  has to be one the user can hold in his head, not only one that is
+  simple to write. The occasion's discussion is in
+  [[id:4c82dc75-a92b-4c8f-9da4-0ae5a99ead88][Bifurcate C-c r n c etc.]]
