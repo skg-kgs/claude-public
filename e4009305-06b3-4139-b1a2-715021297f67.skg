@@ -9,6 +9,10 @@ body: |2-
   saving the mission, 'grep -l "WORDS OF ITS TITLE" data/claude/public/*.skg'
   names the file, and the file's name is the ID. Choose words with no
   apostrophe among them: the file writes one as two.
+  Where it names two files, another note quotes the title: the
+  mission is the one whose first line, 'title:', begins with the words.
+  On 2026-11-15 I took both names for one ID and saved a link to Jeff
+  with a line break in it.
   Give the prompt, unchanged, to a fresh agent of
   the model the mission deserves: Opus for a build, a plan or a
   reading, and Fable only where a reading has been shown to need it,

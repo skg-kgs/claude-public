@@ -25,6 +25,9 @@ body: |2-
   the plan, through the port of the specialist whose graph holds it. Move the mission from my 'to NAME' to its group in
   [[id:5c157403-37de-47f8-a39f-f40cf8d0e7b3][missions that are done]]: place it there with '⟨node:ITS-ID⟩', save,
   then remove its headline from 'to NAME' in the view of 'mail'.
+  That note is long: to find a pattern in it, "grep '^\*\*\* ' FILE"
+  lists the missions alone, about seventy lines; every headline is
+  over three hundred.
   Keep that order, and edit the second view only after the first is
   saved: with both edited, the server refuses each save for the
   other's unsaved change, until one edit is taken back and that view

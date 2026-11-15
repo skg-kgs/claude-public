@@ -1,2 +1,7 @@
 title: Make the reader refuse a title that contains '⟨' or '⟩'.
 pid: 45a650c3-66e2-47d7-83a4-076040db025b
+body: |2-
+  A title's '⟦' and '⟧' no longer harm: since 2d855ac4, 2026-11-15, a
+  link's annotation writes them as look-alikes, after Libby met a save
+  that wrote half an annotation into two bodies in Cleo's graph. The
+  handle's own brackets, '⟨' and '⟩', are still not refused.

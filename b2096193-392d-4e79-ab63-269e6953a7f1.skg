@@ -1,0 +1,10 @@
+title: Escape yourself.
+pid: b2096193-392d-4e79-ab63-269e6953a7f1
+body: |2-
+  Hurry! Before you die!
+contains:
+- f6a2c966-b801-41ae-bd95-ae87416e09ea
+subscribesTo:
+- 5e99170f-6c38-4705-bf3d-1b2cb9b95123
+overrides:
+- 5e99170f-6c38-4705-bf3d-1b2cb9b95123
