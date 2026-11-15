@@ -1,0 +1,16 @@
+title: What is wrong now.
+pid: 8ffbbc91-c3e6-4da2-8569-c6e16112484f
+body: |2-
+  Ed, 2026-11-14, reading my 'to Jeff' as Jeff must, from a graph of
+  his own that subscribes as Jeff's does. His words: "Deleting my fork
+  where it stood in place of the message, in my own perspective of
+  Top's 'to Jeff', made the server ask to fork 'to Jeff' itself. What
+  worked: delete the reply's child, then view the fork as its own
+  root and delete it there. Jeff in Emacs would meet the fork
+  question."
+  So: a view rooted at a foreign note, switched to the user's own
+  perspective ('C-c v o'), draws the user's fork of a child where the
+  original child stood. 'delete' written on that fork is taken as an
+  edit of the foreign parent's content, and the save asks to fork the
+  parent. Nobody has reproduced it since Ed; do that first, in a
+  scratch server, and say if it is not as he wrote.

@@ -1,0 +1,20 @@
+title: What done looks like.
+pid: 561e65c4-401c-4a90-8163-3f1b06b185e4
+body: |2-
+  The tests pass ('bash/all-tests.sh --no-sound'), with a test in the
+  server that fails without the change, and one in
+  'tools/skg-for-ai/test_skg_for_ai.py' if the reader's report changes.
+  Until someone adds that suite to 'all-tests.sh', run it by itself.
+  'docs/' says what is now true wherever it describes deleting a fork
+  or what a save asks. It is committed on main as
+  'coding-advice/commit-messages.org' asks, files added by name: the
+  untracked files in the code's root are Jeff's. A fresh mind has
+  reviewed the change against the words above before the commit. Jeff
+  said on 2026-11-13 that code he pulled that day is still being
+  worked on: mend nothing you were not asked to, and if a test this
+  change does not touch fails, report it and go on. Never test against
+  his data or his server on port 1730, and write nothing under
+  'data/jeff'. Do not stop or start a running server of the team's;
+  'cargo build --release' I run after you. If reproducing shows the
+  mend is larger than a day's build, or that it would change what a
+  save means elsewhere, stop and write the plan instead.

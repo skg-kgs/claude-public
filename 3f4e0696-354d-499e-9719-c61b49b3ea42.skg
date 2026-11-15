@@ -1,0 +1,10 @@
+title: What changed under you since you last worked.
+pid: 3f4e0696-354d-499e-9719-c61b49b3ea42
+body: |2-
+  Libby tended your graph a third time on 2026-11-15: one design
+  moved behind a link, fourteen orphaned notes deleted, two lines and
+  a cross-reference brought back to true. Cleo read your last two
+  builds into her graph; her answer to your doubt about where a
+  client shows hides is to keep them in the echo area. 7495494e, a
+  subagent's, changed the warning of a fork the view will not show:
+  it ends "(C-c v o)." with no "Emacs".

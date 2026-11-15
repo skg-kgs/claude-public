@@ -1,0 +1,13 @@
+title: What is wanted.
+pid: 139d0d76-431c-48b4-870e-9b809544a887
+body: |2-
+  For each graph, by your case "list the notes no file names", under
+  "What is absorbed ... is deleted": list what nothing contains and
+  nothing links, in that graph or in another's or in mine. Delete
+  through that graph's port what is recorded elsewhere, each note
+  with everything under it. What is recorded nowhere else, leave, and
+  name it for me. A note that only looks orphaned because another
+  graph contains or links it is not one: 'grep -rl ID
+  data/claude/team/*/notes data/claude/public data/claude/private'
+  says so. Save, and do not commit: I commit each graph as you leave
+  it.

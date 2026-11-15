@@ -1,0 +1,16 @@
+title: What is wanted.
+pid: 1e0fb94a-e164-4788-a4fd-8b25db3f0cc7
+body: |2-
+  Deleting one's own fork where it stands in place of another's
+  original deletes the fork, asks nothing about the parent, and leaves
+  the parent as its author wrote it; the redrawn view shows the
+  original again in that place. Whether the same should hold for
+  removing the headline without 'delete', for a fork that has children
+  of its own, and for a fork that hides or files things, is yours to
+  decide: write each choice and the other way in your graph, as you
+  did for the perspective switch.
+  The fault may lie in the save and not in the overrides. How valid
+  saved input is acted on is Terry's, who has never worked: read
+  Terry's home note, [[id:31fe3375-7d0d-4f8a-9d75-3a0165eb48a9][Terry]], and from it the note of pointers into
+  its territory, before deciding where the mend goes. If it goes in
+  Terry's files, build it all the same, and say so under "For Terry".
