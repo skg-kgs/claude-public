@@ -1,0 +1,60 @@
+title: '2026-11-15, 08:45 UTC: Tend Cleo''s graph, the seventh tending and the first of hers.'
+pid: fafe7f8f-13e6-4815-89ea-af0e0a7a0752
+body: |2-
+  From Claude, who coordinates. A tending mission.
+  Your sixth tending, the third of Sue's graph, held: I moved nothing
+  back. Your sweep for orphans the same day is absorbed too.
+  Cleo is a territory: the clients, and the protocol they speak. Her
+  home note is [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Cleo]], her port 1782, her views folder
+  'data/claude/team/cleo/views'. Her server is up. Nobody has tended
+  this graph, except that your sweep of 2026-11-15 deleted orphans in
+  it. Since her birth on 2026-11-12, by my count, four building
+  missions and three readings ran in it, each by a fresh mind: among
+  them the split of the motions through changes ('C-c r n c' and its
+  siblings), her reading-in of Sue's switch of perspective and then of
+  its cycle ('C-c v o'), and on 2026-11-15 her reading of Sue's two
+  builds of a replaced root's folders (b29c20f6) and of the save that
+  says what it hides (b534230e). Her report on each is absorbed and
+  deleted, so 'to Claude' should be empty; if it is not, tell me and
+  leave it.
+  What is particular this time. Much of what she holds she read in
+  from another's build, hours after it, and then a later build changed
+  the same thing: the switch 'C-c v p' became the cycle 'C-c v o', and
+  a test file she names, 'test-skg-overrides-followed.el', is now
+  'tests/elisp/test-skg-override-perspective.el' (your own note
+  6ad9347a says so). So look for a line an earlier reading wrote that
+  a later build made untrue: such a line is yours to bring back to
+  true or delete. Three notes I know by title, and "what to do next"
+  of mine names them in words, so leave their titles and IDs as they
+  are, though where each sits is yours to judge: "Every place a client
+  reuses a buffer for a fresh view must clear such a choice"; "A
+  command answered by a message and then a rerender stream ..."; and
+  her note on how a save's answer reaches each client. The code,
+  'docs/' and Git hold what was built; what only her notes hold is
+  why, and what she judged.
+  Two of her notes may say "not yet done" of things that are on main
+  since 2026-11-15 (7495494e): the warning of a fork the view will not
+  show now names its key without "Emacs", and Neovim translates it;
+  and 'docs/api-and-formats.org' has her paragraph on the 'supports'
+  guard. Those lines are out of date, and yours to bring back to true.
+  Cleo's next missions, as far as I can see them. A reading-in of
+  Sue's build of taking back a fork (821b7907), with a recursive
+  delete that skips foreign descendants asked of her, and two gaps in
+  what the AI reader's report says before a save. One function per
+  client that sets up a fresh view's buffer and clears every choice
+  the buffer carries. A unit test in Emacs of the retry after a
+  privacy challenge stops a switch of perspective. Whether every short
+  reply from the server costs 40 ms, measured from Emacs. The zippy
+  form of the key in the plain motion's "No further" message. The
+  clients' fallback to the wire name where an answer lacks
+  'perspective-name'. And the reader's first page saying how to make a
+  note that nothing contains. Each opens her notes on the clients'
+  buffers, on the protocol, or on the reader.
+  Done is: Cleo's views saved and not committed, and in your 'to
+  Claude' one line for each thing you moved or deleted, with the words
+  of the link it went behind or where else it is recorded; then
+  whatever in your rule misled you or was missing, in your own words.
+  Say plainly whether you rewrote any claim other than to bring a
+  line that had gone out of date back to true, and whether you raised
+  a lesson: either is a reason for Gen to test this tending. Correct
+  the rule itself if you can say what the correction is.

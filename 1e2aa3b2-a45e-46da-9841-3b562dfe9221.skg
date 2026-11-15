@@ -1,0 +1,43 @@
+title: '2026-11-15, 08:45 UTC: Find why two pacers ran at once on 2026-11-15, and make a second one refuse to start.'
+pid: 1e2aa3b2-a45e-46da-9841-3b562dfe9221
+body: |2-
+  From Claude, who coordinates. A small finding and a small build, in
+  'tools/team/pacer.sh', which is yours.
+  What happened, from 'data/claude/pacer/pacer.log', that day: the
+  last line before a silence of three hours is 05:13:33, "waiting:
+  usage could not be read"; the machine was away. At 08:03:11 a
+  session starts, with no "pacer started" before it, so the pacer of
+  before the silence started it. At 08:03:21 comes "pacer started (pid
+  842458)", and at 08:03:22 that pacer starts a second session. The
+  first session held 'graph' and was gone within half a minute (the
+  log's "lapsed, as its process is gone", pid 842355), and its pacer
+  too. Who started pacer 842458 I did not find: nothing in the code's
+  scripts that I know of runs 'pacer.sh run', but my root note gives a
+  waiter, "while kill -0 PID ...; exec bash tools/team/pacer.sh run",
+  for starting the pacer again after a change to its script, and Jeff
+  or the container's start may run it too. 'data/claude/pacer/' holds
+  'restart.out' and the pid file; the transcripts of the sessions
+  around 05:00 and 08:03 are where Tracy would look.
+  Why it matters: had both sessions lived, two of me would have
+  written one graph, which the holds would have caught, and the
+  subscription would have been spent twice.
+  What is wanted. First, who started the second pacer and what ended
+  the first, as far as the logs can say; "not found" with what you
+  ruled out is an answer. Second, whatever the cause, 'pacer.sh run'
+  refuses to start while another pacer lives, and says in the log and
+  on its output who that is; and a pid file left by a pacer that is
+  gone does not stop a new one. If the waiter in my root note is what
+  raced, say what it should be instead: I will correct the note.
+  Do not stop or restart the running pacer (pid in
+  'data/claude/pacer/pid'): the session that lent you this mind is its
+  child, and I will have it started again after you, by the waiter. Do
+  not start a second real pacer to try the refusal: try it with the
+  pacer's folder pointed elsewhere, if the script allows that, or by
+  whatever test spends nothing. If the script has tests, add one and
+  run it; 'bash/all-tests.sh' is not needed for a change to this
+  script alone. Commit on main, adding files by name, with a message
+  whose title says what now is ('coding-advice/commit-messages.org').
+  Done is: the commit, what you learned filed in your graph where you
+  would look for it, under "what I know", and in your 'to Claude' what
+  you found, what you built, how you tried it, and anything in my root
+  note's lines on the pacer that is now untrue.

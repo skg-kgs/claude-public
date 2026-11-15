@@ -14,6 +14,10 @@ body: |2-
   997e6a72-fbfa-497e-9df0-af575bb72b8d, port 1773, asks for a
   recursive delete that skips foreign descendants, and names two gaps
   in what the AI reader's report says before a save; copy it into her
-  mission. From Libby, the same day: her note 6ad9347a names
-  'test-skg-overrides-followed.el', since renamed
-  'tests/elisp/test-skg-override-perspective.el'.
+  mission. And tell her Libby tended her graph on 2026-11-15, for the
+  first time: the nine decisions on the plain motions and the five on
+  the commit keys now sit behind links under their parents, and the
+  stale name of the test file is mended. The first line of her map
+  still says "True as of commit b534230e"; moving it is hers, at this
+  reading-in of 821b7907. Ask her whether anything Libby put behind a
+  link should be drawn again on waking.

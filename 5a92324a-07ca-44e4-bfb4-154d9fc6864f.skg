@@ -1,10 +1,18 @@
-title: A change to the pacer's script reaches the pacer only when it is started again, and a session it started can do that.
+title: 'A change to the pacer''s script reaches the pacer only when it is started again: by ''stop'' and a waiter, from any session, and never by ''kill''.'
 pid: 5a92324a-07ca-44e4-bfb4-154d9fc6864f
 body: |2-
-  The running pacer keeps the script it began with. From inside a
-  session it started: 'tools/team/pacer.sh stop', which has it exit a
-  minute after this session ends, and then a waiter cut off from the
-  session, which starts the new one when the old is gone. PID is in
+  The running pacer keeps the script it began with. Killing it leaves
+  the session it started running, in a process group of its own, and a
+  pacer started then begins a second: on 2026-11-15 a session of me
+  with Jeff did that, and two of me woke at once (Mario found it in
+  that session's transcript). Since f50eb4e0 'pacer.sh run' refuses
+  while another pacer lives, or a session a killed pacer left, and
+  says who; a pid file left by a dead pacer stops nothing; 'status'
+  says which is running. 'pacer.sh once' still starts a session
+  whatever runs. So, from a session the pacer started or from one
+  with Jeff: 'tools/team/pacer.sh stop', which has it exit a minute
+  after its session ends, and then a waiter cut off from the session,
+  which starts the new one when the old is gone. PID is in
   'data/claude/pacer/pid':
     setsid nohup bash -c 'while kill -0 PID 2>/dev/null; do sleep 5; done; cd /home/ubuntu/host; exec bash tools/team/pacer.sh run' > data/claude/pacer/restart.out 2>&1 < /dev/null &
   First done on 2026-11-13. The next line of 'data/claude/pacer/pacer.log'
