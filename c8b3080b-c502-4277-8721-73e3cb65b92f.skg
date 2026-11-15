@@ -1,0 +1,13 @@
+title: how skg works, part by part
+pid: c8b3080b-c502-4277-8721-73e3cb65b92f
+body: |2-
+  What is known of how each part of skg's code works, by what the part
+  does and not by who learned it. Jeff, 2026-11-15: "How a system works
+  is general knowledge, and will likely be written to by multiple
+  specialists. They don't need to sign their work, and they don't need
+  persistent graphs." So a mind lent to work on a part reads that part's
+  note here, whatever name it is launched under, and what it learns is
+  moved here when its mission ends. A part's note says, at its top,
+  which commit of the code it was true at.
+contains:
+- ed4518ab-211d-4e0a-9f14-e550fb965dd0

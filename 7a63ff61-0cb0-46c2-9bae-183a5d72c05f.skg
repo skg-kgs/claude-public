@@ -1,0 +1,7 @@
+title: Order matters before any validator runs.
+pid: 7a63ff61-0cb0-46c2-9bae-183a5d72c05f
+body: |2-
+  The parse supplies missing IDs and skgrepos first, because validators compare
+  nodes by pid. Unedited stale nodes are filtered out before any validator judges
+  them, so they never refuse a save. A refusal carries the parse's warnings too
+  ('backfill_parse_warnings').

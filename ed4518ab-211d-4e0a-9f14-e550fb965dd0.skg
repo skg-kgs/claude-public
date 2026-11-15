@@ -1,0 +1,14 @@
+title: Validation decides whether a saved buffer may be saved at all, and where to start reading it.
+pid: ed4518ab-211d-4e0a-9f14-e550fb965dd0
+body: |2-
+  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
+  Validation decides whether a saved buffer may be saved at all. It has no
+  module of its own: its checks are interleaved with interpretation in two
+  functions, so its border is drawn function by function, not file by file.
+contains:
+- 2d6248f6-86af-4ecb-9e77-3a6962f9206d
+- 61b450bc-c7b6-4c40-8602-c5e50d2b7fae
+- 2413c6b7-6b0d-48f7-b8ae-c2eaf08ab781
+- c372cc39-ea18-4766-a487-8381f902820c
+- 339ed347-3f7b-4562-8e15-787433efdca9
+- 7a63ff61-0cb0-46c2-9bae-183a5d72c05f
