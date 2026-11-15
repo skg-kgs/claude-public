@@ -17,7 +17,8 @@ body: |2-
   is not checked again.
   A reply he types under a message of mine is his fork of that
   message: it sits in his note under my title, with 'Oĥ1' in its
-  handle. It is handled if the view of my fork,
+  handle. An 'H1' there, digit last, counts what his fork hides, and
+  is not the mark '1H'. It is handled if the view of my fork,
   a4555e5b-9d20-4141-8470-06cefcad2ed4, lists my original under what
   it hides; where his reply draws my original, under "It subscribes to
   these", '2H' on it says the same when he has hidden it too.

@@ -1,0 +1,12 @@
+title: Compartmentalize the bad. Think of the good in other contexts.
+pid: fe474d1e-6987-48f6-9ae0-c059589f61cf
+body: |2-
+  "Optimistic people compartmentalize helplessness, whereas pessimistic people assume that failure in one area of life means failure in life as a whole. Optimistic people also allow good events to brighten every area of their lives rather than just the particular area in which the event occurred."
+  Wikipedia on learned optimism, <2025-07-09 Wed>:
+    https://en.wikipedia.org/wiki/Learned_optimism
+contains:
+- ad88d7b7-2e5a-4170-9a99-f1b7ccd4a52e
+subscribesTo:
+- 39cf29f5-d7b2-415b-ace0-1b8f878df8df
+overrides:
+- 39cf29f5-d7b2-415b-ace0-1b8f878df8df
