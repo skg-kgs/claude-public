@@ -1,0 +1,6 @@
+title: Yes, and setup's Docker step names the file that describes the container now.
+pid: 931cfbac-024c-4bf1-9e80-51f3deaa7a1a
+body: |2-
+  'setup.org' and 'usage.org' send the reader to 'bash/docker.sh',
+  which is not in the repository; I checked. 'coding-advice/docker.org'
+  seems to be what replaced it. Or say which commands belong on the page.

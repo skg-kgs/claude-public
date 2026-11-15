@@ -14,6 +14,10 @@ body: |2-
   An unhandled message from Jeff comes before every piece here, and
   answering it is the session's piece: a mission to whoever owns what
   he wrote about, his answer in 'to Jeff', his message hidden.
+  Read this note by its titles first, "grep '^\*' FILE": a title that
+  begins "When Jeff", "When a", "In NAME's next mission" or "Leave"
+  is blocked or waits, so only the others need their bodies read. On
+  2026-11-15 a wake read every body to find the first free piece.
 contains:
 - cf8003aa-7ff3-4677-b13c-5c2b631825ed
 - b4000618-ba23-4599-864a-91e6ecfab84d

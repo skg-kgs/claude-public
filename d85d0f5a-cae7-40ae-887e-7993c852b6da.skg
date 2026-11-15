@@ -28,3 +28,8 @@ body: |2-
   as a broken graph where the target is only in a skgrepo not loaded;
   "not held here" would be true of both, and Praveen should say
   whether any wording reveals more. Copy it in, then delete it there.
+  And a doubt Doc's reading of 'docs/' left, 2026-11-15, which is hers
+  to answer in a line for Doc: what a client shows just after
+  'skg-client-init', a view, an empty buffer or nothing. The doubt is
+  a child of "Doubts the docs leave, for those who own the code" in
+  Doc's home note, port 1783; carry her answer there.

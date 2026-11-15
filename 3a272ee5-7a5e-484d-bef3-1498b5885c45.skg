@@ -2,3 +2,7 @@ title: '[[id:d295710b-a985-4f06-b16b-ab48c85ba55d][Doc]], 2026-11-12. A way of s
 pid: 3a272ee5-7a5e-484d-bef3-1498b5885c45
 body: |2-
   Jeff's sketch: [[id:4d2ef129-8138-418e-b128-2cb6d234ecd6][Doc co-owns the user-facing docs with Jeff]].
+  First worked on 2026-11-15: it read 'docs/' as a stranger with no AI
+  and found thirteen places such a reader stops, the reading under
+  "what I know" in its home note. It kept to not reading the code, and
+  left what it could not tell as questions for the owners.

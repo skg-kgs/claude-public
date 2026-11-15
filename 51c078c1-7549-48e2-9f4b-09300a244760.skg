@@ -1,0 +1,6 @@
+title: 'Yes, and setup makes the data folder its step before the server: copy ''example-data/'' to ''data/YOURNAME/'' and give that config to the server and the client.'
+pid: 51c078c1-7549-48e2-9f4b-09300a244760
+body: |2-
+  Today the page starts the server first, with your config, which a
+  stranger does not have. 'example-data/' names a skgrepo of Fred's
+  that has no folder; Doc would ship three or four notes there.

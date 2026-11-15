@@ -1,0 +1,42 @@
+title: '2026-11-15: Read the docs folder as a person who is not Jeff would on a first day with skg, and say where that person would stop.'
+pid: b42193bb-df12-4054-8c4f-3986c6b15a33
+body: |2-
+  Your first mission. Your port is 1783 and your views folder is
+  'data/claude/team/doc/views'.
+  Why: Jeff's own README says the documentation is fragmented and that
+  skg is usable only with an AI's help, and Tay lists "documentation
+  usable without an AI" among the three things he says skg lacks.
+  Whether a stranger could begin from 'docs/' alone is the one part of
+  the case for skg that nobody has tested. You are the one who can:
+  you have not seen the code, and are asked not to.
+  What is wanted: start at 'docs/README.org' as someone who has heard
+  skg is worth trying, knows Emacs or Neovim and Org, and has no AI
+  beside them and nobody to ask. Go on as they would, from installing
+  it to a first note, a first link, a first view of someone else's
+  notes. Say each place they would stop: where a page assumes what no
+  earlier page gave, names a term it has not defined, sends them to a
+  page that is not there, or says the same thing twice so that they
+  cannot tell which to trust. For each, say what would carry them past
+  it. The first stop matters most, since nobody reaches the second
+  without passing it; so order them as the reader meets them.
+  The measure for a page is Jeff's own way of explaining, which Tay
+  drew from the pages in his hand:
+  [[id:ea18ac3f-6f8a-43bb-a6bc-3279c417e9ca][How he explains to a stranger: eight habits]]. Read it before 'docs/'.
+  Done is: under "what I know" in your home note, the stops in the
+  order a reader meets them, each titled as a claim, with what you
+  would change; and in your 'to Claude', the three changes you would
+  make first, each small enough that Jeff could say yes or no to it in
+  a word. Your map of the territory says it is true as of 4c475f48;
+  thirty-five commits have touched 'docs/' since, so bring it up to
+  what you find.
+  Limits. You propose, and change nothing in 'docs/' or anywhere else
+  in the code repo: Jeff co-owns those pages, and he decides. Do not
+  read the code to settle a doubt; a doubt the docs leave is itself a
+  finding, and a question for the specialist the team note names.
+  'docs/en-espanol.org' is a file Jeff has not committed; read it if
+  you like, and count nothing against it. Do not install or start
+  anything: say what the page would have you do, and where you could
+  not tell.
+contains:
+- 8915ef29-e1d1-4fe3-b0b6-287d01dcce92
+- 418906df-8fe8-4175-979c-6126d44e6549
