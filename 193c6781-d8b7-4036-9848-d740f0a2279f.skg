@@ -4,7 +4,7 @@ body: |2-
   The old text, the body diff, the home move, the changed property and
   partner folders and the changeset markers hang only under the editable
   occurrence of a node in the buffer's C ('expected_change_viewnodes',
-  'server/refresh/diff_view.rs', a file of Drew's on a contract of mine;
+  'server/refresh/diff_view.rs', in the part that draws a buffer, on a contract this part sets;
   'docs/diff-view.org', "Change viewnodes and tags"). But M, '(properties
   changed)', is set by 'tag_children' on every occurrence, and the tail
   keeps it wherever 'node' names a leaf, which it does on a
@@ -24,7 +24,7 @@ body: |2-
   open the all-changes buffer, then retitle b (or n) in a registered
   content view and save it ('save_view'). b under n, and n under y, come
   back write-protected with M and no old title. Jeff met this on
-  2026-11-13 ([[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][his report]]) and Top asked him to choose among the remedies below, in its
-  'to Jeff' of 2026-11-13, 16:00 UTC, recommending the first. Nothing is built until he says.
+  2026-11-13 ([[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][his report]]) and was asked to choose among the remedies below, in a
+  message of 2026-11-13, 16:00 UTC, in 'to Jeff', which recommends the first. Nothing is built until he says.
 contains:
 - 472877a6-df32-4862-bc32-e2b39b946e17

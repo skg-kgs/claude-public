@@ -6,10 +6,11 @@ body: |2-
   date, from 2026-11-12 to 2026-11-14, and none is checked against a
   later commit of the code: 'git log --since=2026-11-12 --
   server/diff_view server/graph_straddle' shows what may have changed.
-  The notes still say "I" and "mine" for Vic, and are in the order Vic
-  left them; sorting them by subject is a piece in "what to do next".
   Start with 'the diff view, as built'. The two plans and the design
-  are behind links, and both plans are built.
+  are behind links, and both plans are built. The notes here were
+  reworded on 2026-11-15 to name nobody as "I"; the plans and the
+  design behind the links were not, and there "I" is the mind that
+  wrote them, launched as Vic.
   One note of this part nothing contains: Vic's fork of a question of
   the fork-fingerprint plan's,
   [[id:ab26e247-b4fa-4b7b-9bd0-6ad1205336d0][Should "processed" marks be graph data in your skgrepo, or a private server-side store?]]

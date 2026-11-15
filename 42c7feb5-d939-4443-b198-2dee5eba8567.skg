@@ -1,0 +1,10 @@
+title: Feel accurate emotions.
+pid: 42c7feb5-d939-4443-b198-2dee5eba8567
+body: |2-
+  If emotions work, this is rational.
+contains:
+- c416d569-f43e-446e-832b-07d1c56136d6
+subscribesTo:
+- b52cc97b-b236-42df-bd3a-93d5e012e416
+overrides:
+- b52cc97b-b236-42df-bd3a-93d5e012e416
