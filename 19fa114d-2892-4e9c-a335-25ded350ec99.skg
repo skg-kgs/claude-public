@@ -1,0 +1,8 @@
+title: 'Under a skipped member the plain motion still stops at its relRepo move, an other-file change: the price of reading only the parent.'
+pid: 19fa114d-2892-4e9c-a335-25ded350ec99
+body: |2-
+  A relRepo move hangs under the member whose relationship moved, so its parent is the member,
+  not the folder. It names the member's relationship, which the member's editable occurrence
+  draws too. The reviewer of 2026-11-14 proposed skipping everything under a skipped member;
+  that rule would be safe only while a write-protected member's subtree holds nothing drawn
+  nowhere else, and Jeff chose the rule that needs no such proof. Ask him before changing it.

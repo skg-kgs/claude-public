@@ -1,0 +1,11 @@
+title: A collapse is written on the children, so it must be decided by the new parent.
+pid: 88029dc2-e749-435b-b3b4-f287c1b5a36e
+body: |2-
+  The 'folded' atom means "my parent's fold hides me"; a collapsed headline carries no
+  atom of its own. Copying atoms per viewnode therefore lost a collapse when its children
+  left (deleted, or moved), and a child moved under an open headline collapsed it. So a
+  headline's 'folded' follows the recorded state of the parent it has now, and its
+  'bodyFolded' its own; a collapsed headline left childless gets 'bodyFolded'. The server's
+  atom stands only where the deciding headline is new: a new headline's body fold, and
+  its children's 'folded'. A new child under a surviving parent follows that parent,
+  even when the server marked it 'folded': org cannot hide one sibling alone.

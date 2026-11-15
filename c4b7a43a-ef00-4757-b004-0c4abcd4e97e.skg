@@ -1,0 +1,5 @@
+title: 'Where it is: the reader''s ''link_annotation'', its README''s "Link annotations", and the tests that expect the string; ''grep -n missing tools/skg-for-ai'' finds them all.'
+pid: c4b7a43a-ef00-4757-b004-0c4abcd4e97e
+body: |2-
+  A link whose status never came back ('entry is None') is drawn as missing today; it should
+  keep a word of its own, "⟦✗ lookup failed⟧", as the editors' suffix says.

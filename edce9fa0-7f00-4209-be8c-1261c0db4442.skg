@@ -1,0 +1,13 @@
+title: To show a test fails before a change, load the old file after 'skg-test-utils.el'.
+pid: edce9fa0-7f00-4209-be8c-1261c0db4442
+body: |2-
+  'skg-test-utils.el' puts 'elisp/' first on the load path, so an old copy placed earlier
+  on the path is never found. Instead run 'emacs --batch -l elisp/skg-test-utils.el -l OLD.el
+  -l TEST.el -f ert-run-tests-batch-and-exit' from 'tests/elisp/', OLD.el being
+  'git show HEAD:elisp/FILE.el' saved elsewhere: the test's 'require' finds it provided.
+  In Neovim, extract HEAD into a scratch folder ('git archive HEAD nvim tests/nvim shared
+  | tar -x -C SCRATCH'), copy the new spec in, and run it from there: 'minimal_init.lua'
+  finds the 'skg' modules beside itself, so the working tree is never touched. One spec runs by
+  nvim --headless -c "PlenaryBustedDirectory SPEC {minimal_init = 'tests/nvim/minimal_init.lua'}"
+  run from the root of the tree that holds 'tests/nvim' ('PlenaryBustedFile' skips
+  'minimal_init' and cannot find the 'skg' modules).

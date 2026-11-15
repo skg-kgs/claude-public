@@ -1,0 +1,10 @@
+title: 'Skipping everything inside such a folder was the other reading, and it fails: ''C-c s e'' can put a node''s only drawing of its changes there.'
+pid: 9b6e0265-b3ed-467c-ad31-d8322b05b34e
+body: |2-
+  Jeff's "hiding places" are owned-direction changes below a member reached through an
+  unowned folder. Skipping them is safe only if no editable occurrence can stand there. But
+  'fulfill_editableView_requests' ('server/refresh/editability.rs') makes any requested
+  occurrence editable, a folder member too, and write-protects the other. Seen on a scratch
+  server: after 'C-c s e' on y in "its mentioners changed", y's old text stood only inside
+  that folder. 'docs/diff-view.org' says "a folder's members stay write-protected"; that holds
+  for 'C-c r u', not for a request. So the rule skips only the member itself.

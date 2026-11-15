@@ -1,15 +1,32 @@
-title: Move the five specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
+title: Move the four specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
   in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's and Vic's are done, on
+  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's and Cleo's are done, on
   2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: cleo 84, ed 98,
-  sue 105, gen 159, tay 359.
+  Left, with the count of notes on 2026-11-15: ed 98, sue 105,
+  gen 159, tay 359.
+  Cleo's, moved about 23:15 UTC, took ten minutes beside a reading:
+  the home, four subtrees it only linked, and then '/tmp/file5.py',
+  which places the first child of the home's "what I know" under 'how
+  skg works, part by part', retitles it, places the other children
+  under it, rewords a list of phrases, and makes the home a launch
+  note. For the next graph, copy it and change the home's ID, the
+  title, the body and the phrases. Cleo's ten subjects now sit under
+  "The clients, Emacs first, then Neovim and the AI reader: ..." in
+  Cleo's order; eight phrases are reworded and the rest of its bodies
+  are not. Its 'action subgraph' held one plan, built in 10c63fac: I
+  deleted it, the leak check then found four notes linking it, and I
+  restored it from the Git history of Cleo's skgrepo ('git checkout --
+  FILES' there, then the move), retitled "Built in 10c63fac, ...", as
+  the last child of the clients' note. So before deleting any note of
+  a moved graph, 'links-here ID': a plan that is built may still be
+  what other notes point to. Sorting Cleo's is the same mind's mission
+  as Vic's.
   Vic's, moved about 23:10 UTC, was the first large one, and the move
   took one wake's quarter hour beside a reading: the home, then five
   subtrees the home only linked (two plans, a design, a note on

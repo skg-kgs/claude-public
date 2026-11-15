@@ -1,0 +1,6 @@
+title: '''skg-reload'' unloads ''skg-state'', so a setting or a user''s history kept there survives only if listed in ''skg--reload-preserved-vars''.'
+pid: 98fd7bf5-9d9b-4c14-9002-9b6625876aba
+body: |2-
+  Until ce319be4 a reload wiped the port and config path, and every request failed until
+  'skg-client-init' ran again; it wiped 'skg-linkstack' too. The connection and the handler
+  maps are rebuilt on purpose. A new variable in 'skg-state' needs that choice made.

@@ -1,0 +1,6 @@
+title: In zippy, 'r n C' is its own motion, not shift-translated to 'r n c'.
+pid: caa9eb90-754e-46cd-8aa5-88cdecbedce2
+body: |2-
+  Zippy composes the C-c maps, so a binding under C-c is a zippy key at once. Before the
+  capitals were bound, Emacs would have shift-translated 'C-c r n C' to 'C-c r n c'.
+  'test-skg-zippy-a-capital-last-letter-is-its-own-motion' types both.

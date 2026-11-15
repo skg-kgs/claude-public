@@ -1,0 +1,7 @@
+title: The folders are listed once, in 'folder_heralds.other_files' of 'shared/herald-styles.json'; tests tie the list to the labels.
+pid: a1e21fd8-c90e-41da-b6d7-50e84dc56b14
+body: |2-
+  Exactly the five whose changed label says "(other files)". Not 'acquiredByFolder' or
+  'hiddenInSubscribeeFolder', though another file records those too: their labels do not say
+  so, and a rule the user predicts from the label beats a complete one. Both are safe to
+  visit. The server ignores the key; each client's test checks it against 'changed_labels'.

@@ -1,0 +1,6 @@
+title: A live check must wait for a change unique to its run.
+pid: a32d6d50-e67d-4fc6-a74c-60699dcef9d9
+body: |2-
+  A file reset just before the next run may not be reloaded before that run opens its
+  view, so a wait for a title an earlier run wrote passes at once, with no redraw at all,
+  and the old client looks fixed. Give each run's change its own title.

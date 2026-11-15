@@ -1,0 +1,12 @@
+title: C-c r c commits the processed nodes and asks nothing; C-c r C commits every changed node, asking first; the server chooses what goes in, and the client only asks and words the answer.
+pid: 0c9ecd56-bf88-4835-8a4a-25444895538f
+body: |2-
+  The user's rule, first in each command's doc: "C-c r c commits every node whose changes are
+  all processed, except one that needs a node whose changes are not." Which nodes go in, which
+  wait and why, and the check before any commit are the server's, in
+  [[id:75da3bb2-881a-48cf-94bd-be487db9604c][Vic's plan]] and 'docs/diff-view.org', "Stage and commit". A client sends
+  '(processed-only . t)' for the plain key and nothing for the capital. Neovim '<localleader>rc'
+  and 'rC' (':SkgStageAndCommitEverything'); the AI reader 'commit MSG' and 'commit MSG --all'.
+  Built 2026-11-14 as the plan's mission 2.
+contains:
+- f7ea34e0-c9a3-40fc-84cd-06821e7d11c9

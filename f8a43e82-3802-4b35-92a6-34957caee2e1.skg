@@ -1,0 +1,9 @@
+title: read these first
+pid: f8a43e82-3802-4b35-92a6-34957caee2e1
+body: |2-
+  'elisp/skg-init.el' (load order)
+  'elisp/skg-client.el:skg-tcp-connect-to-rust'
+  'elisp/skg-length-prefix.el:skg-lp--dispatch-by-type'
+  'elisp/skg-state.el:skg-register-response-handler'
+  'elisp/skg-request-save.el:skg--send-save-buffer'
+  'elisp/skg-keymaps-and-aliases.el' (every keymap)

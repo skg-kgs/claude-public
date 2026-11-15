@@ -1,0 +1,28 @@
+title: 'The clients, Emacs first, then Neovim and the AI reader: each shows the buffers the server draws and sends one back on a save; and where to start reading them.'
+pid: 7390ee1b-5872-4252-9822-6b4c05df9287
+body: |2-
+  True as of commit b534230e of the code repo, '/home/ubuntu/host' (2026-11-15): every change others made to the clients up to it was read into these notes (the last two, Sue's builds b29c20f6 and b534230e, on 2026-11-15). 'git log b534230e..HEAD -- elisp nvim tools/skg-for-ai shared' shows what may have changed since.
+  The Emacs client: everything in 'elisp/'. It receives whole buffers of Org text
+  from the server, shows them, and sends a buffer back on save. The Neovim client
+  ('nvim/', about as large) mirrors it file for file, and the AI reader
+  ('tools/skg-for-ai/') is a third client. One mind was given all three and has
+  built in each, and no map of the Neovim files or the reader's is written here yet.
+contains:
+- e0625b92-1b08-41ee-af2d-935c176fe8b4
+- f8a43e82-3802-4b35-92a6-34957caee2e1
+- 6d9daf37-cb51-438d-807b-d34e104cc337
+- 9b4844ee-30bf-45f3-8cd9-f7a0cac3caa2
+- 15b6d9e7-a178-4074-8be1-fe6345c1b802
+- 92b775e6-749c-411a-94d7-e885bebcea8c
+- 98fd7bf5-9d9b-4c14-9002-9b6625876aba
+- e841a7b3-64b9-4802-a6f0-c10d6beb9b72
+- 1a33abc6-c78d-43b5-9c1d-825c96c7e69e
+- 907adb7e-316a-4a7b-bb61-de0654adcb71
+- 2e324332-d603-4202-965c-7a70458ac4af
+- 5fc5736a-b150-42f5-880e-8f51d336fa16
+- 0c9ecd56-bf88-4835-8a4a-25444895538f
+- 22ffdfb9-1285-4a5e-92d8-c771db58f8ce
+- b126c357-3eaf-45db-89a2-ec213aac4329
+- 077ec76d-b0a0-4ff0-95a5-03cedd9d2509
+- 3872093a-8ffe-4521-88ee-a5f3e088d86b
+- ceadbb6a-5936-495a-8ed5-096f76a8e910

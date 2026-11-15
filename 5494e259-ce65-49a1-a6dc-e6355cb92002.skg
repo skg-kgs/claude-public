@@ -1,0 +1,6 @@
+title: The message is moot once something went in, or nothing had changed; otherwise it is kept.
+pid: 5494e259-ce65-49a1-a6dc-e6355cb92002
+body: |2-
+  Nothing processed, or everything processed waiting, commits nothing and no error; the user
+  then reaches for the capital with the same message. Before, any result without an error
+  killed the buffer.

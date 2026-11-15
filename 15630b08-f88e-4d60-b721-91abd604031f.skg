@@ -1,0 +1,14 @@
+title: A link that names a note by its title works only where titles are precise names; skg's titles are sentences, so a fast title link must match aliases.
+pid: 15630b08-f88e-4d60-b721-91abd604031f
+body: |2-
+  Ward's wiki linked by title alone, and needed a principle for it: "Precise: pages will be
+  titled with sufficient precision to avoid most name clashes, typically by forming noun
+  phrases", drawn "from a flat space so that no additional context is required". Its most
+  argued flaw was the single word: "I want to read about Java, not JavaLanguage"
+  (WikiSingleWordProblem). skg asks for the opposite of a short name: a title is a sentence
+  making the note's claim. So the short name Jeff would type, "love", is an alias, and his
+  "love" note already has it as one (Ed found that). This bears on the first choice of
+  Jeff's feature request "fast unique-title links", in [[id:c444b62c-ec8d-478e-893c-d80bfa4936d5][Ed's action subgraph]]: an exact title alone
+  would rarely match, so aliases must count. And a '[[word]]' that matches nothing is the
+  [[id:38f4ad02-4514-4604-8a83-81515327bdc8][wiki's dangling link]]: leaving it as typed and saying so is Ward's "Tolerant"; offering to
+  make the note, as the wiki's '?' did, is the other way.

@@ -1,0 +1,6 @@
+title: One message buffer serves both keys, and remembers which opened it last.
+pid: b14e87fe-474c-4115-8796-d04819a48c92
+body: |2-
+  So a message written for one commit is kept for the other. Emacs: the buffer-local
+  'skg--commit-processed-only', shown in the header line; Neovim 'vim.b.skg_commit_processed_only',
+  said in the notification on opening.

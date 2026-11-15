@@ -1,0 +1,11 @@
+title: 'A buffer a command makes from a view should look as the view does: heralds if it had them, no raw metadata in its name, point where the eye finds it.'
+pid: b126c357-3eaf-45db-89a2-ec213aac4329
+body: |2-
+  Three fixes Jeff asked for on 2026-11-13, made by throwaway subagents. The ancestry view
+  ('C-c v a', Neovim '<localleader>va'; it held 'v o' until then, which now cycles the
+  view's perspective) now turns heralds on when
+  the buffer it was called from had them, and is named '*Ancestry (vnid X): TITLE*'
+  (Neovim 'skg://ancestry/(vnid X): TITLE') instead of by the headline's raw metadata.
+  The six motions between changes in the diff view land at the start of the headline's
+  line, not on its metadata's opening paren; Jeff: "the start of the line is easier to
+  see". The ancestry buffer is plain org, with no view ID, so view commands refuse there.

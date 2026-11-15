@@ -1,0 +1,6 @@
+title: The plain motion's "No further" message names the capital key only when the capital would find one.
+pid: 241c2365-7abe-4b49-a5ac-02f68219b7c7
+body: |2-
+  Otherwise it says "No further change" as before, and the capitals always do. Emacs names
+  'C-c r n C'; Neovim builds its own text, naming '<localleader>rnC', since
+  'messages.lua' translates only the server's messages.

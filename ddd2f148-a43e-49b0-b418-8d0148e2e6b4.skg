@@ -1,0 +1,7 @@
+title: 'A headline naming one leaf lists no object, so its kind is the client''s own table: a relRepo move and an unknown or restricted viewnode are a relationship''s.'
+pid: ddd2f148-a43e-49b0-b418-8d0148e2e6b4
+body: |2-
+  Every other single-leaf headline (alias, ID, flag, old text, home-skgrepo move) is the
+  node's own. The first build missed unknown viewnodes and a review caught it. So if the
+  server draws a new kind of single-leaf headline, all three clients (Emacs, Neovim, the
+  AI reader) must be taught its kind, or 'r' and 'n' swap on it.

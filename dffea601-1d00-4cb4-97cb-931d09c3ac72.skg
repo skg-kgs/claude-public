@@ -1,0 +1,7 @@
+title: An integration test should wait for its save's own message, not for 'skg-test-wait-for-response'.
+pid: dffea601-1d00-4cb4-97cb-931d09c3ac72
+body: |2-
+  After a save in the diff view's integration test, each '(skg-test-wait-for-response 20)'
+  seemed to sit out its whole timeout, and seven of them overran the test's 120 seconds;
+  waiting for the "changed files are processed" message alone ran the test in 22. Cause
+  not found (2026-11-13); the old phase 2 had never called it.

@@ -1,0 +1,17 @@
+title: A view's perspective, whose overrides it follows, is computed and named by the server; the client only asks for the next and carries the answer. What it means is Sue's.
+pid: 18997913-6933-4b0c-9ea8-1eb556a06795
+body: |2-
+  Her [[id:64a8d27d-4356-42ba-a6a6-93101b273597][A view follows the overrides of its root's author, unless it is switched to another author's perspective, the user's or a foreign owner's.]] holds the
+  decisions and their reasons. The cycle (the root authors', the user, then each foreign
+  owner whose overrides would draw the view otherwise) is computed by the server afresh at
+  each request, so a client that guessed the next would be wrong whenever the cycle changed.
+  The clients' part: 'skg-override-perspective' on 'C-c v o' (Neovim '<localleader>vo',
+  ':SkgOverridePerspective'; the cycle replaced a two-way switch on 2026-11-14) always sends "next",
+  refuses a buffer with unsaved edits, which the redraw would replace, records both names
+  from the server's answer, and prints "Perspective: NAME." from its 'perspective-name'.
+  Emacs marks any perspective but the root authors' in the mode name, "SKG:tracy's
+  overrides" say (an ':eval' in 'mode-line-process'); Neovim draws no statusline and offers
+  'buffer.override_perspective_mode_line' for the user's own. That function was renamed
+  with the cycle, so a user's statusline calling the old name broke; a rename of anything a
+  user's config calls is a break to announce. The AI reader's 'override-perspective SIDECAR
+  [PERSPECTIVE]' sends "next" by default, or a perspective named.

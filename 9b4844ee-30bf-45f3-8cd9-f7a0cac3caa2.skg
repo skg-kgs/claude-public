@@ -1,0 +1,5 @@
+title: docs
+pid: 9b4844ee-30bf-45f3-8cd9-f7a0cac3caa2
+body: |2-
+  'docs/COMMANDS.org'. 'docs/api-and-formats.org': "Save buffer", "The redraw delta",
+  "Busy-initializing signal". 'elisp/PITFALLs.org'. 'docs/nvim-client-deviations.org'.

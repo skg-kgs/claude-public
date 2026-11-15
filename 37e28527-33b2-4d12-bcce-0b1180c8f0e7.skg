@@ -1,0 +1,25 @@
+title: 'A save''s answer reaches each editor through one handler per terminal type, and every field of ''save-result'' is read in one function: ''skg-handle-save-sexp'' (Neovim ''M.handle_save_sexp''); the reader prints it in ''rerendered_view_of_save''.'
+pid: 37e28527-33b2-4d12-bcce-0b1180c8f0e7
+body: |2-
+  So a new field of a save's answer is read in those three functions, and a new terminal
+  type needs a handler in each editor's send function and a place in the reader's list.
+  'skg--send-save-buffer' (Neovim 'M.send_save_buffer' in 'save.lua') registers, before it
+  sends, a handler for every message a save can bring: 'save-lock' and 'save-result'
+  one-shot; 'save-relax-lock' and 'collateral-view' not one-shot, since an invalid save
+  never sends them and a one-shot would leak the pending count; and the five alternative
+  terminals (the fork, delete-from, strandeds, telescope-hoist and overPrivateText-telescope
+  confirmations), not one-shot. Whichever terminal fires removes the others.
+  'save-result' goes to 'skg--save-result-handler' ('M.save_result_handler'), which drops
+  the other handlers, ends the stream, unlocks every buffer, and calls 'skg-handle-save-sexp'
+  in the saved buffer. That reads the fields in this order: 'content' (the redraw, or a patch
+  by 'changed-headlines', with point from the echoed measures), 'errors' and 'warnings' (a
+  buffer, '*SKG Save Warnings*' and its kin), 'processed-summary' (the echo area; Neovim a
+  notification), 'hides' (the echo area, below what is already shown; Neovim one notification).
+  The reader's 'SkgConnection.save_buffer' returns every message up to one whose type is in
+  'SAVE_TERMINAL_RESPONSE_TYPES', so a terminal type missing there leaves it waiting;
+  'command_save' answers the questions and retries; 'rerendered_view_of_save' prints the
+  counts, errors, warnings, the processed summary and the hides.
+  Written 2026-11-15, after Sue's builder of the hides had to read all three handlers to learn it.
+contains:
+- ee7c4d9a-38f3-491b-bba6-a4ee31fc044c
+- cbd16e25-c43d-48e7-9fc0-053cf7fd8f4b

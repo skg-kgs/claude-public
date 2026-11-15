@@ -1,0 +1,21 @@
+title: Ward's wiki told a page not yet written from a page that vanished; skg's clients draw both, and a note in a skgrepo the server does not load, as one fault.
+pid: 38f4ad02-4514-4604-8a83-81515327bdc8
+body: |2-
+  On the WikiWikiWeb (1995) a link to a page nobody had written was drawn with a '?' after
+  it, and following the '?' opened an empty page to write: a "DanglingLink", "an invitation
+  to add content", which its users were asked not to delete. A link that had worked and
+  stopped was a "BrokenLink", a tag asking someone to repair it. Ward's design principles
+  name the two stances: "Incremental: pages can cite other pages, including pages that have
+  not been written yet", and "Tolerant: interpretable (even if undesirable) behavior is
+  preferred to error messages". Read whole on c2.com: DanglingLink, BrokenLink,
+  WikiDesignPrinciples.
+  skg's server sorts a link's target three ways, in its 'link statuses' answer: resolved;
+  restricted (held, but the skgrepo restriction hides it); missing, which means only "this
+  server holds no node of that ID": deleted, never written, or in a skgrepo it does not
+  load. Emacs and Neovim draw a missing target's label underlined in the ugly herald face,
+  with no word (Neovim's highlight group is named 'SkgBrokenLink'); the AI reader writes
+  '⟦✗ missing⟧'. A specialist's server does not load Jeff's private skgrepos, so to the AI
+  reader his public notes' links to his central topics look broken, which is what Ed met.
+  Jeff's own server loads all his skgrepos, so there a missing target is nearly always a
+  real fault, and the editors' drawing serves him. The change that follows is in my
+  'action subgraph': [[id:ceadbb6a-5936-495a-8ed5-096f76a8e910][the AI reader writes "not held here" where it now writes "missing"]].

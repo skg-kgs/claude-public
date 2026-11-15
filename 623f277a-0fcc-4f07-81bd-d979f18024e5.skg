@@ -1,0 +1,10 @@
+title: 'Jeff: the plain motion must reach every change of a complete diff view, by a fixed rule a user can grok.'
+pid: 623f277a-0fcc-4f07-81bd-d979f18024e5
+body: |2-
+  His words, relayed by Top on 2026-11-14: "Whatever the policy is, it should be that
+  C-c r n c on a complete diffview should be able to reach every change." "We shouldn't do
+  complex logic at the time to determine whether to look in such hiding places. Just pick a
+  rule that we know will always work." "My reasoning is to aim for simplicity in the code
+  and simplicity to the user. The rule must be easy for the user to grok." Complete means
+  extended to every change, as 'C-c r u' leaves it. So a rule may skip a change only where
+  the same change is visited elsewhere, and may read nothing but the headline and its parent.

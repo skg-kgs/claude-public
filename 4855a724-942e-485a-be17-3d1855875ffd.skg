@@ -1,0 +1,11 @@
+title: A real Emacs client can be driven against a scratch server in batch.
+pid: 4855a724-942e-485a-be17-3d1855875ffd
+body: |2-
+  Start 'target/debug/skg' on scratch data as the 'verify' skill says, then
+  'emacs --batch' a script that loads 'elisp/skg-init.el' and 'tests/integration/test-wait.el',
+  sets 'skg-port', requests a view, and waits with 'skg-test-wait-for'. Writing a '.skg'
+  file from the script makes the server's repo watcher send 'repo-files-reloaded' and
+  the rerender follows within seconds: that is how another writer's change was reproduced.
+  A headless Neovim does the same with 'tests/integration/test-nvim-lib.lua' ('T.wait_for').
+contains:
+- a32d6d50-e67d-4fc6-a74c-60699dcef9d9

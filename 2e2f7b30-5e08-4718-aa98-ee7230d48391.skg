@@ -1,0 +1,5 @@
+title: The AI reader resolves processed words only in the save's outline pass; elsewhere a word names its one-level objects.
+pid: 2e2f7b30-5e08-4718-aa98-ee7230d48391
+body: |2-
+  'resolve_processed_words' runs in 'outline_word_check'. 'extend''s edit check and a held
+  dirty view's buffer never run it; until b9a98481 that crashed them.

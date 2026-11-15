@@ -1,0 +1,8 @@
+title: After a commit, compare a file with HEAD by content, not by 'git status'.
+pid: 586afdca-9173-4226-881d-db2c7ec8a006
+body: |2-
+  The server writes the git index through libgit2 after a commit, and loses git's guard on a
+  file changed in the same second as the index was last written: at an unchanged size it
+  then looks clean to 'git status' and magit. skg itself compares contents. A test compares
+  'git hash-object FILE' with 'git rev-parse HEAD:FILE', as 'git-modified-p' in
+  'tests/integration/diff-view/test-emacs.el' does. Found 2026-11-14; told Top, for Vic.

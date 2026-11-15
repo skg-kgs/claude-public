@@ -1,0 +1,8 @@
+title: A save measures point in the client, sends the measures, and restores them below the focused headline.
+pid: a7105846-2bee-43d6-bd84-e932fb36862e
+body: |2-
+  'skg--current-save-point-position' measures lines below the headline owning point,
+  the column, and the screen line in the window; the save marks that headline 'focused'
+  and the server echoes the measures. 'skg--restore-save-point-position' goes from the
+  focused headline. When the save's redraw is a patch ('changed-headlines'), point is
+  never moved at all. Neovim: 'M.current_save_point_position' and friends in 'save.lua'.

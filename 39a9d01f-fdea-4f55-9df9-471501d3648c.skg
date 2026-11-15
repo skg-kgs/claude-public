@@ -1,0 +1,15 @@
+title: An unasked redraw keeps folds by deciding the new text's fold atoms from each headline's old state.
+pid: 39a9d01f-fdea-4f55-9df9-471501d3648c
+body: |2-
+  Fold state reaches the server only inside a save, so a rerender carries the last
+  save's fold atoms. Before replacing the buffer, the client records each headline's
+  state by viewnode ID (hidden, collapsed, bodyHidden, open:
+  'skg--fold-state-of-headline-at-point', Neovim 'fold_state_of_headline_at_line')
+  and rewrites the incoming text's atoms ('skg--content-with-fold-atoms'); the
+  ordinary atom pipeline then folds. In Neovim the state is read in the first window
+  showing the buffer, the one a redraw folds; a buffer in no window takes the server's.
+  A hidden headline's own nested fold is not kept, as a save does not keep it. A redraw
+  of all views the user asks for, an import, a change of the repo set and a switch of
+  whose overrides a view follows share the stream, so they keep folds too.
+contains:
+- 88029dc2-e749-435b-b3b4-f287c1b5a36e

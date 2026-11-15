@@ -1,0 +1,20 @@
+title: A choice a buffer makes that the server must honor lives in the buffer, rides in every save, and is cleared by every fresh view.
+pid: 22ffdfb9-1285-4a5e-92d8-c771db58f8ce
+body: |2-
+  The server forgets a connection's views when it reconnects or restarts, but the buffer
+  and its text outlive both. So the buffer is the authority: each save names its choice,
+  and the server keeps a copy only for the redraws it starts itself. Two such choices
+  exist: 'skg-diffView-buffer-kind' (which buffer of the diff view this is) and the
+  view's perspective, whose overrides it follows. The perspective is two locals:
+  'skg-overrides-followed', the server's wire name ("user", "owner of NAME"; nil for the
+  root authors', the default, which a save leaves unsaid), the one a save sends, and
+  'skg-override-perspective-name', the server's name for it ("tracy's overrides"), only
+  for the mode line. 'skg--set-override-perspective' (Neovim
+  'buffer.set_override_perspective') sets the pair, and turns "root authors" into nil
+  for both, so nothing sets one without the other. In Emacs each is a
+  'defvar-local' marked 'permanent-local', because entering the major mode again kills
+  ordinary locals. Neovim's 'vim.b' survives a filetype change and needs nothing.
+contains:
+- 46be9ff9-2158-4002-97f9-75970a130e6c
+- 18997913-6933-4b0c-9ea8-1eb556a06795
+- dde8d04c-2ebc-4dee-8879-a2245c6dd0f4

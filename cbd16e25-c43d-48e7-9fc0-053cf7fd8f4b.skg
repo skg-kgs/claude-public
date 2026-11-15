@@ -1,0 +1,11 @@
+title: 'The hides go to the echo area, not a buffer, and stay so until Jeff asks: ''*Messages*'' and '':messages'' keep every line.'
+pid: cbd16e25-c43d-48e7-9fc0-053cf7fd8f4b
+body: |2-
+  Emacs's echo area grows only to 'max-mini-window-height' (a quarter of the frame by default)
+  and the next message replaces it; a Neovim notification taller than 'cmdheight' asks for
+  Enter. A save hides what left a subscriber, a few nodes as a rule. Were many to come at once,
+  One way is to add them as a third section, "* hides", to the buffer that already shows a save's
+  errors and warnings ('skg-errors-and-warnings-to-org-string', Neovim
+  'M.show_save_errors_and_warnings'), opened only when the lines exceed what the echo area
+  shows, with a one-line count in the echo area; Neovim the same. Sue's builder raised the
+  doubt; Jeff was told of it on 2026-11-15.

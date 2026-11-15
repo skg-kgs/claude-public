@@ -1,0 +1,7 @@
+title: 'A commit can take more nodes than the summary counted changed: a file differing from HEAD only in bytes the parser ignores goes in, counted.'
+pid: 9f0d3fc0-568f-4ecf-804b-9bcac622dfef
+body: |2-
+  Seen in the reader's tests: after 'restoreNode' the restored node's two containers were
+  rewritten in another field order; the summary said "0 of 1 changed nodes", and the commit
+  "Committed 3 nodes". Vic's decision 1, not a client bug; the line reports what the server
+  counted.

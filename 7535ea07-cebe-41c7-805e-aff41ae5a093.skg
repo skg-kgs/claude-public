@@ -1,0 +1,5 @@
+title: One zippy test fails when its file runs alone, and passes in the suite.
+pid: 7535ea07-cebe-41c7-805e-aff41ae5a093
+body: |2-
+  'test-skg-zippy-is-one-state-for-every-skg-buffer' fails run by itself, at 4eaaa2b9 as
+  after it, and passes in 'bash/emacs-tests.sh'. Run the suite before believing it.

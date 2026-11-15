@@ -1,0 +1,9 @@
+title: A Neovim test sees a save as three sent strings, and 'T.check' takes its message already built.
+pid: f4473323-91b0-4a0b-807e-087fbf9a0a51
+body: |2-
+  A save ('request_save_buffer', ending in 'send_save_buffer') sends the request line, then
+  the 'Content-Length' header, then the buffer: a spec that captures 'client.send_string'
+  must expect three strings, the request line first. In 'tests/integration/test-nvim-lib.lua',
+  'T.check(condition, message)' takes its message as a finished string, so a message meant
+  to show the buffer at a failure must be built after the wait, not before it.
+  Learned by the mind lent to Sue, 2026-11-14.

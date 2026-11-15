@@ -1,0 +1,5 @@
+title: The client cannot count what 'node' on a changeset marker or a walk names, so those count two and unmarking them always asks.
+pid: 5bc23bb1-fab3-4cf0-910c-5925e4e604a0
+body: |2-
+  Elsewhere the count is exact: 'rel' names one leaf, disjoint from 'node', so 'node' alone
+  is N less one.

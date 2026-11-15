@@ -1,0 +1,10 @@
+title: The member is skipped only when it is a write-protected occurrence, because an editable member or a ghost may hold the only drawing of a change.
+pid: bbfc1fec-42c3-4b7f-9220-a9f2c9163e60
+body: |2-
+  A new node made editable in such a folder carries its existence (∃+) on its own headline
+  and nowhere else, so skipping every member would break Jeff's requirement. A ghost has
+  no partner folders ('expected_change_viewnodes'), so a deleted subscriber's (overrider's,
+  hider's) relationship stands only on its ghost in the subscribers folder; ghosts were
+  skipped until the review found this, and are visited now. A restricted or unknown member
+  is visited: its relationship's recorder cannot be drawn editable. Reading the member's own
+  'writeProtected' atom is no lookup elsewhere, and it is what the user sees: the ☮.

@@ -1,0 +1,12 @@
+title: 'Engelbart''s links carried the view: a link named the paragraph and the view settings, so its reader arrived seeing what its writer saw.'
+pid: e6a07f01-2724-41c3-a898-ab4cb3e90c79
+body: |2-
+  NLS (SRI, the 1960s; shown in the 1968 "Mother of All Demos") numbered every paragraph of
+  a document ('2a3'), and a reader set "viewspecs": how many levels, how many lines of each,
+  which paragraphs. HyperScope (2006), a browser revival of it, put "the precise paragraph
+  number and the viewspec shortcut codes" into a link, "so anyone who clicks on that link
+  will arrive at this same spot in the file with this same view". An skg link names a node,
+  and the view it opens is drawn by the target's own containment, which the target's author
+  chose: the request barrier is the writer's view setting, not the linker's. A link carrying
+  a depth or fold state would let the linker choose. Nobody has asked for it; an idea, not
+  a plan.

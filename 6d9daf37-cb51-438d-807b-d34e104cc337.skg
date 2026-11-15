@@ -1,0 +1,20 @@
+title: tests, and how to run them safely
+pid: 6d9daf37-cb51-438d-807b-d34e104cc337
+body: |2-
+  'bash/emacs-tests.sh' runs 'tests/elisp/test-*.el' in batch with no server. End to end:
+  'cargo build --bin skg', then 'bash/integration-tests.sh' (each test starts its own
+  server on scratch data). [[id:302fa5ad-d404-4bc2-861a-65742cb4aa1e][Tess]] (the tests) owns the harness. Never call
+  'skg-client-init' on 'data/jeff/skgconfig.toml' in a test: 'docs/setup.org's example
+  does, and it reaches Jeff's live server.
+  'bash/nvim-tests.sh' runs 'tests/nvim/*_spec.lua' headless with no server.
+contains:
+- 910288a6-43ae-4bc2-a2aa-c27548ed2ace
+- edce9fa0-7f00-4209-be8c-1261c0db4442
+- a6b9cb71-833d-4c32-ac6b-200580f68b6e
+- 4855a724-942e-485a-be17-3d1855875ffd
+- dffea601-1d00-4cb4-97cb-931d09c3ac72
+- 7535ea07-cebe-41c7-805e-aff41ae5a093
+- 6ad9347a-d8bb-420b-b9b8-641fde358c00
+- f4473323-91b0-4a0b-807e-087fbf9a0a51
+- b160e90e-6c7f-4b8a-b79a-93f5c48fd507
+- 586afdca-9173-4226-881d-db2c7ec8a006

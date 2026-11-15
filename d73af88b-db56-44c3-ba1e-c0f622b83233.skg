@@ -1,0 +1,8 @@
+title: Each client words every answer from the answer alone, never from the key that sent it.
+pid: d73af88b-db56-44c3-ba1e-c0f622b83233
+body: |2-
+  "Nothing is processed" is the only answer with no commits, changed nodes left, none
+  waiting and no error, which a commit of everything cannot give. So one function per client
+  words every answer ('skg--stage-and-commit-result-message', Neovim 'M.result_message', the
+  reader's 'commit_result_text'), and a test feeds it answers. An absent field (an older
+  server) reads as 0 or empty and gives the old line.

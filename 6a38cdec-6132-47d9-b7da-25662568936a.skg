@@ -1,0 +1,15 @@
+title: Why the rule reaches every change of a complete view, in four checkable steps.
+pid: 6a38cdec-6132-47d9-b7da-25662568936a
+body: |2-
+  1. A member of an "(other files)" folder records its relationship to the folder's
+  viewparent in its own file, so every leaf it shows (that relationship, its node's own
+  changes) is a leaf it records. 2. In a complete view every live node that records a leaf
+  has an editable occurrence ("Extending the diff view": a node shown only as a folder
+  member counts as shown nowhere); a skipped member is live, since ghosts are not skipped. 3. There the
+  refresh draws every leaf the node records: its own changes on its headline or under it,
+  its relationships among its content or in a folder of its own file ("Change viewnodes and
+  tags"). 4. None of those is a ☮ headline directly in an "(other files)" folder, so the plain
+  motion visits them. The property tests in both clients and
+  'tests/integration/diff-view-motions' check this on buffers the server drew: for each
+  skipped member naming 'node', a visited headline at or under its editable occurrence; naming
+  'rel', a visited headline there for the folder's viewparent.

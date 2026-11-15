@@ -1,0 +1,7 @@
+title: In a view not extended, a change can be reachable only by the capital.
+pid: 4b608a6b-af4a-40fc-8044-034b5a001e41
+body: |2-
+  A save makes nothing editable, so a node changed after the buffer opened may stand only as
+  a ☮ member of such a folder; its change shows only there until 'C-c r u'. The processed
+  summary counts it as not editable in this view, and the plain motion's "No further change
+  but ☮ ones in "(other files)" folders; C-c r n C visits them" says so when nothing else is left.

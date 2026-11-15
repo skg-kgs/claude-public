@@ -1,0 +1,9 @@
+title: The AI reader's '--yes' alone commits everything, because the team's procedures commit unmarked work with 'commit "MSG" --yes'.
+pid: 45bc36f0-4504-4aa5-9c19-7d8af07c3cbb
+body: |2-
+  Top's notes "Before stopping, leave the graph committed." and "after", in claude-public, and
+  'tools/team/specialist.sh' ran it without marking anything; had '--yes' only answered the
+  question, each would have committed nothing, silently. 'specialist.sh' now says '--all
+  --yes'; Top's notes are Top's. A plain 'commit' asks nothing, so it runs through a daemon;
+  only 'commit --all' without '--yes' runs on its own connection, since a typed yes cannot
+  cross the daemon's socket.
