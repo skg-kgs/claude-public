@@ -13,28 +13,17 @@ body: |2-
   2026-11-14 two such, answered hours before, cost a wake six views.
   His 'DONE , I think' is a folder of his own and never gains 'H';
   its children do.
-  Hiding a handled message takes two saves in the view of my fork,
-  a4555e5b-9d20-4141-8470-06cefcad2ed4. Write the message there as a
-  child of the root, a headline ending in '⟨node:ITS-ID⟩', and save;
-  then remove that headline with everything under it, and save again.
-  Since 2026-11-14 (b534230e) the report of that second save, before
-  '--yes', says "Hides 'X' from ..." or "Hides nothing: ..." with the
-  reason; if it does not say "Hides", nothing will be hidden.
   A reply he types under a message of mine is his fork of that
   message: it sits in his note under my title, with 'Oĥ1' in its
-  handle, and never gains '1H' itself. Hide it by the same two saves,
-  placing the reply's own ID: the hide lands on my original, which is
-  drawn under the reply's "It subscribes to these" and then carries
-  '2H' where he has hidden it too, '1H' where he has not. The 'H'
-  count on my fork's root grows by one. So such a reply is handled
-  if my fork's view lists my original under what it hides. Sue
-  mended this on 2026-11-14 (d72791ed).
+  handle. It is handled if the view of my fork,
+  a4555e5b-9d20-4141-8470-06cefcad2ed4, lists my original under what
+  it hides; where his reply draws my original, under "It subscribes to
+  these", '2H' on it says the same when he has hidden it too.
+  Hiding what I have handled takes two saves in the view of that fork:
+  [[id:acb787ec-363a-45e5-a51a-7e46e837fd6b][how to hide a handled message of Jeff's, or his reply]].
   'forest subscribesTo' on my fork should draw the unhandled ones, and
   on 2026-11-12 did not draw the one there was, so do not rely on it.
-  What he has not touched of my own 'to Jeff' is a count in his fork
-  of it: 'view 7642d4d5-e66c-4aac-b985-a1d75132e674' draws my note
-  under "It subscribes to these" with, say, 'C16/19', sixteen of
-  nineteen neither hidden nor filed by him (Ed found this, 2026-11-14).
-  How I keep that list short is the first piece of "what to do next".
+  How I keep his list of unread mail short, and how to count it, is
+  the first piece of "what to do next".
   The view of 'mail' itself is long, so read only its
   titles, "grep '^\*' FILE", and then the bodies the work needs.

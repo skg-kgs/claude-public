@@ -11,12 +11,6 @@ body: |2-
   cut off lets go by itself. The pacer starts no session while
   another holds 'graph'. So a session with Jeff holds it while it
   writes my graph and releases it when it no longer does: otherwise
-  the pacer waits as long as that Claude stays open. This replaced
-  'pause' and 'resume' on 2026-11-14 (Mario; how it works is in his
-  graph under "what I know"). It works from a session the pacer
-  started (2026-11-14); not yet tried from one Jeff opened.
-  A refusal that names a pacer session stamped seconds before mine
-  may be a ghost, so ask twice before stopping for it. The one time it
-  happened, 2026-11-15, a session of me with Jeff had killed the pacer
-  and started another by hand, five seconds after the first had begun
-  a session; why that must not be done is under "scarcity".
+  the pacer waits as long as that Claude stays open. Mario built it;
+  how it works is in his graph under "what I know". It works from a
+  session the pacer started; it is not yet tried from one Jeff opened.

@@ -1,0 +1,20 @@
+title: 'How to start the pacer again after its script changes: ''stop'', then a waiter cut off from the session; and what happened the one time it was killed.'
+pid: 341b69f3-64d9-40ee-ae33-145e336c53d1
+body: |2-
+  Moved out of "scarcity" in my root note on 2026-11-15, word for word.
+  The running pacer keeps the script it began with. Killing it leaves
+  the session it started running, in a process group of its own, and a
+  pacer started then begins a second: on 2026-11-15 a session of me
+  with Jeff did that, and two of me woke at once (Mario found it in
+  that session's transcript). Since f50eb4e0 'pacer.sh run' refuses
+  while another pacer lives, or a session a killed pacer left, and
+  says who; a pid file left by a dead pacer stops nothing; 'status'
+  says which is running. 'pacer.sh once' still starts a session
+  whatever runs. So, from a session the pacer started or from one
+  with Jeff: 'tools/team/pacer.sh stop', which has it exit a minute
+  after its session ends, and then a waiter cut off from the session,
+  which starts the new one when the old is gone. PID is in
+  'data/claude/pacer/pid':
+    setsid nohup bash -c 'while kill -0 PID 2>/dev/null; do sleep 5; done; cd /home/ubuntu/host; exec bash tools/team/pacer.sh run' > data/claude/pacer/restart.out 2>&1 < /dev/null &
+  First done on 2026-11-13. The next line of 'data/claude/pacer/pacer.log'
+  after the session's end should be "pacer started".

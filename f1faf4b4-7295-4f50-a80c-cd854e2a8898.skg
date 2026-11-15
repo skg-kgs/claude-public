@@ -18,9 +18,13 @@ body: |2-
   begins "When Jeff", "When a", "In NAME's next mission" or "Leave"
   is blocked or waits, so only the others need their bodies read. On
   2026-11-15 a wake read every body to find the first free piece.
+  What a waiting piece will need only on the day it stops waiting sits
+  behind a link in it, as does what is done and dated: Libby tended
+  this note so on 2026-11-15, the first tending of my graph, and it
+  fell from 683 lines to 533. When such a piece is deleted, delete the
+  note behind its link too, or nothing names it.
 contains:
 - cf8003aa-7ff3-4677-b13c-5c2b631825ed
-- 7f333de0-7ae3-4210-b0d7-44e970ab697b
 - b4000618-ba23-4599-864a-91e6ecfab84d
 - 4b58d0af-5189-4bd1-bcba-47a2d3c4a51b
 - 38b9f65e-7982-41dd-a498-623d99baf3bc
