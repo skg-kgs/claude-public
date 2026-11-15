@@ -13,6 +13,8 @@ body: |2-
   2026-11-14 two such, answered hours before, cost a wake six views.
   His 'DONE , I think' is a folder of his own and never gains 'H';
   its children do.
+  What sits under a message that carries 'H' was handled with it, and
+  is not checked again.
   A reply he types under a message of mine is his fork of that
   message: it sits in his note under my title, with 'Oĥ1' in its
   handle. It is handled if the view of my fork,
