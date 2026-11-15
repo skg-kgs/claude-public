@@ -1,0 +1,10 @@
+title: the commands, from the repo root
+pid: 2984cf30-2107-47cc-b142-699aeb4742af
+body: |2-
+  One Rust binary: 'bash/nextest.sh --test grouped_saves' (add a filter to narrow).
+  The server's unit tests: 'bash/nextest.sh --lib'. All Rust: 'bash/nextest.sh', then
+  'cargo test --doc'. Emacs: 'bash/emacs-tests.sh' (no server). Neovim: 'bash/nvim-tests.sh'.
+  Integration: 'cargo build --bin skg', then 'bash/integration-tests.sh' (it runs
+  'target/debug/skg' and does not build it). Everything: 'bash/all-tests.sh', which writes
+  'tests/results/ALL.org' and deletes the previous results.
+  Rust tests copy their fixtures to /tmp and start no server.

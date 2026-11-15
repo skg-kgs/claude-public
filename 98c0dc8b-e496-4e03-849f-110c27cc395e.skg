@@ -1,0 +1,7 @@
+title: docs
+pid: 98c0dc8b-e496-4e03-849f-110c27cc395e
+body: |2-
+  'docs/data-model_technical.org': "Graph indexes", "Runtime generations and rebuilding".
+  'docs/api-and-formats.org': "Save buffer", "Rebuild session-lifetime stores", "Repo files reloaded".
+  'docs/moving-nodes-across-repos.org', "how session-lifetime stores are updated", is stale:
+  it names functions that no longer exist.

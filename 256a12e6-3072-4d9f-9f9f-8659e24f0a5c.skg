@@ -1,0 +1,5 @@
+title: Tantivy lags, and its failures are only logged.
+pid: 256a12e6-3072-4d9f-9f9f-8659e24f0a5c
+body: |2-
+  Its writes are a background queue; a rebuild resyncs it. Whatever reads Tantivy
+  right after a save must call 'wait_for_tantivy_writes_idle' first.

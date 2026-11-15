@@ -1,0 +1,6 @@
+title: Every .skg write must be recorded as the server's own.
+pid: fe35d011-2de8-41c5-9131-c36a987de052
+body: |2-
+  Write through 'write_skg_file', 'remove_skg_file' or 'record_own_write'
+  ('server/repo_watch/own_writes.rs'), or the watcher reloads the save a second time.
+  Because the watcher drops own writes, a save rerenders only the saving connection's views.

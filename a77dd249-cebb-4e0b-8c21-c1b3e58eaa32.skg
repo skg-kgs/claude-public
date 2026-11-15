@@ -1,13 +1,13 @@
-title: Move the eighteen specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
+title: Move the fourteen specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
-  in". Val's is done and is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
+  in". Val's, Terry's, Jesus's, Tess's and Porter's are done, on
+  2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: porter 3, terry 10,
-  jesus 11, tess 12, terra 13, drew 14, scarlett 19, praveen 25, tracy
+  Left, with the count of notes on 2026-11-15: terra 13, drew 14, scarlett 19, praveen 25, tracy
   26, doc 27, libby 38, mario 47, vic 82, cleo 84, ed 98, sue 105, gen
   159, tay 359.
   For each NAME, with its server down:
@@ -26,7 +26,10 @@ body: |2-
     children of the home's "what I know" there with '⟨node:ID⟩', save,
     then delete "what I know" and the empty 'to Claude' in the home's
     view and rewrite the home's body as Val's is. Reword "mine" and "I"
-    to the subject's name. For a large graph (vic and after) the
+    to the subject's name. Edit and save one home's view before
+    viewing the next: every home contains "working here as a
+    specialist", so two edited at once refuse each other's saves, and
+    viewing each again takes the edits back. For a large graph (vic and after) the
     sorting is a mission of its own, for a mind with Libby's notes on
     its reading list; the move is still mine and still three saves.
   - Vic's and Mario's graphs each hold two notes titled 'to Jeff'. He

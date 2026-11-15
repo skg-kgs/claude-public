@@ -1,0 +1,9 @@
+title: read these first
+pid: 59b96a6e-9d71-40c6-9857-52bd2bd85444
+body: |2-
+  'server/from_text.rs:buffer_to_validated_saveplan_with_fork_skgrepos_in_graph' (the spine)
+  'server/from_text/local_fieldintent_collection/mod.rs:extract_nonmergeSavePlan_locally_in_graph'
+  'server/from_text/local_fieldintent_collection/traverse.rs:collect_instructions_locally'
+  'server/from_text/local_fieldintent_collection/lower.rs:lower_collected_fieldIntents'
+  'server/from_text/supplement_from_disk.rs:build_diskSupplemented_nodeInstructions'
+  'server/serve/handlers/save_buffer.rs:update_from_and_rerender_buffer_with_approvals' (what the handler adds to the plan)

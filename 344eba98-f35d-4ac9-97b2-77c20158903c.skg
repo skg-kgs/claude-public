@@ -1,0 +1,8 @@
+title: read these first
+pid: 344eba98-f35d-4ac9-97b2-77c20158903c
+body: |2-
+  'Cargo.toml' (its five '[[test]]' targets) and 'tests/grouped_unit.rs' (why five)
+  'server/test_utils.rs:run_with_test_stores'
+  'server/test_utils.rs:run_with_shared_test_stores'
+  'tests/integration/test-lib.sh:start_skg_server'
+  'tests/USAGE.md'

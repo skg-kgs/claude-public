@@ -1,0 +1,5 @@
+title: docs
+pid: bfd125fb-720b-4890-9554-e1fe06b7a360
+body: |2-
+  'tests/USAGE.md'. 'coding-advice/docker.org', "Running and testing skg here".
+  'coding-advice/common-gotchas.md'. 'coding-advice/optional-workflows.org' (the quiet test wrapper).

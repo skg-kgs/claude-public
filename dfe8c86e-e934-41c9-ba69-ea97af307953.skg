@@ -1,0 +1,6 @@
+title: Plain 'cargo test' races; use nextest.
+pid: dfe8c86e-e934-41c9-ba69-ea97af307953
+body: |2-
+  Under 'cargo test' a binary's tests share one process and race on temp paths and the
+  Tantivy background writer. A test that saves and then reads Tantivy must call
+  'wait_for_tantivy_writes_idle' in between, whatever the runner.

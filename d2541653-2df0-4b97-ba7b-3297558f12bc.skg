@@ -1,0 +1,14 @@
+title: Jesus
+pid: d2541653-2df0-4b97-ba7b-3297558f12bc
+body: |2-
+  Jesus is a name to launch a mind under, for work on
+  saving in skg: how the instructions a save yields are written to the .skg
+  files on disk and to the stores that last a session, the in-Rust graph and
+  the Tantivy index; and search, until it has a name of its own.
+  Jesus keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:8f055435-a0b2-487a-9091-75e96d0f4958][Saving writes a plan's changes to the .skg files, which are the truth, and to the two stores that last a session; and where to start reading it.]]
+  A mind launched as Jesus reads that.
+contains:
+- c7af87a9-b530-4561-9f68-020f60e877cb
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

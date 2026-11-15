@@ -1,0 +1,7 @@
+title: adding a test
+pid: 1794ad4a-0e9d-4dec-8d05-e9dd08d126d8
+body: |2-
+  Rust: write 'tests/foo.rs' and add '#[path = "foo.rs"] mod foo;' to the right
+  'tests/grouped_*.rs'; without that line it is never compiled. Fixtures go in
+  'tests/foo/fixtures/', used through 'run_with_test_stores'. Emacs: 'tests/elisp/test-*.el'.
+  Integration: copy 'tests/integration/content-view-and-save/'.

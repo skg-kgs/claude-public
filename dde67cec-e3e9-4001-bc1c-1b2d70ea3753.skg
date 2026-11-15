@@ -1,0 +1,7 @@
+title: docs
+pid: dde67cec-e3e9-4001-bc1c-1b2d70ea3753
+body: |2-
+  'docs/glossary.org': "fieldIntent, nodeIntent, nodeInstruction, savePlan", "the nodeInstructions
+  phase, the nodeMerge phase", "local fieldIntent collection" (a sketch of the whole save
+  pipeline), "stranded relationship, strandeds". 'docs/api-and-formats.org': "Edit requests:
+  (editRequest ...)". 'docs/merging.org'.

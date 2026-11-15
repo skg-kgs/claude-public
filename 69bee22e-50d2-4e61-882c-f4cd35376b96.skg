@@ -1,0 +1,7 @@
+title: An integration test could take a live server's port until 2026-11-15; it now draws from 20000 to 32000.
+pid: 69bee22e-50d2-4e61-882c-f4cd35376b96
+body: |2-
+  'find_available_port' picked any port from 1024 to 9000 that nothing listened on, so
+  while Jeff's server (1730) or a specialist's (1770 up) was down, a test might bind its
+  port, and that server then could not start. The commit dfad400d moved the range clear
+  of the live servers'. Never run any test against 'data/jeff/'.

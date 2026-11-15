@@ -1,0 +1,14 @@
+title: which code is saving, and where its neighbours begin
+pid: 6bef8de6-6420-4a16-b85c-4e8caf75251e
+body: |2-
+  Saving's: 'server/save.rs', 'server/dbs/', 'server/repo_watch/' (reloading .skg files
+  changed on disk), 'server/prominence.rs', 'server/serve/handlers/rebuild_session_lifetime_stores.rs',
+  'server/types/env.rs', 'server/types/nodes/'.
+  [[id:31fe3375-7d0d-4f8a-9d75-3a0165eb48a9][Terry]] (interpretation) hands saving its instructions at 'server/save.rs:prepare_save_under_mutation_gate'.
+  [[id:995c2277-685b-4399-bfb5-fa7fa81dda75][Drew]] (drawing) begins at 'server/rerender_pass.rs:update_views_after_save', which
+  receives the generation saving swapped in. The override indexes in 'server/dbs/in_rust_graph/override_*.rs'
+  are saving's as data and [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (subscriptions, forks, overrides, hides)'s as rules.
+  The readiness store and the git snapshot cache are [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]] (version control and the diff view)'s.
+  Per-connection view state is Drew's, not a store. Search has no owner yet: Tantivy's
+  writes are saving's, and its queries ('server/serve/handlers/text_search.rs', 'server/dbs/tantivy/search.rs')
+  are saving's until Jeff names someone.

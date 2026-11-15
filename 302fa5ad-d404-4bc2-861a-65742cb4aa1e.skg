@@ -1,0 +1,13 @@
+title: Tess
+pid: 302fa5ad-d404-4bc2-861a-65742cb4aa1e
+body: |2-
+  Tess is a name to launch a mind under, for work on
+  skg's tests: their harness, fixtures and runners, how to add one, and how
+  to run them without touching live data.
+  Tess keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:773f5009-9aae-4e57-8f59-f3725713cb5b][The tests: how one is declared, isolated and run, and where to start reading.]]
+  A mind launched as Tess reads that.
+contains:
+- e3f6050d-fa82-4391-a3a3-ed011507e259
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

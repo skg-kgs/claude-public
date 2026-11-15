@@ -1,0 +1,11 @@
+title: Porter
+pid: 31f5ec61-9e70-4a08-829b-58767c1ca90f
+body: |2-
+  Porter is a name to launch a mind under, for work on
+  import and export: bringing Markdown, org and org-roam files into skg, and
+  writing skg out as org.
+  Porter keeps no graph. Nothing is yet written of the subject: the
+  first mind launched as Porter makes its note, which then goes under
+  [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]].
+contains:
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

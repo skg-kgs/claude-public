@@ -1,0 +1,13 @@
+title: tests, and how to run them safely
+pid: 3ed815c9-5100-4eae-918d-10639c823ab9
+body: |2-
+  Rust tests are built as five binaries, 'tests/grouped_*.rs' (Cargo.toml says
+  'autotests = false'); each 'tests/X.rs' is a module of one of them, and
+  'tests/unit/X.rs' is compiled into the server library by a '#[path]'
+  line in the module it tests.
+  Saving's: in 'grouped_saves', 'save.rs', 'file_io.rs', 'mutation_gate.rs', 'rebuild.rs',
+  'reload_config.rs', 'repo_watch.rs'; in 'grouped_unit', 'dbs.rs', 'tantivy.rs',
+  'prominence.rs', 'runtime_generation.rs', 'multi_repo_loading.rs', 'init_refusal.rs',
+  'repo_path_validation.rs'; unit test 'tests/unit/prepared_graph_update.rs'.
+  From the repo root: 'bash/nextest.sh --test grouped_saves', '--test grouped_unit', '--lib'
+  (fixtures copied to /tmp, no server). [[id:302fa5ad-d404-4bc2-861a-65742cb4aa1e][Tess]] (the tests) owns the harness.

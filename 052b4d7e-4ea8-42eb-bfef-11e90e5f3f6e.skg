@@ -1,0 +1,9 @@
+title: read these first
+pid: 052b4d7e-4ea8-42eb-bfef-11e90e5f3f6e
+body: |2-
+  'server/save.rs:prepare_save_under_mutation_gate'
+  'server/save.rs:apply_nodeInstructions' (the order of the writes)
+  'server/dbs/in_rust_graph/prepared_update.rs:prepare_graph_update'
+  'server/dbs/filesystem/one_node.rs:prepare_graphnode_telescope'
+  'server/repo_watch/reload.rs:reload_changed_skg_files'
+  'server/serve/handlers/rebuild_session_lifetime_stores.rs:rebuild_session_lifetime_stores_in_place'
