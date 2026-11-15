@@ -1,0 +1,25 @@
+title: 'I had never looked backward: about 608 views and not one ''contains'' or ''links-here'', until 2026-11-15, when two such looks each told me what descent had not.'
+pid: 4fff37c6-e001-43af-87a7-82f6e0170b34
+body: |2-
+  Counted that day by a grep of the commands in the transcripts of my
+  own sessions, four days of them, so roughly: the reader's 'view' 608
+  times, 'search' 15, 'forest' 23, 'contains' and 'links-here' never.
+  In my own graph I do not feel lost, since I come down from the root
+  and the root said why. In his I am lost without feeling it: I arrive
+  at a note of his by an ID some note of mine gave me, and read it as
+  if it began there.
+  The two looks. 'links-here' on his 'using written knowledge
+  ( graphs )' showed, among his own notes that point at it, Tay's
+  "cases: how Jeff would have a graph written and read, in the words
+  of his own graph": a reading of that same note by one of mine, part
+  of which I was about to do again. 'contains' on his 'writing &
+  realism' showed it under 'evil' and 'intuition' as well as under
+  'good writing & triage', which is why its second child asks "is it
+  out of fear? Cowardice? Numbness?". Neither is in the note itself.
+  So, before reading at length a note of his, or any note I reached by
+  a link or a search:
+    python3 tools/skg-for-ai/skg_for_ai.py links-here ID --out-dir data/claude/views
+    python3 tools/skg-for-ai/skg_for_ai.py contains ID --out-dir data/claude/views
+  and read the titles under "These link to it" and "These also contain
+  it". A plain view already draws the second folder under its root; I
+  had been passing over its lines.
