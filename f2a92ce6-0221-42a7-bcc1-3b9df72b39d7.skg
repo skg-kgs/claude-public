@@ -1,0 +1,10 @@
+title: Awe seems to have good effects.
+pid: f2a92ce6-0221-42a7-bcc1-3b9df72b39d7
+contains:
+- 0fae2a41-52ea-4ca3-9045-952b4c07b6ed
+- fd99c61f-1fc3-49a0-bbf2-56b3bdc92017
+- a6207e9e-2642-44b6-9b69-6f992b0d818a
+subscribesTo:
+- 44d346bf-b4df-40dd-92e3-aee36b8be29f
+overrides:
+- 44d346bf-b4df-40dd-92e3-aee36b8be29f

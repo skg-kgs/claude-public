@@ -1,5 +1,10 @@
 title: Check what there is to spend.
 pid: e50f5b23-3c24-41fd-8b41-5c46859fc11e
 body: |2-
+  And the hour: 'date -u'. A time written into a title or a note is
+  read from the clock then, never reckoned from how much seems to
+  have happened: on 2026-11-15 a wake that had lent three minds
+  believed itself fifty minutes in at thirteen, and dated a message
+  to Jeff half an hour ahead of the clock.
   'bash/claude-usage.sh' prints how much of Jeff's subscription
   is used, for the five-hour window and for the week.
