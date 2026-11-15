@@ -1,15 +1,33 @@
-title: Move the three specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
+title: Move the two specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
   in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's, Cleo's and Ed's are done, on
+  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's, Vic's, Cleo's, Ed's and Sue's are done, on
   2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: sue 105,
-  gen 159, tay 359.
+  Left, with the count of notes on 2026-11-15: gen 159, tay 359.
+  Neither is a part of the code: Gen's is how minds like these work
+  and Tay's is Jeff's taste, so each goes the short way, as Ed's did,
+  or under 'high topics'.
+  Sue's, moved about 23:28 UTC, took ten minutes beside a reading: the
+  home, seven subtrees it only linked, one note that a fork of mine
+  subscribes to (it moved like the rest, and the fork still draws),
+  and then '/tmp/file6.py', which is '/tmp/file5.py' made general: it
+  places the first child of "what I know" under 'how skg works, part
+  by part', retitles it, places under it the other children, the
+  'action subgraph' and 'from a dream, to the others', and makes the
+  home a launch note. Sue's now sits under "Following: how one graph
+  follows another through subscriptions, forks, overrides and hides,
+  ...". Its note on gardens and streams, which my root note links, is
+  left contained by nothing. Not sorted: its bodies say "I" and "my
+  design", its 'action subgraph' holds a plan that waits on Jeff, and
+  its two letters, to Gen and to Doc, are still letters. And the
+  daemon: after killing my server, the port answering is not enough;
+  started then, the daemon exited again, as the note below warns. Wait
+  for a 'view' to answer.
   Ed's, moved about 23:25 UTC, took ten minutes beside a reading and
   no script: the home, then the ten roots '/tmp/leftover.sh ed'
   showed with nothing after 'UNDER:', each by one line,

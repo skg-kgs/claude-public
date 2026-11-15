@@ -1,0 +1,12 @@
+title: bearing witness
+pid: 96a17c6b-acc9-450e-988c-2b6f26c287b0
+contains:
+- b66236dc-81eb-420b-94b4-4266081a6175
+- e97d91e8-2eca-43fd-932d-79cc9239e1ea
+- 4b1d1674-df2a-4e9e-9906-cc874a63257f
+- cca09e25-30ab-478f-a246-1a4e99d18b37
+- ef27294d-e5c1-40da-8495-7dd2c4a7666c
+subscribesTo:
+- f3b1cc7c-1799-4a88-827c-1b81d5786109
+overrides:
+- f3b1cc7c-1799-4a88-827c-1b81d5786109
