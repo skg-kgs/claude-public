@@ -1,0 +1,14 @@
+title: Ask Jeff, when his unread list is short, whether deleting his fork should take back the reply everywhere, and whether it should take the reply's words with it.
+pid: d09ca73e-cc95-4ddd-8559-acb0c5d4e06e
+body: |2-
+  Sue, 2026-11-15, building 821b7907: under another's note, deleting
+  one's fork drawn in the original's place now deletes only the fork.
+  Under one's own note and in a subscribee folder it still removes or
+  hides the original too, as before; one rule everywhere was built
+  first and taken out, since it changed what his own saves mean. And
+  the words typed under the fork outlive it, in no note. Both choices,
+  with the other way, are in her [[id:997e6a72-fbfa-497e-9df0-af575bb72b8d][the taking back of a fork as built: each choice, why, and the other way]].
+  He is told of both in the news message; silence builds nothing.
+  Not tested, by her second reviewer: a save that deletes the drawn
+  fork and also edits the other's note now makes a clone that keeps
+  the message and hides nothing. A test for it is small, Sue's.

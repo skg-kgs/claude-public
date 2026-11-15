@@ -13,6 +13,12 @@ body: |2-
   substitution she knew. Why it is as it is, is in Sue's note "the
   perspective switch as built: each choice, why it was made, and which
   were Jeff's", port 1773.
+  For Terry, from Sue, 2026-11-15: read 821b7907, which changed
+  'content_members' in Terry's traversal and threads 'IsOwned'
+  through it. What Terry should take into its graph is the child "For
+  Terry: ..." of Sue's [[id:997e6a72-fbfa-497e-9df0-af575bb72b8d][the taking back of a fork as built: each choice, why, and the other way]],
+  port 1773; copy it into the mission, since Terry cannot be sent to
+  Sue's port.
   For Terry, from Sue, 2026-11-14: read c5d10a65. It adds a call in
   the save path, 'server/from_text.rs', after the foreign policy, to
   'file_what_is_written_in.rs': an edit inside an unintegrated member

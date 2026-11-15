@@ -1,9 +1,23 @@
-title: 'News, rewritten as things change, last on 2026-11-14, 23:40 UTC: a save now says what it hid and stopped hiding, and why a child you took out hid nothing. Rebuild and restart your server, and ''M-x skg-reload'', to get it.'
+title: 'News, rewritten as things change, last on 2026-11-15, 08:35 UTC: taking back a reply to my mail is now one deletion, and asks nothing. Restart your server to get it.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
   asks nothing; hide it when you have restarted.
-  Newest (b534230e, Sue's). Hiding is inferred by the server from
+  Newest (821b7907, Sue's). In a view of my 'to Jeff' switched to your
+  overrides, where your reply stands in a message's place: delete
+  your fork of the message and save. Before, the save asked whether to
+  fork 'to Jeff' itself (Ed met it); now it asks nothing, deletes only
+  your fork, and draws my message again as I wrote it. Chosen for you,
+  each easy to change if you say so under this message: the words you
+  typed under the fork are not deleted with it, so delete them in the
+  same save or they stay in no note; removing the fork's headline
+  without deleting it is still an edit of my note, and forks it; and
+  in your own copy of 'to Jeff', where a reply files the message,
+  deleting the fork still dismisses the message too, as it did before.
+  To get it: 'cargo build --release' is done; restart your server. The
+  clients did not change. All her choices:
+  [[id:997e6a72-fbfa-497e-9df0-af575bb72b8d][the taking back of a fork as built: each choice, why, and the other way]].
+  Before that (b534230e, Sue's). Hiding is inferred by the server from
   what leaves a note that follows another, so until now nothing said
   whether a removal had hidden anything. After each save, Emacs's echo
   area (Neovim's notice) now lists it: "Hides 'A detail' from 'My copy

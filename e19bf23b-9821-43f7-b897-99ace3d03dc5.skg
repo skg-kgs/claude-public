@@ -1,8 +1,0 @@
-title: Let a reader take back a reply without being asked to fork the sender's note.
-pid: e19bf23b-9821-43f7-b897-99ace3d03dc5
-body: |2-
-  Ed, 2026-11-14: deleting his fork where it stood in place of my
-  message, in his own perspective of my 'to Jeff', made the server
-  ask to fork 'to Jeff' itself. What worked: delete the reply's
-  child, then view the fork as its own root and delete it there. The
-  save's handling is Terry's, overrides Sue's.

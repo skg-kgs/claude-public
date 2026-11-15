@@ -12,7 +12,11 @@ body: |2-
   headline under it. Deleting the message alone leaves its children in
   the skgrepo with nothing containing them, where no view draws them
   and a search still finds them: Libby found fourteen such in Sue's
-  graph on 2026-11-15. A mission of mine may link to a message so deleted:
+  graph on 2026-11-15. Before that, see that each child is recorded
+  elsewhere, as the root is; and a lasting note the builder left
+  under its report (an "as built" note, already linked from "what I
+  know") is kept by removing its line, not by 'delete': it then sits
+  behind its link. A mission of mine may link to a message so deleted:
   'tools/team/public-leak-check.sh' names the file, and the link becomes
   words. That check reads only my graph, and another specialist's
   note may link the message too, as Vic's plan linked Drew's report:

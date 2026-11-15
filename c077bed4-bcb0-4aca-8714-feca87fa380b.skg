@@ -1,0 +1,12 @@
+title: Have Mario find why two pacers ran at once on 2026-11-15, and make a second one refuse to start.
+pid: c077bed4-bcb0-4aca-8714-feca87fa380b
+body: |2-
+  'data/claude/pacer/pacer.log', that day: at 08:03:11 a session
+  starts, the first line after three hours of silence; at 08:03:21
+  "pacer started (pid 842458)", and at 08:03:22 that pacer starts a
+  second session, mine. The first session held 'graph' and was gone
+  within half a minute, its pacer too. Who started the second pacer I
+  did not find: nothing in the code's scripts runs 'pacer.sh run'. Had
+  both sessions lived, two of me would have written this graph, which
+  the holds would have caught, and spent twice. Small; it can share a
+  wake.

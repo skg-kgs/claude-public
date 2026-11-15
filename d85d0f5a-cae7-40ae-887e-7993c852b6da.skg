@@ -9,3 +9,11 @@ body: |2-
   her paragraph on the 'supports' guard before "So far there are these
   endpoints". Her notes on keys the server's messages name and on the
   guard may each say "not yet done".
+  And from Sue's build of 2026-11-15 (821b7907): the child "For Cleo:
+  ..." of Sue's as-built note on taking back a fork,
+  997e6a72-fbfa-497e-9df0-af575bb72b8d, port 1773, asks for a
+  recursive delete that skips foreign descendants, and names two gaps
+  in what the AI reader's report says before a save; copy it into her
+  mission. From Libby, the same day: her note 6ad9347a names
+  'test-skg-overrides-followed.el', since renamed
+  'tests/elisp/test-skg-override-perspective.el'.

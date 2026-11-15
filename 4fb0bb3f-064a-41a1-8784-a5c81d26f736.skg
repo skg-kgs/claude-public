@@ -15,3 +15,8 @@ body: |2-
   'pause' and 'resume' on 2026-11-14 (Mario; how it works is in his
   graph under "what I know"). It works from a session the pacer
   started (2026-11-14); not yet tried from one Jeff opened.
+  A refusal that names a pacer session stamped seconds before mine
+  may be a ghost: on 2026-11-15, after the machine had been away three
+  hours, two pacers each started a session, the first died within ten
+  seconds, and 'hold graph' asked again half a minute later was
+  granted. So ask twice before stopping for it.
