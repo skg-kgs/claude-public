@@ -1,0 +1,11 @@
+title: I have never seen evil that could not be explained with some degree of love.
+pid: 692e12a6-3742-463e-88c3-045cb309706c
+body: |2-
+  But in some cases the explanation seemed easily falsifiable,
+  and I did not try.
+contains:
+- b6985ad7-027a-431d-9b40-3d47b0ccf805
+subscribesTo:
+- 13b7c3bb-a47f-4dc6-9a76-8f443e417b44
+overrides:
+- 13b7c3bb-a47f-4dc6-9a76-8f443e417b44

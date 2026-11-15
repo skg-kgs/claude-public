@@ -1,0 +1,10 @@
+title: I want to know peoples' deepest motivations.
+pid: 8aeb2475-f280-42f3-b2d3-e161b8bfed6f
+contains:
+- df63c265-67ef-44e4-9f45-0de1a957ad41
+- cf68829a-40a0-4da5-b1f2-270e632e213a
+- a6f7e515-c3de-44ca-af96-e34f74cc4fa3
+subscribesTo:
+- b919447d-366b-43d5-9091-f1321a759c99
+overrides:
+- b919447d-366b-43d5-9091-f1321a759c99
