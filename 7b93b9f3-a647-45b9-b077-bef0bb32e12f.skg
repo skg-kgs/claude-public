@@ -1,0 +1,15 @@
+title: Find out whether something cuts a title at its 99th character, and move the AI reader's test port out of the specialists' range.
+pid: 7b93b9f3-a647-45b9-b077-bef0bb32e12f
+body: |2-
+  Two small things seen on 2026-11-15, neither built. In Jeff's
+  'justice', under "far out", a headline's title is a link cut in the
+  middle of a word, "...were not only legal b", with the rest, "ut
+  tax deductible until around 2015.]]", as its body: the cut is at
+  the 99th character, which looks like a limit in an importer or an
+  editor and not like his typing. One case; told to him in the news.
+  Porter's or Val's, when either has a mission, and first a count of
+  his titles that are exactly that long. And
+  'tools/skg-for-ai/test_skg_for_ai.py' takes port 1793 by default,
+  five births away from the specialists' ports, which run from 1770
+  to 1788: move the default up among the integration tests' ports,
+  20000 to 32000. A throwaway subagent's.

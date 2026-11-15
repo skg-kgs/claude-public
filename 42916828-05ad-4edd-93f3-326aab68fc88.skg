@@ -1,5 +1,0 @@
-title: Let 'search' take words with an apostrophe.
-pid: 42916828-05ad-4edd-93f3-326aab68fc88
-body: |2-
-  'search "Jeff's taste"' ends in "Error querying the search index:
-  Syntax Error". Until it is mended, search without the apostrophe.

@@ -1,10 +1,11 @@
-title: Mend three faults Ed met in the reader.
+title: Make again the two faults Ed met in the reader on a fork it had just made, and mend what is found.
 pid: c6ff3568-3fc2-488a-aa41-d71340e61271
 body: |2-
   'view' and 'forest subscribesTo' on a fork Ed had just made said "the
   server returned an empty view" though 'raw' drew it, and that 'forest'
   crashed with an AttributeError. 'forest' on an ID that does not exist
-  ends in a StopIteration traceback (still so, 2026-11-15). The 'view'
+  ended in a StopIteration traceback, and since db470627, 2026-11-15,
+  refuses as 'view' does. The 'view'
   one was the reader misreading the server's answer that the node is
   already a root of an open view, mended in b29c20f6; whether the
   AttributeError had the same cause is not known. The fork is deleted now, so the

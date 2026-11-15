@@ -10,3 +10,12 @@ body: |2-
   letter in those two folders' labels; no client's code changed.
   Jeff may yet say "letter only", which would make each label the
   one letter: asked in the news, 2026-11-15, 19:27 UTC.
+  And of db470627, the same day, a throwaway subagent's in the
+  reader: 'save' takes a view's '.compact.org' or '.full.org' for the
+  '.view.json' beside it; it refuses a new or edited title that holds
+  '⟨' or '⟩', though not one that ends in something shaped exactly
+  like a handle; 'forest' of an ID no node has refuses as 'view'
+  does; and the README's first page names 'new TITLE REPO'. The
+  builder found that a second top-level headline is refused only
+  without a handle: '* Title ⟨new repo:main⟩' at the top level saved.
+  Ask her whether that is meant.

@@ -1,7 +1,0 @@
-title: Have the reader's 'save' say what it wants when it is given a '.compact.org'.
-pid: 71c0d4e1-d295-4d82-b8eb-84bdc1cd7913
-body: |2-
-  Libby, 2026-11-15, tending Ed's graph: 'save' given the compact
-  file and not the '.view.json' ended in a JSON traceback with no
-  hint. It could say so, or accept either. Cleo's territory; a
-  throwaway subagent's, with the faults below.
