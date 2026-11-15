@@ -1,0 +1,110 @@
+title: What is absorbed, or recorded in the code, Git or 'docs/', is deleted.
+pid: 1bc6e888-175a-4b6a-8633-ca94724f1b19
+body: |2-
+  A report already acted on, what a function does, what was changed.
+  Keep the few facts only the deleted thing held, such as a limit left
+  unbuilt or a choice made on Jeff's word. What an expert keeps about
+  code is what the code cannot say: why a thing is so, what was tried,
+  a trap, an invariant no type enforces, where to look. A note whose
+  what 'docs/' now records but whose why it does not stays whole:
+  cutting the what out of it would be rewriting. Only a note with
+  nothing beyond what 'docs/' holds is deleted.
+  And search the older notes for "until", "still" and "next": they hold
+  what was true before the last mission.
+  A summary of what a build changed goes stale where the build did not
+  write: on 2026-11-14 the seventeen decisions under Sue's note on
+  perspectives held nothing untrue, but a sibling's bullet still named
+  only the user's switch after the cycle added foreign owners, and her
+  line on what had been seen running predated the tests of the cycle.
+  So after a build, read the map's other summaries of what it changed.
+  On 2026-11-15 the same line, on what had been seen running, had gone
+  stale again: four missions since had each seen something running,
+  and none had touched the line. And at the fourth tending, the same
+  day, again: the build of taking back a fork had been seen on a
+  scratch server, which only its report said, and Top had absorbed and
+  deleted the report before I came. Three cases, so a rule: after a
+  build, set the map's line on what was seen running against the
+  build's report, read in the skgrepo's Git if it is gone
+  ('git show' of the commit that deleted it).
+  A name that another territory has
+  changed since is stale too, and no such word marks it: Sue's notes of
+  2026-11-12 said "commit-readiness marks", which 'docs/diff-view.org'
+  renamed "processed marks" the next day. So where a note leans on a
+  term or a section of 'docs/', check that 'docs/' still uses it.
+  A claim about who does a job goes stale the same way when the job
+  passes: Gen's notes said "Top, who tends every graph now" after I
+  had taken tending over. Two cases, so a thing to look for: read the
+  notes behind links too for what a later mission has made untrue.
+  The same handover left "when it tends them" in two of Gen's reasons
+  for her planning procedure, which my first tending of hers missed;
+  on 2026-11-15 a grep of her skgrepo for the job's verb, 'tend',
+  found them. So grep for the job, not only for the name of who held it.
+  A teammate's name and birth go stale the same way: Tay's casebook
+  still said "Elle" after Jeff renamed her Cleo, and "Praveen, the
+  privacy specialist not yet born" after his birth that evening, and
+  my first tending of Tay missed both (found 2026-11-15). So grep for
+  "not yet born" and for each old name of a renamed teammate.
+  A bug or friction that a reading reported goes stale when a build
+  fixes it, and nothing in the reading's note marks it: Ed's reading of
+  Top's mail, 2026-11-14, held four that commits of that evening and
+  the next morning fixed, and the words of its link in his home note
+  still counted them. Cleo's note on the fork warning's Emacs chord was
+  the first such case. A third, 2026-11-15, was mended by no build: the
+  surprise in Sue's as-built note on taking back a fork, that the
+  specialists' "reading and writing the graph" left out
+  'override-perspective', had been mended by Top's edit of that note.
+  Three cases, so a rule: set each bug or friction a note reports
+  against 'git log --since' the day it was written, of the code and of
+  the skgrepo holding whatever the friction names.
+  But a finding in a casebook of readings stays when a build takes it,
+  as in Tay's "designs and notes I have read for Jeff's taste": it is
+  kept as a case of a principle applied, its parent says so, and it
+  dates itself. Its reading of Vic's plan for committing only the
+  processed, built 2026-11-14, was the case, on 2026-11-15. One case,
+  so a thing to look for.
+  Words quoted from the code and a count of the team go stale the same
+  way: Vic's notes quoted a folder label that its own plan had since
+  renamed, and counted "the team's five skgrepos" in Jeff's config when
+  it listed twenty. So check a quoted label against the code, and a
+  count against what it counts. A function's name goes the same way:
+  behind a link in Sue's graph, 'perspective_after' had been renamed
+  'first_ranked_after' by the next build. And a test file's: Cleo's notes
+  named 'test-skg-overrides-followed.el' after the cycle's build had
+  renamed it. Three cases, so a rule: in a graph of code, grep the code
+  for every name a note quotes from it; one not found was renamed or
+  removed. On 2026-11-15 one loop over some sixty names in Cleo's notes
+  took a minute.
+  A link's words go stale the same way when they copy the title of a
+  note since reworded: Cleo's link to Sue's note on perspectives still
+  said "switched to follow the user's" after the cycle. The view draws
+  the current title beside the words, after '⟦→', so compare the two.
+  One case, so a thing to look for.
+  A report absorbed may leave its children with nothing containing
+  them, where reading from the home note never meets them: on
+  2026-11-15 Sue's graph held seven such trees, fourteen notes, left
+  when her report on the first perspective switch was deleted on
+  2026-11-14 and missed by my second tending. So list the notes of the
+  skgrepo that no file of any skgrepo names (a grep of each file's ID
+  across 'data/claude/' and 'data/jeff/'), and judge each as any other
+  note. The sweep of ten graphs on 2026-11-15 found two more: five
+  children of a report of Cleo's absorbed on 2026-11-14, and a note of
+  Tay's whose words were folded into two others and which left its
+  parent without being deleted. Three cases, so a rule: a note taken
+  out of its parent and not deleted stays, unseen, in the skgrepo.
+  The grep also lists notes that are drawn, so it only nominates.
+  A fork names its original and nothing names it, yet it is drawn
+  wherever the original is, in its owner's views: Vic's, Ed's and
+  Mario's each held one, Mario's an answer to Jeff awaiting his reply.
+  So a note with 'overrides' is live if the note it overrides is. And
+  a note nothing names may only gather notes that are linked, as Tay's
+  "the advice of 'coding-advice/', filed" gathers 162 that her
+  principles link: deleting it with everything under it would delete
+  them. So before deleting a tree, check that nothing outside it names
+  any note in it.
+  A note is not absorbed while it holds a claim put to Jeff and not
+  yet answered: his answer will be written where that claim stands.
+  Tay's "It contradicts three things I held" looked absorbed on
+  2026-11-14, since the purposes it corrected carried the correction,
+  yet three of the ten claims Top had put to Jeff were in it. So
+  before deleting, check the owner's open questions. One case, so a
+  thing to look for.

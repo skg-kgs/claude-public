@@ -1,15 +1,32 @@
-title: Move the eight specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
+title: Move the six specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
   in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's and Doc's are done, on 2026-11-15, and
-  Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
+  Terra's, Praveen's, Tracy's, Doc's, Libby's and Mario's are done, on
+  2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: libby 38, mario 47, vic 82, cleo 84, ed 98, sue 105, gen
-  159, tay 359.
+  Left, with the count of notes on 2026-11-15: vic 82, cleo 84, ed 98,
+  sue 105, gen 159, tay 359.
+  Libby's and Mario's, moved about 22:34 UTC, are each one note that
+  nothing contains, linked from its launch note: the old "what I know"
+  retitled by its subjects, then removed from the home. That took two
+  saves a home, by '/tmp/file4.py', and is the short way for a graph
+  that is no one part of the code. Their titles are reworded and their
+  bodies are not: both notes still say "I" and "mine" throughout, and
+  Mario's holds eight subjects side by side (the pacer, the holds, the
+  check of Jeff's files, the transcripts, the machine) that want
+  sorting, the transcripts' perhaps into the note on cost. That is a
+  mind's mission, with the sorting of the large graphs.
+  Two homes cannot be moved at once either: the save of the second
+  'repo:claude-public subtree' is refused while the first home's view
+  holds an unsaved edit. Edit one, save it, then view the next. And a
+  listing of what a moved home left behind, made by viewing each file's
+  ID, shows a note's containers too, so read which of the leftovers
+  has the others under it before moving any: three subtrees took all
+  of Libby's fourteen and Mario's eighteen.
   A way of seeing or a subject that is no part of the code (Terra's
   listening, Scarlett's costs) became a note that nothing contains,
   linked from its launch note; the root note's "scarcity" links the
@@ -50,9 +67,11 @@ body: |2-
     viewing each again takes the edits back. For a large graph (vic and after) the
     sorting is a mission of its own, for a mind with Libby's notes on
     its reading list; the move is still mine and still three saves.
-  - Vic's and Mario's graphs each hold two notes titled 'to Jeff'. He
-    reads neither. Mario's one live message, on renting a machine, is
-    placed in my 'to Jeff'; delete the rest when those graphs move.
+  - Vic's graph holds two notes titled 'to Jeff'. He reads neither:
+    delete both when it moves, each by 'delete' in its root's handle.
+    Mario's two went so on 2026-11-15; its message on renting a machine
+    is in my 'to Jeff', and its fork of Jeff's 'to Mario = Tracy',
+    which holds that message under his question, is moved and kept.
   When all are moved: rewrite "working here as a specialist" and "what
   a specialist is" in the team note for a mind with a scratch skgrepo
   and a reading list; have 'tools/team/specialist.sh prompt' take a

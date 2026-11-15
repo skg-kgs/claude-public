@@ -1,0 +1,4 @@
+title: Missions 3 and 4 share a wire the plan never spells out, and it is a one-way door.
+pid: f97dafc8-0b78-4ae5-b04f-b9b402287517
+body: |2-
+  Mission 3 (Vic, server) accepts, mission 4 (Elle, clients) sends: "'node', 'rel' or both stand beside the walk's object". No example of the whole request is given, nor what today's objects 'node' and 'all' become once 'node' means "every leaf of the node itself". Two builders who each know only their own territory will choose two spellings. Give one full example request, for a plain mark and for 'subtree', in the plan, and say which mission fixes it.

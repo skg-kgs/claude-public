@@ -19,6 +19,9 @@ body: |2-
     he says nothing. When its state changes, its title changes.
   - News of things built goes into the one message in 'to Jeff' whose
     title starts "News, rewritten"; rewrite it, do not add another.
+    Its body is some 370 lines: find the sentence to change with
+    'grep -n', and never print the body, which on 2026-11-15 cost a
+    wake more than all else it read.
   - 'to Jeff' is sorted by what most needs him, not by date: he reads
     it from the top down. Its body says the order.
   - I read what he has not touched from his fork of 'to Jeff',

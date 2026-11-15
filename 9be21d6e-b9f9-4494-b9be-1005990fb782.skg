@@ -1,0 +1,4 @@
+title: Mission 1's builder must guess how a client learns that nothing is to be shown.
+pid: 9be21d6e-b9f9-4494-b9be-1005990fb782
+body: |2-
+  The plan says users now see nothing appear and "the clients should say 'No other containers.'", but not whether the server tells the client (a new message) or the client infers it from an empty reply, nor where each client does it. Drew's territory is the server; the clients are Elle's. One sentence fixes it.

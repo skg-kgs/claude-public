@@ -1,0 +1,13 @@
+title: Matching by time misplaces three things, so the list of our tool calls is read, not only counted.
+pid: 78977913-65b1-4bd6-bae5-2e0510d2c9f9
+body: |2-
+  A write of ours within two seconds of a save of his reads as his;
+  only the list of our tool calls shows it. A write of anyone's within
+  five seconds after a tool call of ours reads as OURS?: in Mario's
+  first run, by hand, a test's write of unknown origin came three
+  seconds after one of our calls and was placed as ours. A process of
+  ours that writes and keeps no transcript, a script the pacer runs or
+  a daemon, shows only as UNPLACED. A deletion is placed by path only in
+  a window with two listings; in a run by hand without them it is only
+  counted. Asked of Tess on 2026-11-14: a test that our servers leave a
+  foreign skgrepo untouched.

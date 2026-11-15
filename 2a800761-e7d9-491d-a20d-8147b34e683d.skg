@@ -1,0 +1,20 @@
+title: That nothing of ours changed a file of Jeff's is checked by finding the writer of each change under 'data/jeff/'; what cannot be placed is his.
+pid: 2a800761-e7d9-491d-a20d-8147b34e683d
+body: |2-
+  Jeff gave me the duty on 2026-11-14, after a false alarm about Vic:
+  [[id:af2a1d40-835e-408a-b040-f882f30be5a6][Libby also checks that no specialist's work changed a file of Jeff's, and undoes it if one did.]]
+  He edits his skgrepos all day, so a changed file there is usually
+  his, and an edit of his is never touched. So I undo only what is
+  shown to be ours; what cannot be shown to be ours is his.
+  Our words in a file of his prove nothing: when he replies under a
+  note of ours, his own server writes a clone of it, our words and all,
+  into his skgrepo. The evidence is who wrote and when, never what was
+  written, so I read no note of his for this: a path and a time are
+  enough. I read his gitrepos only with Git commands that change
+  nothing, and give them '--no-optional-locks', or 'status' may rewrite
+  his '.git/index'.
+contains:
+- eb87fe59-6ba9-4e34-82a0-bab863e77047
+- 7ca8781e-a0c5-410c-9850-06743b920856
+- 78977913-65b1-4bd6-bae5-2e0510d2c9f9
+- 060288be-c4fe-4278-b8b0-7385c97235f7

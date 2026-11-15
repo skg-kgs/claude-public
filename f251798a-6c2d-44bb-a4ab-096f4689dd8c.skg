@@ -1,0 +1,4 @@
+title: Missions 2 and 4 both rename 'elisp/skg-readiness.el', and mission 2 works in Elle's files with no Elle.
+pid: f251798a-6c2d-44bb-a4ab-096f4689dd8c
+body: |2-
+  Mission 2 renames "every layer the renaming decision names", the Emacs and Neovim clients and the AI reader included; mission 4 says it works in the Emacs file "renamed from" the old name. Say that mission 2 renames the file, and that mission 4 starts from the new name. Name Elle as a reader of mission 2's brief, since most of its edits are hers.

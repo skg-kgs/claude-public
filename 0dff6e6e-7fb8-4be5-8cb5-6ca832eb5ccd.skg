@@ -1,0 +1,4 @@
+title: '''? Should the server keep your views'' text in its run folder at all?'': one change.'
+pid: 0dff6e6e-7fb8-4be5-8cb5-6ca832eb5ccd
+body: |2-
+  'run folder' is the server's folder of logs, which he may not have in mind: change 'in its run folder' to 'in the folder beside server-to-user.log'. The default, on, is stated.

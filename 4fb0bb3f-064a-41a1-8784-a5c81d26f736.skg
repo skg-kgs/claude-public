@@ -11,6 +11,7 @@ body: |2-
   cut off lets go by itself. The pacer starts no session while
   another holds 'graph'. So a session with Jeff holds it while it
   writes my graph and releases it when it no longer does: otherwise
-  the pacer waits as long as that Claude stays open. Mario built it;
-  how it works is in his graph under "what I know". It works from a
+  the pacer waits as long as that Claude stays open. A mind launched as Mario built it;
+  how it works is in [[id:a7cada73-2cab-4b84-95ea-917e84455a2a][the team's tools and the machine they run on]],
+  under "A session says what it holds ...". It works from a
   session the pacer started; it is not yet tried from one Jeff opened.

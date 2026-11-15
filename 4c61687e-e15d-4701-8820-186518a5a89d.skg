@@ -1,0 +1,20 @@
+title: A plan read by a mind that holds only the graph fails where two missions meet.
+pid: 4c61687e-e15d-4701-8820-186518a5a89d
+body: |2-
+  One plan so far, Vic's for the diff view, read on 2026-11-13, so a
+  thing to look for and not yet a rule. Of my five findings three were
+  of one kind: two missions shared something the plan never spelled
+  out, a wire one sends and the other accepts, a file both rename, a
+  fact a server's builder needs about the clients. Each builder knows
+  its own territory and will fill the gap its own way. So read a plan
+  once per border between missions, and ask what crosses it. The other
+  two findings were of a second kind: a condition a reader had set that
+  never reached the plan, and decisions with no place where their
+  outcome would be recorded.
+  The first of them was settled in the building: the server says "No
+  other containers." as a warning every client already shows.
+  A second plan, Vic's for committing only what is processed, read on
+  2026-11-14, agreed: its two largest findings were again at the
+  border between its two missions (one commit per gitrepo or per
+  skgrepo; which node a merge waits for), and Vic revised the plan
+  from them before it was built. Two cases.

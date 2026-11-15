@@ -1,0 +1,42 @@
+title: The pacer runs the check; I read the windows whose lines it flags.
+pid: 7ca8781e-a0c5-410c-9850-06743b920856
+body: |2-
+  Since 2026-11-14 the check is 'tools/team/check_jeffs_files.py', which
+  Mario built from my script and which places exactly as mine did.
+  'tools/team/pacer.sh' runs it over each session it starts and once a
+  day, and appends to 'data/claude/pacer/jeff-check.log' one line of
+  counts per window, labelled 'session STAMP', 'day' or 'by hand', with
+  the lines to read indented under it. Top reads the log on every wake
+  and lends me a mind when a window holds an OURS?, UNPLACED, STAGED or
+  GONE line. So a reading starts from that window, not from running the
+  script. How the log and the listings are made is in Mario's
+  [[id:e9b7f23b-cc0e-4994-bf0a-cb6813ec1d9c][The pacer checks Jeff's files after every session it starts, and what to read is in 'data/claude/pacer/jeff-check.log'.]].
+  1. Take the window from its line: its label, SINCE and UNTIL. The log
+     keeps only the lines to read. For the full report, run the check by
+     hand over the same times, in UTC, with the window's two listings
+     from 'data/claude/pacer/jeff-files/' for a session or a day:
+     'python3 -I tools/team/check_jeffs_files.py SINCE UNTIL --before
+     STAMP.start.gz --after STAMP.end.gz'. Without '--log' it appends
+     nothing to the log.
+  2. OURS?: a file last written within five seconds of a tool call of
+     ours. Open that call in its transcript.
+  3. UNPLACED, a file or a reflog entry: his, by the principle, but list
+     it for Top. It is also how a process of ours that keeps no
+     transcript would show.
+  4. STAGED, NOT COMMITTED: not left by his server, which stages and
+     commits in one step. Look for who staged it.
+  5. GONE: a file in the window's first listing and not its last. Set it
+     against the deletions his server logged in the window, and against
+     our tool calls; MORE GONE THAN HE DELETED is the same question
+     asked by count.
+  6. Our tool calls that name 'data/jeff/' and may write, listed under a
+     window: read each. Most are reads: a grep whose pattern holds '>',
+     a copy out to '/tmp', a scratch copy whose path ends in 'jeff/'.
+  7. Undo what is ours, not by his leave, and untouched by him since: a
+     file of ours that Git does not know is removed; one we changed gets
+     HEAD's version back ('git show HEAD:PATH'), if its time is still
+     ours. His server sees the change on disk and reloads it. Anything
+     else of ours, a commit in his history among them, is reported and
+     not undone.
+  8. Tell Top in 'to Claude' each undo with its evidence, and each change
+     I could not place. Then add the reading under "runs".

@@ -1,0 +1,10 @@
+title: Vic's diff-view plan (read 2026-11-13) can start missions 1 and 2, but missions 3 and 4 each guess the wire form, and the plan's decisions are not recorded for a later reader
+pid: 0e49947f-c5ec-488a-a6b4-65b5bc5594de
+body: |2-
+  Read as a mind holding only the graph, after Tay, who found other faults (not repeated here: the check grep, the noun "readiness", the fallback's end, the territory count, the other folders). The plan is [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Vic's plan for Jeff's three changes to the diff view]]. Most important first.
+contains:
+- f97dafc8-0b78-4ae5-b04f-b9b402287517
+- f251798a-6c2d-44bb-a4ab-096f4689dd8c
+- 9be21d6e-b9f9-4494-b9be-1005990fb782
+- c396ade6-ac59-4ef5-b0d7-202af5363e26
+- 4ce5b0af-da7a-40fc-8da9-e1234b0321ac

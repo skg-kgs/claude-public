@@ -1,0 +1,4 @@
+title: Mission 3's check cannot be followed for the leaves of a parent no child shows.
+pid: c396ade6-ac59-4ef5-b0d7-202af5363e26
+body: |2-
+  "every leaf that today's toggle reaches must still be reachable" is Tay's condition, not the plan's. A builder reading only the plan marks the children's containment under 'r' of each child and never learns that a reordering of children may have no headline to carry it.

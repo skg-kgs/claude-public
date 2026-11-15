@@ -1,0 +1,25 @@
+title: Every writer of 'data/jeff/' leaves a trace with a time, and none of our servers is among them.
+pid: eb87fe59-6ba9-4e34-82a0-bab863e77047
+body: |2-
+  - His server, port 1730, logs each save ("Deleted N file(s), wrote
+    M file(s)"), each start and each "stage and commit" in
+    'data/jeff/skgconfig.toml.running/start-servers.*.log'. It logs no
+    paths, so a file is matched to a save by its time, within seconds.
+  - His Git: 'git reflog' shows his pulls, made from his own shell (their
+    times carry -0800; everything in the container says +0000), and the
+    commits his server made.
+  - His Emacs: a 'FILE~' beside a file is its backup, and keeps the time
+    of the version it replaced, which may be a write of ours.
+  - Our 'tools/team/specialist.sh' writes his 'skgconfig.toml', by his
+    leave of 2026-11-12: 'born' appends a specialist's skgrepo, 'up'
+    appends one if missing, 'rename' renames one. These are never undone.
+    Since 2026-11-14 each such write also logs a line in the check's
+    log, by which the check places it.
+  - A mind of ours writing files directly. Each tool call is in our
+    transcripts, 'my-dot-claude/projects/-home-ubuntu-host/**/*.jsonl',
+    with its time.
+  Our servers hold his skgrepos as foreign and write none of them: a
+  save drops foreign instructions, and commits and the generated
+  'OTHER_SKGREPO_DEPENDENCIES.toml' go only to owned skgrepos. I read
+  that in the code and did not test it. So a change of ours that he did
+  not allow can only come from the last writer.
