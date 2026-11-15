@@ -1,0 +1,11 @@
+title: Graphs let you half-forget.
+pid: 57a11133-e02d-4bc6-a05c-64dacaa18604
+body: |2-
+  Lose sight of the words
+    behind label(s) for the direction(s) they're in.
+contains:
+- 355f3400-67de-4a9f-a4dc-67ba1cdccbb7
+subscribesTo:
+- 40797fe2-bc98-4ea1-b54c-46c61e044e05
+overrides:
+- 40797fe2-bc98-4ea1-b54c-46c61e044e05
