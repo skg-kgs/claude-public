@@ -1,0 +1,9 @@
+title: Take "Emacs" out of the save's warning of a fork the view will not show, and teach Neovim its key.
+pid: a2cdf2c9-f5e3-45b6-be60-bb8046ccc2d3
+body: |2-
+  Cleo, 2026-11-15: since c5d10a65 the warning says "(Emacs C-c v o)",
+  so a Neovim user is shown an Emacs chord. Drop "Emacs " from
+  'forks_the_view_will_not_show' in 'server/from_text/fork.rs', and add
+  'C-c v o' = 'OverridePerspective' to Neovim's
+  'command_names_of_emacs_chords'. Her note on keys that the server's
+  messages name records it. A throwaway subagent's.

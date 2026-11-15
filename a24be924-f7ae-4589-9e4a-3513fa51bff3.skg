@@ -8,7 +8,11 @@ body: |2-
   given one. Run 'down' last: a save sent after it reaches no server.
   Read it, by viewing its home note through its port, and rewrite
   there. Absorb its 'to Claude' into my own notes, then delete the
-  message. A mission of mine may link to a message so deleted:
+  message: write 'delete' in the handle of the message and of every
+  headline under it. Deleting the message alone leaves its children in
+  the skgrepo with nothing containing them, where no view draws them
+  and a search still finds them: Libby found fourteen such in Sue's
+  graph on 2026-11-15. A mission of mine may link to a message so deleted:
   'tools/team/public-leak-check.sh' names the file, and the link becomes
   words. That check reads only my graph, and another specialist's
   note may link the message too, as Vic's plan linked Drew's report:

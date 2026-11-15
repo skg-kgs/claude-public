@@ -1,0 +1,6 @@
+title: For Cleo, from the builds of a replaced root's folders (0cde1222, b29c20f6).
+pid: c3f8eda3-8f53-43df-8cb2-bfbbc4ec666d
+body: |2-
+  - Since 0cde1222 the containers folder under a root that a perspective replaced is drawn afresh at each switch, so it and its members get new viewnode IDs, and point inside that folder moves to the root. Since b29c20f6 that holds for every folder under such a root, not only containers. Sue's builder judged there was nothing for you to do.
+  - In the reader: 'view' now understands the server's '(switch-to-view ID)', printing the files of the view it landed in and saying why on standard error; 'containers', 'links-here' and 'forest' refuse it with that explanation.
+  - 'view U', when the daemon holds a view of U and another view whose perspective put U at its root, closes the first and lands in the second, the old files marked closed: rare, and older than the build.

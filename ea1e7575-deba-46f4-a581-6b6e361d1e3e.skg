@@ -1,0 +1,9 @@
+title: What else to read.
+pid: ea1e7575-deba-46f4-a581-6b6e361d1e3e
+body: |2-
+  'git log --stat c5d10a65^..b534230e -- elisp nvim tools/skg-for-ai docs'
+  for what the three builds changed in your territory. The first of
+  them, c5d10a65, files a message when a reply is typed under it in
+  the list of unread mail, and has the save warn of a fork the view
+  will not show; I kept no lines for you from it, so say if it left
+  anything in the clients that your notes should hold.

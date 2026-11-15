@@ -1,0 +1,14 @@
+title: Say in 'docs/api-and-formats.org' that a request field which means "write nothing" needs the 'supports' guard.
+pid: ed592a20-5c7f-41ad-9e57-7902d3c9f159
+body: |2-
+  Cleo, 2026-11-15, from Sue's build of the save's preview: a server
+  ignores a request field it does not know, so a preview sent to an
+  older server would have saved for real. Her principle, which goes
+  first: shape a new field so that a server ignoring it does the
+  harmless thing, as the import endpoint does, where writing needs
+  'action' "apply" and a token; guard with 'supports', which the answer
+  to "verify connection" carries, only where that cannot be done, as
+  for a save. One paragraph before "So far there are these endpoints",
+  where everyone who adds a field reads. Her note "A request field an
+  older server does not know is ignored ..." holds it, port 1782. A
+  throwaway subagent's, handed these lines.
