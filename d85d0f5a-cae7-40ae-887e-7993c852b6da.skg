@@ -4,3 +4,9 @@ body: |2-
   What to tell and ask her (7495494e, Sue's asks of 821b7907, Libby's
   tending of her graph, Ed's letter from its dream, a doubt of Doc's):
   [[id:f87d50fc-e9db-4da0-9fb4-75285cb43e6f][What to carry into Cleo's next mission]].
+  And tell her of f79b8a33, 2026-11-15: 'shared/herald-styles.json'
+  has two new keys, 'hiddenInSubscribeeFolder_subscriber' and
+  'hiddenOutsideOfSubscribeeFolder_subscriber', both "high", for the
+  letter in those two folders' labels; no client's code changed.
+  Jeff may yet say "letter only", which would make each label the
+  one letter: asked in the news, 2026-11-15, 19:27 UTC.
