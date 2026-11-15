@@ -37,6 +37,15 @@ body: |2-
   Yoder, CACM 31(7), 1988), and that her note on aliases now sits
   under the first choice of Ed's action. Copy it into her mission,
   then delete it there.
-  And Praveen's answer to her question, when its first mission, lent
-  on 2026-11-15, is absorbed: it is in "what to do next" under
-  "Finish Praveen's first mission".
+  And Praveen's answer to her question, 2026-11-15, 19:02 UTC: the
+  server's link statuses tell 'restricted' (a skgrepo the server
+  loads and the connection's own restriction hides) from 'missing'
+  (no skgrepo it loads holds that ID), and cannot tell a note held
+  elsewhere from one never written or deleted; "not held here" marks
+  exactly the 'missing' links, so it reveals nothing that the link
+  itself, written in a public body, did not already publish. Its
+  note is "A link whose target a server lacks reveals nothing beyond
+  the link itself: ..." under "what I know" in Praveen's graph, home
+  9327f310-8082-4e42-91b4-f116ccac24ce, port 1781. So her action was
+  built that day by a throwaway subagent; the commit is on main,
+  titled "AI reader: ...", and her map should gain it.

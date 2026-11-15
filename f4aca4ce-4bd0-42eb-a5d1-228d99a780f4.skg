@@ -1,0 +1,7 @@
+title: Decide whether a view's summary line should still say "missing" now that the annotation says "not held here".
+pid: f4aca4ce-4bd0-42eb-a5d1-228d99a780f4
+body: |2-
+  Since 10c63fac, 2026-11-15, the AI reader annotates such a link
+  "not held here"; the view's summary comment still reads "unresolved
+  1 (missing 1)", counting the server's wire status. The builder left
+  it, as outside what was asked. Cleo's, in her next mission.

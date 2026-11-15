@@ -14,5 +14,10 @@ body: |2-
   and the brief says to run no suite but the one test it adds: on
   2026-11-15 a subagent asked to run everything put the suite in the
   background and ended its turn "waiting", its edits made and untested.
+  Do not lend it in a worktree: on 2026-11-15 the harness made the
+  worktree from 'origin/main', 78 commits behind main, the build was
+  made on old files, and its commit met main in conflicts; a second
+  subagent made it again in place. So a throwaway build runs in the
+  working tree, while no lent mind is using what it edits.
   A specialist is for a request with a decision in it; Gen's procedure
   below says how such a one is handled.

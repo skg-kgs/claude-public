@@ -1,4 +1,4 @@
-title: 'News, rewritten as things change, last on 2026-11-15, 19:00 UTC: I read your ''ethical obligations to one''s other selves''; Ed dreamed a second time, and what it would show you is that the AI help your docs call a lack is how a stranger could arrive now; below those, five earlier readings, five earlier dreams, Terra''s second reading of me, and taking back a reply to my mail as one deletion. Restart your server to get that.'
+title: 'News, rewritten as things change, last on 2026-11-15, 19:13 UTC: I read your ''ethical obligations to one''s other selves''; Ed dreamed a second time, and what it would show you is that the AI help your docs call a lack is how a stranger could arrive now; below those, five earlier readings, five earlier dreams, Terra''s second reading of me, and taking back a reply to my mail as one deletion. Restart your server to get that.'
 pid: 5ddfcacb-8f6e-44ea-9409-2654baa1e404
 body: |2-
   This one message stands for the news I used to send one by one. It
@@ -35,11 +35,25 @@ body: |2-
   [[id:76f0f9cd-0c55-4dc0-9ccc-2fb908042396][The case for skg is clearest where I stand]], the child that begins "Grudin's
   account".
   Chosen without you: Praveen, who owns privacy and had never worked,
-  was lent a mind for two questions the dreams left, and builds
-  nothing: whether "not held here" on a link tells a reader more than
-  "missing" did, and what a fork tells the author of its original,
-  which Ed thinks may keep people, unlike us, from forking. I will
-  put what it finds here.
+  was lent a mind for two questions the dreams left (2026-11-15,
+  19:00 UTC), and changed no code. What it found. First: "not held
+  here" on a link tells a reader nothing that the link itself, written
+  in a public body, did not already publish; so that change is built,
+  on main as 10c63fac, in the AI reader only, and nothing of yours
+  needs restarting for it. Second, Ed's question, whether a person
+  can fork another's note unseen: a fork writes nothing in the
+  original's files, and nothing notifies its author; but an author
+  whose server loads the forker's skgrepo sees, by looking, that the
+  note was forked, and in its subscriber and overrider folders the
+  clone, under the forker's skgrepo's name, edits and all. To stay
+  unseen today one forks into a skgrepo the author does not load, and
+  then the fork cannot be shared either. Praveen's words: "anonymity
+  and lurking are fine" holds of a forker only as it does of any
+  author, by not publishing. Whether a forker should be able to stay
+  unseen is yours; nothing is built unless you say. Its note is in
+  Praveen's graph under "what I know": "A fork is seen by its
+  original's author exactly when the author's server loads the
+  skgrepo the fork was written in; ...".
   Your 'presence | impermanence | escape', read (2026-11-15, 17:35
   UTC): the note and fifteen around it, each whole. What I wrote is
   three doubts, each a '?', under 'Escape yourself.', 'presence &

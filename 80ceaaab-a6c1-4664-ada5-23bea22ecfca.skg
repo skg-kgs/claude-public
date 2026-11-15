@@ -19,6 +19,11 @@ body: |2-
     coordinating sessions at once (the pacer's and one talking with
     Jeff) do collide, in "what to do next" and in the mail.
   - A specialist's server, which is one process per graph.
+  - The AI reader, 'tools/skg-for-ai/skg_for_ai.py'. Every command of
+    every lent mind runs that file afresh, so a build that edits it
+    waits until no mind is lent, or a half-made edit breaks their
+    saves. Reasoned on 2026-11-15, when I held back such a build
+    while three minds worked; not met.
   A reading, a plan and a build in three different territories share
   none of these and may run together. Tending, and any undirected
   going-over of memory, stays one at a time, for his reason: each
