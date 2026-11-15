@@ -1,0 +1,46 @@
+title: '1. The unit committed is the node: all its changed files or none, and it goes in when every change it records is processed.'
+pid: e97ed62e-3080-4f22-851d-068a17cfbcc5
+body: |2-
+  A node records its own changes (existence, text, aliases, extra IDs,
+  flags, home skgrepo) and those of its four lists: what it contains,
+  subscribes to, hides and overrides. So a child's '~' belongs to its
+  container, and is drawn beneath the container's editable occurrence.
+  The rule as a user hears it is at the top of the plan. It needs no
+  "its own and its lists'": the diff view already teaches that a
+  child's '~' is its container's change, since 'processed rel' on the
+  child's headline marks it.
+  A node is processed when every leaf it records is marked at its
+  current fingerprint ('ChangeLeaves::leaves_under'). A node whose files
+  differ but which records no leaf (an order change; an alias moved from
+  one section to another, which is no leaf) is processed, as an
+  order-only file is today.
+  The changed nodes are the straddle's: every owned node that records a
+  leaf, and every order-only node ('ChangeLeaves', 'leaves_by_recorder'
+  and 'order_only_pids'). That includes a container whose file is
+  unchanged but which records a member re-resolved by a merge
+  (decision 3); it is a changed node with nothing to stage. Decision 10
+  counts this same set.
+  Their paths are found from Git, not from the forest: every '.skg'
+  path of an owned skgrepo that is new (untracked), changed or gone
+  since HEAD, grouped by the file's stem, which is its node's pid. The
+  forest's 'files' are not exact enough to stage from: an alias leaf
+  names the home file, though the alias may be recorded in a private
+  section. A stem Git lists that the straddle does not count changed
+  only in bytes the parser does not read; it goes in as an order-only
+  node does.
+  Rejected: the file. A node with sections in two skgrepos would split
+  a home skgrepo move, a relRepo move, or an alias moved between
+  sections (HEAD would gain or lose the alias); and a file is nothing a
+  user sees. Rejected for now: the leaf, a node in part. Its rule is the
+  simplest a user could have ("what is marked goes in"), but it commits
+  bytes no file on disk ever held, needs a composer tested over
+  telescopes, and needs dependency rules of its own; and Jeff asked for
+  simplicity in the code too. Two-way door.
+  Amended while building, 2026-11-14, from the reviews: a changed node
+  is one recording a leaf in an owned skgrepo. A foreign node listing an
+  ID a merge re-resolved records a leaf, but only in a foreign skgrepo:
+  counted, it could never be committed and held its merge back forever.
+  And Git's changed paths are the '.skg' files directly in a skgrepo's
+  folder, as the live graph reads them, ignored ones included, compared
+  as Git would store them (through its filters, line endings among
+  them); a file in a subfolder is no node and never goes in.

@@ -1,0 +1,10 @@
+title: A changed partner folder is the ordinary folder; its "changed" label is the client's choice.
+pid: debec421-473b-4501-a4cc-85a7aa0b12d7
+body: |2-
+  "its other containers changed (other files)" is a 'containerFolder', drawn
+  on an editable node of C when some container gained or lost it
+  ('changed_partner_folder_kinds', 'server/diff_view/changes.rs'). Its
+  members are every container in either graph, changed or not. The
+  client shows the 'changed_labels' text of 'shared/herald-styles.json'
+  when a member carries a change, and the rule table's ordinary label
+  otherwise. No code reads either label as text.

@@ -1,0 +1,8 @@
+title: 'Decision 4''s check catches what the waiting rule misses: with the rule switched off, every bad commit in the tests was refused before Git.'
+pid: a5440880-b0b6-4c58-813a-17db96319e48
+body: |2-
+  Tried 2026-11-14: the six waiting tests then failed, each by a refusal
+  (a dangling member, a validation error, a leaf mismatch), never by a
+  bad commit. So a bug in the rule shows as a refusal. The refusal says
+  that a file changed on disk and not yet reloaded is the other cause:
+  the live graph can lag the disk, and then refusing is right.

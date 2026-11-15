@@ -1,0 +1,18 @@
+title: 'A move between sections records no leaf, so it goes in unmarked: private text can reach a public skgrepo unreviewed.'
+pid: 8b143fdf-1fa9-41b0-b600-296509e8d733
+body: |2-
+  Found by the review of the door, 2026-11-14; not built, not a
+  regression, since the commit of everything took such moves too. An
+  alias is compared by text alone, and a title or body moving from one
+  section to another ('overPrivateText') is no leaf either, so the node
+  counts as order-only, processed with no mark, and decision 4's check,
+  which compares leaves, passes it. And a new relationship's existence
+  fingerprint holds only its presence, not its relRepo, so a mark made
+  while it was private still holds after it moves to a public section.
+  So until a section move is a leaf, the diff view does not show it and
+  the commit of the processed does not ask about it. The remedy is a
+  leaf aspect for a section move (the alias's section, the text's, and
+  the relRepo inside a relationship's existence fingerprint): a change
+  to the change-forest and its drawing, and the fingerprint change
+  unmarks marks already made. Raised with Top in 'to Claude',
+  2026-11-14, third.

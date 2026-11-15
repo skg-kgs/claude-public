@@ -1,0 +1,28 @@
+title: A container is left out when it is any view-ancestor of the node, and a folder left with no containers is not drawn.
+pid: 3fee0ee4-d9d4-4839-99a9-8db7905dde73
+body: |2-
+  Jeff's headline says "view-ancestors"; his example shows only the
+  parent. Rejected: the parent only, narrower than his headline; any
+  node anywhere in the buffer, which would change a folder whenever the
+  user unfolds something unrelated. The ancestors are those of the
+  node the folder describes, folders and other scaffolds skipped. The
+  refresh already removes an empty folder. Two-way door.
+  Two things the builder must know. The folder is write-protected, so
+  the refresh does not read its members, and a member its goal stops
+  naming is kept and marked ⊥, not removed; an ancestor already drawn
+  there needs a removal rule, like the hides folder's
+  ('unhidden_in_the_hides_folder', 'server/refresh/visit.rs'). And a
+  user who asks for the containers of a node whose only container is
+  its parent now sees nothing appear, so the clients should say "No
+  other containers."
+  In the diff view the folder is the same kind, drawn when a container
+  gained or lost the node ('changed_partner_folder_kinds',
+  'server/diff_view/changes.rs'). That test must ignore view-ancestors
+  too, or each refresh would draw the folder and prune it again.
+  The parent's containment change is not lost: the node's headline
+  under its parent carries it ('~+' or '~-'), and can be marked there.
+  A grandparent's or higher ancestor's is shown only under that
+  ancestor, where its own content lists the node; the folder leaves it
+  out all the same. Built by Drew; the rule is
+  'leaves_its_write_protected_folder' in 'server/refresh/visit.rs',
+  generalized from the hides folder's rather than written beside it.

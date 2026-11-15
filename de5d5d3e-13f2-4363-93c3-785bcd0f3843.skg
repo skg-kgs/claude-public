@@ -1,0 +1,39 @@
+title: '2. Vic: "ready" becomes "processed", and nothing else changes. Built.'
+pid: de5d5d3e-13f2-4363-93c3-785bcd0f3843
+body: |2-
+  Built 2026-11-13, whole, in eight commits on main, 933aae78 to
+  b6a08169: one per layer for names, prose and messages (server, Emacs,
+  Neovim, AI reader, docs), one for the wire, one for the marks file's
+  name and its fallback, one for what a fresh reviewer found. Every
+  suite passed before the work and after each of the last three
+  commits: 1175 Rust tests, 478 Emacs, the Neovim specs, the AI reader,
+  36 integration. The first five were run together, not one by one: at
+  the Neovim commit alone its metadata-editor spec named a case key the
+  shared file did not yet use, so it skipped those checks rather than
+  failing; the wire commit put them back in step. The check grep, with
+  'readies' added, finds only the ordinary sense, "Commit ready.", the
+  fallback's old name, and the parser's retired '(readyRequest ...)'.
+  What only the work showed:
+  - The AI reader's handle words are what its user types, so they changed with what the user sees, before the wire.
+  - Herald rule names travel in the rule table the server sends, so they are wire words; 'tests/shared/herald-rules.sexp' is regenerated, not edited.
+  - The parser still refuses '(readyRequest ...)' and '(unreadyRequest ...)' as retired metadata spellings, older than this; they stay.
+  - Two shared case files ('tests/shared/herald-rendering-cases.txt', 'metadata-editor-cases.txt') key cases by name in three runners; a renamed key that one runner misses skips checks without failing.
+  May touch: every layer the renaming decision names, and the store's
+  fallback to the old file. Jeff's stage-and-commit work is in some of
+  these files; there, only words change. Most of its edits are in
+  Cleo's files, so Cleo reads its brief. It renames
+  'elisp/skg-readiness.el' and its Neovim mirror, to 'elisp/skg-processed.el'
+  and 'nvim/lua/skg/processed.lua'; mission 4 starts from them.
+  In an order where every suite passes at each commit: first each
+  layer's names, prose and messages, one commit per layer, which stand
+  alone while the wire is unchanged; then the wire's words in every
+  layer at once, one commit, since both ends must change together;
+  then the marks file's name with its fallback.
+  Check (Tay's form): every suite passes after the same renaming of
+  the tests; after the second step, a test that a store under the old
+  name loads when the new one is absent; and
+  'git grep -niP "(?<!al)ready|readiness" -- . ":!TODO" ":!tests/results"',
+  which reads only tracked files, so never 'data/', and matches the
+  word inside names, finds only the ordinary sense and, after the
+  second step, the fallback's old name. After the first step it also
+  finds the wire's words.

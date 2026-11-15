@@ -1,0 +1,11 @@
+title: Whatever compares Git with the live graph must read the worktree as the graph reads it.
+pid: fc26f622-e6f4-4aa6-bf0b-05bbccafc1af
+body: |2-
+  The live graph reads a skgrepo's own folder only, not its subfolders;
+  reads a file Git ignores; follows symlinks; and Git compares contents
+  after its filters (line endings). On 2026-11-14 each difference between
+  'skg_paths_differing_from_head' and that reader, found by review, was
+  a false refusal or a phantom change: a CRLF checkout listed every file
+  as changed, an ignored new node could never be committed, a backup in
+  a subfolder blocked every commit. The foreign count now uses the same
+  function, so it and the owned changes agree.

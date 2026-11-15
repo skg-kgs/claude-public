@@ -1,0 +1,16 @@
+title: Jeff's unfinished work of 2026-11-13 shares files with mission 2, which changes only words there.
+pid: ed38def3-d9b6-4d73-99ca-47fd3c10d41a
+body: |2-
+  His commits from b2bce214 to bf7f5a56 change stage-and-commit (a
+  buffer for the commit message, a confirmation that counts files
+  already staged) in both clients, the server's handler and
+  'server/git_ops/', their tests and docs, the AI reader, and zippy
+  mode's cursor. Nobody is to fix them. Mission 2 renames words in
+  those files and nothing more; mission 4's keys reach zippy without
+  touching its file. 'TODO/total-diff-view/' is the merged branch's
+  record, and its untracked 'since-main.org' a summary of it; neither
+  bears on this. Plan 1_3 in 'TODO/general-fast-diffView/' has slices 4
+  to 6 left, one of them about marks; built after mission 2, they use
+  the new words, and none should run beside it. Its
+  '1_3_perf/perf.el' still calls 'skg-cycle-commit-ready'; whoever
+  runs those slices renames it there.

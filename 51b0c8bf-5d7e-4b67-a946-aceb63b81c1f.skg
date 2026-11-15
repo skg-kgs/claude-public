@@ -1,0 +1,21 @@
+title: The marks file is read from its old name when the new one is absent, and the old file is left in place.
+pid: 51b0c8bf-5d7e-4b67-a946-aceb63b81c1f
+body: |2-
+  A missing or unreadable marks file loads as an empty store, silently
+  ('ProcessedStore::load'). Renamed without this, every mark Jeff has
+  made would vanish without a word: 'data/jeff/readiness-marks-skgconfig.json'
+  exists, as do the specialists'. With it nothing is lost, and a server
+  built before the rename still finds the old file, stale but whole, so
+  the rename can be undone. The JSON inside ('marks', 'leaf',
+  'fingerprint') holds no "ready" and does not change. No config sets
+  'readiness_marks_file', so that key is renamed without an alias.
+  The fallback has an end, which nothing will announce, so it is
+  written here (Tay's). When the store loads from the old name, it
+  saves under the new one at once; then one start of each server
+  moves its marks. Once every data folder that held an old file holds
+  a new one ('ls data/*/readiness-marks-*.json data/*/*/*/readiness-marks-*.json'
+  against 'processed-marks-*'), the fallback is deleted, by whoever
+  next works on the store, and the old files: Jeff's by Jeff, the
+  team's by Top. Built in 785bff57: 'ProcessedStore::load_or_take_over_old_file',
+  and the end is written again at 'SkgConfig::old_readiness_marks_path',
+  where whoever touches the store will meet it.

@@ -1,0 +1,14 @@
+title: A processed mark must fingerprint only what I saw.
+pid: 95c545d3-f199-47ff-beed-12b5913dfeb6
+body: |2-
+  If it hashed before and after, as a mark on my own changes does, every move of
+  the watermark would unmark everything still uncommitted. Hashing the
+  after value alone, it goes stale exactly when the author changes that
+  aspect again, which is what Jeff asked. The leaf keys serve unchanged.
+  So marks on another's changes and on my own are two stores with two
+  fingerprints. The earlier design keyed one store by the pair instead;
+  then changing the pair would lose every mark, against "until you edit
+  the node again".
+  Since 2026-11-13 Jeff calls both kinds "processed" ([[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][the plan]]).
+  They stay two stores: the commit's private one, keyed by my changes,
+  and the reader's, in its skgrepo, keyed by another's.

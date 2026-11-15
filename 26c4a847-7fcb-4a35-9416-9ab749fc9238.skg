@@ -1,0 +1,18 @@
+title: the diff view, as built
+pid: 26c4a847-7fcb-4a35-9416-9ab749fc9238
+body: |2-
+  As of 2026-11-12. The user's and implementer's account is
+  'docs/diff-view.org'; the code is 'server/diff_view/' over
+  'server/graph_straddle/'. This says what they cannot say cheaply.
+contains:
+- 6f899a31-9d20-495e-af6c-6ca26d7e1f9d
+- 80641b5a-0f2b-46c5-a3b5-879ac9179cb0
+- dcecf42d-bf36-46da-abfd-09386e643163
+- 89eac110-2351-4fca-af7e-2f6d685de8d1
+- 98369e7d-9072-4ad1-a964-79988835b1a7
+- debec421-473b-4501-a4cc-85a7aa0b12d7
+- 193c6781-d8b7-4036-9848-d740f0a2279f
+- c398acb3-27da-4ad2-bd7f-b028725610e3
+- 8b143fdf-1fa9-41b0-b600-296509e8d733
+- fc26f622-e6f4-4aa6-bf0b-05bbccafc1af
+- a5440880-b0b6-4c58-813a-17db96319e48

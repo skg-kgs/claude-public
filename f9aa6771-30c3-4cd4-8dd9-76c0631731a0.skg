@@ -1,0 +1,28 @@
+title: Built 2026-11-14 (b8329155, 299e60e7). What its builder and the reviews left for this plan.
+pid: f9aa6771-30c3-4cd4-8dd9-76c0631731a0
+body: |2-
+  Placed here by Top from the two builders' reports, which are deleted.
+  From the mind lent to Cleo:
+  - Decision 7's "'C-c r c' asks nothing" holds. The AI reader's '--yes'
+    alone also commits everything, where decision 7 recommended that
+    '--yes' matter only with '--all': the team's procedures commit
+    unmarked work with 'commit "MSG" --yes'.
+  - "Nothing is processed" is inferred by the clients (no commits, nodes
+    left, none waiting, no error). A processed merge container with an
+    unchanged file and nothing else to stage gives the same answer, so
+    the line is untrue there. The wire cannot tell the two apart. Open.
+  - After a commit of the processed, 'git status' can show a left-out
+    file as unchanged: the server's libgit2 write of the index loses
+    Git's guard on a file changed in the same second as the index was
+    last written, at an unchanged size ('r.skg' in the diff-view
+    integration test). skg compares contents, so only 'git status' and
+    magit are misled. Open.
+  - A commit can report more nodes than the summary counted changed,
+    by decision 1: seen after 'restoreNode', "0 of 1" then "Committed 3
+    nodes". A user may find that odd.
+  - No test runs a plain 'commit' through the AI reader's daemon.
+  Declined in mission 1's reviews, and written under no decision:
+  'names-new' counts a member that HEAD already named unresolved, as
+  decision 2 words it; after a failed commit 'committed-nodes' leaves
+  out an unchanged merge container, erring low. And not measured: what
+  decision 10's waiting count costs at each save of the diff view.

@@ -1,0 +1,13 @@
+title: Goals, and what it will not do.
+pid: 21c33c9f-aea8-4b03-bd93-d3e3f03ac4e1
+body: |2-
+  Goals: a containers folder that lists only the containers not already
+  above the node in the view, and is not drawn when none are left;
+  marks set and cleared by saying what and which way, never by
+  toggling; one word, "processed", for a mark, from the keys to the
+  file on disk.
+  Not done:
+  - The other "These ... it" folders (subscribers, hiders, overriders, mentioners) keep listing view-ancestors, by decision, below; nothing is deferred.
+  - Marks on another's changes, designed in [[id:a32942d0-fd09-4c6b-99f0-5f880fd9fa2e][another's changes in the diff view: a design]]. This plan only makes the word fit them.
+  - The fingerprint's hash. Tay proposed one specified hash for both kinds of mark; it changes when marks on another's changes are built.
+  - A request of its own for marking. Marks keep riding on a save.

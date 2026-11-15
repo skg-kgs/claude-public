@@ -1,0 +1,41 @@
+title: 4. Before anything is committed, the candidate must read back, validate, add no dangling member, and leave exactly the leaves of the nodes left out; otherwise nothing is committed.
+pid: be8f2c25-91b2-48c7-8518-112c150ddce3
+body: |2-
+  This is what makes the one-way door safe, and the net under decisions
+  2 and 3. The candidate is, per gitrepo, HEAD's tree with the committed
+  nodes' paths taken from the worktree (deleted ones removed), written as
+  a git tree object but not committed; it is the tree the gitrepo's last
+  commit will hold, though that gitrepo may get one commit per skgrepo
+  (decision 6). It is read as the diff view reads
+  HEAD ('read_skgrepo_from_head', given a tree instead of HEAD's),
+  composed with the foreign worktrees, and validated by the whole-graph
+  validator. Its dangling members must be among those of HEAD or of the
+  live graph. And a straddle of it against the live graph must have as
+  leaves exactly those the left-out nodes record, keys and fingerprints
+  both. A failure refuses the commit and says why: a validation failure
+  names what failed (two owned overriders of one target, or an override
+  cycle, can fail here, since no rule holds them back; the user marks or
+  unmarks the other override); a mismatch says "Nothing was committed:
+  this is a bug", and the log gets both sets. Only the reader of the
+  before-graph knows where the two sides come from
+  ([[id:6f899a31-9d20-495e-af6c-6ca26d7e1f9d][Only the snapshot reader knows what the two sides are.]]), so this is a new
+  reader and no change to the diff.
+  A commit of everything (decision 7) passes the same check, expecting
+  no leaves left.
+  After the commit the connection's straddle is rebuilt from the new
+  HEADs, as today.
+  Rejected: checking after the commit, which finds a bad commit already
+  in history; and rules alone, which miss what nobody thought of. The
+  alias moved between sections was found only while writing this plan.
+  Rejected, at Tay's reading: installing the candidate's straddle as the
+  connection's after the commit, to save building it again. A commit is
+  rare, nobody has found it slow, and the slowness Jeff feels is the
+  diff view's at every save. It would be a second builder of the
+  straddle, checked only at its leaves, so it could differ elsewhere
+  until the next save.
+  Amended while building, 2026-11-14: the leaves compared are those
+  recorded in owned skgrepos; a foreign node's leaves are no commit's to
+  make or leave. The refusals of the last two checks say that a file
+  changed on disk and not yet reloaded is a possible cause, besides a
+  bug: the live graph can lag the disk, and then the check refuses
+  rightly, but "this is a bug" alone was untrue.

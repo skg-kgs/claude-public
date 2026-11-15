@@ -1,0 +1,25 @@
+title: 'His question: a node''s changes can be committed in part without reading any diff, but whole nodes come first.'
+pid: b72a3b88-1568-4079-b4f4-bf881a4ef6da
+body: |2-
+  A '.skg' file is one node's section in one skgrepo: a YAML record the
+  server already parses into fields. Each change-forest leaf names one
+  field of one node: its existence, its text, an alias, an extra ID, a
+  flag, its home skgrepo, or one member of one of its four lists. So a node committed
+  in part would be its worktree node with each unprocessed leaf put back
+  as HEAD has it (the old text, alias, flag or home; a gained member
+  dropped; a lost member put back at its index at HEAD, clamped, as
+  'restoreRel' places it), cut into sections by 'decompose_node'
+  ('server/telescope/decompose.rs') and written by
+  'GraphnodeOnDisk::to_yaml'. No diff is read. Order is the one thing
+  no leaf names: the worktree's order of a list would go in with any
+  committed leaf of that list.
+  A relationship's two ends are not in two files. A relationship is
+  recorded only by its recorder, in the section of its relRepo (the
+  skgrepo that records the relationship); the
+  member's file says nothing of it ('docs/data-model_technical.org',
+  "Relationships"). What spans two files is a home skgrepo move and a
+  relRepo move, and both of those files are one node's. So every leaf's
+  files are one node's ('ChangeLeaf::files'), and committing whole nodes
+  never splits a leaf. What spans two nodes is that a relationship needs
+  both its ends to exist, and a merge: decisions 2 and 3.
+  Why whole nodes first: decision 1, and the first of the questions for Jeff.

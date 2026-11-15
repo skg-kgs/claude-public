@@ -1,0 +1,12 @@
+title: Foreign skgrepos are left out by one choice in the reader.
+pid: 80641b5a-0f2b-46c5-a3b5-879ac9179cb0
+body: |2-
+  'read_owned_head_graph_snapshot_maybe_cached' reads a foreign
+  skgrepo at its worktree, so both sides hold the same sections and it
+  never changes. Nothing else in 'server/diff_view/' or
+  'server/graph_straddle/' asks who owns what, except the restore of a
+  relationship, which refuses one recorded in a skgrepo you do not own.
+  The reason for the choice is the commit: the processed summary counts
+  every leaf's file, and stage-and-commit waits until all are processed. Let
+  foreign changes in without separating them, and the commit would wait
+  for changes it can never commit.

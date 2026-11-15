@@ -1,0 +1,12 @@
+title: Only the snapshot reader knows what the two sides are.
+pid: 6f899a31-9d20-495e-af6c-6ca26d7e1f9d
+body: |2-
+  The before-graph is each owned skgrepo's HEAD tree, parsed blob by
+  blob through git2 ('read_skgrepo_from_head' in
+  'server/git_ops/git_snapshot.rs'), each foreign skgrepo read from its
+  worktree, all composed and run through the whole-graph validator. The
+  after-graph is the live graph itself, not re-read from disk.
+  Everything downstream (the union walk, C, R, U, D, the change-forest,
+  the change viewnodes, the heralds) reads only 'before' and 'after',
+  and never asks where they came from. So a new pair of graphs is a
+  change to the reader and to what keys the straddle, not to the diff.

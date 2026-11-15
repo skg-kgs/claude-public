@@ -1,0 +1,20 @@
+title: 'another''s changes in the diff view: a design'
+pid: a32942d0-fd09-4c6b-99f0-5f880fd9fa2e
+body: |2-
+  2026-11-12. Nothing of it is built. Jeff's two wishes are in
+  [[id:be02e08b-2913-447e-ae16-cf7043ec477a][how to consume subscriptions]]: a pruned change view of another's
+  changes, and marking them processed. Ed met their lack in
+  [[id:fc5df1db-2e18-4337-b8c7-7e238647b46a][consuming another's changes, as skg stood on 2026-11-12]].
+  An earlier design for comparing any pair of graphs, with a chooser
+  buffer, Jeff's answers and open questions, is
+  'TODO/general-fast-diffView/1_discussion.org', from "The diff view is
+  rigid" on. This builds on it, and departs from it about marks.
+  Which region of the author's changes a subscription covers is Sue's
+  ([[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]]); what changed, and the marks, are mine.
+contains:
+- 29c31a2d-8686-42eb-a2fa-fb7bb979f78a
+- 95c545d3-f199-47ff-beed-12b5913dfeb6
+- 7692ea20-b374-4e8d-ac2d-37393c12785b
+- b7adac46-8172-43d3-aad5-70c6f2dbfbbf
+- af7c64b3-f160-412d-a209-f4c8c8e3935f
+- b07b89c4-8be0-4acc-a147-4409242a2e35

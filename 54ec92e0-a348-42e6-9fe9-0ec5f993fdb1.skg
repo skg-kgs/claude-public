@@ -1,0 +1,10 @@
+title: 8. On the wire '(processed-only . t)' asks for it, and the answer adds what went in and what waits.
+pid: 54ec92e0-a348-42e6-9fe9-0ec5f993fdb1
+body: |2-
+  Absent, the request commits everything, by decision 7's commit, and
+  asks first as today when the request lacks '(confirmed . t)' and some
+  changed node is not processed; '(already-staged ...)' is no longer
+  asked or sent. With '(processed-only . t)', '(confirmed . t)' is
+  ignored, since nothing is asked. Every client ships in this
+  repository and the field is added, not renamed, so I count it a
+  two-way door; Tay agreed. The whole example is the next headline.

@@ -1,0 +1,22 @@
+title: Speed is not in the way, except where foreign files reload.
+pid: af7c64b3-f160-412d-a209-f4c8c8e3935f
+body: |2-
+  'TODO/general-fast-diffView/' measured a mark on 2026-11-06: about
+  2 s in the Emacs client loaded from source, 0.47 s in the debug server
+  (0.15 s release), 1.4 ms in Git. Done since: a compiled client and
+  two memos (plan 1_1), a run folder per config (1_2, not speed), and
+  the redraw delta in both clients (1_3, slices 1 to 3: a repeated mark
+  from 410 to 46 ms in batch Emacs). Left: 1_3's slices 4 to 6 (the
+  pre-send snapshot, about 200 ms; streamed views carrying the delta;
+  and a correctness fix: a mark leaves the other diff buffers' checks
+  stale), and four server fixes never planned: TCP_NODELAY (40 ms per
+  response), no graph swap on a save that changes no node, an
+  incremental re-pairing, a validated before-graph kept process-wide.
+  Nobody has explained why Jeff's own Emacs took 5.7 s after the server
+  answered, where batch Emacs took 0.4 s.
+  None of this blocks another's changes. What would: with foreign
+  skgrepos in the straddle, every save by the author rebuilds it, and
+  under today's cache rule re-reads all of Git. Read at a commit, a
+  foreign skgrepo no longer gives the cache a reason to be emptied when
+  its files reload, so the cache keyed by skgrepo and commit should
+  come first.

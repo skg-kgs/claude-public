@@ -1,0 +1,28 @@
+title: 2. A processed node waits while it needs a node that does not go in. There are three ways to need one.
+pid: b42ca205-ee5f-4e57-84ea-d5d5e417be58
+body: |2-
+  The guarantee comes first: what goes in is exactly what was marked, a
+  whole node at a time, and never a node that needs one that does not
+  go in. One node needs another in three ways, each with the name the
+  answer gives it:
+  - 'names-new': its worktree names, in any of its four lists, a new node.
+  - 'still-named': it is deleted, and another node names it at HEAD, in any of its four lists, but not in the worktree.
+  - 'merge': the two are parts of one merge (decision 3).
+  The rule is applied until nothing changes; each round only removes,
+  so it ends. So a node that needs a waiting node waits too, and a
+  chain of waits leads to a node that is not processed. A new node
+  whose container waits goes in uncontained, which is valid and is
+  what was marked.
+  Rejected: refusing the whole commit instead, which decision 4's check
+  alone would do with less code. It would leave the user two ways out:
+  mark what he has not read, which marks exist to prevent, or unmark
+  what he has. Waiting gives him one outcome, "left", as a node he
+  marked in part already meets, and the answer names what each waits for.
+  Rejected: committing it anyway. The graph would validate (a dangling
+  member is retained, 'docs/data-model_technical.org'), and the diff view
+  would read it back correctly; but a checkout of that commit shows an
+  unknown node, and 'skg-investigate-unknown-node' finds no commit that
+  ever held it. Rejected: pulling the unprocessed node in, which commits
+  what nobody reviewed, the thing marks exist to prevent.
+  Waiting costs no marks: HEAD does not change for a waiting node, so
+  its leaves keep their fingerprints. Two-way door.

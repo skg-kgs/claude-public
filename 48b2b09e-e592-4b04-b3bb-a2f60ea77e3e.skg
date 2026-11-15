@@ -1,0 +1,23 @@
+title: '2. Cleo: the keys, the report, and the AI reader.'
+pid: 48b2b09e-e592-4b04-b3bb-a2f60ea77e3e
+body: |2-
+  Objective: decision 7's keys, a line reporting each answer the wire
+  headline lists, and decision 10's line after a save, in nodes. Starts
+  once mission 1 is on main.
+  May touch: 'elisp/skg-request-stage-and-commit.el';
+  'elisp/skg-keymaps-and-aliases.el' (the 'C-c r c' entry, and a new
+  'C-c r C'); 'elisp/skg-processed.el' ('skg--processed-summary-message');
+  'nvim/lua/skg/stage_and_commit.lua', 'nvim/lua/skg/keymaps.lua' ('rc',
+  and a new 'rC') and 'nvim/lua/skg/processed.lua'; 'tools/skg-for-ai/'
+  ('commit', and its README's "Reviewing and committing");
+  'docs/COMMANDS.org' and 'docs/COMMANDS-nvim.org', which are Doc's;
+  and their tests.
+  Check: the diff-view integration tests, 'tests/integration/diff-view/test-emacs.el'
+  and 'test-nvim.lua', mark one of two changed nodes, see the line after
+  the save count 1 of 2 nodes processed, commit with the plain key, and
+  find one node committed and the other left with its marks; then
+  commit with the capital key, type "yes", and find everything
+  committed. 'tests/nvim/stage_and_commit_spec.lua' and the AI reader's
+  tests pass.
+contains:
+- f9aa6771-30c3-4cd4-8dd9-76c0631731a0

@@ -1,0 +1,13 @@
+title: Compare the commit I last processed with the author's live files.
+pid: 29c31a2d-8686-42eb-a2fa-fb7bb979f78a
+body: |2-
+  Of Jeff's three candidates: the author's HEAD against their worktree
+  loses every unprocessed change the moment they commit; HEAD-1 against
+  HEAD misses uncommitted work and is as coarse as their commits (Ed
+  found days of Jeff's work in one commit called "more"). So: for each
+  foreign skgrepo, the before side is a baseline commit the reader
+  keeps, a watermark; the after side is the live graph, where the
+  author's uncommitted work already is. Owned skgrepos stay at HEAD.
+  Marks then carry what a commit cannot: half a reading, and
+  uncommitted work read. When every leaf of a foreign skgrepo is
+  processed, its watermark moves to the author's HEAD.

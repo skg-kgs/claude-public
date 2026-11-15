@@ -1,0 +1,49 @@
+title: 'Marking is ''C-c m'', then what, then which way: ''n'' the node, ''r'' its relationship to its viewparent, ''b'' both; ''p'' processed, ''u'' unprocessed.'
+pid: 971d8bf2-51d1-46c7-ae3b-6277ad3f135e
+body: |2-
+  'C-c m' because in zippy mode ('C-c z') it is then typed exactly as
+  Jeff wrote it, 'm n p'. Zippy takes its keys from the 'C-c' keymap
+  itself, so 'elisp/skg-zippy-mode.el' does not change. 'C-c m' already
+  holds c, f and l (link to content, fork, content to link); n, r and b
+  do not collide. Rejected: 'C-c r m ...', four keys, and in zippy 'r m
+  n p', which is not what he wrote.
+  'n' means every leaf of the node itself: existence, text, home
+  skgrepo, aliases, extra IDs, flags. Today's object 'node' is existence
+  alone, and 'all' adds the relationships the node records, its
+  children's containment among them; neither is what "node" means to a
+  user. So on a modified node 'b' marks its own leaves and its tie to
+  its parent, not its children's ties, which today's toggle marks too;
+  each child's 'r', or C-u, marks those.
+  On an aggregate (a changed folder, a changeset marker) the letter
+  filters what it aggregates, one level down: 'r' its members'
+  relationships, 'n' its members' own leaves, 'b' both.
+  The prefix arguments are as Jeff asked and as today: C-u covers the
+  subtree in the buffer, and past it the new nodes reached contentward
+  through new nodes ('newContent'); C-u C-u the same across every
+  relationship in its recorded direction ('newOutward'). New: the walks
+  honour the letter, so 'C-u C-c m r p' marks only relationships; on
+  the wire, 'node', 'rel' or both stand beside the walk's object.
+  Unmarking more than one leaf still asks first.
+  Home-skgrepo moves keep a gesture of their own, as 'C-c m h p' and
+  'C-c m h u', C-u as today.
+  The motions stay under 'C-c r n' and 'C-c r p', 'u' still meaning
+  unprocessed, 'p' for processed where 'r' was: 'C-c r n p', 'C-c r p
+  p'. 'C-c r' keeps extend ('u') and stage-and-commit ('c').
+  Neovim has no prefix arguments: a chord is '<localleader>' and the
+  Emacs letters, and each recursive form is a key of its own
+  ('docs/nvim-client-deviations.org'). So '<localleader>m{n,r,b}{p,u}';
+  a capital last letter for contentward ('mnP', as 'rR' is today); and
+  'M' for 'm' for outward ('Mnp', as 'rO' is today). '<localleader>m'
+  already holds c, f and l; vim's own 'm' is untouched. Asked of Cleo.
+  The AI reader's handle words become 'processed' and 'unprocessed',
+  each with 'node', 'rel' or 'both', and optionally 'subtree' or
+  'outward' (today: 'processed', 'processed all', 'processed subtree', no outward).
+  Decided by Cleo in building it (mission 4); the client's rule is the
+  commentary of 'elisp/skg-processed.el'.
+  - The Neovim keys are as proposed above; nothing collides.
+  - At a walk's start the letters do name the headline's own objects: 'C-u C-c m n p' on a new node sends '(processed node newContent)', 'C-u C-c m r p' '(processed rel newContent)'. That is what C-u does at every other headline, and the letters must go beside the walk anyway, as a walk alone names every kind.
+  - A wide unmark is counted exactly where it can be (all listed objects N, 'rel' alone 1, 'node' alone N-1); a walk object or 'node' on a changeset marker counts two, so unmarking it always asks.
+  - A letter that names nothing on the headline refuses, with a message saying which. A single-leaf headline takes the letter of its leaf's kind, 'b' always.
+  - Below the headline at point a changeset marker names only 'rel', since its members name their own leaves where they stand; at point it takes the letters whole.
+  - The reader requires the letter, so a stale 'processed all' is an error, not a silent mark.
+  - The client tests that fed '(leaves 3 rel all)' are rewritten to the new wire, and the code that stripped 'all' is gone.

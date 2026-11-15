@@ -1,0 +1,16 @@
+title: '1. Drew: no view-ancestor in a containers folder, and the new labels. Built.'
+pid: 9dc9e793-68a3-4951-8d10-035f5cc144fc
+body: |2-
+  Built 2026-11-13 in c11b34d9, 5bbfef63, ecf81f8f and ab881969, every
+  suite passing. Drew's report is deleted; what it decided is in the
+  decisions of this plan and under "what I know" in [[id:995c2277-685b-4399-bfb5-fa7fa81dda75][Drew]].
+  May touch: 'server/refresh/' (the folder's goal, and a rule removing
+  members it no longer names); 'changed_partner_folder_kinds' in
+  'server/diff_view/changes.rs', mine, lent for this; the two label
+  literals; the clients' "No other containers."; every test and doc the
+  labels decision lists.
+  Check: a test of Jeff's example (under a, b's containers folder lists
+  c and not a); in the diff view, a node whose only changed container
+  is its parent gets no folder; and every suite passes:
+  'bash/nextest.sh', 'bash/emacs-tests.sh', the Neovim specs, the AI
+  reader's tests, 'bash/integration-tests.sh'.

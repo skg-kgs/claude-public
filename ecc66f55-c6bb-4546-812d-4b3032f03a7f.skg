@@ -1,0 +1,7 @@
+title: 'Should "processed" replace "ready" in the wire protocol and the marks file''s name too, the old file being read when the new one is absent? Jeff: yes.'
+pid: ecc66f55-c6bb-4546-812d-4b3032f03a7f
+body: |2-
+  Jeff answered yes on 2026-11-13, through Top: the wire and the
+  file's name too, the old file read when the new one is absent and
+  left in place, and the fallback given a stated end, as Tay asked
+  (the end is in the decision on the marks file).

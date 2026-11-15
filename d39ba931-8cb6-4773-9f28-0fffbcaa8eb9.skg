@@ -1,0 +1,13 @@
+title: truth & love
+pid: d39ba931-8cb6-4773-9f28-0fffbcaa8eb9
+contains:
+- fcead47d-9339-48cd-8944-e1d396a96bb6
+- aed6c6df-ef34-4a57-9da9-04170751aba5
+- 0a853d6a-d440-4d9d-b80c-379917732598
+- a3ed4a13-de45-4613-be50-9506ba6d8dc5
+- f49bb693-2f4b-4a37-8402-153288eea9de
+- 16c9fa3e-6e11-4dac-abb6-15aedfe765e3
+subscribesTo:
+- c0d492d7-3e76-45d2-b87a-85cff9bab58a
+overrides:
+- c0d492d7-3e76-45d2-b87a-85cff9bab58a

@@ -1,0 +1,15 @@
+title: The straddle is rebuilt more often than it looks.
+pid: dcecf42d-bf36-46da-abfd-09386e643163
+body: |2-
+  One per connection, keyed by the owned skgrepos' HEAD commits.
+  A save makes a new straddle around the new live graph, so C and the
+  change-forest are recomputed, comparing every node. One process-wide
+  cache slot holds the parsed HEAD sections, not the validated graph;
+  validation is redone for every rebuilt straddle.
+  A reload of any foreign file empties that cache and drops the
+  straddle ('server/repo_watch/reload.rs'), because its foreign half was
+  read from worktrees. So each time a teammate saves, the next diff-view
+  request re-reads every owned skgrepo's HEAD from Git. Jeff's config
+  lists twenty skgrepos as foreign (Top's and every specialist's, on
+  2026-11-14), and that number grows. Not measured; it may be
+  part of what he calls intolerably slow.

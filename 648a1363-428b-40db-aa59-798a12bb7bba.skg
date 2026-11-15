@@ -1,0 +1,13 @@
+title: 5. The commit is HEAD's tree plus the committed nodes' files, not the git index; the index changes only at those paths.
+pid: 648a1363-428b-40db-aa59-798a12bb7bba
+body: |2-
+  Today a git-commit records the whole index, so entries already staged
+  go in, and the command asks first. A commit of processed nodes takes
+  nothing the user did not mark, so its tree is built from HEAD, and it
+  asks nothing about entries already staged. After it, each committed
+  path's index entry is set to the commit's (removed, for a deletion),
+  and every other entry is left as it was: a left-out node's file
+  already staged stays staged. Nothing in the worktree is written.
+  A commit of everything is built the same way (decision 7), so it too
+  no longer takes what was staged by hand, and today's question about
+  entries already staged goes. Two-way door.

@@ -1,0 +1,34 @@
+title: 'Plan: leave a node''s view-ancestors out of its containers folder, mark changes by direct commands, and call readiness "processed" everywhere, in four missions.'
+pid: f50a9d64-4d8d-45f9-ae97-d855853876d5
+body: |2-
+  State: built. All four missions are on main as of 2026-11-13 (Drew;
+  Vic twice, after Jeff answered its question yes; Cleo). What building
+  changed is written under the decision it changed. Read by Tay and
+  Libby on 2026-11-13; their findings and Drew's are folded in below.
+  Each decision says whose it is.
+  Signs: one-way doors 3 (the wire protocol's words; the marks file's
+  name; a feature removed, the toggle). Territories 4 changed: Drew's,
+  mine, Cleo's (named Elle until 2026-11-13) and Doc's
+  'docs/COMMANDS*.org'; it crosses the border that does not follow files
+  between Drew, Cleo and me (what a redraw sends, and the diff view).
+  Building missions 4, two of them by specialists other than me (Drew,
+  Cleo). Questions for Jeff: one, a one-way door, answered yes by him
+  on 2026-11-13. Tier: Tay, Libby, and Jeff.
+  Jeff's words, under "Claude is processing these" in his request:
+  "don't show view-ancestors in a node's containers", with the example
+  a, b, "these contain it", a (redundant), c; "rather than cycling
+  commit readiness we should be able to act more granularly: mark
+  <node|rel|both> <processed|unprocessed>. The key commands would be m
+  <n|r|b> <p|u>, and it should still be that the C-u prefix recurses
+  contentward, and C-u C-u recurses across all relationships in the
+  owned direction"; and "generalize commit-readiness to processed-ness".
+  Written 2026-11-13 at commit bf7f5a56, for Top's mission
+  [[id:49447e3b-65c3-4bed-b590-3aaa3a579e1a][Write the plan for three changes Jeff asked for in the diff view.]], by
+  [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]]. The request is Jeff's
+  [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]]. Appetite: four building missions.
+contains:
+- 21c33c9f-aea8-4b03-bd93-d3e3f03ac4e1
+- 64b9fa73-17a0-4db9-9386-aadffd571d11
+- 4fdd18fc-b0bc-4765-8ae0-d644f2a41c70
+- c25694a1-8c41-4ac9-97bc-53a90c3a3d8d
+- ed38def3-d9b6-4d73-99ca-47fd3c10d41a

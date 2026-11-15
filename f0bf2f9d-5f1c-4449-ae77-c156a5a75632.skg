@@ -1,0 +1,36 @@
+title: 'The wire, whole: one request and its answers, as mission 1 sends them and mission 2 reads them.'
+pid: f0bf2f9d-5f1c-4449-ae77-c156a5a75632
+body: |2-
+  The request:
+  '((request . "stage and commit") (message-lines "Spring review" "" "Plans and seeds.") (processed-only . t))'
+  '(confirmed . t)' beside it is ignored.
+  'left-nodes' counts the changed nodes (decision 1: those that record a
+  leaf, or are order-only) that did not go in. Its answer when two
+  nodes went in and two were left, one of them processed but waiting:
+  '((commits (("public" "9c1e40d2") ("private" "41aa07fe"))) (committed-nodes 2) (left-nodes 2) (waiting (("PID-A" "Plans for spring" names-new "PID-B" "Seed order"))) (errors ()) (warnings ()))'
+  'commits' is keyed by skgrepo, one commit each (decision 6). Each
+  'waiting' entry is the node, its title, the reason ('names-new',
+  'still-named' or 'merge'), and the node it waits for, with its title.
+  The connection is unrestricted, as a commit requires, so titles are
+  sent whole. When nothing is processed:
+  '((commits ()) (committed-nodes 0) (left-nodes 5) (waiting ()) (errors ()) (warnings ()))'.
+  When nothing has changed at all:
+  '((commits ()) (committed-nodes 0) (left-nodes 0) (waiting ()) (errors ()) (warnings ()))'.
+  When decision 4 refuses: '((errors ("Nothing was committed: ...")) (warnings ()))',
+  and the rerender stream is empty. The rerender after a commit is as
+  today.
+  The lines a client might show, Cleo's to word. For the first answer:
+  "Committed 2 nodes, in public and private. 2 changed nodes are left;
+  1 of them is processed but waits: 'Plans for spring' names 'Seed
+  order', which is new and does not go in." For the other two reasons:
+  "'X' is deleted, but 'Y', which is not committed, still names it."
+  and "'X' is part of a merge that waits for 'Y', which is not
+  processed." When nothing is processed: "Nothing is processed, so
+  nothing was committed; C-c r C commits everything." When nothing has
+  changed: "Nothing has changed, so nothing was committed."
+  The request without the field commits everything (decision 7). It
+  answers as today when it must ask, '((needs-confirmation . t)
+  (processed-summary ...) (errors ()) (warnings ()))', the summary
+  counting nodes (decision 10) and with no 'already-staged'; and when it
+  commits, as the first answer above, with 'waiting' empty and
+  'left-nodes' 0.

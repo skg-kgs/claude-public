@@ -1,0 +1,8 @@
+title: 9. The marks of what was committed go with their leaves; every other mark stays.
+pid: 0a7a9b28-816f-40f5-90bb-d92b9633c86e
+body: |2-
+  Already so: after a commit 'drop_marks_of_vanished_leaves' keeps
+  exactly the marks whose leaves remain, and decision 4 checks that the
+  leaves left are the left-out nodes', fingerprints unchanged, so their
+  marks still match. A waiting node stays marked, and goes in at the
+  first commit after what it waits for does.

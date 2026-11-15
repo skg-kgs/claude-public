@@ -1,0 +1,36 @@
+title: '"Processed" replaces "ready" everywhere: what the user sees, the docs, the code''s names, the wire and the marks file.'
+pid: e35629ae-9fd1-415f-a6aa-c5534403fb62
+body: |2-
+  Jeff chose the word because it also fits marks on another's changes,
+  which no commit follows. How far it should go is Tay's to judge; my
+  answer is all the way, because a word that differs between the keys,
+  the code and the wire is two names for one thing, and every later
+  reader pays for the translation. Rejected: what the user sees only
+  (the code would say "ready" for ever); everything but the wire (its
+  '(ready ...)' would be a word no user sees and no name in the code
+  matches).
+  The forms: processed and unprocessed; '(editRequest (processed
+  OBJ...))', the change fact '(processed ...)', '(processed-summary
+  (processed N) (changed M) ...)'; 'ProcessedStore'; the herald style
+  keys 'processed', 'processedRequest', 'unprocessedRequest'; the config
+  key 'processed_marks_file'; the file 'processed-marks-STEM.json'. The
+  commit gate says "All N of M changed files are processed."
+  The noun: "processed" stands wherever "readiness" stood, so no word
+  is coined: 'ProcessedRequest', 'BufferProcessedSummary',
+  'server/diff_view/processed_requests.rs', 'elisp/skg-processed.el'.
+  "Commit-ready" and "commit readiness" become "processed" too. Tay
+  asked for one choice; this is it.
+  Left alone: 'TODO/' and 'tests/results/', which are history, and
+  'data/', which is notes, people's words and not names in the code
+  (Tay's). Left alone too, "ready" in its ordinary sense, which has
+  nothing to do with marks: a server's or daemon's ready line, the
+  ready sound, a buffer ready to save. And the commit gate's first
+  words, "Commit ready.", which say the commit can go ahead, not that a
+  mark is set; "Commit processed." would read as a commit already made.
+  Every layer kept it, and the tests match it ('^Commit ready\.').
+  The size, counted 2026-11-13 with 'git grep': about 400 occurrences in
+  'server/', 230 in 'elisp/', 240 in 'nvim/', 250 in 'tools/', 280 in
+  'docs/', 1000 in 'tests/'. "already" contains the word, and the
+  ordinary sense is common, so a blind substitution breaks things.
+  One-way doors: the wire's words, and the file's name, which the next
+  decision makes safe.

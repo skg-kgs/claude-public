@@ -1,0 +1,10 @@
+title: Marking both a changed node and its relationship no longer marks its children's containment changes; C-u marks them. Decided by Tay; Jeff's to reverse.
+pid: b90e712a-5c7d-40dc-82a8-7af584eef3fd
+body: |2-
+  Recommended to Jeff as a question, then settled without him by Tay
+  on 2026-11-13, since it is not a one-way door: undone by changing a
+  key back. Jeff's own words answer it: "the C-u prefix recurses
+  contentward" means that without C-u a mark stays on its own
+  headline, and the diff view draws each child's containment change on
+  the child's headline ('~+', '~-'), so a mark marks what its headline
+  shows.

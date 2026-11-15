@@ -1,0 +1,23 @@
+title: '10. The counts a save of the diff view returns are of nodes, as the commit''s are: changed, processed, and processed but waiting.'
+pid: 2c0b6a5a-2b7f-427b-bc20-2d95365ad896
+body: |2-
+  Added at Tay's reading. The line Emacs shows after every save of the
+  diff view ('skg--processed-summary-message', 'elisp/skg-processed.el';
+  Neovim's 'processed_summary_message', 'nvim/lua/skg/processed.lua')
+  counts files today: "3 of 5 changed files are processed". After this
+  plan a file is not what goes in, so that count would not predict what
+  pressing does, and the commit's answer speaks of nodes. One unit for
+  one question.
+  '(processed-summary ...)' keeps its shape and changes its unit:
+  '(changed M)' is decision 1's changed nodes, '(processed N)' those
+  processed, '(order-only O)' those that record no leaf, '(foreign F)'
+  the changed nodes of foreign skgrepos (file stems, deduplicated), and
+  a new '(waiting W)' the processed nodes decision 2 holds back.
+  '(notEditable K)' still counts changes, since it says where they are.
+  The waiting rule there is the same function the commit calls, over
+  the straddle the save already has; no Git and no check, so it adds
+  little to a save. The line is Cleo's to word; for instance "3 of 5
+  changed nodes are processed; 1 of them waits", and "Commit ready" only
+  when C-c r c would commit every changed node.
+  These counts are the preview the plan declines to build otherwise.
+  Two-way door, as decision 8.

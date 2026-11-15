@@ -1,0 +1,19 @@
+title: What is reused, what is new, what is hard.
+pid: b7adac46-8172-43d3-aad5-70c6f2dbfbbf
+body: |2-
+  Reused as it is: the straddle and everything that reads it; the
+  processed gestures, including the recursive mark that walks new nodes;
+  the next and previous unprocessed motions; the '(processed ...)' fact on the
+  wire. 'read_skgrepo_from_head' walks any tree, so reading another
+  commit is a small change.
+  New: a baseline per skgrepo in the reader, and a cache keyed by
+  skgrepo and commit (the earlier design proposes the same); a straddle
+  keyed by the foreign baselines too; the processed store, its format
+  and its hash; each mark sent to one store or the other by its
+  recorder's skgrepo; a processed summary and a commit gate that count
+  owned leaves only; a herald on the author's side.
+  Hard:
+  - A node with sections in an owned and a foreign skgrepo is composed from two moments, which validation may refuse. Jeff chose leniency in the earlier design: report, do not refuse.
+  - A watermark commit can vanish when the author rewrites history, and a foreign skgrepo outside Git has no baseline at all.
+  - A foreign node of U is drawn editable, and editing it forks it. Whether reading another's changes should invite that is open.
+  - The privacy of marks, above.

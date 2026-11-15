@@ -1,0 +1,11 @@
+title: '[[id:75da3bb2-881a-48cf-94bd-be487db9604c][Plan: commit only the processed nodes, each whole, holding back any that would leave a relationship to a node the commit lacks, in two missions.]]'
+pid: fbcb47dd-662e-43ea-94bf-d65860151509
+body: |2-
+  Proposed 2026-11-14 and revised the same day from Tay's and Libby's
+  readings. Both missions built 2026-11-14: the server (3cc16444 and
+  4b340125) and Cleo's clients (b8329155 and 299e60e7). Its two
+  questions for Jeff are a tree under
+  its "Questions for Jeff, as he will read them", placed in my 'to
+  Jeff'. Open it when Jeff answers either question, or when
+  stage-and-commit or the processed summary is changed for any other
+  reason: under its mission 2 is what the two builds left open.

@@ -1,0 +1,35 @@
+title: 7. 'C-c r c' commits the processed nodes and asks nothing; 'C-c r C' commits every changed node, by the same commit, asking first when some are not processed.
+pid: 71d6d389-0277-4b5f-b891-a48dcdada7e4
+body: |2-
+  Jeff asked for "a way". The plain key should be the one that commits
+  nothing unreviewed, and its meaning should not change with the state
+  of the marks. Tay judged this his taste. When nothing is processed:
+  "Nothing is processed, so nothing was committed; C-c r C commits
+  everything." Rejected: a third answer in today's prompt (the processed,
+  everything, or cancel), which makes the plain key mean different
+  things by the marks; and a new key beside 'c' for the processed,
+  which leaves the unreviewed commit the easy one.
+  The capital, not 'C-u C-c r c' as first written: since e1596fbe a
+  capital last letter means "skip nothing" in the motions ('C-c r n C'),
+  and in the diff view C-u means "recurse contentward". The prefix would
+  give C-u a second meaning, and Neovim, which has no prefix, a
+  capital anyway. 'C-c r C' is unbound in
+  'elisp/skg-keymaps-and-aliases.el'. In Neovim '<localleader>rc'
+  commits the processed nodes and '<localleader>rC' every changed node
+  ('rc' is bound today in 'nvim/lua/skg/keymaps.lua'; 'rC' is free).
+  The commit of everything is decision 4 to 6's commit with every
+  changed node chosen, not today's code kept beside it: so nothing
+  waits, the check expects no leaves left, and what was staged by hand
+  no longer goes in (decision 5). It asks first only when some changed
+  node is not processed, as decision 10 counts; the question about
+  entries already staged goes. One implementation of a commit, not two.
+  It is kept only if Jeff has a use for it, such as committing his own
+  notes without marking them; "no feature is removed" is not a reason
+  he gives. That is his to say, under "Questions for Jeff". If he does
+  not answer, it is built: it is a few lines over the same commit, and
+  removing what he may press daily, unasked, would cost more.
+  The AI reader is Cleo's to decide; recommended: 'commit' commits the
+  processed and asks nothing, so '--yes' matters only with 'commit
+  --all', which commits everything. Top's commits, which mark
+  everything processed and then commit, work unchanged; one that
+  commits without marking needs '--all'. Two-way door.

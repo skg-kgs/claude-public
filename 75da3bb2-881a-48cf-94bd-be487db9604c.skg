@@ -1,0 +1,37 @@
+title: 'Plan: commit only the processed nodes, each whole, holding back any that would leave a relationship to a node the commit lacks, in two missions.'
+pid: 75da3bb2-881a-48cf-94bd-be487db9604c
+body: |2-
+  The rule a user holds: "C-c r c commits every node whose changes are
+  all processed, except one that needs a node whose changes are not."
+  State: built. Proposed 2026-11-14, at commit e1596fbe; read by
+  Tay and Libby, and revised from their readings, the same day. Mission
+  1 built 2026-11-14 (commits 3cc16444 and 4b340125); mission 2 built
+  the same day (b8329155 and 299e60e7). Where a finding was declined, a line under its decision says
+  why; where building changed a decision, an "Amended while building"
+  line under it says how.
+  Signs: one-way doors 1 (what Git records: commits holding only part
+  of the owned skgrepos' changes, in skgrepos that may be public;
+  Jeff's request asks for exactly this, so it is not asked again, and
+  decision 4's check guards it). Territories 3 changed: mine, Cleo's,
+  and Doc's 'docs/COMMANDS*.org', which Cleo's mission edits; one
+  border crossed, the wire between the server and the clients (the
+  commit's request and answer, and the counts a save of the diff view
+  returns). Building missions 2, one by Cleo.
+  Questions for Jeff: 2, both of what is to be built, written for him
+  under "Questions for Jeff". Tier: Tay, Libby, and Jeff.
+  The request is Jeff's
+  [[id:25fb2a5a-a686-4518-95fa-d83500aaa607][a way to stage and commit only the changes marked 'processed'.]],
+  in his 'to do , definitely': "Raises the question of whether a
+  partially-processed node's changes can be partially staged. Would
+  require parsing the diff." Written for Top's mission
+  [[id:b61ceadd-85ae-438d-bc7d-decd03f95dad][Plan a way to stage and commit only the changes marked processed.]],
+  by [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request]].
+  Appetite: two building missions; a node committed in part is a named
+  later step of one more, built only if Jeff asks.
+contains:
+- b72a3b88-1568-4079-b4f4-bf881a4ef6da
+- 3b3c59ea-79d5-44ad-b882-cb2ad8da10f7
+- 45fb6cb4-777b-4fb8-895d-1db068a4f41d
+- f0bf2f9d-5f1c-4449-ae77-c156a5a75632
+- 37641167-ea97-4ae4-a218-d2b47cd2d3dd
+- 38cf3604-8b1a-4d6c-858b-ea65e418bdaa

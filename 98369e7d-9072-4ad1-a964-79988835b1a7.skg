@@ -1,0 +1,18 @@
+title: A mark rides on a save; there is no request to mark.
+pid: 98369e7d-9072-4ad1-a964-79988835b1a7
+body: |2-
+  The client writes '(editRequest (processed OBJ...))' or '(unprocessed ...)'
+  into a headline's metadata and saves the buffer; the save handler
+  applies it ('server/serve/handlers/save_buffer.rs') and redraws only
+  that buffer. So a mark costs a save, needs an unrestricted connection,
+  and leaves the other diff buffers' checks stale ('TODO/problems.org').
+  Since part 3 of the plan (2026-11-13) a mark names 'node', 'rel' or
+  both, and a mark marks what its headline shows: 'rel' the existence of
+  the relationship by which the headline stands, 'node' every leaf its
+  node records but the relationships shown on that headline or under it.
+  So what 'node' names depends on what the buffer draws under the
+  headline: at a node's editable occurrence its children's containment
+  is left to the children; in a folder, where nothing is drawn under
+  it, 'node' with 'rel' is its whole file. 'all' is gone, and so is the toggle:
+  since part 4 the clients send the letters, 'C-c m' then n, r or b,
+  then p or u.

@@ -1,0 +1,14 @@
+title: Goals, and what it will not do.
+pid: 3b3c59ea-79d5-44ad-b882-cb2ad8da10f7
+body: |2-
+  Goals: a commit of exactly the processed nodes, less those that must
+  wait, which says what went in and what waits; no commit that the diff
+  view could not read back as its before-graph, or that leaves a node
+  naming a node the commit lacks; every mark on what is left kept; and
+  the counts shown after each save of the diff view in the commit's
+  unit, the node, so that they predict what the commit takes.
+  Not done:
+  - A node committed in part: the later step, below.
+  - A preview of what would be committed, beyond those counts (decision 10). The answer says what went in, and a local git-commit is undone by 'git reset --soft HEAD~1'.
+  - Mentions. A text linking to a node the commit lacks holds nothing back: a link is text, and skg already draws a link to an unknown node.
+  - Foreign skgrepos are never committed, as today.

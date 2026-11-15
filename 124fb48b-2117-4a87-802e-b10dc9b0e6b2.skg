@@ -1,0 +1,14 @@
+title: 'Committing only what is processed: whole nodes now, and a node in part only if you ask.'
+pid: 124fb48b-2117-4a87-802e-b10dc9b0e6b2
+body: |2-
+  Your question first: a node's changes can be committed in part
+  without parsing any diff, since each change names one field of one
+  node, but not yet, because such commits would hold files never on
+  your disk and need new code and more rules; so what will be built
+  commits whole nodes, holding back one that needs another not yet
+  committed. The rule: "C-c r c commits every node whose
+  changes are all processed, except one that needs a node whose changes
+  are not."
+contains:
+- f280cfed-0de5-4e48-8dbf-f28778242131
+- 28ffb563-310c-49f3-afd3-14a2ef5c966b

@@ -1,0 +1,12 @@
+title: Where the marks live, and how the author sees them.
+pid: 7692ea20-b374-4e8d-ac2d-37393c12785b
+body: |2-
+  Jeff wants them in the reader's skgrepo. Then they are a file there,
+  beside its '.skg' files, as 'OTHER_SKGREPO_DEPENDENCIES.toml' is, not a
+  node per mark. The watermarks belong in the same file. The author's
+  server reads it when the author's config lists the reader's skgrepo,
+  and can tell for each mark whether it is current, since an after-value
+  fingerprint needs only what the author holds now. That requires a
+  hash whose output is specified, such as SHA-256 of a canonical form,
+  so that two servers agree. And a mark names the author's node: kept in
+  a public skgrepo, a mark on a private node leaks its ID.

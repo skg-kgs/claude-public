@@ -1,0 +1,16 @@
+title: Build whole-node commits now, and a node committed in part only if you ask for it after using them?
+pid: f280cfed-0de5-4e48-8dbf-f28778242131
+body: |2-
+  A whole-node commit takes each node whose every change you marked
+  processed (its text, and its list of children too) and holds back a
+  node you marked only in part until you mark the rest; 'C-c r c' would
+  commit only those, and 'C-c r C' everything, as 'C-c r c' does now.
+  Recommended: yes. Whole nodes are what can be committed without
+  writing any byte you did not save, and the rule is one sentence. A
+  node in part commits exactly what you marked, but needs new code that
+  builds a file in part, its own tests, and more rules about what must
+  wait, and its commits hold files that were never on your disk. A node
+  you marked in part is listed among those left after every commit, so
+  you will see it if you want it to go in.
+  If you do not answer: whole-node commits are built, and committing a
+  node in part waits until you ask for it.

@@ -1,0 +1,23 @@
+title: The new labels apply always, not only where a container was left out.
+pid: 4ef1b8ac-5a60-43ba-91e6-cf1d222c8f0e
+body: |2-
+  "These also contain it." and "its other containers changed (other
+  files)". Conditional labels need a new fact on the wire, saying
+  whether anything was left out, and a second label; they would buy
+  accuracy only at a view's root or a search hit, where "also" reads a
+  little oddly. Two-way door: two literals.
+  Nothing reads either label as text: the clients and the AI reader
+  know the folder by its atom, 'containerFolder', and take the label
+  from the herald rule table the server sends ('server/heralds.rs') or
+  from 'changed_labels' in 'shared/herald-styles.json'. What must
+  follow the change: the pinned 'tests/shared/herald-rules.sexp'
+  ('cargo run --bin emit-herald-rules' regenerates it);
+  'tests/shared/herald-rendering-cases.txt', whose style run also
+  encodes the label's length; label expectations in 'tests/nvim/',
+  'tests/elisp/', 'tools/skg-for-ai/test_skg_for_ai.py' (two of its
+  lines edit by the exact string and will fail, not mismatch) and
+  'tools/skg-for-ai/test-expected/'; the containerward-view-request
+  integration tests, which expect today's redundant container; and
+  'tools/skg-for-ai/README.org' and 'docs/diff-view.org'; and, missed
+  here and found by Drew, Doc's 'docs/COMMANDS.org' and
+  'docs/COMMANDS-nvim.org'.

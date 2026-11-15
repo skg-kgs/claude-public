@@ -1,0 +1,31 @@
+title: 6. Every gitrepo is prepared and checked before any is committed, and the save's mutation gate is held throughout.
+pid: 4fa9fc4a-1320-486a-b927-de08f9119b40
+body: |2-
+  There is one git-commit per owned skgrepo, as today
+  ('server/git_ops/stage_and_commit.rs'), and the wire's 'commits' is
+  keyed by skgrepo; so a home skgrepo move between two skgrepos is one
+  node in two commits, whether they share a gitrepo or not. In a shared
+  gitrepo the second commit's parent is the first. Today a skgrepo
+  whose gitrepo has no configured user fails after another has
+  committed. Now the trees, the signatures and decision 4's check come
+  first, for every skgrepo, and a failure among them commits nothing. A
+  git failure in the commit itself, after an earlier skgrepo committed,
+  can still split; it is reported, and the next diff view shows what is
+  left.
+  'MutationGate', which a save holds, is held from the choice of nodes
+  in decision 1 to the last commit, so no save changes the worktree or
+  the graph between them. A mark rides on a save, and a save waits for
+  the gate. A save that passed the gate just before applies its marks
+  after releasing it, under the processed store's lock; the commit
+  reads the marks once, under that lock, when it chooses. So a mark
+  lands wholly before the choice or wholly after it, and one landing
+  after is kept or dropped as any mark is (decision 9). Each connection
+  is served on its own thread, one request at a time ('server/serve.rs'),
+  so only a second client can race a commit this way. Two-way door.
+  Amended while building, 2026-11-14: before the first git-commit,
+  every gitrepo's HEAD is checked again to hold the tree its commit was
+  built on, so a gitrepo committed to by something else during the
+  preparation stops the whole commit, not just its own part. Still
+  accepted, as written: in a gitrepo shared by two skgrepos, the commit
+  between the two is never checked, so a home move between them leaves
+  one commit lacking the node (or holding it twice).

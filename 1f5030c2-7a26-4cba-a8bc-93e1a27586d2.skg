@@ -1,0 +1,8 @@
+title: The server, not the client, says "No other containers.", as a save-result warning. Drew's.
+pid: 1f5030c2-7a26-4cba-a8bc-93e1a27586d2
+body: |2-
+  Libby asked how a client learns that a containers request drew
+  nothing. Every client already shows a save's warnings, so no client
+  changes. It also fires for a node nothing contains at all, which is
+  as true. It is not given when a save's rerender is withheld under a
+  skgrepo restriction; Drew judged that rare enough to leave.

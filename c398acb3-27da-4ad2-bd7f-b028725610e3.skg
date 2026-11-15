@@ -1,0 +1,18 @@
+title: Every leaf's files are one node's, so a whole node never splits a change; but an alias leaf names the wrong file, and an alias moved between sections is no leaf.
+pid: c398acb3-27da-4ad2-bd7f-b028725610e3
+body: |2-
+  Read in the code on 2026-11-14; the alias move is tested since
+  ('an_alias_moved_between_sections_goes_in_with_both_files',
+  'tests/pruned_change_view/commit_processed.rs'). A relationship is recorded
+  only in its recorder's section, so even a home skgrepo move and a
+  relRepo move, the leaves with two files, are two files of one node
+  ('leaves_recorded_by', 'server/diff_view/change_leaves.rs'). But an
+  alias is recorded in the section of its relRepo, and its leaf names
+  the home file wherever the alias is; and aliases are compared by text
+  alone ('node_changes_between', 'server/graph_straddle/union_walk.rs'),
+  so an alias moved from one section to another changes two files and
+  makes no leaf: its node counts as order-only, at its home file. So the
+  processed summary miscounted files there, and nothing should stage
+  from 'ChangeLeaf::files'. The commit of the processed nodes finds a
+  node's files from Git ('changed_skg_paths_by_stem'), and reads 'files'
+  only to tell a leaf recorded in an owned skgrepo from a foreign one.

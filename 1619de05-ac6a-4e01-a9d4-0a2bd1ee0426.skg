@@ -1,0 +1,7 @@
+title: 'The toggles go: ''C-c r r'', ''C-c r h'' and their Neovim keys.'
+pid: 1619de05-ac6a-4e01-a9d4-0a2bd1ee0426
+body: |2-
+  Jeff asked for direct commands "rather than cycling"; keeping the
+  toggle would leave two ways to do one thing. A removed feature is a
+  one-way door by Gen's count, though Git keeps it; his request
+  already answers it, so it is not asked again.

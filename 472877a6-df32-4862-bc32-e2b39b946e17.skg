@@ -1,0 +1,22 @@
+title: Three remedies, by what each costs.
+pid: 472877a6-df32-4862-bc32-e2b39b946e17
+body: |2-
+  Estimated 2026-11-13, nothing built.
+  - Draw the old text, read-only, under every occurrence of a changed
+    node, not only the editable one: a condition in
+    'expected_change_viewnodes', so 'change_is_gone' follows. Mends both
+    ways. Small in code; the tests that assert a write-protected
+    occurrence holds none ('write_protecting.rs') and the idempotence
+    fixtures change. The old-text headline marks one leaf wherever it
+    stands, so marks stay right. Cost to the reader: a node drawn many
+    times repeats its old text each time. The other front change
+    viewnodes (folders, changeset markers) should stay at the editable
+    occurrence: their members are drawn and claim there.
+  - Let a collateral rerender of a diff buffer extend it, as the
+    rerender after a reload already does
+    ('ViewState::extend_at_next_rerender_all'). Mends the second way
+    only, and undoes "a save makes nothing editable", which the docs
+    promise in four places.
+  - Leave the drawing, and say where the change is: a herald on a
+    write-protected occurrence whose node's changes are drawn elsewhere,
+    or a summary message after a collateral rerender. Client work, Cleo's.

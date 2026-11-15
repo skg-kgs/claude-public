@@ -1,0 +1,8 @@
+title: Only the containers folder leaves out view-ancestors. Drew's, refusing Tay's generalization.
+pid: ad4abd89-83c7-47e8-9202-a20c1b86541e
+body: |2-
+  Tay asked whether every "These ... it" folder should. They find their
+  members in one place, but only containment is shown by where a
+  headline stands: a view-ancestor that subscribes to, hides, overrides
+  or links to the node shows none of that by standing above it. One
+  predicate, 'Folder::omits_view_ancestors', extends it if Jeff wants.

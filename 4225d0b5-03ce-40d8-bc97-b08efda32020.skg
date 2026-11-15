@@ -1,0 +1,23 @@
+title: '3. Vic: the server marks node, rel or both, and its walks honour the letter. Built.'
+pid: 4225d0b5-03ce-40d8-bc97-b08efda32020
+body: |2-
+  Built 2026-11-13 in 5cd1792f (server, and every expectation the wire
+  moved), 9dad0b9b (the letter tests, 'tests/pruned_change_view/marks_by_letter.rs')
+  and 4eaaa2b9 (docs). Before the work and after the last commit
+  'bash/all-tests.sh' passed: Emacs 481, Neovim, Rust 1175 then 1190,
+  doctests, integration 72 of 72; and 'tools/skg-for-ai/test_skg_for_ai.py'
+  printed PASS. On a scratch server each request form behaved as
+  decided and '(processed all)' was refused. A fresh subagent compared
+  the diff with this part: no departure from it; it found two doc
+  overstatements, an over-wide validation for 'node' on a marker, and
+  untested cases, all fixed before the commits. What building changed
+  is under the decision on the wire.
+  May touch: 'DiffObject' and 'NamedLeafSet' (an object for the node's
+  own leaves; walks filtered by the letter); the request handling in
+  'server/diff_view/processed_requests.rs'; the request
+  heralds; 'docs/api-and-formats.org' and 'docs/diff-view.org'. It
+  fixes the wire form the decision above gives, before mission 4 starts.
+  Check: server tests of each letter, each way, on a new, a removed and
+  a modified node, on a changed folder, and under each walk; and Tay's
+  condition, that every leaf today's toggle reached without C-u is
+  reached by some mark without C-u, a reordering of children among them.

@@ -1,0 +1,29 @@
+title: '3. A merge''s parts need each other: the acquirer, the acquiree, and each node still naming the acquiree''s ID go in together or not at all.'
+pid: fc090cb7-5f5e-4336-9417-48ad1bdc3df6
+body: |2-
+  After a merge since HEAD the acquirer gains the acquiree's ID as an
+  extra ID, the acquiree is deleted, and each container still listing
+  that ID records a changed relationship though its file is unchanged
+  ('recorders_of_reresolved_members'). The acquirer alone would hold one
+  ID as both a primary and an extra ID, which validation refuses
+  (constraint 3 in 'docs/data-model_technical.org'); the deletion alone
+  would leave that ID dangling in every container. So a node with an
+  extra-ID change is grouped with the node whose pid is that ID in either
+  graph and with their re-resolved recorders, and the group goes in only
+  when every one of them is processed; the containers' leaves count,
+  though their files have nothing to stage. Two-way door.
+  A group that waits has each of its processed members wait with the
+  reason 'merge', naming the unprocessed member that comes first by
+  title, so the answer has one name per entry. A container in such a
+  group is a changed node (decision 1) and counts as left out though
+  its file is unchanged: 'left-nodes' counts it, and decision 4 expects
+  its leaves to remain.
+  Amended while building, 2026-11-14, from the reviews: the need is
+  one-way for the nodes listing the acquiree's ID. One listing it in
+  both graphs and the core (acquirer and acquiree) need each other, as
+  written. One listing it at HEAD only is needed by the core but needs
+  nothing: committed alone it simply drops the ID. One listing it in the
+  worktree only needs the core, which does not need it: left out, it is
+  absent from the commit. The symmetric group held back nodes that could
+  go in alone, and copied whole groups at every save. A waiting part
+  names an unprocessed part when there is one.

@@ -1,0 +1,13 @@
+title: Vic
+pid: 193e5740-ecd9-45df-ac13-e1b0b17ceecc
+body: |2-
+  Vic is a name to launch a mind under, for work on
+  version control in skg and the diff view: how a change to the graph is
+  seen, reviewed and committed.
+  Vic keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:fae3944c-1283-4b2c-9149-748b8a5d0f0d][Version control and the diff view: how a change to the graph is seen against the last commit, marked processed and committed; and where to start reading it.]]
+  A mind launched as Vic reads that.
+contains:
+- 383f24c2-e5b0-4187-b2db-bba0a9a1a1ab
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

@@ -1,0 +1,45 @@
+title: '1. Vic: the server commits the processed nodes, behind the check.'
+pid: 23887ffd-9c5b-4203-aec0-b14ec72042d0
+body: |2-
+  Objective: decisions 1 to 6, 8, 9 and 10, and the server's half of 7:
+  a "stage and commit" with '(processed-only . t)' answers as the wire
+  example says; without it, it commits everything by the same commit;
+  and a save of the diff view returns its counts in nodes.
+  May touch: 'server/git_ops/' (in 'git_snapshot.rs' a reader of a given
+  tree beside HEAD and the worktree, under a cache key of its own or
+  none; in 'stage_and_commit.rs' the commit from a built tree, and the
+  index set only at the committed paths);
+  'server/serve/handlers/stage_and_commit.rs'; 'server/diff_view/change_leaves.rs'
+  (the changed nodes, whether each is processed, the waiting rule, the
+  leaves a set of nodes records, and 'ProcessedSummary' in nodes);
+  'docs/diff-view.org' and 'docs/api-and-formats.org', each at "Stage
+  and commit" and at the processed summary: sections stating my
+  contract, which I keep; and tests. The connection's straddle slot is
+  not touched: after a commit it is rebuilt as today (decision 4).
+  Check: server tests on scratch gitrepos, each asserting HEAD's tree,
+  the index, an untouched worktree, and the marks left:
+  - of two changed nodes, one processed: it alone goes in; the other's files are still modified and its marks kept;
+  - a new node alone, processed: its untracked file goes in;
+  - nothing processed, and nothing changed: nothing committed, each with its own answer;
+  - a home skgrepo move between two skgrepos, in one gitrepo and in two: both files go in or neither;
+  - 'names-new' and 'still-named', each alone, and a chain of two waits;
+  - a merge with one part unprocessed: none of it goes in; and a merge whose only unprocessed part is a container with an unchanged file: none of it goes in, and 'left-nodes' counts that container;
+  - a commit that would leave two owned overriders of one target: refused, nothing committed;
+  - an entry already staged: neither committed nor unstaged;
+  - a mismatch forced in decision 4's check: nothing committed;
+  - an alias moved from a public section to a private one, and nothing else changed: both files go in;
+  - the request without the field: asks while a node is unprocessed; confirmed, commits every changed node, and an entry staged by hand is neither committed nor unstaged;
+  - a save of the diff view counts nodes: a node with sections in two skgrepos is one changed node, and a processed node that waits is counted in 'waiting'.
+  Then 'bash/all-tests.sh'; and on a scratch server, by '/verify', the
+  request with the field and without it.
+  Built 2026-11-14, commits 3cc16444 (server and tests) and 4b340125
+  (docs). Every check above is a test in
+  'tests/pruned_change_view/commit_processed.rs' or
+  'tests/pruned_change_view/stage_and_commit.rs', with unit tests of the
+  waiting rule in 'tests/unit/change_leaves.rs'. 'bash/all-tests.sh'
+  passed: nextest 1226 of 1226, integration 76 of 76. On a scratch
+  server the request with the field committed the processed node alone
+  and answered "r waits names-new n", as the wire headline says; without
+  it, it asked, then committed the rest. Reviewed by five fresh minds;
+  what they found, and what was declined, is in Vic's 'to Claude' of
+  2026-11-14, third.

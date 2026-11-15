@@ -1,0 +1,35 @@
+title: On the wire a mark names 'node', 'rel' or both, beside 'newContent' or 'newOutward' for a walk; 'all' goes. Mine; mission 3 builds it, mission 4 sends it.
+pid: 49551693-6090-4803-9de3-c2e5872a92ec
+body: |2-
+  Libby found that missions 3 and 4 would each guess this. Written in
+  the words mission 2 put on the wire.
+  The objects. 'node' names every leaf of the node itself: its
+  existence; on a modified node its text, home skgrepo, aliases, extra
+  IDs and flags; and any leaf it records that no member's 'rel' names,
+  such as a reordering of its content if that is a leaf (Tay's
+  condition: every leaf today's toggle reaches is reachable by some
+  mark without C-u). 'rel' names its relationship to its viewparent,
+  as today. 'all' is no longer an object a request may name or
+  '(leaves ...)' may list. On an aggregate (a changeset marker),
+  'node' names its members' own leaves and 'rel' their relationships,
+  one level down; a changed folder is still acted on through its
+  children, by the client.
+  Examples, on one headline:
+  - 'C-c m n p': '(editRequest (processed node))'
+  - 'C-c m r u': '(editRequest (unprocessed rel))'
+  - 'C-c m b p': '(editRequest (processed node rel))'
+  - 'C-u C-c m b p': the client writes '(editRequest (processed node rel))' on the headline and on each headline below it that lists those objects, and on each new node among them '(editRequest (processed node rel newContent))'.
+  - 'C-u C-u C-c m r p': as above with 'rel' alone, and 'newOutward' on each new node: '(editRequest (processed rel newOutward))'.
+  The walk's object names the new nodes the walk reaches; the letter's
+  objects filter which of their leaves it marks: 'rel' only their
+  relationships, 'node' only their own leaves.
+  Amended by building it (mission 3), each for a reason the plan had
+  not met. The rule is 'leaves_named_at' in
+  'server/diff_view/processed_requests.rs', and the account is
+  'docs/diff-view.org', "What a request names".
+  - "No member's 'rel'" means no 'rel' on the headline or under it: its own, each drawn member's (content or partner folder, any aspect, since a relRepo move hangs under the member), and what a changeset marker under it gathers. So 'node' depends on what is drawn under the headline, and Tay's condition holds headline by headline. Checked: in five fixtures, one save marking every headline on its listed objects processes every changed file.
+  - 'M' ('(properties changed)') used to show on any node in both graphs that records a leaf, and its ✓ came from 'all'. With 'all' gone, a node whose only changes are its children's ties would show an 'M' that 'n' cannot mark. So the server clears 'M' where 'node' names no leaf, and 'M✓' follows '(processed node)', as '∃✓' does. Visible to Jeff: a parent that only gained or lost children shows no 'M' where they are drawn; its "its content changed" marker and the children show the change. Two-way door: one line in 'set_processed_facts_in_viewforest'.
+  - A changeset marker's '(leaves ...)' lists only 'rel', and its '(processed ...)' names 'rel' when that is processed. 'node' there is accepted, as decided, but never listed, as the walks are not: its members show those leaves under their own glyphs, and a ✓ on the marker that needed them too would disagree with the clients' rule (processed when '(processed ...)' names every listed object). So a client cannot count from '(leaves ...)' how many leaves 'node' on a marker names.
+  - A request with no object names what '(leaves ...)' can list: 'node rel' on a vognode, 'rel' on a marker or an unknown viewnode. A walk with neither letter names both kinds, which is what today's toggle sends.
+  - The order-only marker carries a bare '(processed)'.
+  - 'all' is refused as "Unknown diff object: all", with no fallback.

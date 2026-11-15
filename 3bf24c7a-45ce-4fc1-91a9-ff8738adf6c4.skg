@@ -1,0 +1,11 @@
+title: A rename across every layer goes names by script, words by judgment, the wire last.
+pid: 3bf24c7a-45ce-4fc1-91a9-ff8738adf6c4
+body: |2-
+  From renaming "ready" to "processed", some four thousand occurrences,
+  on 2026-11-13. A script renamed every compound name first and the
+  brief fixed the noun; then agents working one layer each agreed on
+  every shared string without seeing each other. The wire's words
+  changed in every layer in one commit, since both ends must change
+  together. A case file that several test runners key by name hides a
+  miss: a runner that does not know a renamed key skips its checks and
+  does not fail, so run all the suites together after such a rename.

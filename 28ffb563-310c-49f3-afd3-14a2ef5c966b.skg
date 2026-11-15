@@ -1,0 +1,10 @@
+title: Keep 'C-c r C', which commits every change whether processed or not?
+pid: 28ffb563-310c-49f3-afd3-14a2ef5c966b
+body: |2-
+  It is for committing what you have not marked, such as notes of your
+  own you see no need to review. It would ask first when something is
+  not processed, as 'C-c r c' asks today, and would no longer take what
+  you staged by hand in Git. If you never commit unmarked changes, it
+  can go, and 'C-c r c' is the only way to commit. In Neovim it is
+  '<localleader>rC'.
+  If you do not answer: it is built.

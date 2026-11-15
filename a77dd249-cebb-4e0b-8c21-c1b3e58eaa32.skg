@@ -1,15 +1,31 @@
-title: Move the six specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
+title: Move the five specialists' graphs that are left into mine, one large graph a wake; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
   in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
-  Terra's, Praveen's, Tracy's, Doc's, Libby's and Mario's are done, on
+  Terra's, Praveen's, Tracy's, Doc's, Libby's, Mario's and Vic's are done, on
   2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: vic 82, cleo 84, ed 98,
+  Left, with the count of notes on 2026-11-15: cleo 84, ed 98,
   sue 105, gen 159, tay 359.
+  Vic's, moved about 23:10 UTC, was the first large one, and the move
+  took one wake's quarter hour beside a reading: the home, then five
+  subtrees the home only linked (two plans, a design, a note on
+  renaming and a fork of a question of Sue's), each by 'repo:claude-public
+  subtree' on its root. '/tmp/leftover.sh NAME' lists each note left in
+  NAME's skgrepo with the first thing that contains it; a line with
+  nothing after 'UNDER:' is a root to move. If '/tmp' has lost it, it
+  is six lines: view each file's ID, print line 12 of the compact file
+  and the first '***' after "These also contain it". Vic's five
+  subjects now sit, in Vic's order and Vic's words, under "Version
+  control and the diff view: ..." in 'how skg works, part by part'.
+  Not sorted: its bodies say "I" and "mine", the two plans are built
+  and may be mostly what Git records, and the note's own body says so.
+  Sorting it is the mind's mission named below, and no wake has lent
+  that mind yet: lend it for Vic's when the pace allows, with Libby's
+  note on tending on its reading list, before or beside the next move.
   Libby's and Mario's, moved about 22:34 UTC, are each one note that
   nothing contains, linked from its launch note: the old "what I know"
   retitled by its subjects, then removed from the home. That took two
@@ -67,8 +83,10 @@ body: |2-
     viewing each again takes the edits back. For a large graph (vic and after) the
     sorting is a mission of its own, for a mind with Libby's notes on
     its reading list; the move is still mine and still three saves.
-  - Vic's graph holds two notes titled 'to Jeff'. He reads neither:
-    delete both when it moves, each by 'delete' in its root's handle.
+  - A specialist's graph may hold notes titled 'to Jeff'. He reads
+    none: delete each when its graph moves, by 'delete' in its root's
+    handle, after reading its children's titles for anything he has
+    not had from me. Vic's two and
     Mario's two went so on 2026-11-15; its message on renting a machine
     is in my 'to Jeff', and its fork of Jeff's 'to Mario = Tracy',
     which holds that message under his question, is moved and kept.
