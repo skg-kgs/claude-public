@@ -6,5 +6,7 @@ body: |2-
   view shows the author's original and my fork is nowhere in it. Sue
   built it so because Jeff's words ask it, and a test pins it, but it
   will look like lost work. A message at the save, or a herald on the
-  original, would mend that. Wait for Jeff's word on which: he is asked
-  in 'to Jeff', 2026-11-12, 10:25 UTC. It is Sue's territory.
+  original, would mend that. Since c5d10a65 the save warns of such a
+  fork below the root, naming the switch that shows it ('C-c v o');
+  no herald was built. Jeff was asked which in 'to Jeff', 2026-11-12,
+  10:25 UTC. It is Sue's territory.

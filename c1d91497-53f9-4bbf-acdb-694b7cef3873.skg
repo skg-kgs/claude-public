@@ -1,0 +1,41 @@
+title: What to carry into Drew's and Terry's next missions
+pid: c1d91497-53f9-4bbf-acdb-694b7cef3873
+body: |2-
+  Moved by Libby, 2026-11-15, out of the body of the piece "In Drew's and Terry's next missions, tell each that a call of Tracy's sits in a file of theirs." of 'what to do next'.
+  She built the view snapshots on 2026-11-13 (4f7e218f): the run folder
+  keeps each view's last sent text and last saved buffer. Two calls are
+  in 'server/types/views_state.rs', where Drew's redraw works, and one in
+  'server/serve/handlers/save_buffer.rs', the save handler. Whose those
+  two files are I took from the team note's list and did not check.
+  For Drew alone: on 2026-11-14 a mind lent to Sue built
+  'substitute_roots' (ad9877b9), which replaces a view's root from
+  another author's perspective. Sue judged it drawing, so more Drew's
+  than hers, and built it because it was small and sat beside the
+  substitution she knew. Why it is as it is, is in Sue's note "the
+  perspective switch as built: each choice, why it was made, and which
+  were Jeff's", port 1773.
+  For Terry, from Sue, 2026-11-15: read 821b7907, which changed
+  'content_members' in Terry's traversal and threads 'IsOwned'
+  through it. What Terry should take into its graph is the child "For
+  Terry: ..." of Sue's [[id:997e6a72-fbfa-497e-9df0-af575bb72b8d][the taking back of a fork as built: each choice, why, and the other way]],
+  port 1773; copy it into the mission, since Terry cannot be sent to
+  Sue's port.
+  For Terry, from Sue, 2026-11-14: read c5d10a65. It adds a call in
+  the save path, 'server/from_text.rs', after the foreign policy, to
+  'file_what_is_written_in.rs': an edit inside an unintegrated member
+  of an owned subscriber files that member in the subscriber and moves
+  its headline there. Why is in Sue's note "Writing in an unintegrated
+  child, where the subscribee as such draws it, integrates it."
+  For Drew, from the same mission: an overrider drawn in the list of
+  unintegrated members draws its own subscribee folder with its
+  original's chain of containers, several lines of noise per replied
+  message. Not done by Sue: a subscriber drawn write-protected, its
+  editable occurrence elsewhere in the buffer, files nothing.
+  For Drew, from Sue's build b29c20f6, 2026-11-14: at a switch of
+  perspective every folder under a replaced root is drawn anew, its
+  members unfolded and with new viewnode IDs, so point inside any root
+  folder moves to the root. And the subscribee as such, in a fresh
+  view of a fork, is drawn write-protected with only its count and no
+  unintegrated children; Sue's guess why is in her map under "It is
+  drawn only where the subscribee is drawn", and she holds it to be
+  drawing, his if anyone's.

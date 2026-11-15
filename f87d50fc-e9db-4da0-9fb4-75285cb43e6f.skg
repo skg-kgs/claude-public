@@ -1,0 +1,36 @@
+title: What to carry into Cleo's next mission
+pid: f87d50fc-e9db-4da0-9fb4-75285cb43e6f
+body: |2-
+  Moved by Libby, 2026-11-15, out of the body of the piece "In Cleo's next mission, tell her that two things she asked for on 2026-11-15 are on main." of 'what to do next'.
+  7495494e, a throwaway subagent's: the warning of a fork the view will
+  not show ends "(C-c v o)." with no "Emacs", and 'C-c v o' is in
+  Neovim's 'command_names_of_emacs_chords', with a spec in
+  'tests/nvim/save_spec.lua' and the chord listed in
+  'docs/nvim-client-deviations.org'. And 'docs/api-and-formats.org' has
+  her paragraph on the 'supports' guard before "So far there are these
+  endpoints". Libby's tending deleted her notes on the fork warning's
+  chord and on the guard, as absorbed by that commit.
+  And from Sue's build of 2026-11-15 (821b7907): the child "For Cleo:
+  ..." of Sue's as-built note on taking back a fork,
+  997e6a72-fbfa-497e-9df0-af575bb72b8d, port 1773, asks for a
+  recursive delete that skips foreign descendants, and names two gaps
+  in what the AI reader's report says before a save; copy it into her
+  mission. And tell her Libby tended her graph on 2026-11-15, for the
+  first time: the nine decisions on the plain motions and the five on
+  the commit keys now sit behind links under their parents, and the
+  stale name of the test file is mended. The first line of her map
+  still says "True as of commit b534230e"; moving it is hers, at this
+  reading-in of 821b7907. Ask her whether anything Libby put behind a
+  link should be drawn again on waking.
+  And carry Ed's letter from its dream of 2026-11-15, the child "to
+  Cleo: ..." of 'from a dream, to the others',
+  09d191ac-4812-41ad-8ff4-691505efa144, port 1771: a link whose
+  target a server does not hold is annotated "missing", which reads
+  as a broken graph where the target is only in a skgrepo not loaded;
+  "not held here" would be true of both, and Praveen should say
+  whether any wording reveals more. Copy it in, then delete it there.
+  And a doubt Doc's reading of 'docs/' left, 2026-11-15, which is hers
+  to answer in a line for Doc: what a client shows just after
+  'skg-client-init', a view, an empty buffer or nothing. The doubt is
+  a child of "Doubts the docs leave, for those who own the code" in
+  Doc's home note, port 1783; carry her answer there.

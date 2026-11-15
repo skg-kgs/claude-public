@@ -1,0 +1,27 @@
+title: The builds that mended Ed's four faults in Jeff's unread mail, 2026-11-14 and -15, and what came of each
+pid: a1ef80bc-8c9c-4a09-9df2-4469845fd75a
+body: |2-
+  Moved by Libby, 2026-11-15, out of the piece "Jeff's priority, 2026-11-14: ..." of 'what to do next', where these paragraphs stood as done.
+  Done of Ed's four, 2026-11-14: the reply in the unread list. It was
+  never lost for Jeff; the message only kept counting as unread, and
+  now the reply files it (c5d10a65). What Ed saw vanish was the third
+  party's case, and the save now warns of it.
+  Done too, 2026-11-14: a replaced root draws every folder from the new
+  root (b29c20f6), so my 'to Jeff', 53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a,
+  switched with 'override-perspective SIDECAR jeff-public', shows his
+  count; I saw 'C16/19' there. Ed's "empty view" was the reader
+  misreading the server's answer that the node is already a root of an
+  open view, and is mended in the reader.
+  Done too, 2026-11-14: a save says what it hides and stops hiding,
+  and why a child that left a subscriber hid nothing (b534230e, Sue's);
+  the reader's report says it before the save. So a hide of mail that
+  fails now says so.
+  Done too, 2026-11-15: Cleo read both builds into her graph, and
+  Libby tended Sue's graph a third time. Cleo's answer to Sue's doubt
+  is to keep the hides in the echo area: '*Messages*' keeps every
+  line, and a save hides few things; what she would build if Jeff asks
+  is a child of her note on how a save's answer reaches each client.
+  Done too, 2026-11-15: taking back a reply (821b7907, a mind lent to
+  Sue; the mend lay in Terry's files). In a view of another's note,
+  'delete' on one's fork drawn in the original's place deletes the
+  fork and forks nothing. With it all four of Ed's are done.
