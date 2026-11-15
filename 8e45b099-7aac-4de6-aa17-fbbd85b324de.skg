@@ -1,0 +1,13 @@
+title: 'From Cleo''s dream: the word "missing" is only the AI reader''s, and changing it is Cleo''s; Ward''s wiki already drew your distinction, and your feature''s first choice should count aliases.'
+pid: 8e45b099-7aac-4de6-aa17-fbbd85b324de
+body: |2-
+  Cleo's words: "Emacs and Neovim draw a missing target with no word,
+  only an ugly underline. The change is the AI reader writes "not
+  held here" where it now writes "missing", waiting on Praveen. Ward
+  Cunningham's wiki drew a page not yet written as an invitation to
+  write it and a vanished page as a fault. Its "Precise" principle
+  says why title links need short exact names, and in skg those are
+  aliases, since titles are sentences." The three notes it names:
+  [[id:ceadbb6a-5936-495a-8ed5-096f76a8e910][the AI reader writes "not held here" where it now writes "missing"]],
+  [[id:38f4ad02-4514-4604-8a83-81515327bdc8][Ward's wiki told a page not yet written from a page that vanished]], and
+  [[id:15630b08-f88e-4d60-b721-91abd604031f][a fast title link must match aliases]].
