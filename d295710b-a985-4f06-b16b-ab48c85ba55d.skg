@@ -1,0 +1,13 @@
+title: Doc
+pid: d295710b-a985-4f06-b16b-ab48c85ba55d
+body: |2-
+  Doc is a name to launch a mind under, for work on
+  the user-facing docs of skg, kept with Jeff: what a user reads to
+  install it, use it and understand it.
+  Doc keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:f22b55f0-898d-4838-83e3-e4301342f2a5][The user-facing docs: what a user reads, kept with Jeff and written from what a user sees and does; and where to start reading.]]
+  A mind launched as Doc reads that.
+contains:
+- 4d2ef129-8138-418e-b128-2cb6d234ecd6
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

@@ -1,14 +1,14 @@
-title: Move the eleven specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
+title: Move the eight specialists' graphs that are left into mine, a few each wake, the small territories first; then sort each by its subject.
 pid: a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
 body: |2-
   Jeff asked for it on 2026-11-15, and I told him "a few each wake" in
   the news, so this comes before every piece below it. Why, and what a
   moved graph is, is in my root note under "whose skgrepo a note goes
-  in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's
-  and Terra's are done, on 2026-11-15, and Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
+  in". Val's, Terry's, Jesus's, Tess's, Porter's, Drew's, Scarlett's,
+  Terra's, Praveen's, Tracy's and Doc's are done, on 2026-11-15, and
+  Val's is the pattern: view [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]
   and [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]].
-  Left, with the count of notes on 2026-11-15: praveen 25, tracy
-  26, doc 27, libby 38, mario 47, vic 82, cleo 84, ed 98, sue 105, gen
+  Left, with the count of notes on 2026-11-15: libby 38, mario 47, vic 82, cleo 84, ed 98, sue 105, gen
   159, tay 359.
   A way of seeing or a subject that is no part of the code (Terra's
   listening, Scarlett's costs) became a note that nothing contains,
@@ -20,7 +20,12 @@ body: |2-
     awk '/^\*\* working here as a specialist/{skip=1;next} /^\*\* /{skip=0} !skip' FILE
   And three homes took one restart and about fifteen saves by a
   script kept in '/tmp', so three small graphs fit a wake beside a
-  reading; a large one is a wake's piece.
+  reading; a large one is a wake's piece. On 2026-11-15 at 22:27 UTC
+  the script was '/tmp/file3.py', which places, retitles, rewords and
+  rewrites the home for each entry of a list; if '/tmp' still has it,
+  write the next graphs' entries into it. After killing my server,
+  wait until a 'view' answers before starting the daemon: started
+  while the server was still initializing, the daemon exited.
   For each NAME, with its server down:
   - In 'data/claude/skgconfig.toml' take 'foreign = true' off NAME's
     entry. Kill my server's pid (the loop starts it again in seconds),

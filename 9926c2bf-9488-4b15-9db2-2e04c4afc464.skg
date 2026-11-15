@@ -1,0 +1,11 @@
+title: read these first
+pid: 9926c2bf-9488-4b15-9db2-2e04c4afc464
+body: |2-
+  'server/skgrepo_sets.rs:require_unrestricted'
+  'server/serve/handlers/skgrepo_sets.rs:handle_skgrepo_set_request'
+  'server/telescope/compose.rs:compose_telescope'
+  'server/telescope/invariants.rs:telescope_violations_of'
+  'server/from_text/validate.rs:refuse_records_landing_restricted'
+  'server/serve/handlers/text_release.rs:decide_for_overPrivateText_pids'
+  'server/dbs/in_rust_graph/relation_accessors.rs:gnid_presence_gated' (present, restricted
+  or absent: what the handlers 'link_statuses.rs' and 'titles_by_gnids.rs' ask before answering of a target)

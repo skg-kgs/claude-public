@@ -1,0 +1,5 @@
+title: The perspective cycle of a view that would draw C in N's place lists the forker, and draws C, edits and all.
+pid: f1be6d9c-866a-4db8-b461-3ed6cbed2c52
+body: |2-
+  It lists each author whose overrides change the view ('docs/api-and-formats.org',
+  "Set overrides followed").

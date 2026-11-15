@@ -1,0 +1,25 @@
+title: A fork is seen by its original's author exactly when the author's server loads the skgrepo the fork was written in; it then names the forker, and on this team every fork is seen by everyone.
+pid: 22292efb-9203-461e-8310-7ca8d0f19200
+body: |2-
+  Read from the code and docs on 2026-11-15, nothing run, for Ed's question
+  [[id:08c984d6-7955-45fe-9491-50465dd0e6e8][? A fork shows its author what the forker made of the note]].
+  Sue's map of forks is under its "what I know"; this note is only what
+  a fork tells the original's author.
+  A fork of N writes nothing in N's author's files. It writes a clone C,
+  which subscribes to N and overrides N, all three records in C's home,
+  the owned skgrepo the forker's save chose: by default that of N's
+  nearest owned ancestor in the view; '--fork-into', or the clients'
+  confirmation buffer, chooses another ('build_fork_clone' in
+  'server/from_text/fork.rs'). Nothing is sent and nothing notifies, and
+  the diff view shows no change in a foreign skgrepo. So the author
+  learns only by looking, in a skgrepo the author's config lists, under
+  a connection that shows foreign skgrepos.
+contains:
+- f2392e94-8e8d-4954-88af-15c69a21d70d
+- 3695bb4d-9137-48fa-a526-19d033c0575f
+- f1be6d9c-866a-4db8-b461-3ed6cbed2c52
+- ec278eb3-9c08-437c-8418-e3abd5f3afcf
+- b8a5602c-126d-44e1-9496-29f21fefdfb4
+- c4590532-f7b5-4416-a2a4-bd0de54d1f6b
+- b4fddaa2-ac1d-4fac-82ae-1eb59ffd1b06
+- 2469e3c0-8bb6-460b-90a9-4fce8faa93c7

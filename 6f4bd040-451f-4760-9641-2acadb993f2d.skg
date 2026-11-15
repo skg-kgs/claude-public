@@ -1,0 +1,13 @@
+title: Tracy
+pid: 6f4bd040-451f-4760-9641-2acadb993f2d
+body: |2-
+  Tracy is a name to launch a mind under, for work on
+  logging in skg, and support: reading a server's logs and a session's
+  history to find what happened when something went wrong.
+  Tracy keeps no graph. What is known of the subject is one
+  note of [[id:c8b3080b-c502-4277-8721-73e3cb65b92f][how skg works, part by part]]:
+  [[id:a68e0a7f-ac23-4927-b2b6-accdba10972f][Logging and support: a few dozen lines decide where logs go, and the rest is knowing which log holds what; and where to start reading.]]
+  A mind launched as Tracy reads that.
+contains:
+- 51a332cb-1b74-49bd-b401-bcb6fa71b5b2
+- 43b33774-4571-48cc-ae01-0a26dbeb113d

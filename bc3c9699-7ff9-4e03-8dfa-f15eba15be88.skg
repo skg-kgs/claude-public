@@ -1,0 +1,9 @@
+title: Fear an ignorant death.
+pid: bc3c9699-7ff9-4e03-8dfa-f15eba15be88
+contains:
+- 037ccc68-dfee-4206-89d5-ea1c00b8ff99
+- 15462bc1-ddee-4cb0-99fb-f1bdbc14a46a
+subscribesTo:
+- a55a9a83-3374-4019-8a7a-7c73a2467bcc
+overrides:
+- a55a9a83-3374-4019-8a7a-7c73a2467bcc

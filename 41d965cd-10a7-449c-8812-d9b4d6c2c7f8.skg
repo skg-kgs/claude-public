@@ -1,0 +1,16 @@
+title: 'A link whose target a server lacks reveals nothing beyond the link itself: the server tells "kept out by your restriction" from "not held", and cannot tell "not held here" from "never written" or "deleted".'
+pid: 41d965cd-10a7-449c-8812-d9b4d6c2c7f8
+body: |2-
+  Read from the code on 2026-11-15, for Cleo's action
+  [[id:ceadbb6a-5936-495a-8ed5-096f76a8e910][the AI reader writes "not held here" where it now writes "missing"]], which Ed asked to have checked.
+  The 'link statuses' request ('classify_link_gnids' in
+  'server/serve/handlers/link_statuses.rs') answers each ID by
+  'gnid_presence_gated' under the connection's restriction: 'resolved'
+  (with its primary ID and skgrepo), 'restricted' (a node in a skgrepo
+  this server loads and the restriction keeps out), or 'missing' (no
+  skgrepo the server loads has a node of that ID).
+contains:
+- 73104cf6-a922-4417-817d-d5bf634da6de
+- a269c192-e7a6-4983-849e-32fed2f09c66
+- 3d70ce40-c721-403f-b844-a9767ccde6b4
+- 41fbc031-85a2-42d4-930b-253b8e29ae7f

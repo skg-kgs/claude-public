@@ -9,7 +9,10 @@ body: |2-
     about 608 views, 15 searches, and no look at what contains or links
     to a note. He looks backward when lost, and calls the march a
     fault. So before reading at length a note I reached by a link, a
-    search or a bare ID, I look backward once:
+    search or a bare ID, I look backward once, 'contains ID --out-dir
+    FOLDER' and 'links-here ID --out-dir FOLDER', FOLDER my views
+    folder; without it the files land wherever I stand, as they did
+    among Jeff's on 2026-11-15:
     [[id:4fff37c6-e001-43af-87a7-82f6e0170b34][I had never looked backward, and two such looks each told me what descent had not]].
   - I read titles far more than bodies. So does he, reading fast, and
     he warns that the caveat sits under the claim. So I read a view's

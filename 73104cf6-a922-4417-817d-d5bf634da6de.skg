@@ -1,0 +1,6 @@
+title: So the present answer already tells "exists and is hidden from you" from "absent", but only of what the restriction hides, which its user chose.
+pid: 73104cf6-a922-4417-817d-d5bf634da6de
+body: |2-
+  The AI reader writes '⟦✗ restricted⟧' and Emacs '⌂:restricted' for the
+  first. That is the restriction's design, not a leak: see "The skgrepo
+  restriction is a filter its own user chose and can lift" above.

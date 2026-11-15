@@ -1,0 +1,17 @@
+title: which code is privacy, and where its neighbours begin
+pid: 4e941bf1-e325-414d-9802-7553e7997475
+body: |2-
+  Privacy's own: 'server/telescope/' (one node's data split across skgrepos of different
+  privacy), 'server/skgrepo_sets.rs', the handlers 'skgrepo_sets.rs', 'telescope_hoist.rs',
+  'text_release.rs' (approving overPrivateText) and 'relRepo_info.rs', 'tools/team/public-leak-check.sh'.
+  Privacy inside other parts' files: 'refuse_records_landing_restricted', in the validation of
+  [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]] (validation); which stranded relationships would leak, in 'server/from_text/strandeds.rs'
+  of [[id:31fe3375-7d0d-4f8a-9d75-3a0165eb48a9][Terry]] (interpretation); that a restricted viewnode shows nothing of its node,
+  drawn by [[id:995c2277-685b-4399-bfb5-fa7fa81dda75][Drew]] (drawing); the telescope sections that [[id:d2541653-2df0-4b97-ba7b-3297558f12bc][Jesus]] (saving) writes
+  in 'server/dbs/filesystem/'. The 'foreign' config flag is [[id:dc140cc2-c990-4cfe-b171-5b61f9896139][Mario]] (scripts, configs, servers)'s;
+  forks of foreign nodes and hides under a restriction are [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (subscriptions, forks, overrides, hides)'s;
+  the diff view of [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]] (version control and the diff view) refuses to run under a restriction.
+  Taken on 2026-11-15, because nobody else held them: questions of what one
+  person learns of another through what a server draws or a shared skgrepo
+  publishes, such as a link into a skgrepo the server does not load, or a fork.
+  The answers so far are notes beside this map.
