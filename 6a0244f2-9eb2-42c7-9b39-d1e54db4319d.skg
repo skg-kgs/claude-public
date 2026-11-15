@@ -1,0 +1,22 @@
+title: Where the answer goes.
+pid: 6a0244f2-9eb2-42c7-9b39-d1e54db4319d
+body: |2-
+  - Write it as a small tree of notes whose root is a child of a
+    fork of his note 'to Mario = Tracy': view d923b352-... through
+    Mario's server, add the root under it, and save with
+    '--fork-into mario'. No names in it; his view shows who wrote
+    each. The root's title is the recommendation. Under it, one note
+    per question he asked, each short, each ending with what happens
+    if he does not answer where there is something to decide.
+    Measures and prices go in tables under those, not in the prose.
+  - Do not mail it to him yourself. Libby reads it first; then I
+    place it in Mario's 'to Jeff'.
+  - What you learned goes where it belongs: about machines, scripts
+    and what assumes Docker, in Mario's "what I know"; about how to
+    measure a run and where the times are logged, in Tracy's. If a
+    thing is Tess's, put it in Mario's 'to Claude' under "For Tess".
+  - In Mario's 'to Claude': where the tree's root is, the one-line
+    recommendation, what you could not measure, and anything you
+    built (build nothing unless a measure needs a small script; no
+    change to how tests run in this mission).
+  - Leave both graphs saved; I commit them.

@@ -1,0 +1,31 @@
+title: What he asks, and what an answer needs.
+pid: 96e75685-66e6-46be-9c47-e5441d8a29f1
+body: |2-
+  - "What's the minimum system we could develop on, and what would
+    that cost?" Measure, do not guess: what this machine actually
+    uses when a server runs over his data, when a specialist's server
+    runs, when each test suite runs, when the release build runs
+    (memory at peak, cores used, wall time, disk). Read his data only
+    as a load; write nothing under 'data/jeff/', and never connect to
+    his server (port 1730). From the measures say the smallest
+    machine that works, and what gives first below it. Then prices:
+    look them up on the web today, since prices in your memory are
+    stale, for EC2 and for two or three cheaper kinds of rented
+    machine he may not have considered; he once paid about $8 a
+    month. Put nothing of his in a web request: no names, no paths,
+    no text of his notes. Say what each price includes and what it
+    leaves out (disk, traffic, a year's commitment).
+  - "The big bottleneck is the test suite, I think. I'm interested
+    in what to do about that -- make them faster? use them smarter?"
+    Check his premise first: is it the tests, the build, or the
+    model's own time that a mission waits on? The spending account
+    ('tools/team/spending_account.py', 'data/claude/spending/') and
+    the logs may say. Then the options, each with what it would save
+    and what it costs to do: running only the tests a change can
+    touch, running suites in parallel, a cheaper machine for editing
+    and a rented burst for the full suite, and whatever else the
+    measures suggest.
+  - What moving would take: he says there would be no NixOS and
+    probably no Docker. Name what in this repo assumes either.
+  Tay's principle applies: a recommendation he can hold in one
+  sentence, then the reasons.

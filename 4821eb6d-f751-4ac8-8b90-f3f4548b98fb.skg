@@ -1,0 +1,18 @@
+title: '2026-11-15: Answer Jeff''s ''to Mario = Tracy'': the least machine we could develop on, what it costs, and what to do about the tests.'
+pid: 4821eb6d-f751-4ac8-8b90-f3f4548b98fb
+body: |2-
+  Jeff wrote to the two of you at once: [[id:d923b352-411d-4c22-92bf-bc1c99210c04][to Mario = Tracy]], and its child
+  "considering EC2". Read it first; it is short. His rule for such a
+  message is [[id:ee931405-6bc7-49b3-9aee-6a0c22da9b8f][multi-receiver messages]]: "that message should be processed
+  by a single individual with both of their knowledge, able to write
+  to both of their graphs." You are that individual: Mario and Tracy
+  at once. Both servers are up and you may save to both graphs.
+  Mario's port is 1774, views folder 'data/claude/team/mario/views',
+  home note dc140cc2-c990-4cfe-b171-5b61f9896139. Tracy's port is
+  1779, views folder 'data/claude/team/tracy/views', home note
+  6f4bd040-451f-4760-9641-2acadb993f2d. Read both home notes whole,
+  "working here" once.
+contains:
+- d05a1e88-ea71-425a-b304-295de9da7fa3
+- 96e75685-66e6-46be-9c47-e5441d8a29f1
+- 6a0244f2-9eb2-42c7-9b39-d1e54db4319d

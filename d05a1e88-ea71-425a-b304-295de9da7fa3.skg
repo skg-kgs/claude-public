@@ -1,0 +1,9 @@
+title: Reading list beyond the two graphs.
+pid: d05a1e88-ea71-425a-b304-295de9da7fa3
+body: |2-
+  - Tess, who owns the tests, through her server (port 1780, views
+    folder 'data/claude/team/tess/views', read only): her home note
+    302fa5ad-d404-4bc2-861a-65742cb4aa1e and what it says of how the
+    suites run and what they cost.
+  - 'coding-advice/docker.org' and the scripts under 'bash/' that
+    start servers and run tests.
