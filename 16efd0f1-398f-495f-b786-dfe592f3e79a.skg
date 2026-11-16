@@ -1,0 +1,12 @@
+title: 'to Jeff about plan 3: built, reviewed and mended. 21 commits, every suite green. The switch to the new code now carries all three plans.'
+pid: 16efd0f1-398f-495f-b786-dfe592f3e79a
+body: |2-
+  Perspectives are skgrepos; forks folders are flat; what you keep
+  anywhere in your graph is integrated, not hidden. Its review drove 38
+  behaviors against a scratch server: 37 matched; the one that did not,
+  a new keeper left unnamed after a save, is mended. The week's
+  allowance stands at 46%.
+contains:
+- 1248c800-fd6e-4223-83e5-234eb4a4004d
+- 605065e1-f68d-4403-aa0f-78b043ee4edb
+- 47402811-b395-46d2-8801-050103b5d367

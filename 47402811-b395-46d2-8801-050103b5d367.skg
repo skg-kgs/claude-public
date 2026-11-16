@@ -1,0 +1,2 @@
+title: 'The switch is unchanged: stop both servers, each migrates his own notes, both commit, rebuild, restart. Say when.'
+pid: 47402811-b395-46d2-8801-050103b5d367

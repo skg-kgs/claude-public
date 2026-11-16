@@ -1,0 +1,14 @@
+title: The folder labels, now all true of what is drawn; reword any you like.
+pid: 605065e1-f68d-4403-aa0f-78b043ee4edb
+body: |2-
+  #+begin_example
+    its forks            It forks these, or these fork it, or these fork or are forked by others here.
+    kept elsewhere       ☮ It contains these, and you keep them elsewhere.
+    hidden in a member   ☮ It contains these, but c hides them.
+    hidden by a forker   ☮ a hides these, which c contains.
+    hides with no reason b hides these, but no fork partner shown contains them.
+    what it hides        ☮ It hides these from its forks.
+    what hides it        ☮ These hide it from their forks.
+    containers           ☮ These also contain it.
+    mentioners           ☮ These link to it.
+  #+end_example
