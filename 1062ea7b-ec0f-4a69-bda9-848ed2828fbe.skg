@@ -1,4 +1,4 @@
-title: '''DONE implemented'': five of six are done; ''Need skg-diff mode from any view'' only in its narrow sense.'
+title: '2026-11-16, 06:50 UTC: ''DONE implemented'': five of six are done; ''Need skg-diff mode from any view'' only in its narrow sense.'
 pid: 1062ea7b-ec0f-4a69-bda9-848ed2828fbe
 body: |2-
   C-c v d opens the diff view from any buffer. But no view shows its
