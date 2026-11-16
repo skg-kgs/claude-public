@@ -1,0 +1,10 @@
+title: The merge into 'forks' must say whether two of your own notes may fork one note.
+pid: e212b500-9373-45b5-9927-3a03e5f8d9f0
+body: |2-
+  Today no node may be overridden by two owned nodes. Your drawing
+  '(me) x / its forkers / (someone) x' needs forkers by different
+  authors, which is allowed; this asks only about two of your own.
+  Recommended: allow it, since forks would no longer replace one
+  another in your views. The merge must also make mutual forks legal;
+  your rule for whose fork a view shows, by the order of the skgrepos,
+  is what I would build there. It waits for your word to be planned.

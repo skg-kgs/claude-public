@@ -1,0 +1,7 @@
+title: 'The tool can no longer do that: it has no default port (b343cfa9).'
+pid: 6dbb2e04-a083-4701-b165-f28a0d8250d0
+body: |2-
+  A command that names no server by '--port', SKG_PORT, a sidecar or a
+  daemon in its folder now exits 1 and sends nothing. If you use the
+  tool yourself, name '--port 1730'. Your Emacs and Neovim clients are
+  untouched. I also keep a rule in my graph to name the port every time.

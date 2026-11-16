@@ -1,0 +1,9 @@
+title: '''DONE implemented'': five of six are done; ''Need skg-diff mode from any view'' only in its narrow sense.'
+pid: 1062ea7b-ec0f-4a69-bda9-848ed2828fbe
+body: |2-
+  C-c v d opens the diff view from any buffer. But no view shows its
+  own changes in place (the old per-view diff mode was retired), and the
+  diff view never looks at a foreign skgrepo, so I cannot see your
+  changes. That wider sense is what my answer under that note asked for.
+  'Stage and commit only the processed' commits whole nodes; a node in
+  part waits for you to ask.

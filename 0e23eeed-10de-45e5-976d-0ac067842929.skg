@@ -1,0 +1,12 @@
+title: Yes, it is breadth-first, so in your example the x you can edit is the one at depth two. The question is closed.
+pid: 0e23eeed-10de-45e5-976d-0ac067842929
+body: |2-
+  The refresh visits parents in level order from the root
+  (server/refresh/mod.rs, the walk's comment and its queue), and the
+  first occurrence drawn editable holds the node's editability. The
+  case I asked about arises only when the forkee stands shallower than
+  the ordinary occurrence, and your note on showing forkers and forkees
+  alike already says a forkee as such you own takes title and body
+  edits. So either way you can edit the text.
+contains:
+- 99ec648d-a5b6-4268-8a79-1da65e7b695e

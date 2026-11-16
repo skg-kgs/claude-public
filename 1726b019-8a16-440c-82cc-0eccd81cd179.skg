@@ -1,0 +1,12 @@
+title: What happened, and what is restored.
+pid: 1726b019-8a16-440c-82cc-0eccd81cd179
+body: |2-
+  At about 05:29 UTC I ran skg-for-ai's 'commit --all --yes' without
+  naming a port. The tool fell back to 1730, your server, which
+  git-committed your unfinished changes under my message: 148 files in
+  'public', 1 in 'personal-ish', 7 in 'personal-proc'. Nothing was
+  pushed. You chose the undo in the terminal, and I ran 'git reset
+  HEAD~1' in each: they are back at your commit 'more', even with
+  origin, your changes uncommitted again but not staged.
+  Processed marks that commit consumed may be gone. My connection may
+  also have displaced your Emacs client for a moment.

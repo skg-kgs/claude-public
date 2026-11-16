@@ -1,0 +1,6 @@
+title: Your drawing shows n under the write-protected x. A repeat shows nothing under it in the plan. Keep that?
+pid: 99ec648d-a5b6-4268-8a79-1da65e7b695e
+body: |2-
+  You said earlier that repeats are truncated. The plan follows that: a
+  repeat of a forkee or forker shows neither content nor containers.
+  If you do not answer: kept.
