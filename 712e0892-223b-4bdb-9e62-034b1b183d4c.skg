@@ -1,0 +1,17 @@
+title: 'Why server/ grew instead of shrinking: it grew by 2,075 lines (4%), not 5k. 1,298 of them are code, and most are behavior we added in discussion, not the merge. I did not hunt for deletions, and should have.'
+pid: 712e0892-223b-4bdb-9e62-034b1b183d4c
+body: |2-
+  The 5k is the diff's insertions; it also deleted 3,184 lines. Counted
+  in server/*.rs, comment lines apart:
+  #+begin_example
+                           all lines   code     comments
+    before (08:15)           52,375   42,454     9,921
+    after plan 1 (merge)     53,003   42,827    10,176   code +373
+    after plan 2 (display)   53,898   43,418    10,480   code +591
+    after plan 3             54,450   43,752    10,698   code +334
+  #+end_example
+contains:
+- 316c28be-80aa-465f-b24a-d69377826255
+- 0600c6e3-accb-4107-ae12-2440715dde81
+- 6fcd20b6-3f85-4b3d-9acc-c2a4fff76b50
+- ada4f171-14a4-4b73-9194-46b1c9ad15b9

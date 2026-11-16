@@ -1,0 +1,11 @@
+title: Plan 1 deleted what the merge made pointless, then added rules we chose.
+pid: 316c28be-80aa-465f-b24a-d69377826255
+body: |2-
+  Gone: override chains and their resolver, monogamy, the owned-cycle
+  refusal, the override folders, two subscription folders. Added:
+  ranking mirrors by skgrepo across whole families of forks
+  ('mirrors.rs', 338 lines); five new refusals (a note forking,
+  containing or hiding itself, or containing what it forks, either
+  way: 'fork_rules.rs', 253); one folder whose members are of three
+  kinds, where deleting one hides it; and a refusal of old-format files
+  (133), which can go once every skgrepo is migrated.

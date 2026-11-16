@@ -1,0 +1,6 @@
+title: 'Plans 2 and 3 are new behavior: forks of yours shown editable, cuts that fork, hides by integration.'
+pid: 0600c6e3-accb-4107-ae12-2440715dde81
+body: |2-
+  Most of it is in the save ('resolve_visibility.rs', +486), which must
+  read a note shown only in part without losing the rest, and in the
+  refresh ('goal.rs', +420; 'visit.rs', +338).

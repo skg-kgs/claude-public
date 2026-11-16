@@ -1,0 +1,14 @@
+title: 'What could go, if you want a deletion pass:'
+pid: ada4f171-14a4-4b73-9194-46b1c9ad15b9
+body: |2-
+  #+begin_example
+    the old-format refusal            after we migrate
+    forkee and forker handled apart   in the save, twice over
+                                      (ForkeeVisibility/ForkerVisibility),
+                                      though they now behave alike
+    the tie rules among mirrors       you said any choice will do
+    the folder of a forker's hides    could join the hidden-in folder
+  #+end_example
+  Recommended: a short plan 4 whose only aim is deleting code, measured
+  by lines, before the switch. I take the lesson: a plan's agents add
+  what they are told; nobody was told to delete.
