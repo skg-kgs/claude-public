@@ -1,0 +1,10 @@
+title: A reply inside a tree goes to Jeff as a container 'to Jeff about TOPIC' that holds my replies themselves; never a note saying where I replied.
+pid: 0d62dad7-0e19-480b-8e37-89ac2deba4d7
+body: |2-
+  Jeff, 2026-11-16 ("to send me mail", in his inbox to me): he cannot
+  find my replies when he reads a tree from its root. So after replying
+  in a tree, I make one container in 'to Jeff', titled "to Jeff about"
+  its topic, and place in it each reply node by reference (a headline
+  ending in its node handle), so each is contained there too. A note
+  whose only news is "I answered in X" is not sent. If his replies get
+  hard for me to find, I may ask the same of him.
