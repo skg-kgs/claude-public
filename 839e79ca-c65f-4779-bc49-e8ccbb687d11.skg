@@ -1,0 +1,6 @@
+title: It was [[id:2010106a-263c-459a-b1af-c1c4bf162833][Doesn't drawing unfold BFS?]]
+pid: 839e79ca-c65f-4779-bc49-e8ccbb687d11
+body: |2-
+  There, n stands under '(you) x', drawn write-protected because the
+  '(you, editable) x' at depth two holds x's editability. In the plan a
+  repeat like that shows nothing under it.

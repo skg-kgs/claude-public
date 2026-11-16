@@ -1,0 +1,16 @@
+title: 'A picture: your fork of my note, and what it cut from mine.'
+pid: e2b57607-c93a-427b-aab9-04cd5d81f63e
+body: |2-
+  #+begin_example
+    - (me) x             // contains y and z
+    -- y
+    -- z
+    -- its forkers
+    --- (you) x          // forks my x, adds w, and hides z
+    ---- w
+    ---- (folder) you hide these of mine
+    ----- z
+  #+end_example
+  Recommended: the folder is drawn, write-protected, when it holds
+  anything. Without it, under your x I see only w, and never learn that
+  you dropped z.

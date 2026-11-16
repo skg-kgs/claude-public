@@ -1,0 +1,13 @@
+title: 'A picture: you read a view of Tracy''s note, and cut from Sam''s fork of it.'
+pid: 958918e7-496e-4f64-949b-543cc33cfe0a
+body: |2-
+  #+begin_example
+    - (tracy) x          // the view's root; foreign to you
+    -- its forkers
+    --- (sam) x          // foreign to you too
+    ---- y               // you cut y here
+  #+end_example
+  Elsewhere a cut from a forker makes the root fork it, and hide y. Here
+  the root is Tracy's: nothing you own could record "Tracy's x forks
+  Sam's x", or the hide. Recommended: the save is refused, with a
+  message naming Tracy's x.

@@ -1,0 +1,18 @@
+title: 'A picture: one hide shown in two places.'
+pid: 55e079ef-edb3-4e37-95b8-a8dbb6f1c33c
+body: |2-
+  #+begin_example
+    - (me) x             // my x hides w
+    -- its forkees
+    --- (tracy) x        // does not contain w
+    --- (folder) I hide these, but fork nothing that contains them
+    ---- w
+    -- its forkers
+    --- (you) x          // contains w
+    ---- (folder) you contain these, but my x hides them
+    ----- w
+  #+end_example
+  The first folder is about my forkees only, so w is there; the second
+  is about your fork, which contains w, so w is there too. Recommended:
+  accept it. Keeping w out of the first folder would need a rule about
+  forkers inside a folder of forkees.

@@ -1,0 +1,8 @@
+title: '"Your drawing": give a link.'
+pid: d6e48fd6-b285-4621-a2db-86e94509c6e7
+contains:
+- 839e79ca-c65f-4779-bc49-e8ccbb687d11
+subscribesTo:
+- 7847fd4e-9dfc-4f44-84c2-e8a0224c76cb
+overrides:
+- 7847fd4e-9dfc-4f44-84c2-e8a0224c76cb

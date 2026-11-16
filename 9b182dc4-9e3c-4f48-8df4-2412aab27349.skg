@@ -1,0 +1,6 @@
+title: It was [[id:20760343-38f8-4808-91ed-7eace11de333][Let's show both forkers and forkees "editable" the same way.]]
+pid: 9b182dc4-9e3c-4f48-8df4-2412aab27349
+body: |2-
+  Its first lines: "They are not editable, of course, if they are
+  foreign nodes. But content can be cut from either one, thereby hiding
+  it."
