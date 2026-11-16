@@ -1,0 +1,10 @@
+title: '2026-11-16, 09:30 UTC: We are done, but for one question your answer raised. Both plans hold every answer you gave; say go, and the merge''s plan runs.'
+pid: 236f0e45-4d75-4e3f-822f-242af061c99e
+body: |2-
+  Neither plan runs until you say so. The merge's plan runs first, then
+  the display's. Each slice is built by a subagent and committed on
+  main once the tests pass.
+contains:
+- 64a45989-5fed-4fc2-ad25-7c5fe1890614
+- d9640552-d911-4e9b-a250-10283216dad6
+- fce8136b-b76b-4cce-b53c-2a509b568123

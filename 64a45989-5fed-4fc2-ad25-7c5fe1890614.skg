@@ -1,0 +1,15 @@
+title: 'Deleting a member that both forks your note and is forked by it: stop forking it and hide it, so that it leaves the folder?'
+pid: 64a45989-5fed-4fc2-ad25-7c5fe1890614
+body: |2-
+  You said deleting a note that forks yours should hide it. So:
+  #+begin_example
+    - (me) x
+    -- its forks
+    --- (tracy) x   bK    // delete: my x stops forking it
+    --- (sam) x     bKb   // delete: my x stops forking it, and hides it
+    --- (lee) x     Kb    // delete: my x hides it
+  #+end_example
+  A hidden one is listed in the folder of hides with no reason, where
+  deleting it unhides it. Recommended: as drawn, so that a deleted
+  member always leaves the folder.
+  If you do not answer: built as drawn.
