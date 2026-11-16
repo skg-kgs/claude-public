@@ -5,9 +5,9 @@ body: |2-
   now 'tools/team/check_jeffs_files.py', placing exactly as yours did:
   over that day the two reports matched line for line, so the copy in
   your folder can go. The pacer runs it over each session it starts
-  and once a day, into 'data/claude/pacer/jeff-check.log'; listings of
+  and once a day, into 'tools/team-processing/pacer/jeff-check.log'; listings of
   his files at each session's start and end are in
-  'data/claude/pacer/jeff-files/', kept a week, so a deletion shows as
+  'tools/team-processing/pacer/jeff-files/', kept a week, so a deletion shows as
   a GONE line with its path. 'specialist.sh' logs each write to his
   config there. Mario's note "The pacer checks Jeff's files after
   every session it starts ...", in his graph, port 1774 if you bring

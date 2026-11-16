@@ -11,6 +11,6 @@ body: |2-
   can learn that another is coordinating and what it holds (my graph;
   the code's working tree; which specialists' graphs), and by which it
   says what it holds itself and lets go when it ends, even if it is
-  cut off. A line in a file under 'data/claude/pacer/' may be enough.
+  cut off. A line in a file under 'tools/team-processing/pacer/' may be enough.
   You decide the form; say in your report the two or three commands a
   session runs, since I will write them into my root note.

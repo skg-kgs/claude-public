@@ -7,7 +7,7 @@ body: |2-
   A week held about eleven five-hour windows: it rose from 0.05 to
   0.38 used while $232 was spent ($106 Fable, $126 the rest), so a whole
   week is about $700 at that mix.
-  The evidence: 'data/claude/pacer/pacer.log' records the five-hour
+  The evidence: 'tools/team-processing/pacer/pacer.log' records the five-hour
   window's used fraction, to 0.01, between pacer sessions. Over the 176
   intervals from 2026-11-12 03:46 to 2026-11-13 17:40 in which the
   window did not reset, each rise was fitted to the dollars of the

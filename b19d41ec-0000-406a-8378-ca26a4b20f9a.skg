@@ -32,7 +32,7 @@ body: |2-
     sits under a fork of a note of his: read the note of his it
     answers before judging the child;
   - [[id:53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a][to Jeff]], its titles only;
-  - as data, 'data/claude/pacer/pacer.log' from 2026-11-15T14:30, which
+  - as data, 'tools/team-processing/pacer/pacer.log' from 2026-11-15T14:30, which
     has each wake's start, its end and its last words; and 'git -C
     data/claude/public log --since="2026-11-15 14:30" --format="%ad %s"
     --date=iso'.

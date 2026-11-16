@@ -5,7 +5,7 @@ body: |2-
   what? ... it seems like we'll need that, in order to improve our
   processes." We were not. Mario built the log that day:
     python3 tools/team/spending_account.py
-  brings 'data/claude/spending/account.tsv' up to date, one row per
+  brings 'tools/team-processing/spending/account.tsv' up to date, one row per
   session and per subagent, and its '--help' says what each column is.
   I ran it at 17:45 UTC on 2026-11-13: 143 rows.
   What is wanted: what a planning mission, a reading of a plan, and a
@@ -22,7 +22,7 @@ body: |2-
   report:
   - 'usd' prices each request at Claude Code's list prices. Whether
     the subscription's limits weigh tokens that way is not published.
-    It can be tested: 'data/claude/pacer/pacer.log' records the week's
+    It can be tested: 'tools/team-processing/pacer/pacer.log' records the week's
     used fraction every ten minutes, so compare each rise in it with
     the sum of 'usd' over the same interval. Jeff's own sessions spend
     from the same allowance and are rows too.

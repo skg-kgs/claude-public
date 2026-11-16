@@ -1,0 +1,12 @@
+title: Two rules of the same kind were left, for you to judge. A word under either removes or changes it.
+pid: def66fab-2680-4484-866f-d30cd6e5fd87
+body: |2-
+  - The pacer still starts my unattended wakes on Fable: one line of
+    code, 'tools/team/pacer.sh' line 99. It is the one place such a
+    rule is enforced, and no note explains it any more. Say which
+    model, or "choose per wake", and Mario changes it. If you do not
+    answer, it stays.
+  - Two rules about Opus, not Fable: "A fix too small to hold a
+    decision goes to a throwaway subagent on Opus" (you set it on
+    2026-11-13) and "A slice or a review question gets one Opus
+    agent". If you do not answer, both stay.

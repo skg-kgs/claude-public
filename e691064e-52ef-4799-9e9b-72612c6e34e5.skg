@@ -2,7 +2,7 @@ title: Read what the check of Jeff's files has found since the last wake.
 pid: e691064e-52ef-4799-9e9b-72612c6e34e5
 body: |2-
   The pacer runs it after every session it starts, and once a day.
-    tail -40 data/claude/pacer/jeff-check.log
+    tail -40 tools/team-processing/pacer/jeff-check.log
   Each window is one line of counts; a window with no indented line
   under it is clean, whatever its counts: "gone 1 by git" stands in
   every window, a deletion of his own, never committed, older than

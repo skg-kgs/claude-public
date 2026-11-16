@@ -19,7 +19,7 @@ body: |2-
     in what to do about that -- make them faster? use them smarter?"
     Check his premise first: is it the tests, the build, or the
     model's own time that a mission waits on? The spending account
-    ('tools/team/spending_account.py', 'data/claude/spending/') and
+    ('tools/team/spending_account.py', 'tools/team-processing/spending/') and
     the logs may say. Then the options, each with what it would save
     and what it costs to do: running only the tests a change can
     touch, running suites in parallel, a cheaper machine for editing

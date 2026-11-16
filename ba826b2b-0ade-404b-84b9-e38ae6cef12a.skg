@@ -3,12 +3,12 @@ pid: ba826b2b-0ade-404b-84b9-e38ae6cef12a
 body: |2-
   - The script moved into 'tools/team/', run by the pacer when each
     session ends, over that session's start to end, appending to
-    'data/claude/pacer/jeff-check.log' one line of counts per session
+    'tools/team-processing/pacer/jeff-check.log' one line of counts per session
     and every OURS?, UNPLACED or STAGED line whole; and once a day
     over the day, for sessions the pacer did not start.
   - At each session's start and end the pacer writes the list of
     files in his skgrepos and in 'data/jeff/' itself, with size and
-    time, to 'data/claude/pacer/jeff-files/SESSION.start' and '.end',
+    time, to 'tools/team-processing/pacer/jeff-files/SESSION.start' and '.end',
     so that a deletion is placed by its path and not only counted.
   - 'tools/team/specialist.sh' appends a line to that log each time it
     writes his config: time, command, lines changed.

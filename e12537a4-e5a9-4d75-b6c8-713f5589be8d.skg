@@ -4,7 +4,7 @@ body: |2-
   Every session's tokens, model and times are in Claude Code's
   transcripts, '.jsonl' files under 'my-dot-claude/projects/'.
   'tools/team/spending_account.py' reads them into two tables in
-  'data/claude/spending/': 'account.tsv', a row per session and per
+  'tools/team-processing/spending/': 'account.tsv', a row per session and per
   subagent, and 'requests.tsv', a row per API request, which join on
   'id'. The pacer runs it after each session it starts. Its help says
   how to run it, what each column means, how the price and the weighted

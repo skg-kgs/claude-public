@@ -14,7 +14,7 @@ body: |2-
   with Jeff: 'tools/team/pacer.sh stop', which has it exit a minute
   after its session ends, and then a waiter cut off from the session,
   which starts the new one when the old is gone. PID is in
-  'data/claude/pacer/pid':
-    setsid nohup bash -c 'while kill -0 PID 2>/dev/null; do sleep 5; done; cd /home/ubuntu/host; exec bash tools/team/pacer.sh run' > data/claude/pacer/restart.out 2>&1 < /dev/null &
-  First done on 2026-11-13. The next line of 'data/claude/pacer/pacer.log'
+  'tools/team-processing/pacer/pid':
+    setsid nohup bash -c 'while kill -0 PID 2>/dev/null; do sleep 5; done; cd /home/ubuntu/host; exec bash tools/team/pacer.sh run' > tools/team-processing/pacer/restart.out 2>&1 < /dev/null &
+  First done on 2026-11-13. The next line of 'tools/team-processing/pacer/pacer.log'
   after the session's end should be "pacer started".

@@ -9,7 +9,7 @@ body: |2-
   the scratch folder; 'pacer.sh once' then runs one whole session, the
   account step included, in a second, and making a table's path a folder
   makes the script fail. For 'specialist.sh', write
-  'SCRATCH/data/claude/team/ports'; 'test_spending_account.py' does that.
+  'SCRATCH/tools/team-processing/ports'; 'test_spending_account.py' does that.
   'check_jeffs_files.py' reads 'SCRATCH/data/jeff/', so give the scratch
   folder a small 'data/jeff/' of its own: a 'skgconfig.toml' naming one
   skgrepo, that skgrepo as a gitrepo, and an empty

@@ -3,7 +3,7 @@ pid: bb1710df-83f1-4854-9928-f096b2701432
 body: |2-
   'hold' walks up from its shell to the first process named 'claude'
   (Claude Code's grep runs as 'claude.exe', which does not match) and
-  names the file in 'data/claude/pacer/holds/' by its pid, with its start
+  names the file in 'tools/team-processing/pacer/holds/' by its pid, with its start
   time, so a reused pid is not mistaken for it. Whoever next reads the
   holds deletes a lapsed one and logs that in 'pacer.log'. The subagents
   of a session run in its process, so they share its hold; a session

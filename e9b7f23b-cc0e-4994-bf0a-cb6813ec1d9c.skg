@@ -1,4 +1,4 @@
-title: The pacer checks Jeff's files after every session it starts, and what to read is in 'data/claude/pacer/jeff-check.log'.
+title: The pacer checks Jeff's files after every session it starts, and what to read is in 'tools/team-processing/pacer/jeff-check.log'.
 pid: e9b7f23b-cc0e-4994-bf0a-cb6813ec1d9c
 body: |2-
   Built 2026-11-14 at Libby's asking; her procedure for reading what the

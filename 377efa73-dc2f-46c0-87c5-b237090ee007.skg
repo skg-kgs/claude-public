@@ -21,7 +21,7 @@ body: |2-
   server of theirs is up, and the test must not alter what it tests.
   The transcripts your step 3 asks for are the files
   'tools/team/spending_account.py' reads; its help says where they
-  are, and 'data/claude/spending/account.tsv' says which session was
+  are, and 'tools/team-processing/spending/account.tsv' says which session was
   which specialist's mission. The briefs of later missions are in my
   graph, under [[id:5c157403-37de-47f8-a39f-f40cf8d0e7b3][missions that are done]].
   Done looks like, in your 'to Claude':

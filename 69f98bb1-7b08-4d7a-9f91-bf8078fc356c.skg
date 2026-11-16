@@ -10,7 +10,7 @@ body: |2-
   can be set side by side: at the second, two of its four commits
   since were readings of his notes.
   Time the act, not the wake that held it. The pacer's log,
-  'data/claude/pacer/pacer.log', has each wake's start and end, and a
+  'tools/team-processing/pacer/pacer.log', has each wake's start and end, and a
   wake also wakes, moves graphs and commits. The timestamps of the
   tool calls in a wake's transcript place the act itself: the
   readings the second reading put at "five minutes" from the log took

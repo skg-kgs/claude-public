@@ -12,3 +12,6 @@ body: |2-
   Half sentence removed: "my wakes stay on Fable, and", 5ddfcacb-8f6e-44ea-9409-2654baa1e404 (News, rewritten as things change ...; the paragraph "Two questions fewer for you"), claude-public.
   Your line, Jeff, 2026-11-16: "I suspect those blanket policies are too crude.", is in three notes: 25ed0798, b85174de, e4f5ee72.
   Found, not changed: tools/team/pacer.sh line 99 defaults MODEL to claude-fable-5-2 (code, left alone); no specialist's own graph held such a rule.
+contains:
+- def66fab-2680-4484-866f-d30cd6e5fd87
+- 43315583-944e-4912-a811-c0e4fc5e0ad7

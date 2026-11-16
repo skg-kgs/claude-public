@@ -34,7 +34,7 @@ body: |2-
   are enough. Our side: each specialist's graph is
   'data/claude/team/NAME/notes', mine is 'data/claude/public' and
   'data/claude/private', each with its Git history; the pacer's log
-  and each session's output are in 'data/claude/pacer/'; the code's
+  and each session's output are in 'tools/team-processing/pacer/'; the code's
   history is the gitrepo at '/home/ubuntu/host'. His own files there
   that Git does not track are his too.
   One thing known: when he replies under a note of ours, his server

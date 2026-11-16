@@ -9,7 +9,7 @@ body: |2-
   the pacer now runs the account's script after every session; the
   table has 'mission_kind' and 'weighted_usd', the second in dollars of
   Opus by her own weights, which sit at the top of the script for her
-  to change; and 'data/claude/spending/requests.tsv' has each request's
+  to change; and 'tools/team-processing/spending/requests.tsv' has each request's
   time, to set against the pacer's samples. The script's help says the
   rest. 'mission_kind' is empty for every mission before that day.
   One more thing for that mission: Gen's note "Tending pays by the

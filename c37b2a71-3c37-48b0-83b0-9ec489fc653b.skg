@@ -3,7 +3,7 @@ pid: c37b2a71-3c37-48b0-83b0-9ec489fc653b
 body: |2-
   Jeff, 2026-11-13: "Are we keeping good logs of what we spend doing
   what? ... it seems like we'll need that, in order to improve our
-  processes." We are not. The pacer's log, 'data/claude/pacer/pacer.log',
+  processes." We are not. The pacer's log, 'tools/team-processing/pacer/pacer.log',
   has when each of the coordinator's sessions ran and the week's
   fraction before it. What a specialist's mission cost is printed once
   in the coordinator's conversation and kept nowhere.
