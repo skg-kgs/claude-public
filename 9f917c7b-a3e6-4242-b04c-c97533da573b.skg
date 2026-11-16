@@ -32,7 +32,21 @@ body: |2-
   - For Jeff's side write a second short script he runs himself,
     'tools/team/make-config-repo.sh FOLDER', that does the same to
     any folder holding a config and skgrepos, and prints what it
-    would do before doing it. Do not run it on 'data/jeff/': write
-    nothing there. His skgrepos have their own remotes; the script
-    must take each submodule's URL from the skgrepo's existing
-    'origin' if it has one, and say so where it has none.
+    would do before doing it. His skgrepos have their own remotes;
+    the script must take each submodule's URL from the skgrepo's
+    existing 'origin' if it has one, and say so where it has none.
+  - Then run it on 'data/jeff/'. Jeff allowed this on 2026-11-16,
+    under my offer of a script: [[id:2152237d-f018-4770-909c-599ba72c73d0][TODO you do it please]]. It is the one
+    thing of his you may write, and only this much: the outer repo's
+    '.git', '.gitignore' and '.gitmodules' in 'data/jeff/' itself.
+    Nothing inside any skgrepo of his changes: record
+    'git status --porcelain' and 'git rev-parse HEAD' of each before
+    and after, and show they are identical. The submodules are the
+    skgrepos his config ('data/jeff/skgconfig.toml') lists as his
+    own, not the specialists' or mine that it lists as foreign, and
+    not folders his config does not name ('RETIRED', 'deciduous' and
+    the like: ignore them in '.gitignore' and say which you ignored).
+    His skgrepos hold uncommitted work: commit nothing in them, and
+    in the outer repo commit only the three files and the pins as
+    they stand. Push nothing. If any step would touch a file inside
+    a skgrepo of his, stop and say so instead.
