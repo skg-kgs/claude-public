@@ -1,0 +1,14 @@
+title: '2026-11-16: The rules saying who should be on Fable are removed. The notes changed are listed below.'
+pid: eb18a9d4-f069-4c37-89cd-25ca1c70b613
+body: |2-
+  You asked on 2026-11-16 for the rules that say someone should be on Fable to go, and for a list of the notes changed. Eight notes were changed, none deleted, all in claude-public. Facts (what a thing cost on Fable, the Fable-to-Opus ratio) and your quotations stay.
+  Sentence removed: "Settled by me on 2026-11-15: my wakes stay on Fable ..." from the title of 25ed0798-3d45-4dba-9ff1-abba9a694e95 (2026-11-13, 17:50 UTC: Scarlett read the first two days of spending), claude-public; its body lost "readers are lent Opus unless ... Fable" and "If you do not answer, I stay on Fable", and gained your line.
+  Sentence removed: "run some wakes of Top on Opus and have Jeff judge", d2bbc329-8324-4889-92c3-a761892c5739 (The coordinator, on Fable, spent about two thirds ...), claude-public.
+  Sentence removed: "Lend Tay Opus unless a reading is shown to need Fable.", 8ba62b77-9bf3-4841-99c2-7750bed21fba (A Fable reader weighs about five times an Opus reader.), claude-public.
+  Title reworded, rule removed: "A specialist's mind is chosen per mission, not always Fable." is now "Which mind a specialist runs on.", b85174de-14ad-440f-8f42-98b6796d8e35, claude-public; your line added.
+  Title reworded, line added: "The numbers argue against three habits: Fable for the coordinator ..." is now "What the numbers show of three habits ...", e4f5ee72-4eb7-4463-9d32-6fff545d9af7, claude-public.
+  Sentence reworded: "Opus for a build ... Fable only where a reading has been shown to need it" removed, e4009305-06b3-4139-b1a2-715021297f67 (lending the mind), claude-public.
+  Half sentence removed: "my wakes stay on Fable, and", cf8003aa-7ff3-4677-b13c-5c2b631825ed (Jeff's priority, 2026-11-14: tools that make my writing easier ...), claude-public.
+  Half sentence removed: "my wakes stay on Fable, and", 5ddfcacb-8f6e-44ea-9409-2654baa1e404 (News, rewritten as things change ...; the paragraph "Two questions fewer for you"), claude-public.
+  Your line, Jeff, 2026-11-16: "I suspect those blanket policies are too crude.", is in three notes: 25ed0798, b85174de, e4f5ee72.
+  Found, not changed: tools/team/pacer.sh line 99 defaults MODEL to claude-fable-5-2 (code, left alone); no specialist's own graph held such a rule.
