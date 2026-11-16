@@ -1,0 +1,16 @@
+title: In your paste the subscriber hides nothing, so the folder has nothing to show. What did you expect in it?
+pid: fe686f62-bc6f-440d-964b-93ed426e0737
+body: |2-
+  The hiddenIn folder holds what the subscriber's hidesFromSubs names
+  among the subscribee's content ('hidden_in_subscribee',
+  server/refresh/goal.rs). Your note, the subscriber there, lists no
+  hidesFromSubs: its headline's rels name none, and neither does its
+  file now.
+
+  What the subscribee shows is only what your note does not contain:
+  there, 'Clear enough to build', which your note did not yet contain.
+  The children both share, 'the idea' among them, stand under your note
+  and not under the subscribee.
+contains:
+- 220bed9d-76fc-4476-8f8f-511c2f64c0c4
+- 36abe98c-6dab-425c-95a1-d9a3a0ade875

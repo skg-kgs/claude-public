@@ -1,0 +1,21 @@
+title: 'bug : missing hiddenIn folder'
+pid: 7bf27864-3040-4f47-a6c8-e73c3f52f8a7
+body: |2-
+  I see this:
+
+    *** (skg (vnid 2f) node (gnid c02f05e8-4df2-4f40-b78b-0246957f3a2d) (skgRepos (nodeRepo public)) (view (rels (contains (in 1 (ancestors 1)) (out 2)) (subscribesTo (in 1) (out 1)) (overrides (in 1))) (birth (contains in 1)))) show all authors' content under each mirror
+    **** (skg (vnid 2x) subscribeeFolder)
+    ***** (skg (vnid 3y) node (gnid 32d5d1e1-12cd-4ad2-896f-30f4d7f992bd) (skgRepos (nodeRepo claude-public)) (view (rels (contains (out 3 (unintegrated 1))) (linksTo (in 2 (substantive 2))) (subscribesTo (in 1 (ancestors 2)) (out 1 (ancestors 2))) (overrides (out 1 (ancestors 2)))) (birth (subscribesTo in 2)) repoBoundary)) show all authors' content under each mirror
+    ****** (skg (vnid 4d) node (gnid d6c8f7ef-2302-44ef-9e35-9a82d25fee80) (skgRepos (nodeRepo public)) (overridesHere ca4de1f3-9096-433b-997e-40c912a0929e) (view (rels (contains (out 4)) (subscribesTo (out 1)) (overrides (out 1))) (birth (overrides out)) repoBoundary)) Clear enough to build, once you choose the three things below.
+    ...
+    **** (skg (vnid 2v) node (gnid 1f243a7c-fb96-4e3a-9a0b-314e9a0e08c1) (skgRepos (nodeRepo public)) (view (rels (contains (in 2 (ancestors 1))) (linksTo (in 2 (substantive 1)))) (birth (contains in 1)))) the idea
+    ...
+
+  I believe there should be a hiddenIn folder under the subscribee,
+  showing what the subscriber hides.
+contains:
+- fe686f62-bc6f-440d-964b-93ed426e0737
+subscribesTo:
+- fd1e69c4-b8ed-4c57-897c-6eb351f9221c
+overrides:
+- fd1e69c4-b8ed-4c57-897c-6eb351f9221c

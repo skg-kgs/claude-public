@@ -1,0 +1,10 @@
+title: Do merge them into 'forks', please.
+pid: 44bf8b5f-cf1c-4a72-b996-72d310d408bc
+body: |2-
+  Forker forks forkee.
+contains:
+- 2ca3e087-0ed0-4ed1-8c97-9169d19b12c7
+subscribesTo:
+- ca55ca94-bf83-4efa-915b-130ee11e874f
+overrides:
+- ca55ca94-bf83-4efa-915b-130ee11e874f

@@ -1,0 +1,6 @@
+title: Did you expect the subscribee's children that your note already contains, shown in a folder?
+pid: 220bed9d-76fc-4476-8f8f-511c2f64c0c4
+body: |2-
+  That would be a new folder, not hiddenIn: they are not hidden, they
+  are taken in. Recommended: no, since they already stand one level up,
+  under your note.
