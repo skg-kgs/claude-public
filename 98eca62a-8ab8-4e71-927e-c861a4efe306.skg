@@ -1,0 +1,13 @@
+title: TODO I think it has to be skgrepos, not authors,
+pid: 98eca62a-8ab8-4e71-927e-c861a4efe306
+body: |2-
+  because what if I have two forks of something, one private and one public?
+  I have to be able to choose either.
+  The forks-as-such can be ordered and deduplicated according to their order
+  in my skgconfig, but the chosen perspective is special.
+contains:
+- 03d4a1bb-d164-493c-be2f-570cb0e0fff0
+subscribesTo:
+- fbbd6603-df92-4c74-a432-012d15d945b6
+overrides:
+- fbbd6603-df92-4c74-a432-012d15d945b6

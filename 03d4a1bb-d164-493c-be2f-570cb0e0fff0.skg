@@ -1,0 +1,15 @@
+title: 'Taken: a perspective is a skgrepo. How I would build it; each part says what is built if you do not answer.'
+pid: 03d4a1bb-d164-493c-be2f-570cb0e0fff0
+body: |2-
+  #+begin_example
+    perspective 'personal-most':
+      a note's mirror in 'personal-most' stands in its place;
+      with none there, the mirror in the skgrepo your config lists first;
+      the others are in its forks folder, in your config's order.
+  #+end_example
+  A fresh view's perspective is its root note's home skgrepo: your own
+  when you open your note, Tracy's when you open hers. C-c v o cycles
+  through the skgrepos that hold a mirror of something in the view.
+  Your config lists your own skgrepos most public first; so after the
+  chosen one, your public fork outranks your private one. Built so
+  unless you say otherwise; nothing is planned until we are done.
