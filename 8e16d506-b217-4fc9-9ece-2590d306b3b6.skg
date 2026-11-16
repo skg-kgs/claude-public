@@ -1,0 +1,14 @@
+title: '2026-11-16, 17:50 UTC: The run is done: 71 commits, every suite green, every probe that failed now passes. What remains is the switch to the new code, which we do together.'
+pid: 8e16d506-b217-4fc9-9ece-2590d306b3b6
+body: |2-
+  The last fix pass mended the four faults plan 2's probes found: a
+  nested fork misread as a cut; a new mutual drawn as a pending
+  detachment in other views and other clients (a view the server draws
+  now takes each member's claim from the graph); a note moved under a
+  forkee or forker of yours, which was lost and now joins its content;
+  and the new names the review found untrue. The week's allowance stands
+  at 38%.
+  The switch, and the questions, are in my 17:20 message below; one of
+  those is replaced here.
+contains:
+- add8799d-7de6-41d9-821f-2443aeb059a9

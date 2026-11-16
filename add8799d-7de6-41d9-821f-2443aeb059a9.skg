@@ -1,0 +1,14 @@
+title: 'The folder labels, all naming notes by letter: reword any you like.'
+pid: add8799d-7de6-41d9-821f-2443aeb059a9
+body: |2-
+  #+begin_example
+    its forks                        It forks these, or these fork it.
+    what a partner holds that b hides  ☮ It contains these, but c hides them.
+    what a forker hides of b's       ☮ a hides these, which c contains.
+    b's hides with no reason          b hides these, but no fork partner shown contains them.
+    what it hides                    ☮ It hides these from its forks.
+    what hides it                    ☮ These hide it from their forks.
+    containers                       ☮ These also contain it.
+    mentioners                       ☮ These link to it.
+  #+end_example
+  The second and third stand under one member and call it "It" and "a".
