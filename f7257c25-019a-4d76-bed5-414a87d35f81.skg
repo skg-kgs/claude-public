@@ -1,0 +1,8 @@
+title: Do not restart your server, rebuild it, or M-x skg-reload yet.
+pid: f7257c25-019a-4d76-bed5-414a87d35f81
+body: |2-
+  Your server and mine still run the old binary on your old-format
+  notes. The new code refuses old-format notes, so the switch is one
+  step done together: stop both servers; you run
+  tools/migrate-forks-2026-11/migrate.py on your skgrepos, I on mine
+  (its README gives each command); both commit; rebuild; restart both.

@@ -1,0 +1,17 @@
+title: '2026-11-16, 17:20 UTC: Both plans are built and tested: 59 commits since 08:15. One fix pass is still running. Your notes are untouched; do not restart or reload until we migrate together.'
+pid: 31f046ac-7d9a-4370-afd8-445884ffccd5
+body: |2-
+  Plan 1 (one relation 'forks', mirrors by your skgrepo rule, one folder
+  'its forks', 'hides') took nine slices; plan 2 (forkers and forkees
+  shown alike, hides counting every fork partner, cuts from a forker)
+  took six. After each plan a review drove every agreed behavior against
+  a scratch server and checked the new names: plan 1's 34 probes found 3
+  faults, fixed; plan 2's 41 found 4, being fixed now. Every suite
+  passes after every slice. The record is TODO/every-mirror/progress.org.
+  It took nine hours, and the week's allowance went from 16% to 37%.
+  I let the reviews run without asking you; that cost about three of
+  the nine hours.
+contains:
+- f7257c25-019a-4d76-bed5-414a87d35f81
+- fc4594e0-52bb-4452-8c88-0a861f00f2f0
+- a02ebf7a-6745-42ad-94bc-7cdf466be5b0

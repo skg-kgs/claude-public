@@ -1,0 +1,5 @@
+title: Stop both servers before migrating, rather than only not saving through them?
+pid: fc4594e0-52bb-4452-8c88-0a861f00f2f0
+body: |2-
+  A server still running the old code would drop the forks and hides of
+  any migrated note saved through it. Recommended: stop both first.
