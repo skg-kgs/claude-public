@@ -1,0 +1,10 @@
+title: Yes. Also self-containment would be silly, and self-hide.
+pid: 2d29204f-157d-4172-a1b1-407773f9a7a3
+body: |2-
+  Self-link is okay though.
+contains:
+- d9db12ad-08d2-434b-88b8-1083aaf72d98
+subscribesTo:
+- 184350c5-9e94-40fd-a184-c0ea2a646a37
+overrides:
+- 184350c5-9e94-40fd-a184-c0ea2a646a37

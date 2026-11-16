@@ -1,0 +1,11 @@
+title: let's just go with hides
+pid: 635d22fd-8602-4f6d-a02a-f04c9cd69aae
+body: |2-
+  The five-character word.
+  (That reverses an earlier decision of mine, to my chagrin.)
+contains:
+- 7a250126-f38a-4c97-91cf-c64f3beb0556
+subscribesTo:
+- f885eace-de4a-4a65-8aea-1c8c8362c238
+overrides:
+- f885eace-de4a-4a65-8aea-1c8c8362c238
