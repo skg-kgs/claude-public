@@ -1,0 +1,7 @@
+title: The push script has never been run against GitHub itself.
+pid: ff07abfb-3060-40a0-88d2-fad12e8ff9d8
+body: |2-
+  It was exercised only against local bare repos, with a stand-in for
+  'gh': a first run, a re-run, a new specialist, a rename, and a
+  folder without its own '.git'. The first real run is yours, so read
+  what it prints.

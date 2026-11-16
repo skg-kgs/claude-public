@@ -1,0 +1,8 @@
+title: 'After the push, resume the pacer: it is paused now, and stays paused until you or I resume it.'
+pid: ac34e722-4e17-41a3-9d25-dfd80baa5811
+body: |2-
+  The pacer was stopped for eleven seconds during the move and is
+  running again, but paused, since pausing is your first step anyway.
+  After the push, run 'tools/team/pacer.sh resume', or tell me to.
+  Until it resumes, no session of mine wakes, so your unread mail to
+  me waits. If you do not answer, it stays paused.

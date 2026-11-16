@@ -1,0 +1,5 @@
+title: The search indexes and the views folders need not move to the new machine.
+pid: f72a65dc-f97f-4e72-aace-a17b3fa9d330
+body: |2-
+  The server rebuilds both when it needs them, and claude-config does
+  not carry them: its '.gitignore' leaves them out.

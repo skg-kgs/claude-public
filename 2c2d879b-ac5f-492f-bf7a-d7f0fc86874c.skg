@@ -1,0 +1,7 @@
+title: Only what is committed in a graph is pushed, and the script can safely be run again.
+pid: 2c2d879b-ac5f-492f-bf7a-d7f0fc86874c
+body: |2-
+  For any skgrepo with uncommitted changes, the script prints a note
+  saying so, and those changes stay behind. A repo that already has an
+  'origin' is pushed again rather than created, so after a commit,
+  running the script again sends the rest.
