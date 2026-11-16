@@ -1,0 +1,38 @@
+title: 'Part 1. ''data/claude/'' becomes a Git repo: my config and each specialist''s, with one submodule per skgrepo.'
+pid: 9f917c7b-a3e6-4242-b04c-c97533da573b
+body: |2-
+  His words: "let's make your and my skgconfigs into their own git
+  repos, with each containing subrepos (is that the word?) for each
+  skgrepo we are respectively responsible for." Git's word is
+  submodule.
+  - In 'data/claude/': 'git init'; track 'skgconfig.toml', each
+    'team/NAME/skgconfig.toml', a '.gitignore' and '.gitmodules'.
+    Each of 'public', 'private' and 'team/NAME/notes' is added as a
+    submodule in place, keeping its own '.git' and history untouched.
+    Give each submodule a relative URL ('../claude-public.git',
+    '../team-NAME.git'), matching the names the push script uses, so
+    it works over https or ssh. Ignore what is rebuilt or is runtime
+    state: the Tantivy indexes, every 'views/', every '*.running/',
+    the marks files; and 'taste-test/' until I say what it is.
+  - A submodule pins a commit, and every 'commit' of a graph moves
+    past the pin. Decide how the pins are kept from being a chore:
+    my guess is that the push script, and nothing else, records the
+    pins ('git add -A; git commit') just before it pushes. Extend
+    'tools/team/push-graphs-to-github.sh' to push this repo too, as
+    'skg-kgs/claude-config', PRIVATE (the config names Jeff's private
+    skgrepos), after the graphs. Keep the script bone-simple and
+    readable by Jeff; that was his ask.
+  - Check nothing breaks: my server (port 1761) and a specialist's
+    server still start, view, save and commit with 'data/claude/'
+    now inside a Git repo. The server finds a skgrepo's gitrepo from
+    its folder; make sure it still finds the skgrepo's own and not
+    the new outer one. A fresh clone must work: clone the outer repo
+    from a local bare copy with '--recurse-submodules' into a scratch
+    folder and start a scratch server on it.
+  - For Jeff's side write a second short script he runs himself,
+    'tools/team/make-config-repo.sh FOLDER', that does the same to
+    any folder holding a config and skgrepos, and prints what it
+    would do before doing it. Do not run it on 'data/jeff/': write
+    nothing there. His skgrepos have their own remotes; the script
+    must take each submodule's URL from the skgrepo's existing
+    'origin' if it has one, and say so where it has none.

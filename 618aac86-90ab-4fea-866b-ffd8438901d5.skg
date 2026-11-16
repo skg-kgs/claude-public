@@ -1,0 +1,31 @@
+title: Part 2. The pacer's files, the spending account and the ports move into the codebase, at 'tools/team-processing/'.
+pid: 618aac86-90ab-4fea-866b-ffd8438901d5
+body: |2-
+  His words: "Let's make these part of the skg codebase itself, at
+  tools/team-processing/": 'data/claude/pacer/' (the pace anchor and
+  log), 'data/claude/spending/', 'data/claude/team/ports'.
+  - Stop the pacer first ('tools/team/pacer.sh stop', and wait for
+    any running session to end); start it again from the new place
+    when everything passes, paused (leave 'PAUSE' in place: I resume
+    it).
+  - Move the files. Tracked in the code repo: the ports file and
+    the pace anchor. Untracked, by a '.gitignore' in that folder:
+    the pid, 'PAUSE', 'STOP', 'ALLOW', 'holds', 'mail_seen', each
+    'session.*.out', 'run.out', 'nohup.out', 'restart.out',
+    'jeff-files' and 'jeff-check.log'. The pacer's log and the
+    spending account's two '.tsv' files: untracked for now too, and
+    say so in the '.gitignore' with one line of why (they hold
+    session summaries that may name Jeff's notes; he decides).
+  - Change every path that names the old places: 'tools/team/pacer.sh',
+    'specialist.sh', 'spending_account.py', 'check_jeffs_files.py',
+    'public-leak-check.sh', their tests, 'bash/' scripts, docs, the
+    specialists' shared "working here" note and my own notes in
+    claude-public (search them through my server, port 1761, views
+    folder 'data/claude/views'; you may save to my graph for this,
+    touching only the paths), and the memory pointer file
+    'my-dot-claude/projects/-home-ubuntu-host/memory/claude-skg-graph-entry-point.md'.
+    Grep for the old paths when done; none should remain outside
+    Git history and old logs.
+  - 'data/claude/pacer/' is 104 MB. Say what makes it that big; if
+    it is old session output or the snapshot of Jeff's files, move
+    it as it is and say whether it could be pruned.

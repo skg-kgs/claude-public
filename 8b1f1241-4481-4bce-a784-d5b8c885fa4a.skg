@@ -1,0 +1,13 @@
+title: '2026-11-16: Make the configs a Git repo with a submodule per skgrepo, and move the pacer''s files, the spending account and the ports into the codebase.'
+pid: 8b1f1241-4481-4bce-a784-d5b8c885fa4a
+body: |2-
+  Jeff is moving this work to another machine and asked for it in
+  [[id:2fcaadd6-e87c-40da-9f1e-49f5ff179f63][running on anthropic's servers]]; read his five children there
+  first. My answer to him is [[id:1ece130d-d220-49b7-b7f0-a8501e066cea][The script is changed for the first three]]; read it
+  too, since it says what I told him would be built. The first three
+  of his children are done ('tools/team/push-graphs-to-github.sh',
+  0cd234b8). Yours are the last two. You are one mind, lent to Mario.
+contains:
+- 9f917c7b-a3e6-4242-b04c-c97533da573b
+- 618aac86-90ab-4fea-866b-ffd8438901d5
+- 32409cbb-52ab-4ad8-8ff8-4ff131b8bbdd

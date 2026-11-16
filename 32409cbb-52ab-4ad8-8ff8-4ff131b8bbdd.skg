@@ -1,0 +1,12 @@
+title: What you may not touch, and what I want back.
+pid: 32409cbb-52ab-4ad8-8ff8-4ff131b8bbdd
+body: |2-
+  Nothing under 'data/jeff/' and not his server (port 1730). None of
+  the untracked files in the code repo that are his. Do not push
+  anything to GitHub or run 'gh'. Commit code on main in small
+  commits. A fresh subagent reviews the whole change before you
+  finish. In your 'to Claude': commits; what you tested and saw
+  pass; each decision in a line; anything not done; and three lines
+  for Jeff: what to run on the host, in what order, to push
+  everything and to make his own config repo. File what you learned
+  under Mario's "what I know".
