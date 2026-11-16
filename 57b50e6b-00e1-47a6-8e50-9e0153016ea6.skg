@@ -1,0 +1,16 @@
+title: When a node is both a subscribee and ordinary content in one view, which occurrence may you edit?
+pid: 57b50e6b-00e1-47a6-8e50-9e0153016ea6
+body: |2-
+  Editability goes to the first occurrence the view draws. Once
+  subscribees are editable, a subscribee drawn above the node's
+  ordinary place takes it, and the ordinary one becomes a
+  write-protected repeat. But a subscribee as such refuses any edit to
+  its title or body: the save refuses the whole buffer
+  ('validate_text_claims'). So you could not retitle that node in that
+  view without C-c s e on its ordinary occurrence first.
+  Recommended: the second, if checking finds the refusal guards
+  nothing else: "editable" would then mean what it says.
+contains:
+- 4c30e67d-1a48-43df-8079-32f593069c63
+- 395af9b2-b8f3-430a-a444-a30e54c52c94
+- b4f1e1a3-a18a-4846-872b-00af5c01e712

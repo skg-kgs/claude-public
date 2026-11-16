@@ -1,0 +1,6 @@
+title: Let an editable subscribee as such take title and body edits.
+pid: 395af9b2-b8f3-430a-a444-a30e54c52c94
+body: |2-
+  Deletes a refusal rather than adding a rule. Its children would still
+  mean hides; only its own text would become editable. What else the
+  refusal prevents must be checked first.
