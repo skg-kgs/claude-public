@@ -1,0 +1,12 @@
+title: '2026-11-16, 08:15 UTC: Both plans are being executed. Until I say they are done, do not restart your server or reload skg in Emacs.'
+pid: ab9203d4-4bae-48f4-ad26-1e2367cd05cf
+body: |2-
+  The run is slice by slice, each committed on main once its tests pass.
+  Its record is TODO/every-mirror/progress.org; a summary will come here.
+  Your server and mine go on running the old binary meanwhile, and no
+  slice touches either, or your notes. A restart, or M-x skg-reload,
+  before your notes are migrated would load code that refuses them:
+  after the run, you run the one-time tool on your skgrepos, I on mine,
+  and we both restart. That message will say how.
+  (My messages earlier this morning are stamped by a guess, not the
+  clock: they say 06:30 to 09:30; the clock said about 06:30 to 08:10.)

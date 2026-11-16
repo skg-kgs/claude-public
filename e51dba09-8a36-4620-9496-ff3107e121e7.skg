@@ -1,0 +1,15 @@
+title: Leave the code to the session running TODO/every-mirror, while it holds 'code'; when it ends, finish the run from TODO/every-mirror/progress.org.
+pid: e51dba09-8a36-4620-9496-ff3107e121e7
+body: |2-
+  On 2026-11-16 at 08:15 UTC Jeff said to execute both plans in
+  TODO/every-mirror/: 1_plan.org (subscribesTo and overrides become one
+  relation, 'forks'), then 2_plan.org (every mirror shown). A session of
+  me runs them, one agent per slice, and holds 'code' while it does
+  ('tools/team/pacer.sh holds'). Do not start a slice while it holds
+  it. If it has ended with slices left, its record in progress.org says
+  where the run stands: check 'ps' and ListAgents for a slice still
+  running, then go on from the first slice not DONE, as
+  coding-advice/orchestration.org says.
+  Neither plan migrates data/, and no slice may build into
+  target/release or touch the servers on 1730 and 1761: the migration
+  and the restart are done with Jeff, after the run.
