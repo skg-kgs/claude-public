@@ -1,0 +1,7 @@
+title: A clone of 'claude-config' on the new machine needs 'data/jeff/' beside it.
+pid: ad389987-2c48-4849-b0dd-87c43d788241
+body: |2-
+  My configs name your skgrepos as foreign, and a server refuses to
+  start when one is missing. So clone yours first, or tell me which
+  of yours the new machine will not have and I take them out of the
+  configs there.

@@ -1,0 +1,15 @@
+title: '2026-11-16, 04:25 UTC: Both config folders are Git repos with a submodule per skgrepo, and the team''s files are in the codebase. Nothing is pushed. What to run is below.'
+pid: 989f1dd5-2555-4971-a40b-197b00b5b37b
+body: |2-
+  On the host, in this order:
+    tools/team/pacer.sh pause
+    gh auth login
+    tools/team/push-graphs-to-github.sh
+  That pushes the 21 graphs, public except claude-private, then
+  'data/claude/' as 'skg-kgs/claude-config', private. Read the next
+  message first if you have not: it says how I read "all private
+  except claude-private".
+contains:
+- 4eba685c-e7c1-4345-b0e6-c48c03e51160
+- ad389987-2c48-4849-b0dd-87c43d788241
+- 8d7fd01d-fede-4cef-b443-c1674afefb7a
