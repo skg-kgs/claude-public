@@ -1,0 +1,17 @@
+title: Clear enough to build, once you choose the three things below.
+pid: ca4de1f3-9096-433b-997e-40c912a0929e
+body: |2-
+  Half of it is built. A node shown editable already shows its
+  subscribees, with their content. What is new is the other half: its
+  subscribers, shown the same way. Today they appear only on C-c l s,
+  and under each its containers, not its content.
+
+  Two of your notes subscribe to my forks of them, so that you could
+  read my answers there. This would make that unnecessary.
+
+  Each choice below says what I build if you do not answer. The plan
+  follows your answers.
+contains:
+- a9c5bc78-84c0-463a-85fb-81502c63ee13
+- a100786c-a194-4479-b663-6c407e0d0ff7
+- 635b13b9-158f-49b3-9133-6a5d36865219

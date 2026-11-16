@@ -1,0 +1,16 @@
+title: Under a subscriber, show only what it adds to your node, and show that write-protected?
+pid: a9c5bc78-84c0-463a-85fb-81502c63ee13
+body: |2-
+  A fork starts as a copy of its original's content. Shown whole, a
+  fork of a note with thirty children shows thirty repeats and one new
+  child, and the new one is what you wanted to see. So under each
+  subscriber, show only the content your node does not contain, and,
+  in a folder, what it hides of yours. That is the subscribee rule
+  turned around: under a subscribee you see only what your node
+  neither contains nor hides.
+
+  Write-protected, because a list shown in part cannot be saved: the
+  save could not tell a child left out from a child deleted. To change
+  a subscriber, visit it.
+
+  If you do not answer: built this way.

@@ -1,0 +1,30 @@
+title: Merge subscribesTo and overrides into one relation, "forks", since they always come together?
+pid: 635b13b9-158f-49b3-9133-6a5d36865219
+body: |2-
+  Seeing every mirror does not by itself make override unnecessary.
+  Override decides which mirror stands in a note's place, and says
+  "this is a version of that". A bare subscription says only "show me
+  its content". If every subscriber stood in for its subscribee, your
+  notes that subscribe to my forks would stand in for my forks, and my
+  forks for your notes: a cycle.
+
+  But the two always come together. In every skgrepo my server reads
+  (about 47,000 files), 101 subscriptions come with a like-directed
+  override, and no override comes without one. Of the 3 subscriptions
+  without one, 2 are your notes subscribing to my forks: this feature,
+  done by hand. The third, 'cooking', subscribes to a node that none of
+  those skgrepos holds. Once this is built, nothing need subscribe
+  without overriding. Then the two are one relation, and an SO herald
+  would have nothing to tell apart. What is lost is subscribing to a
+  note only to collect its content, without it standing in for that
+  note, and nobody does that now.
+
+  The perspective your note describes, a view following one author's
+  forks, is already built: C-c v o.
+
+  Recommended: yes, but after the display, as its own change. It
+  changes the file format and every note with either relation, and the
+  display does not need it.
+
+  If you do not answer: the display is built, and the two relations
+  stay as they are.

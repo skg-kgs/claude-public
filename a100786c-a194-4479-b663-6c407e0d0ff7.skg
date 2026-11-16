@@ -1,0 +1,12 @@
+title: 'Draw subscribers wherever subscribees are drawn now: on each node shown editable, as far as the node budget reaches?'
+pid: a100786c-a194-4479-b663-6c407e0d0ff7
+body: |2-
+  Taken literally, "every time a node is displayed" includes repeats,
+  members of folders and chain nodes, and a view could grow without
+  end. Drawn only where a node is editable, each node gets them once.
+
+  Forks of the same note then meet. My fork shows your note as its
+  subscribee; your note, shown there, shows its subscribers; and so
+  Tracy's fork of it appears too.
+
+  If you do not answer: built this way.
