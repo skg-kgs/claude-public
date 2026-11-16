@@ -3,10 +3,3 @@ pid: 49aece1b-5778-4f9e-ab06-5e9331377ee2
 body: |2-
   What to tell each, with the commits and Sue's notes to read:
   [[id:c1d91497-53f9-4bbf-acdb-694b7cef3873][What to carry into Drew's and Terry's next missions]].
-  And tell Drew of f79b8a33, 2026-11-15, a throwaway subagent's at
-  Jeff's asking: in 'server/heralds.rs' the labels of the two folders
-  of what a subscriber hides are now several leaves each, the
-  subscriber named by its ancestor letter ('c' under a subscribee,
-  'b' in the subscribee folder) in a style of its own; 'docs/heralds.org'
-  says why, in the paragraph that begins "The labels of the two
-  folders of what a subscriber hides".

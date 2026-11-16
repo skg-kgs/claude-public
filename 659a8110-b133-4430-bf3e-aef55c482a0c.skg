@@ -1,0 +1,9 @@
+title: 'Search: what little is known. A query''s reserved characters are escaped before Tantivy parses it, the apostrophe and the backtick among them since b9f25c00.'
+pid: 659a8110-b133-4430-bf3e-aef55c482a0c
+body: |2-
+  True as of commit db470627 of the code repo, '/home/ubuntu/host'. No mind has surveyed
+  this part; this note holds one build's finding and should grow when one does.
+  'server/dbs/tantivy/escape.rs' escapes each character the query parser reserves. Until
+  2026-11-15 the apostrophe and the backtick were not among them, and 'search "Jeff's
+  taste"' ended in "Syntax Error". The test is 'test_search_finds_titles_with_apostrophes'
+  in 'tests/tantivy.rs'.
