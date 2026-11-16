@@ -1,0 +1,14 @@
+title: Under a note that forks yours, show what it hides of yours?
+pid: db502fe7-c8d0-43f6-98aa-aadec5027db4
+body: |2-
+  #+begin_example
+    - (me) x        // contains y, z
+    -- its forks
+    --- (you) x  Kb // forks mine and hides z; adds w
+    ---- w
+    ---- (folder) it hides these, which my x contains
+    ----- z
+  #+end_example
+  You said yes to this earlier; it now needs a folder of its own.
+  Recommended: yes, under what forks your note; under what your note
+  forks, its hides are the other note's business.

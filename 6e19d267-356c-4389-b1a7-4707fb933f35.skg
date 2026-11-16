@@ -1,0 +1,7 @@
+title: Rename 'hidesFromSubs' to 'hidesFromForks'?
+pid: 6e19d267-356c-4389-b1a7-4707fb933f35
+body: |2-
+  Once hides count against forks in both directions, "subs" misleads.
+  It is in 10 notes on disk (3 of mine, 7 of yours) and 133 source
+  files; the one-time tool that migrates the relation would rename the
+  key too. Recommended: yes, now, while everything is being renamed.

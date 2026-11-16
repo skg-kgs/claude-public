@@ -1,0 +1,16 @@
+title: 'In ''its forks'', a member that forks your note but that your note does not fork: what does deleting it do?'
+pid: 45a497ae-f77e-40dd-b9d0-33d36f2cb52d
+body: |2-
+  #+begin_example
+    - (me) x
+    -- its forks
+    --- (tracy) x   bK    // my x forks it: deleting it stops that
+    --- (sam) x     bKb   // mutual: deleting it stops my x forking it
+    --- (lee) x     Kb    // forks my x; my x does not fork it
+  #+end_example
+  Deleting Tracy's x: your note no longer forks it. Deleting Sam's: your
+  note no longer forks it, and it comes back, since it still forks
+  yours. Deleting Lee's: nothing your note can change; it comes back at
+  the save. Recommended: as described. The heralds are those that
+  exist today, read the other way: K before the b for "it forks this
+  one", after it for "this one forks it".

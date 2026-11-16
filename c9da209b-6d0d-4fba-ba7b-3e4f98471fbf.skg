@@ -1,0 +1,6 @@
+title: 'The diff view: one folder ''its forks changed'', its members marked by which way their fork changed?'
+pid: c9da209b-6d0d-4fba-ba7b-3e4f98471fbf
+body: |2-
+  The diff view draws each relation's two directions as two folders
+  today. One folder needs real changes there, more than a rename.
+  Recommended: yes, as one folder, to match the views.
