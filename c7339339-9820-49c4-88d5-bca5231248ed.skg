@@ -1,0 +1,10 @@
+title: 'Taken: what you keep anywhere in your graph is integrated, not hidden. Two questions.'
+pid: c7339339-9820-49c4-88d5-bca5231248ed
+body: |2-
+  So a hide is recorded only when you delete something from a fork
+  without keeping it in a note of yours. Moving it anywhere you own is
+  enough. The cut from a forker, built today, would follow: it makes
+  your note fork that one, and hides only what you keep nowhere.
+contains:
+- e4a251a9-a25b-4480-9971-681d6674dc72
+- 422ea459-6276-41d4-bb96-89db41c53396

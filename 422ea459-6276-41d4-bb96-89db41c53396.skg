@@ -1,0 +1,14 @@
+title: 'The folder of what you have integrated: write-protected, each member showing where you keep it?'
+pid: 422ea459-6276-41d4-bb96-89db41c53396
+body: |2-
+  #+begin_example
+    --- (you) x
+    ---- (folder) you hide these
+    ----- b
+    ---- (folder) you keep these elsewhere
+    ----- a
+    ------ (folder) these contain it
+    ------- (me) y
+  #+end_example
+  Recommended: yes. To stop keeping a, you remove it from y, and it
+  shows again under your x.

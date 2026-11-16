@@ -1,0 +1,26 @@
+title: Let's change how hide relationships are created.
+pid: c2da5178-cfe7-45ef-978a-5aa226af15e2
+body: |2-
+  Consider a graph like this:
+  #+begin_example
+    - (me) x
+    -- its forks
+    --- (you) x
+    ---- (you) a
+    - (me) y
+  #+end_example
+  If I move your a to my x *or* under my y, there is no need to create
+  a hide relationship. Skg can determine that it should hide my view of a
+  under my view of your x by recognizing that a is integrated into my graph:
+  it is contained by some node in my graph.
+  The hide relationship is only needed if I delete your a from under your x,
+  without making one of mine contain it.
+
+  Under your x I should see up to kinds of hide-related folders now:
+  Things I have hidden, and things I have integrated into my graph.
+contains:
+- c7339339-9820-49c4-88d5-bca5231248ed
+subscribesTo:
+- 56cbc94a-41ec-42a1-8933-3366490ac7df
+overrides:
+- 56cbc94a-41ec-42a1-8933-3366490ac7df

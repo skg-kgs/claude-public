@@ -1,0 +1,13 @@
+title: 'I read it so: wherever a family of mirrors stands, your own fork is the note you see and edit, and the others are in its forks folder. Even at the root of a view you opened on someone else''s note?'
+pid: 808e4ad2-2397-4f32-bb5b-10510a0b8cf7
+body: |2-
+  #+begin_example
+    you open a view of Tracy's t, and you have a fork r of it:
+    - (me) r              // your fork, in t's place, with its content
+    -- its forks
+    --- (tracy) t   bK    // shows what r neither holds nor hides
+  #+end_example
+  Today a view always shows, at its root, the note you opened; your
+  fork replaces it only below the root. Recommended: yes, the root too,
+  since you said you always see your own fork by default. C-c v o would
+  still show Tracy's view of it.

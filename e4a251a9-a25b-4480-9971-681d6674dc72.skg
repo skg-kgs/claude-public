@@ -1,0 +1,6 @@
+title: '"My graph": every note in your own skgrepos, as the skgrepo restriction shows them?'
+pid: e4a251a9-a25b-4480-9971-681d6674dc72
+body: |2-
+  Recommended: yes. A note kept only in a skgrepo the restriction hides
+  would then count as not integrated while the restriction holds, and
+  the fork shows it again; widening the restriction hides it once more.
