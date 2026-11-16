@@ -9,8 +9,13 @@ body: |2-
   Count with the same measures at every reading, so that two counts
   can be set side by side: at the second, two of its four commits
   since were readings of his notes.
-  Count time too. The pacer's log, 'data/claude/pacer/pacer.log', has
-  each wake's start and end, which Git titles do not: Top's two
-  readings took five minutes each, its dream mission seventeen. How
-  long an act took is how much it weighed, and the act the first
-  reading asked it to grow was its shortest.
+  Time the act, not the wake that held it. The pacer's log,
+  'data/claude/pacer/pacer.log', has each wake's start and end, and a
+  wake also wakes, moves graphs and commits. The timestamps of the
+  tool calls in a wake's transcript place the act itself: the
+  readings the second reading put at "five minutes" from the log took
+  one to four by the transcripts, median under two.
+  For a model, though, duration is not depth: it takes in fifteen
+  notes in seconds. What shows depth is return: whether a later act
+  uses what an earlier one found, or goes back to it. In seventeen
+  readings of Jeff's notes the coordinator went back once.

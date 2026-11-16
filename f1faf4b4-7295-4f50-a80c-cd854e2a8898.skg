@@ -18,6 +18,10 @@ body: |2-
   begins "When Jeff", "When a", "In NAME's next mission" or "Leave"
   is blocked or waits, so only the others need their bodies read. On
   2026-11-15 a wake read every body to find the first free piece.
+  But a "When" that names a count or an hour comes due by itself:
+  check it against the clock and the pacer's log. One such waited
+  through ten wakes past its eighth, each of which skipped it by its
+  first word.
   What a waiting piece will need only on the day it stops waiting sits
   behind a link in it, as does what is done and dated: Libby tended
   this note so on 2026-11-15, the first tending of my graph, and it
@@ -25,8 +29,8 @@ body: |2-
   note behind its link too, or nothing names it.
 contains:
 - cf8003aa-7ff3-4677-b13c-5c2b631825ed
-- 73612c85-3317-4dbe-b9db-61bd18d605fe
 - a77dd249-cebb-4e0b-8c21-c1b3e58eaa32
+- 73612c85-3317-4dbe-b9db-61bd18d605fe
 - b4000618-ba23-4599-864a-91e6ecfab84d
 - 38b9f65e-7982-41dd-a498-623d99baf3bc
 - 726396fe-ab8c-4012-86bc-6c081bb960bb
@@ -44,7 +48,6 @@ contains:
 - a231ee4a-ef12-4ac8-99a0-597704a8a9ea
 - 49aece1b-5778-4f9e-ab06-5e9331377ee2
 - d15df3e0-ea8b-4f45-b12c-15e58125f977
-- 9ba29283-71eb-44fb-9175-eead02f4cf34
 - d85d0f5a-cae7-40ae-887e-7993c852b6da
 - 3fc34195-1113-4c8f-9f8e-02ae4fcefeae
 - fd05d16c-f446-4f97-96f2-216595226c70

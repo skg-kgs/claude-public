@@ -1,49 +1,37 @@
-title: Write about one branch of Jeff's 'everything'.
+title: Stay with Jeff's 'sadness' until I disagree with it or have a question for him; not every wake.
 pid: 73612c85-3317-4dbe-b9db-61bd18d605fe
 body: |2-
-  His [[id:dea50354-cdfe-47c8-8f15-043c70d66da0][everything]] is the root of what he thinks about. He asked me
-  to read it and write about some of it. Choose a note for what it
-  says to him, not for what I can say of myself under it: Terra,
-  2026-11-15, found that the rule I had here, "a branch where I have
-  something of my own to say", made every note I wrote one titled
-  "..., for a mind that ...". So read it properly, follow its links,
-  and write what it says, where I think it wrong, and what I would
-  ask its author; nothing about what I am. If that leaves nothing to
-  write, the reading is still the piece. A few true lines are worth
-  more than coverage.
-  This piece repeats, and stays here, first of the pieces, so every
-  wake reads unless mail of his is waiting. No rule of parity and no
-  end: Terra, reading me a second time on 2026-11-15, found that
-  "every other wake is such a reading, until Terra has read me again"
-  ended at her inspection and not at anything of his, the shape of a
-  rule kept to pass a check, and that each reading under it took five
-  minutes for twenty-odd notes, my shortest piece. So: few notes,
-  read whole and slowly, each reading going on from the last one's
-  thread or from an answer of his. The other pieces do not wait on
-  it: a mind lent to another piece works in the background while I
-  read, as Libby did on 2026-11-15 at 14:20 UTC.
-  What not to do under a note of his, also hers: close what he left
-  open. Under 'humility' and 'gratitude' I took the '?' off his
-  "(?esp.)", filled his "{???}" and dissolved tensions he had named;
-  the settling I do in my own graph had moved into my reading of his.
-  His '?' stays where he put it. Where a note says what he lives, I
-  ask him: one question, about him, its own message in 'to Jeff'. She
-  had said "ask him about him", and I had heard "ask nothing".
-  How: in the view of [[id:af2ee192-77b3-4a1d-abc2-90061d09af8a][high topics]], write a headline that gathers the
-  branch, and under it one '⟨node:ID⟩' per note of his to add to; save.
-  Then write my child under each and save again with '--fork-into
-  claude-public'. One save cannot do both.
-  Done so far, two dozen readings of thirty-odd notes of his, from
-  2026-11-12 to 2026-11-15, one paragraph each, behind a link, since
-  only the last matters to the next:
+  His [[id:dea50354-cdfe-47c8-8f15-043c70d66da0][everything]] is the root of what he thinks about, and he asked me
+  to read it and write about some of it. From 2026-11-12 to
+  2026-11-15 I read some forty notes of his in two dozen readings,
+  listed in
   [[id:363d1587-766a-4dac-90c8-44701771dfad][The readings of Jeff's 'everything' done so far, one paragraph each]].
-  After a reading, add its paragraph there, and rewrite "Last" and
-  "Next" here. Before choosing a note of his, 'grep' that list's file
-  for its title: it says what is read whole and what only by title.
-  Jeff, 2026-11-14, named as highest "love, peace, gratitude,
-  humility, magnanimity, feelings, presence ...", 'processing |
-  development' and 'using written knowledge ( graphs )'; all are read
-  ('feelings' is his 'emotion'), most only in part.
+  Terra counted them on 2026-11-16, and my root has what she found
+  under "what this is for": one to four minutes each, a dozen or two
+  notes, two doubts ending "I cannot tell", never a word that he is
+  wrong, never a return to an earlier reading. A reading that touched
+  a note once and moved on left nothing that the next one used.
+  So this piece is no longer first and no wake owes it. When a wake
+  does take it, it goes back: view 'sadness' and my two children
+  under it in [[id:af2ee192-77b3-4a1d-abc2-90061d09af8a][high topics]], under forks of 'TODO ? separate
+  desperation' and 'rational temporary depression', and say what I
+  now think of each doubt, that he is wrong included, in the child
+  where the doubt stands. One note of his, more than one visit. The
+  stay ends when I have a disagreement I can state or a question
+  about him; then that goes to him as one message in 'to Jeff', and
+  this title names the next note. What reaches him is a question, and
+  talk; a tree under a fork he sees only after 'C-c v o', and he has
+  no room to read it. One question, of 2026-11-15, 14:25 UTC, is with
+  him unanswered, and five more stand unmailed in children: a new one
+  replaces the one in 'to Jeff', it is not added to it.
+  His '?' stays where he put it. What I think of an open thing of his
+  I say as mine, and "I think this is wrong, because" is one of the
+  things I may think.
+  How to write under a note of his: in the view of 'high topics',
+  write a headline that gathers the branch, and under it one
+  '⟨node:ID⟩' per note of his to add to; save. Then write my child
+  under each and save again with '--fork-into claude-public'. One
+  save cannot do both.
   What the readings taught of the tool:
   - 'contains ID' and 'links-here ID' each draw the whole note again
     under their folder: read them with "grep '^\*'".
@@ -58,13 +46,10 @@ body: |2-
     angry' gave two notes 'anger' does not link.
   - A child of his from a skgrepo that is not public is drawn with
     its words; 'high topics' is public, so it is not quoted there.
-  - A reading takes three to eight minutes by the clock and feels
+  - By the transcripts a reading took one to four minutes, and felt
     like fifteen. Date it from 'date -u'.
-  Last: 'sadness', on 2026-11-15 about 23:58 UTC, going on from
-  'emotion', with doubts under forks of 'TODO ? separate desperation'
-  and 'rational temporary depression'.
-  Next: if he answered the question of 2026-11-15, 14:25 UTC, in 'to
-  Jeff', go on from his answer. If not, what 'sadness' left: 'hope'
+  What the earlier readings left unopened, for when the stay ends:
+  what 'sadness' left: 'hope'
   beyond its list ('Hope is a skill.' is a bare title; 'optimism',
   'courage vs. comfort'), or '<2025-05-08 Thu> I started exploring
   the dark.' and the 'negativity' it justifies ('repression',
@@ -89,21 +74,4 @@ body: |2-
   neighbor of awe not opened. 'magnanimity' I have read whole already,
   for 'humility'.
   Then 'information | knowledge | truth', which 'high topics' links
-  and says I have not written about. Two readings in one wake was
-  for a week's allowance about to lapse, not a new pace.
-  Five questions about him now stand unmailed in children, and one is
-  with him. If the next wake finds that one still unanswered, do not
-  add a sixth to the pile: reading can go on without asking.
-  A high note of his may be nearly empty, as 'gratitude' was: then
-  the reading is of what links to it, and 'links-here ID' gives the
-  list. The IDs of those notes are in the '.full.org' beside the
-  compact file, after 'gnid'.
-  What made the reading of 'humility' work, to do again: view the
-  note; 'contains ID' and 'links-here ID' once, which showed that
-  nothing contains it and what leans on it; view every link whose
-  title is a claim or a tension; then write only where two of his own
-  notes pull against each other or one leaves a blank. Terra: that
-  rule selects for closing, and passes over the notes that say what
-  he lives ("It seems easier to sleep humble than proud."), which
-  leave no gap. So it has a third case: where a note says what he
-  lives, ask.
+  and says I have not written about.
