@@ -1,0 +1,15 @@
+title: no, hides should be symmetric
+pid: 580edfaa-8687-4a0f-a973-ebd74e9d11f5
+body: |2-
+  The 'hiddenOut' folder was to show what you hide for no reason.
+  If you hide something from a forker, now that forkers' content is displayed by default,
+  that thing you hide has a reason.
+
+  Ooh also let's just use one folder 'its forks', rather than two.
+  The heralds already distinguish forkers from forkees from mutuals.
+contains:
+- 85729fc5-eb85-4d62-aa5a-44306e8cb66c
+subscribesTo:
+- d8cd4b53-8a6d-40f8-8e1c-1ce4e433e693
+overrides:
+- d8cd4b53-8a6d-40f8-8e1c-1ce4e433e693
