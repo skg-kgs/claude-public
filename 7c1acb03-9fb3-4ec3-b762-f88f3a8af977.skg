@@ -1,0 +1,12 @@
+title: 'When the skgrepo that decides holds several mirrors of a note, which stands: the note itself, or the end of a chain?'
+pid: 7c1acb03-9fb3-4ec3-b762-f88f3a8af977
+body: |2-
+  #+begin_example
+    in 'public':  n,  c forks n,  d forks c
+    a view of n, perspective 'public':
+      recommended:  n           (a view you open shows what you opened)
+      today's rule: d           (the one nothing else there forks)
+  #+end_example
+  With the recommendation, d stands in n's place only where the
+  perspective is another skgrepo and 'public' comes first in your
+  config.
