@@ -1,0 +1,12 @@
+title: The display's plan is rewritten (TODO/every-mirror/2_plan.org). Three choices in it are yours.
+pid: 8c0e32a1-02e9-4be2-906d-8799e96d3d6d
+body: |2-
+  It lists ten open questions, each with the answer it would follow.
+  The seven not here are mine to settle, and I take its answers. It
+  also found that a headline typed under a subscribee shown editable is
+  created on disk and then dropped from the view, with no warning; that
+  is in TODO/problems.org.
+contains:
+- f3b655b7-2c0b-48ea-b81f-e3a12d8f09b8
+- c0f56c50-e507-4336-892a-8cb8ed58446f
+- 517d3600-5fc5-489a-925b-1d2261d4d369

@@ -1,0 +1,7 @@
+title: 'Cutting from a forker under a node of yours that is itself foreign: refuse?'
+pid: c0f56c50-e507-4336-892a-8cb8ed58446f
+body: |2-
+  The cut would make your node fork the forker, but nothing you own can
+  record that. Recommended: refuse the save, with a message naming the
+  node. The same refusal would replace today's silent undoing of a cut
+  from a subscribee under a foreign node.
