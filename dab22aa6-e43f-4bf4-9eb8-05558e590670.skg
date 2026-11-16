@@ -1,0 +1,16 @@
+title: '2026-11-16, 07:40 UTC: The merge into ''forks'' is planned. Four questions in it are yours; nothing runs until you say so.'
+pid: dab22aa6-e43f-4bf4-9eb8-05558e590670
+body: |2-
+  The plan is TODO/every-mirror/1_plan.org; you need not read it. Eight
+  slices: a one-time tool that rewrites each owner's notes to the new
+  relation; showing mirrors by your rule of the skgrepo list in place of
+  overrides; dropping the rules against two forks of one note and
+  against mutual forks; one relation, 'forks', everywhere; and the
+  renames. Each question says what is built if you do not answer.
+contains:
+- 43b59dfc-b4fa-4573-a82c-b6cadeca4065
+- 7a54b646-554f-4566-8eff-be58b9e4f606
+- e97f0afb-e238-4e14-ac8f-00e5459704a8
+- efd3c45f-ad95-4c94-a53a-be7e85b471ac
+- 39ae5247-5add-4546-b645-d61e3261b4e8
+- 4f83e11e-948f-45bb-8668-9fa0c5f39ecc

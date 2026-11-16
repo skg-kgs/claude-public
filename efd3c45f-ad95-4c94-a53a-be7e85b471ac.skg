@@ -1,0 +1,10 @@
+title: A note in the old format will stop the server from starting. Migrate everything at once?
+pid: efd3c45f-ad95-4c94-a53a-be7e85b471ac
+body: |2-
+  After the merge the server will refuse a file that still says
+  'subscribesTo' or 'overrides', in your skgrepos and mine alike, and
+  name each one. So the day it lands, you run the one-time tool on your
+  skgrepos (32 notes in 'public' change; 4 more that subscribe without
+  overriding become forks, 3 of them to my forks of your notes) and I on
+  mine, and we both restart. I never write in your skgrepos, so the
+  tool is yours to run. Recommended: yes, all at once.

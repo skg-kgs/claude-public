@@ -1,0 +1,2 @@
+title: A note may not fork itself; the save refuses it, and a merge of two notes drops a fork of itself.
+pid: f1e68065-8be8-4255-ae44-ce247595f1c4

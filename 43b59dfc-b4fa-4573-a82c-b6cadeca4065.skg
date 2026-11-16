@@ -1,0 +1,17 @@
+title: 'When two mirrors of a note are both yours, which one shows in its place: the more private, or the more public?'
+pid: 43b59dfc-b4fa-4573-a82c-b6cadeca4065
+body: |2-
+  Your rule ranks mirrors by "my list of skgrepos (my X, my Y, your X,
+  your Y)". Your skgrepos are listed most public first. Taken as listed,
+  a private fork of your own public note would stop showing in its
+  place, though today it does.
+  #+begin_example
+    your public x        // in 'public'
+    your private x       // in 'personal-most'; forks the public one
+    in a view of yours, where x stands as content:
+      today: the private x
+      by the list as it stands: the public x
+  #+end_example
+  Recommended: rank your own skgrepos most private first, then everyone
+  else's in the order of your config. A skgrepo restriction that hides
+  the private one still shows the public one.
