@@ -1,0 +1,22 @@
+title: That part you say is built isn't quite as built as you say.
+pid: f6673eda-40d5-4d2c-8246-2c943ac4d9b2
+body: |2-
+  When I visit [[id:32d5d1e1-12cd-4ad2-896f-30f4d7f992bd][show all authors' content under each mirror]],
+  I see this:
+  #+begin_example
+    * (skg (vnid 0a) node (gnid 32d5d1e1-12cd-4ad2-896f-30f4d7f992bd) (skgRepos (nodeRepo claude-public)) (view (rels (contains (out 3)) (subscribesTo (out 1)) (overrides (out 1))) repoBoundary)) show all authors' content under each mirror
+    ** (skg (vnid 0b) subscribeeFolder)
+    *** (skg (vnid 0c) node (gnid c02f05e8-4df2-4f40-b78b-0246957f3a2d) (skgRepos (nodeRepo public)) writeProtected (view (rels (contains (in 1) (out 2 (unintegrated 0))) (linksTo (in 1 (substantive 1))) (subscribesTo (in 1 (ancestors 2))) (overrides (in 1 (ancestors 2)))) (birth (subscribesTo in 2)) repoBoundary)) show all authors' content under each mirror
+    **** (skg (vnid 0d) node (gnid e4318db1-4216-4c5b-a889-21d767d155a6) (skgRepos (nodeRepo public)) writeProtected (view omittedBody (rels (contains (in 1) (out 1 (ancestors 1))) (linksTo (in 7 (substantive 7)))))) to do , definitely
+    ***** (skg (vnid 0e) node (gnid 96b1ca65-3afd-4840-8d84-a0642b1a1b4e) (skgRepos (nodeRepo public)) writeProtected (view omittedBody (rels (contains (out 7 (ancestors 1))) (linksTo (in 2 (substantive 1)))) (props (aliases 2) (flags 1)))) diffs in skg
+    ** (skg (vnid 0f) node (gnid 1f243a7c-fb96-4e3a-9a0b-314e9a0e08c1) (skgRepos (nodeRepo public)) (view (rels (contains (in 2 (ancestors 1)))) (birth (contains in 1)) repoBoundary)) the idea
+  #+end_example
+  Notice that the subscribee is write protected -- no content.
+  Also its containerward ancestry (the fourth and fifth nodes)
+  should be foldered and isn't; let's fix that too please.
+contains:
+- 2e34e141-3696-4029-be6c-e9ad179284ba
+subscribesTo:
+- 47d87556-5cfc-4426-883f-85130031aa7d
+overrides:
+- 47d87556-5cfc-4426-883f-85130031aa7d

@@ -1,0 +1,11 @@
+title: 'You are right: a subscribee is drawn write-protected, and shows its content only after C-c s e.'
+pid: 2e34e141-3696-4029-be6c-e9ad179284ba
+body: |2-
+  I read the docs, not the code. The rule is in
+  'drawn_occurrence_editability' (server/refresh/editability.rs): a
+  member of any folder is drawn write-protected, and the tests expect
+  it ('write-protected subscribee is bare leaf'). Its containers hang
+  under it unfoldered because every partner folder's member carries
+  its containerward chain that way. The plan will draw a subscribee
+  editable, unless it is a repeat, and put its containers in a
+  containers folder.
