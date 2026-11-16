@@ -1,0 +1,7 @@
+title: 'A forker or forkee already standing write-protected in your view: does it become editable only when you ask?'
+pid: 142ca393-f0fa-4889-9a71-538ea94ad73d
+body: |2-
+  A view keeps each headline as it stands until something asks for
+  more. So a member drawn write-protected before this is built stays so
+  until C-c s e on your note, or on it, or until you reopen the view.
+  If you do not answer: built this way.

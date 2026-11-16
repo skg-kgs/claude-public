@@ -1,0 +1,7 @@
+title: A hide of something only a forker contains will be listed twice. Accept that?
+pid: c9af9ac0-6f88-4cf7-8aa3-98755c2bae5c
+body: |2-
+  Your note's folder of hides that no forkee contains (the
+  hidden-outside folder) would list it, and so would that forker's
+  hiddenIn folder. Avoiding it means a new rule in the first folder.
+  If you do not answer: listed twice.
