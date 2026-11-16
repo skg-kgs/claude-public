@@ -1,0 +1,15 @@
+title: Let's show both forkers and forkees "editable" the same way.
+pid: 439805ab-14fd-4fc6-8ad8-088bd1dad254
+body: |2-
+  They are not editable, of course, if they are foreign nodes.
+  But content can be cut from either one, thereby hiding it.
+  If it is cut from a forker-as-such, that forker becomes a forkee, too.
+  An example of that is below.
+contains:
+- 89d14cfc-2062-408e-9a54-ad37c0c54b15
+- 16e8c3b6-47a0-4bb9-b1fa-88183ad3d1ff
+- 4e937847-1492-4763-b665-4f0b7bf21217
+subscribesTo:
+- 20760343-38f8-4808-91ed-7eace11de333
+overrides:
+- 20760343-38f8-4808-91ed-7eace11de333

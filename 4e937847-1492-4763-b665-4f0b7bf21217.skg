@@ -1,0 +1,12 @@
+title: Read; the merge into 'forks' now comes first, and the display's plan is being rewritten to follow it. Neither will run until you say so.
+pid: 4e937847-1492-4763-b665-4f0b7bf21217
+body: |2-
+  Cutting from a forker makes the fork mutual, and today two notes may
+  not override each other: an override cycle is refused. So the merge
+  has to settle mutual forks before the display can use them. The
+  merge will be TODO/every-mirror/1_plan.org; the display, rewritten
+  for forkers and forkees shown alike, TODO/every-mirror/2_plan.org.
+  This also settles the question I asked about which occurrence you may
+  edit: a forkee as such you own will take title and body edits.
+contains:
+- 5950a4c2-16ed-4b77-9487-407be2a40f5e
