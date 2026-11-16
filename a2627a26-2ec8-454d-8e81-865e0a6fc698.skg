@@ -1,0 +1,12 @@
+title: actually, let's disallow containing a subscribee
+pid: a2627a26-2ec8-454d-8e81-865e0a6fc698
+body: |2-
+  If node R forks E and also contains E, the user is confused.
+  You fork something when it is the same; containing it is like self-containment.
+  We should refuse the save.
+contains:
+- 7a33184d-f8dd-4bc2-b5b0-64fb1ceae167
+subscribesTo:
+- 28ff4e55-0d06-4f77-ba9a-56ebc8751be9
+overrides:
+- 28ff4e55-0d06-4f77-ba9a-56ebc8751be9

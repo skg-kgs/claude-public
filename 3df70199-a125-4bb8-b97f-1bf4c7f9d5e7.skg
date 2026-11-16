@@ -1,0 +1,6 @@
+title: '2026-11-16, 08:00 UTC: A note that contains what it forks will be refused; one question on the reverse, under your note saying so in ''in discussion''.'
+pid: 3df70199-a125-4bb8-b97f-1bf4c7f9d5e7
+body: |2-
+  Your note is 'actually, let's disallow containing a subscribee'; my
+  answer is a child of my fork of it (C-c v o to see it). Your "don't
+  unfold either thing under a repeat" is what the display's plan does.
