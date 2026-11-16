@@ -1,0 +1,6 @@
+title: Plan it, as a short plan 3, and run it?
+pid: b41e6242-7264-4953-a0d5-3ce3c2b0afc7
+body: |2-
+  Recommended: yes. It touches the forks folder's goal, the default
+  folders, the search buffer and their tests; the save stays as it is.
+  If you do not answer: nothing is built.

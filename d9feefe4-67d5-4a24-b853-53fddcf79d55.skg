@@ -1,0 +1,23 @@
+title: 'Yes, in this one place, and by a rule I recommended: every note shown editable draws its forks folder, and a member of a forks folder is shown editable, so it draws one too.'
+pid: d9feefe4-67d5-4a24-b853-53fddcf79d55
+body: |2-
+  That is how a sibling fork came to show: under my fork R, your N
+  stands in R's forks folder, and N's own forks folder shows Tracy's T,
+  and R again. With mirrors transitive, one flat folder can say it all.
+  What I would build:
+  #+begin_example
+    - (me) r
+    -- its forks
+    --- (you) n     bK     // r forks n
+    --- (tracy) t          // forks n; joined to r only through n
+    --- (lee) l     Kb     // forks r
+  #+end_example
+  A note's forks folder lists every mirror of it, each once: first what
+  it forks, then what forks it, then the rest of its family, nearest
+  first. A member of a forks folder draws no forks folder of its own
+  unless asked (C-c l f). The search buffer would do the same: one flat
+  folder under a hit, in place of the nested folders it opens today.
+contains:
+- 7468222e-7171-4937-8230-e53cb3a21f9b
+- 5f6130d6-9691-4384-aa76-34e132512b74
+- b41e6242-7264-4953-a0d5-3ce3c2b0afc7
