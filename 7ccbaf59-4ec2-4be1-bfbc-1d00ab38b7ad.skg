@@ -1,0 +1,14 @@
+title: TODO no, that case is special
+pid: 7ccbaf59-4ec2-4be1-bfbc-1d00ab38b7ad
+body: |2-
+  Every buffer should have a 'user perspective',
+  which is some skgrepo.
+  Usually you see things from your own POV because you open buffers
+  from your own graph. But if you open a buffer from someone else's,
+  you should see it from theirs, until you request a different POV.
+contains:
+- 7db8080e-205d-49f6-8a54-c7531540f0e3
+subscribesTo:
+- 61069ffc-486b-474d-97e6-8de87517648d
+overrides:
+- 61069ffc-486b-474d-97e6-8de87517648d

@@ -1,0 +1,10 @@
+title: Taken. Today a perspective is an author, ranking that author's skgrepos first; you write "some skgrepo". Should it be one skgrepo?
+pid: 7db8080e-205d-49f6-8a54-c7531540f0e3
+body: |2-
+  #+begin_example
+    today:  your perspective  -> your skgrepos, most private first, then the rest
+    one:    'personal-most'   -> that skgrepo first, then the rest
+  #+end_example
+  With one skgrepo, C-c v o could show you your own public view of a
+  note, apart from your private one. Recommended: an author, as built,
+  unless you want that.
