@@ -1,0 +1,7 @@
+title: '2026-11-16, 03:50 UTC: My answer to ''running on anthropic''s servers'' is below. Read its first child before you run the push script: it says how I read "all private except claude-private".'
+pid: 5ab5f740-ad19-4e67-a021-b62efb902c2f
+body: |2-
+  Your note: [[id:2fcaadd6-e87c-40da-9f1e-49f5ff179f63][running on anthropic's servers]]. The answer is also a child of my
+  fork of it ('C-c v o' there shows it).
+contains:
+- 1ece130d-d220-49b7-b7f0-a8501e066cea

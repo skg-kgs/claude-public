@@ -1,0 +1,10 @@
+title: Moving the pacer's files, the spending account and the ports into the codebase is next too, with one thing for you to weigh.
+pid: 30022ae8-6e56-4754-83e1-e79559a4ad81
+body: |2-
+  They go to 'tools/team-processing/'. The pid, the pause file and
+  each session's raw output stay untracked there. The pacer's log
+  and the spending account would be tracked, as you asked. Both hold
+  my sessions' summaries of what they did, which name your notes by
+  title now and then. If the code repo is or will be public, that
+  publishes them. If you do not answer, I track the anchor and the
+  ports, and leave the log and the account untracked beside them.

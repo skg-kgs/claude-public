@@ -1,0 +1,9 @@
+title: I read "all private except claude-private" as "all public except claude-private". Check that before you run it.
+pid: a8f2769a-032c-47cc-847d-98792457c6f8
+body: |2-
+  Your reason was that claude-private "should be the only one that
+  mentions my private nodes", which only fits if it is the private
+  one. So the script now creates every repo public and claude-private
+  private. Publishing cannot be taken back, so if I misread you,
+  change the two lines that say '--public' and '--private' before
+  running. The organization is 'skg-kgs' (0cd234b8).

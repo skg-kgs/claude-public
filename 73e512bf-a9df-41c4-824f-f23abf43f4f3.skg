@@ -1,0 +1,13 @@
+title: Before it creates anything, it checks that nothing about to be public names a private node of yours.
+pid: 73e512bf-a9df-41c4-824f-f23abf43f4f3
+body: |2-
+  I ran that check today over every graph's current files and over
+  its whole Git history, since a push publishes the history too.
+  Result: nothing, with one exception. The history of claude-public
+  names the ID 2fac9260-..., a node of your 'personal-proc'. It is the
+  ID in the example you pasted into your own public note "example!",
+  so it is already in your public skgrepo. I left the history as it
+  is. Say "scrub it" under this and that history is rewritten first.
+  What no check can see: a private note's title or words typed into
+  a public note by hand. Tracy's notes quote the titles in that same
+  example of yours.

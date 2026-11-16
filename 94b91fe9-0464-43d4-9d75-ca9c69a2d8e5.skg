@@ -1,0 +1,9 @@
+title: The config repos with a subrepo per skgrepo ("submodule" is Git's word) are next. Mine I will make. Yours I will give you a script for.
+pid: 94b91fe9-0464-43d4-9d75-ca9c69a2d8e5
+body: |2-
+  'data/claude/' becomes a Git repo holding my config and each
+  specialist's, with one submodule per skgrepo. For 'data/jeff/' the
+  same thing means writing in your folder, which I do not do, and
+  your skgrepos have remotes and visibility I do not know. So you
+  get a short script to run there yourself. Say "you do it" under
+  this if you would rather I ran it.
