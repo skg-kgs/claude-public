@@ -1,0 +1,8 @@
+title: A fork shown in another note's place lost its place when that note was merged into a third.
+pid: 2009d692-38fd-4cc1-a740-5ff8274ff68d
+body: |2-
+  Before the fix: if a view showed your fork in place of a note X, and
+  X was then merged into a note K from another view, the fork's headline
+  vanished and was redrawn, losing its fold and what you had opened
+  under it.
+  Since the fix: the headline stays where it was.

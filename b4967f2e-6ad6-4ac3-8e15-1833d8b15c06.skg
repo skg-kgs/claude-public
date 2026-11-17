@@ -1,0 +1,7 @@
+title: Merging two notes could leave the merged note listing one note twice.
+pid: b4967f2e-6ad6-4ac3-8e15-1833d8b15c06
+body: |2-
+  Before the fix: if the two notes named a third note by two of its
+  IDs, the merged note could contain it twice, fork it twice, or hide a
+  note it also contained.
+  Since the fix: the merged note lists each note once.

@@ -1,0 +1,7 @@
+title: Moving a hidden child back into your note's own content left it hidden.
+pid: e9aef3ed-6d03-4835-9351-04ddc19b544f
+body: |2-
+  Before the fix: if your note hid a child under an old ID, and you
+  moved that child into your note's content, skg kept the hide, and the
+  view then showed the child twice, once as content and once as hidden.
+  Since the fix: the move removes the hide.

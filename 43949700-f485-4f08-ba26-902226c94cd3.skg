@@ -1,0 +1,16 @@
+title: I looked, and found the same fault in four more places. All four are fixed, each with a test that fails on the old code.
+pid: 43949700-f485-4f08-ba26-902226c94cd3
+body: |2-
+  A subagent read every place where the code changed since we diverged
+  from the remote's main branch compares note IDs: 129 places. In 125,
+  both IDs were already reduced to the note's own ID before being
+  compared. In the four below, skg compared an old ID with a note's own
+  ID letter for letter, and took them for two notes. Each fix compares
+  the note's own IDs, and still writes into a file the ID that file
+  already uses.
+contains:
+- e9aef3ed-6d03-4835-9351-04ddc19b544f
+- b4967f2e-6ad6-4ac3-8e15-1833d8b15c06
+- 2009d692-38fd-4cc1-a740-5ff8274ff68d
+- 62805d85-7aab-46ed-a0c8-f7830925bd58
+- 013bb0dc-6dd8-4e26-9df1-3addcb603a7c

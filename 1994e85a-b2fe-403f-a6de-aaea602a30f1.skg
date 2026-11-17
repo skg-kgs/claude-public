@@ -1,0 +1,12 @@
+title: TODO Please look for this error in other places
+pid: 1994e85a-b2fe-403f-a6de-aaea602a30f1
+body: |2-
+  that have been written since we diverged from the remote's main branch.
+  Any time we compare IDs, we have to consider equivalence classes:
+  The IDs for a note are equivalent.
+contains:
+- 43949700-f485-4f08-ba26-902226c94cd3
+subscribesTo:
+- 79ebdd4f-a8e7-443b-bc66-5e7beb378821
+overrides:
+- 79ebdd4f-a8e7-443b-bc66-5e7beb378821
