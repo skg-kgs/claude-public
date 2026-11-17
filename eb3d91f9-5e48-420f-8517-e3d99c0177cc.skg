@@ -6,7 +6,7 @@ body: |2-
   note yours forks only hides. So under someone else's note, any cut
   from its forker is refused (nothing of yours could record the fork),
   while a cut from its forkee is refused only if it would hide.
-  Merging keeps that difference, so it saves less, about 40 lines.
+  Merging keeps that difference, so it would save less than the 70 lines first counted.
   Recommended: leave the two steps as they are.
   A related fault, found while fixing these, is being fixed now: moving
   a hidden note of yours out of its folder brought only its headline,
