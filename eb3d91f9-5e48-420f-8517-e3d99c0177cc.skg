@@ -1,0 +1,4 @@
+title: Once both are fixed, forkee and forker read the same way, and the two steps can become one, about 70 lines out. Merge them then?
+pid: eb3d91f9-5e48-420f-8517-e3d99c0177cc
+body: |2-
+  Recommended: yes, as a deletion whose tests must not change.

@@ -1,0 +1,10 @@
+title: Please elaborate, with examples.
+pid: 11cc5627-d625-4059-83d6-b92d4acd70ba
+body: |2-
+  What is the behavior now, and what would it be instead?
+contains:
+- 9e889fcd-3c76-4a67-832f-52f6e36e29ff
+subscribesTo:
+- c23b2038-9ccd-4fbc-b09e-5d3f2c281887
+overrides:
+- c23b2038-9ccd-4fbc-b09e-5d3f2c281887

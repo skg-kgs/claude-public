@@ -1,0 +1,15 @@
+title: A note you type into 'its forks' has everything you did not retype under it hidden.
+pid: a1a4fe6d-425c-4c83-8af9-0e3fdd560e3d
+body: |2-
+  #+begin_example
+    - (me) n
+    -- its forks
+    --- (me) e             typed in; e's file: a, b, c
+    ---- a
+    ---- c
+    ---- d                 new
+  #+end_example
+  Now: n forks e, e gains d, and n hides b. Typed with no children, all
+  of e is hidden. You never saw b, so you did not dismiss it.
+  Fixed: only what the view drew under a member can be cut from it;
+  here n forks e, e gains d, and nothing is hidden.

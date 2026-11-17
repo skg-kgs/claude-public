@@ -1,0 +1,17 @@
+title: A forkee's child named by an old ID is hidden by a save that changes nothing.
+pid: 0ec62d81-4da4-47f6-a512-ec861919ab78
+body: |2-
+  After two notes merge, k takes over m's ID as an extra one, but your
+  forkee's file still lists m. The view shows k:
+  #+begin_example
+    - (me) n               save it unchanged
+    -- its forks
+    --- (you) f            f's file: m, j
+    ---- k                 shown for m
+    ---- j
+  #+end_example
+  Now: n's file gains "hides: m", and k moves into f's folder of what n
+  hides; moving it back out does nothing, so only editing n's file
+  undoes it. The forkee step compares IDs letter for letter; the forker
+  step already resolves old IDs, so a forker is spared.
+  Fixed: the forkee step resolves them too; the save hides nothing.
