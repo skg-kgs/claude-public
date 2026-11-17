@@ -8,7 +8,11 @@ body: |2-
   while a cut from its forkee is refused only if it would hide.
   Merging keeps that difference, so it would save less than the 70 lines first counted.
   Recommended: leave the two steps as they are.
-  A related fault, found while fixing these, is being fixed now: moving
-  a hidden note of yours out of its folder brought only its headline,
-  since the folder does not draw its content, and the save then emptied
-  it.
+  A related fault, found while fixing these, is fixed: a member of a
+  forks folder shows only part of its content, so moving it out of the
+  folder made the save take that part for the whole and drop the rest.
+  Each such member now carries a mark, 'contentInPart', which survives
+  the move; a save reads its title and body there, never its children,
+  and the redraw shows its content whole. One old gap remains, in
+  TODO/problems.org: a line whose 'writeProtected' mark you remove by
+  hand, then move, can still lose its children.
