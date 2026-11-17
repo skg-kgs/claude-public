@@ -3,7 +3,3 @@ pid: 93d4e8c3-b07e-4bbd-8286-8205a7354263
 contains:
 - 712e0892-223b-4bdb-9e62-034b1b183d4c
 - a99001dd-c21a-40a7-914e-798d4e6fe60d
-subscribesTo:
-- e0fe01b3-1c13-4e08-8f71-f1a9029493ac
-overrides:
-- e0fe01b3-1c13-4e08-8f71-f1a9029493ac
