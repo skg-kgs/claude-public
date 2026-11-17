@@ -1,0 +1,19 @@
+title: 'Done: 528 lines out of server/ (274 code, 254 comments), with nothing a user sees changed. It was not enough: the server is still 1,547 lines above where it began.'
+pid: a99001dd-c21a-40a7-914e-798d4e6fe60d
+body: |2-
+  #+begin_example
+    server/*.rs        total    code    comments
+    before plan 1     52,375  42,454     9,921
+    after plan 3      54,450  43,752    10,698
+    after plan 4      53,922  43,478    10,444
+  #+end_example
+  Out: functions nothing called; forkee and forker read by one signal in
+  the save, not two; folder goals that restated one another; aliases;
+  copied test helpers; comments that restated code. Every suite passed
+  after each of seven slices, with no test's expectation changed. The
+  rest would change what you see, so each waits on a word from you.
+contains:
+- 48ba5c74-1cf3-4681-ac8d-cba5f7d6e01e
+- d064fa15-9421-45c0-8e43-331dec7cded5
+- fff1571d-4c40-4591-96dd-2038d1ae0265
+- b612a816-ec30-4185-826a-01f28ea1c4a3

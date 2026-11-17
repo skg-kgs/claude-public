@@ -1,0 +1,6 @@
+title: Break a tie among mirrors in one skgrepo by the least ID, after "the note itself"? About 39 lines.
+pid: 48ba5c74-1cf3-4681-ac8d-cba5f7d6e01e
+body: |2-
+  An owned chain kept in one skgrepo, other than the note's, would show
+  an arbitrary link of it, not its end. You said any choice will do.
+  Recommended: yes.

@@ -1,0 +1,6 @@
+title: Read forkees and forkers in one save step, not two? About 70 lines.
+pid: fff1571d-4c40-4591-96dd-2038d1ae0265
+body: |2-
+  Two odd cases would read differently: a child named by an extra ID,
+  and a fork the view shows before the graph records it. Recommended:
+  no; the cases are rare and the risk is to your notes.
