@@ -1,4 +1,14 @@
-title: Once both are fixed, forkee and forker read the same way, and the two steps can become one, about 70 lines out. Merge them then?
+title: 'Both are fixed (no test''s expectation changed). Merging the two steps would still not be pure deletion: should a cut from a forker as such go on making your note fork it?'
 pid: eb3d91f9-5e48-420f-8517-e3d99c0177cc
 body: |2-
-  Recommended: yes, as a deletion whose tests must not change.
+  Now both steps read every member the same way, but for roles. A cut
+  from a note that forks yours makes your note fork it; a cut from a
+  note yours forks only hides. So under someone else's note, any cut
+  from its forker is refused (nothing of yours could record the fork),
+  while a cut from its forkee is refused only if it would hide.
+  Merging keeps that difference, so it saves less, about 40 lines.
+  Recommended: leave the two steps as they are.
+  A related fault, found while fixing these, is being fixed now: moving
+  a hidden note of yours out of its folder brought only its headline,
+  since the folder does not draw its content, and the save then emptied
+  it.
