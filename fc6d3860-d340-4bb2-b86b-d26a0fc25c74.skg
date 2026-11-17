@@ -1,0 +1,27 @@
+title: 'Rewritten: a save that changed nothing could make your note hide a child of a note it forks. That was a fault; I fixed it on 2026-11-17.'
+pid: fc6d3860-d340-4bb2-b86b-d26a0fc25c74
+body: |2-
+  In this example your note N forks Tracy's note F. F's file lists two
+  children of F by their IDs, m and j. Some time ago a user merged the
+  note m into another note, k. Since that merge k carries both IDs, k
+  and m, but F's file still lists m.
+  #+begin_example
+    - (yours) N
+    -- its forks
+    --- (Tracy's) F       F's file lists the children m and j
+    ---- k                the view shows k, which now carries the ID m
+    ---- j
+  #+end_example
+  Before the fix, when you opened N's view and saved it without
+  changing anything, skg wrote "hides: m" into N's file. From then on
+  the view showed k inside the folder of children that N hides in F.
+  If you moved k back out of that folder and saved, skg did nothing, so
+  only an edit of N's file by hand could remove the hide. The cause:
+  the part of the save that reads the notes your note forks compared
+  the ID m from F's file with the ID k from your view, and took them for
+  two different notes.
+  Since the fix, that part of the save treats every ID a note carries
+  as the same note. Saving N's view unchanged writes nothing, and moving
+  a hidden child out of that folder makes N stop hiding it.
+  None of your notes was touched: your server still runs the code from
+  before these plans.

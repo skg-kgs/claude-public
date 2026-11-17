@@ -1,0 +1,18 @@
+title: 'A picture: what "under someone else''s note" meant.'
+pid: 5ec1b8e4-bc7b-47e8-8797-bb55f8dabc58
+body: |2-
+  #+begin_example
+    - (Tracy's) T           the view's root; you do not own T
+    -- its forks
+    --- (Sam's) S    bK     T forks S
+    ---- s1
+    --- (Lee's) L    Kb     L forks T
+    ---- l1
+  #+end_example
+  "Under someone else's note" meant inside the forks folder of a note
+  you do not own, like Tracy's T here. If you cut s1 from Sam's S,
+  skg would have to make T hide s1, and you cannot write to T, so skg
+  refuses, unless one of your own notes already contains s1, in which
+  case skg needs no hide and the cut changes nothing. If you cut l1 from
+  Lee's L, skg would have to make T fork L as well as hide l1, so skg
+  always refuses that cut.

@@ -1,0 +1,25 @@
+title: 'Rewritten: typing a note into a forks folder made skg hide that note''s children, though you had never seen them. That was a fault; I fixed it on 2026-11-17.'
+pid: bb528181-2052-4dbc-83b4-a8c49c5c9288
+body: |2-
+  In this example your note E contains three children, a, b and c.
+  You want your note N to fork E, so you type E's headline into N's
+  forks folder. Under it you type a, c and a new child d, but not b.
+  #+begin_example
+    - (yours) N
+    -- its forks
+    --- (yours) E         you typed this; E's file lists a, b and c
+    ---- a                you typed this
+    ---- c                you typed this
+    ---- d                you typed this; d is new
+  #+end_example
+  Before the fix, when you saved, skg made N fork E, added d to E's
+  children, and also wrote "hides: b" into N's file. skg treated all of
+  E's children as though the view had shown them to you, so it read the
+  absence of b as your removing b. If you typed E with nothing under it,
+  skg made N hide every child of E.
+  That was wrong because the view had never shown you E's children, so
+  you could not have chosen to remove any of them.
+  Since the fix, skg reads a missing child as removed only if the view
+  showed that child under that note before the save. In this example
+  skg now makes N fork E and adds d to E's children, and it hides
+  nothing.

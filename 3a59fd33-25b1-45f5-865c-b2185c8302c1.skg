@@ -1,0 +1,12 @@
+title: '"Both steps" meant two parts of skg''s code. I recommend leaving them as they are.'
+pid: 3a59fd33-25b1-45f5-865c-b2185c8302c1
+body: |2-
+  When you save a view, skg reads what you did under the members of a
+  forks folder in two separate parts of its code: one part handles the
+  notes your note forks, and the other handles the notes that fork your
+  note or that are its mirrors more distantly. I had asked whether to
+  merge the two parts into one, to delete code. Since today's fixes the
+  two parts read your edits the same way, except in the one case my
+  other two answers here describe, which a merged part would have to
+  keep. So merging would delete fewer lines than the 70 I first
+  estimated, and I recommend leaving the two parts as they are.

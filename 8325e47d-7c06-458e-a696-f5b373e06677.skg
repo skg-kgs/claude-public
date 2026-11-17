@@ -1,0 +1,19 @@
+title: In writing about a change, name every note before you use it, give every verb its subject and object, and label what skg did before, what it does now, and what you propose.
+pid: 8325e47d-7c06-458e-a696-f5b373e06677
+body: |2-
+  On 2026-11-17 Jeff could not read three of my explanations of faults
+  I had found and fixed. They went wrong in four ways. They used names
+  that nothing had introduced: notes called k, m and n, and phrases
+  from the code such as "both steps" and "under someone else's note".
+  They mixed what skg did before a fix, what it does now, and what I
+  proposed, under labels like "Now:" that could mean any of the three.
+  They dropped subjects and objects, as in "Fixed: the forkee step
+  resolves them too". And their pictures stood without sentences to
+  read them by.
+  So introduce each note by its owner and its relation to the others
+  before using its name. Write a fault as "Before the fix, skg did X",
+  "Since the fix, skg does Y", and a proposal as "I propose Z". Give
+  each verb its subject and, if it takes one, its object. Say in the
+  user's words what a part of the code does before naming it in the
+  code's words, if you name it at all. And explain each picture in
+  sentences.

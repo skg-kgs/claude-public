@@ -1,0 +1,11 @@
+title: You are right that skg can record nothing in a note you do not own. The hide would be recorded not in the forker but in the note whose forks folder you edit; when that note is not yours either, skg refuses.
+pid: 5ee007aa-2d54-4a7e-a2e8-ddbb9f57eb79
+body: |2-
+  My sentence was about a cut inside the forks folder of a note that
+  someone else owns. Every cut there would have to be recorded in that
+  note. A cut from one of the notes it forks would make it hide the
+  child, so skg refuses that cut, unless one of your own notes already
+  contains the child, in which case no hide is needed and the cut
+  changes nothing. A cut from a note that forks it would make it fork
+  that note as well, so skg always refuses that cut. My next answer
+  draws this.

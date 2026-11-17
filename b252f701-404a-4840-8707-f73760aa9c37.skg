@@ -1,0 +1,10 @@
+title: when you say "while a cut from its forkee is refused only if it would hide"
+pid: b252f701-404a-4840-8707-f73760aa9c37
+body: |2-
+  how could the cut hide, if I don't own the forker?
+contains:
+- 5ee007aa-2d54-4a7e-a2e8-ddbb9f57eb79
+subscribesTo:
+- 7aedd9f0-6c09-4c74-9552-edb9432e53cb
+overrides:
+- 7aedd9f0-6c09-4c74-9552-edb9432e53cb
