@@ -6,7 +6,5 @@ body: |2-
   Take notes about how this went awry and add them to Libby's instructions.
 contains:
 - fc6d3860-d340-4bb2-b86b-d26a0fc25c74
-subscribesTo:
-- 12037a77-bf8a-469d-8f89-d08b970f171d
-overrides:
+forks:
 - 12037a77-bf8a-469d-8f89-d08b970f171d

@@ -4,7 +4,5 @@ body: |2-
   What is the behavior now, and what would it be instead?
 contains:
 - 9e889fcd-3c76-4a67-832f-52f6e36e29ff
-subscribesTo:
-- c23b2038-9ccd-4fbc-b09e-5d3f2c281887
-overrides:
+forks:
 - c23b2038-9ccd-4fbc-b09e-5d3f2c281887

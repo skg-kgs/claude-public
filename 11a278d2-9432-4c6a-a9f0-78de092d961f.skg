@@ -6,7 +6,5 @@ body: |2-
     and to be so helped.
 contains:
 - 0fba7978-6c33-4625-af13-a328223a246f
-subscribesTo:
-- b0ee873b-f076-4c7e-a1e1-8aa03bdaee35
-overrides:
+forks:
 - b0ee873b-f076-4c7e-a1e1-8aa03bdaee35

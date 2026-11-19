@@ -6,7 +6,5 @@ body: |2-
     https://en.wikipedia.org/wiki/Learned_optimism
 contains:
 - ad88d7b7-2e5a-4170-9a99-f1b7ccd4a52e
-subscribesTo:
-- 39cf29f5-d7b2-415b-ace0-1b8f878df8df
-overrides:
+forks:
 - 39cf29f5-d7b2-415b-ace0-1b8f878df8df

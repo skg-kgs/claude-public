@@ -4,7 +4,5 @@ contains:
 - b55ab4bf-b18b-4d9b-89bf-95b20ea83dee
 - 4302f3fd-62fd-470a-a411-4604c377b936
 - 5811d28d-6e3c-4762-8502-e6987718621e
-subscribesTo:
-- 1c20cf53-6b7b-4757-a08f-68ce5c7cb2d3
-overrides:
+forks:
 - 1c20cf53-6b7b-4757-a08f-68ce5c7cb2d3

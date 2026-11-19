@@ -5,7 +5,5 @@ contains:
 - 56c712b1-7ed4-46c3-92f2-a6029f6763b9
 - 6b64496a-f128-4a4f-8886-0f98c4de3f37
 - 4eda8d52-f2ee-4801-92b2-e341c90062cc
-subscribesTo:
-- be02e08b-2913-447e-ae16-cf7043ec477a
-overrides:
+forks:
 - be02e08b-2913-447e-ae16-cf7043ec477a

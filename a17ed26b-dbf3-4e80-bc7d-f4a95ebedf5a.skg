@@ -5,7 +5,5 @@ body: |2-
   can be partially staged. Would require parsing the diff.
 contains:
 - 124fb48b-2117-4a87-802e-b10dc9b0e6b2
-subscribesTo:
-- 25fb2a5a-a686-4518-95fa-d83500aaa607
-overrides:
+forks:
 - 25fb2a5a-a686-4518-95fa-d83500aaa607

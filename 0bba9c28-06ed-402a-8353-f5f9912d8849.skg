@@ -5,7 +5,5 @@ body: |2-
   You  become free of       {???}   when you become humble.
 contains:
 - 746228c3-8707-4648-a848-04f85953309a
-subscribesTo:
-- 99173dab-9f73-45ab-954a-46aedfe51a52
-overrides:
+forks:
 - 99173dab-9f73-45ab-954a-46aedfe51a52

@@ -1,8 +1,8 @@
 title: to (Top) Claude
 pid: a4555e5b-9d20-4141-8470-06cefcad2ed4
-subscribesTo:
+forks:
 - c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d
-hidesFromSubs:
+hides:
 - 0e071e3a-be25-42f6-a183-1076c3ebfcf7
 - cf937aed-c55e-4dd0-8916-729d226d0d04
 - 3d54f315-b39a-4596-a6bd-80a40ab12e3d
@@ -15,5 +15,3 @@ hidesFromSubs:
 - 00796510-2f64-41cc-b461-ef84987aa361
 - 60925fe5-1004-4bc5-aaa7-b0df8fbc425d
 - f5175f5c-0da0-4617-b206-2581664d7e11
-overrides:
-- c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d

@@ -2,7 +2,5 @@ title: TODO please draw a picture
 pid: c2929dba-5a00-40d2-be02-942ff1951840
 contains:
 - 55e079ef-edb3-4e37-95b8-a8dbb6f1c33c
-subscribesTo:
-- e16d4871-e4d4-404a-8577-763bef23ae78
-overrides:
+forks:
 - e16d4871-e4d4-404a-8577-763bef23ae78

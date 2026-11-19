@@ -4,7 +4,5 @@ body: |2-
   Hurry! Before you die!
 contains:
 - f6a2c966-b801-41ae-bd95-ae87416e09ea
-subscribesTo:
-- 5e99170f-6c38-4705-bf3d-1b2cb9b95123
-overrides:
+forks:
 - 5e99170f-6c38-4705-bf3d-1b2cb9b95123

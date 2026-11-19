@@ -5,7 +5,5 @@ body: |2-
   (That reverses an earlier decision of mine, to my chagrin.)
 contains:
 - 7a250126-f38a-4c97-91cf-c64f3beb0556
-subscribesTo:
-- f885eace-de4a-4a65-8aea-1c8c8362c238
-overrides:
+forks:
 - f885eace-de4a-4a65-8aea-1c8c8362c238

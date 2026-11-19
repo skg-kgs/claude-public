@@ -3,7 +3,5 @@ pid: 81200460-7067-4575-9b61-adc1ec5fae39
 contains:
 - a44a6948-d8c9-462c-b2e7-af19e2767fac
 - f0e79229-7ed3-4c2e-9278-acdf4277b69e
-subscribesTo:
-- 858021f5-8474-4490-b30e-371159e35db6
-overrides:
+forks:
 - 858021f5-8474-4490-b30e-371159e35db6

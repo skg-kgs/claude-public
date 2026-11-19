@@ -6,7 +6,5 @@ body: |2-
   The IDs for a note are equivalent.
 contains:
 - 43949700-f485-4f08-ba26-902226c94cd3
-subscribesTo:
-- 79ebdd4f-a8e7-443b-bc66-5e7beb378821
-overrides:
+forks:
 - 79ebdd4f-a8e7-443b-bc66-5e7beb378821

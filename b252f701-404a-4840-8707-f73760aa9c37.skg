@@ -4,7 +4,5 @@ body: |2-
   how could the cut hide, if I don't own the forker?
 contains:
 - 5ee007aa-2d54-4a7e-a2e8-ddbb9f57eb79
-subscribesTo:
-- 7aedd9f0-6c09-4c74-9552-edb9432e53cb
-overrides:
+forks:
 - 7aedd9f0-6c09-4c74-9552-edb9432e53cb

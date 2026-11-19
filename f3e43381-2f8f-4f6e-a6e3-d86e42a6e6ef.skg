@@ -2,7 +2,5 @@ title: See how _ will outlive you.
 pid: f3e43381-2f8f-4f6e-a6e3-d86e42a6e6ef
 contains:
 - 4cf97fe5-2886-4efb-9c74-864108205020
-subscribesTo:
-- 458f53a7-2dc6-4dfb-8443-a8831b3cbfa9
-overrides:
+forks:
 - 458f53a7-2dc6-4dfb-8443-a8831b3cbfa9

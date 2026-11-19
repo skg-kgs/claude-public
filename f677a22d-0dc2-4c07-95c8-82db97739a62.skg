@@ -10,10 +10,8 @@ contains:
 - fe4c5cb5-62b4-483d-be70-46b813af7505
 - c7f81380-197e-4ce8-9813-e722b42e0d89
 - 969510aa-da4e-499a-b083-1a37c187167e
-subscribesTo:
+forks:
 - 703f5a82-d948-431f-985c-4db8132bc504
-hidesFromSubs:
+hides:
 - 37ee7b57-e875-41b3-a697-878ab79bec02
 - 78c478ae-94fe-4081-b37c-0fb955ebb1eb
-overrides:
-- 703f5a82-d948-431f-985c-4db8132bc504

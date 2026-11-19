@@ -6,7 +6,5 @@ body: |2-
     (Annealed: less flexible each time.)
 contains:
 - 66f85110-26c4-4ec9-ada7-8398acdf43e3
-subscribesTo:
-- b6fb8673-1e25-49bb-9628-ebd409182e84
-overrides:
+forks:
 - b6fb8673-1e25-49bb-9628-ebd409182e84

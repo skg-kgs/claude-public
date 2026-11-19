@@ -7,7 +7,5 @@ body: |2-
   in my skgconfig, but the chosen perspective is special.
 contains:
 - 03d4a1bb-d164-493c-be2f-570cb0e0fff0
-subscribesTo:
-- fbbd6603-df92-4c74-a432-012d15d945b6
-overrides:
+forks:
 - fbbd6603-df92-4c74-a432-012d15d945b6

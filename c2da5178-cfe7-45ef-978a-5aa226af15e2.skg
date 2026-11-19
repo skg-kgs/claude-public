@@ -20,7 +20,5 @@ body: |2-
   Things I have hidden, and things I have integrated into my graph.
 contains:
 - c7339339-9820-49c4-88d5-bca5231248ed
-subscribesTo:
-- 56cbc94a-41ec-42a1-8933-3366490ac7df
-overrides:
+forks:
 - 56cbc94a-41ec-42a1-8933-3366490ac7df

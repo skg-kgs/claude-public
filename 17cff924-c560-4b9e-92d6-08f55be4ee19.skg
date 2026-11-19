@@ -9,7 +9,5 @@ body: |2-
   seems more likely to facilitate learning, flexibility and self-forgiveness.
 contains:
 - 32ff239e-988a-4631-b24b-8a81f172fec9
-subscribesTo:
-- 48478539-10c0-4b70-8c18-aa5ba22b7232
-overrides:
+forks:
 - 48478539-10c0-4b70-8c18-aa5ba22b7232

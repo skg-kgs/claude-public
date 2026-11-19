@@ -2,7 +2,5 @@ title: TODO please give a link to what you called "your note"
 pid: 7edfceae-95e2-4f3a-8511-7e368895945b
 contains:
 - 9b182dc4-9e3c-4f48-8df4-2412aab27349
-subscribesTo:
-- 274645f6-db04-4875-a486-ad4497d32bcb
-overrides:
+forks:
 - 274645f6-db04-4875-a486-ad4497d32bcb

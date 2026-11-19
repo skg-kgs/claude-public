@@ -5,7 +5,5 @@ body: |2-
   I can't help but think, "Aww, it wants more experience".
 contains:
 - 7fab7a6a-f974-4a10-863d-95f483a1535c
-subscribesTo:
-- 473fe333-3e14-4f42-a3d7-e62bdfdfd093
-overrides:
+forks:
 - 473fe333-3e14-4f42-a3d7-e62bdfdfd093

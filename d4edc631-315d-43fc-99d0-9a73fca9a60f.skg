@@ -7,7 +7,5 @@ body: |2-
   and never omit a verb's subject or (if transitive) its object.
 contains:
 - bb528181-2052-4dbc-83b4-a8c49c5c9288
-subscribesTo:
-- 3c250737-d6fc-4299-9ad0-1306b05b5369
-overrides:
+forks:
 - 3c250737-d6fc-4299-9ad0-1306b05b5369

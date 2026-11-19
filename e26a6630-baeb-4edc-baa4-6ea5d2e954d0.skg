@@ -6,7 +6,5 @@ body: |2-
   because the established long paths are not most of the map.
 contains:
 - c1484c1d-2714-424f-9246-df512a7b88f1
-subscribesTo:
-- 91cafcc2-3647-41ba-8b9c-b2d69c191b0c
-overrides:
+forks:
 - 91cafcc2-3647-41ba-8b9c-b2d69c191b0c

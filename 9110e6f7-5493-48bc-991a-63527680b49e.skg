@@ -11,7 +11,5 @@ body: |2-
   #+end_example
 contains:
 - 0e23eeed-10de-45e5-976d-0ac067842929
-subscribesTo:
-- 2010106a-263c-459a-b1af-c1c4bf162833
-overrides:
+forks:
 - 2010106a-263c-459a-b1af-c1c4bf162833

@@ -16,7 +16,5 @@ body: |2-
   should be foldered and isn't; let's fix that too please.
 contains:
 - 2e34e141-3696-4029-be6c-e9ad179284ba
-subscribesTo:
-- 47d87556-5cfc-4426-883f-85130031aa7d
-overrides:
+forks:
 - 47d87556-5cfc-4426-883f-85130031aa7d

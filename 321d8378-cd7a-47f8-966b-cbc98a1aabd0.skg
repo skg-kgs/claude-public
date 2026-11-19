@@ -7,7 +7,5 @@ contains:
 - 11c289b2-1bdb-4d00-9b15-7bf7f017b8fa
 - d6192f59-df3b-4550-be2c-baf1b002e7ac
 - 5a6a2003-9cf0-45aa-a69d-ae397330133c
-subscribesTo:
-- 48778f21-e22c-49c1-8046-12d399f8e105
-overrides:
+forks:
 - 48778f21-e22c-49c1-8046-12d399f8e105

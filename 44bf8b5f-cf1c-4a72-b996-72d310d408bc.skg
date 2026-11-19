@@ -4,7 +4,5 @@ body: |2-
   Forker forks forkee.
 contains:
 - 2ca3e087-0ed0-4ed1-8c97-9169d19b12c7
-subscribesTo:
-- ca55ca94-bf83-4efa-915b-130ee11e874f
-overrides:
+forks:
 - ca55ca94-bf83-4efa-915b-130ee11e874f

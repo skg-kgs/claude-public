@@ -5,7 +5,5 @@ body: |2-
   Please draw a picture.
 contains:
 - 5ec1b8e4-bc7b-47e8-8797-bb55f8dabc58
-subscribesTo:
-- 3947462a-2710-4169-80b2-7a6645d08fa3
-overrides:
+forks:
 - 3947462a-2710-4169-80b2-7a6645d08fa3

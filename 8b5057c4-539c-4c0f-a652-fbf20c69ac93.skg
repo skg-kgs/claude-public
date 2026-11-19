@@ -10,7 +10,5 @@ contains:
 - 669664ee-1b09-480a-92da-a797e4f23fc8
 - 7a496765-5104-4b30-b0a7-e4838697e33f
 - 7c2ffd28-6053-4c7e-85dc-5d4b767c1eef
-subscribesTo:
-- da0f5626-c114-4f06-a5d8-231ee749d56a
-overrides:
+forks:
 - da0f5626-c114-4f06-a5d8-231ee749d56a

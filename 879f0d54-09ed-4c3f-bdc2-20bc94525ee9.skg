@@ -5,7 +5,5 @@ contains:
 - 216d23fe-b71e-42f8-a464-c2c69b28a066
 - 6fd4bc51-ab45-4e01-bc73-d21c3dcbee13
 - ef3af83b-f3f9-4020-9f82-8fc423a5fb8b
-subscribesTo:
-- e54b0669-aa26-45cf-a5fa-6bb41f871790
-overrides:
+forks:
 - e54b0669-aa26-45cf-a5fa-6bb41f871790

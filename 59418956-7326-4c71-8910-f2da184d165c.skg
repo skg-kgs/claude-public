@@ -7,7 +7,5 @@ contains:
 - 74889b33-29ef-40a2-af7b-8730271b73c4
 - b56a2e69-520b-485e-a20b-21289d6efd40
 - c978fd99-7dc8-4673-919a-abfc12250a9b
-subscribesTo:
-- 2fcaadd6-e87c-40da-9f1e-49f5ff179f63
-overrides:
+forks:
 - 2fcaadd6-e87c-40da-9f1e-49f5ff179f63

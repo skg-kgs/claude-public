@@ -6,7 +6,5 @@ body: |2-
   We should refuse the save.
 contains:
 - 7a33184d-f8dd-4bc2-b5b0-64fb1ceae167
-subscribesTo:
-- 28ff4e55-0d06-4f77-ba9a-56ebc8751be9
-overrides:
+forks:
 - 28ff4e55-0d06-4f77-ba9a-56ebc8751be9

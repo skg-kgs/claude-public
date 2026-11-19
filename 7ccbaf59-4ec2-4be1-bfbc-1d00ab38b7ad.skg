@@ -8,7 +8,5 @@ body: |2-
   you should see it from theirs, until you request a different POV.
 contains:
 - 7db8080e-205d-49f6-8a54-c7531540f0e3
-subscribesTo:
-- 61069ffc-486b-474d-97e6-8de87517648d
-overrides:
+forks:
 - 61069ffc-486b-474d-97e6-8de87517648d

@@ -5,7 +5,5 @@ body: |2-
   and in neither case ever saw it coming.
 contains:
 - 35f00e58-02fa-4542-816b-cf3428fc1c09
-subscribesTo:
-- fa7f4c0c-59ad-4717-8fc0-55c75b1a99b6
-overrides:
+forks:
 - fa7f4c0c-59ad-4717-8fc0-55c75b1a99b6

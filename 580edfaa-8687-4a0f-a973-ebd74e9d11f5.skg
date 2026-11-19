@@ -9,7 +9,5 @@ body: |2-
   The heralds already distinguish forkers from forkees from mutuals.
 contains:
 - 85729fc5-eb85-4d62-aa5a-44306e8cb66c
-subscribesTo:
-- d8cd4b53-8a6d-40f8-8e1c-1ce4e433e693
-overrides:
+forks:
 - d8cd4b53-8a6d-40f8-8e1c-1ce4e433e693

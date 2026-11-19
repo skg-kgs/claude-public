@@ -9,7 +9,5 @@ body: |2-
   in the fork-as-such.
 contains:
 - 808e4ad2-2397-4f32-bb5b-10510a0b8cf7
-subscribesTo:
-- c7f4b980-b403-4212-a3c4-d6dac9f8ff65
-overrides:
+forks:
 - c7f4b980-b403-4212-a3c4-d6dac9f8ff65

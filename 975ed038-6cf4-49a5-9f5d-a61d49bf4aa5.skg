@@ -9,7 +9,5 @@ body: |2-
     world would have to dedicate processing between such states in parallel.
 contains:
 - 13ac7ae1-d9ed-4ce0-8e3d-d8f50a2ec9be
-subscribesTo:
-- d63c3355-303a-424e-bf90-a31071388be5
-overrides:
+forks:
 - d63c3355-303a-424e-bf90-a31071388be5

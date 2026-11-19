@@ -3,7 +3,5 @@ pid: 0f30536e-ea6a-4743-ab9d-e91ede1d4114
 contains:
 - 260f86f8-41a8-4d6d-a3c7-8529d2a7d1c4
 - 5e25309f-b623-42c1-b20f-b1e673f7cc5f
-subscribesTo:
-- 8adf528a-1c95-4e60-a620-6e8d365e0507
-overrides:
+forks:
 - 8adf528a-1c95-4e60-a620-6e8d365e0507

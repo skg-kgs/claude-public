@@ -8,7 +8,5 @@ body: |2-
     might be a {more general, bigger, more empathetic} one.
 contains:
 - 23db03b8-fb5c-45ce-8bb7-539dcd0268c7
-subscribesTo:
-- cf075eee-56aa-4861-a280-6b8fe648f4ce
-overrides:
+forks:
 - cf075eee-56aa-4861-a280-6b8fe648f4ce

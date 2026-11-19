@@ -6,7 +6,5 @@ body: |2-
   Both suggest not knowing what to do.
 contains:
 - d641beb6-9a56-402c-9d05-1baccd35db07
-subscribesTo:
-- 4a28be42-96f4-4381-be75-c8444782da88
-overrides:
+forks:
 - 4a28be42-96f4-4381-be75-c8444782da88

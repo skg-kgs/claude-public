@@ -8,7 +8,5 @@ contains:
 - c0e7a828-302e-45f7-b461-1c80da086207
 - 701c41a5-fcaa-45ae-b79b-c5cd5bd539cc
 - 5b240fcf-d880-4eb5-93f7-861e1ad6a64a
-subscribesTo:
-- 0c399e74-6d5e-4f0a-95e5-331a7239b19d
-overrides:
+forks:
 - 0c399e74-6d5e-4f0a-95e5-331a7239b19d

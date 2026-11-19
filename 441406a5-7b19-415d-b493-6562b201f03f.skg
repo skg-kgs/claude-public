@@ -2,7 +2,5 @@ title: TODO yes, they may
 pid: 441406a5-7b19-415d-b493-6562b201f03f
 contains:
 - 60a07bb1-7204-4c4d-8a1c-32bd51721b87
-subscribesTo:
-- 551fd5d1-0259-4597-a272-557606e75afc
-overrides:
+forks:
 - 551fd5d1-0259-4597-a272-557606e75afc

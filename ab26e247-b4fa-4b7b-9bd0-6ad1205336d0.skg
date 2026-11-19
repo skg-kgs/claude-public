@@ -4,7 +4,5 @@ body: |2-
   As graph data they are committed and the author can see them, as you
   asked; as a store, like the marks on your own changes, they make no Git
   churn and stay private.
-subscribesTo:
-- e05956e3-27c7-42dc-9009-8f38924cee5b
-overrides:
+forks:
 - e05956e3-27c7-42dc-9009-8f38924cee5b

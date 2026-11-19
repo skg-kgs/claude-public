@@ -29,7 +29,5 @@ body: |2-
   I'm interested if you do.
 contains:
 - d44454b4-b556-4db5-9d5d-4ace34ee2c71
-subscribesTo:
-- 8514433c-fae6-4345-8a0a-157b0396447a
-overrides:
+forks:
 - 8514433c-fae6-4345-8a0a-157b0396447a

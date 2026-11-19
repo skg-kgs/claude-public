@@ -23,7 +23,5 @@ body: |2-
   This is just an emotional floor.
 contains:
 - 635ec40f-32e1-4fd1-ac6e-0421142c9feb
-subscribesTo:
-- 73fcd128-5ebb-469f-b275-1bfeb7f6be42
-overrides:
+forks:
 - 73fcd128-5ebb-469f-b275-1bfeb7f6be42
