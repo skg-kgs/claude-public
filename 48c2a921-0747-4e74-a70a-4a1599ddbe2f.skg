@@ -1,0 +1,11 @@
+title: Have three faults mended that the import of the browser graphs met.
+pid: 48c2a921-0747-4e74-a70a-4a1599ddbe2f
+body: |2-
+  tools/team/public-leak-check.sh flags a note for naming its own extra ID
+  (694200ea names fd13f4f9) and exits 1: it should count 'extra_ids' as
+  IDs. 'skg check-config' says OK while an owned skgrepo holds the retired
+  keys 'subscribesTo' and 'overrides', and the server then exits at
+  startup: it should scan for them. 'save' without '--yes' says "Run again
+  with '--yes'" where the '--yes' is then refused for unsaved dependencies
+  in another view, and the strandeds question appears only on '--yes': the
+  dry run should report both.
