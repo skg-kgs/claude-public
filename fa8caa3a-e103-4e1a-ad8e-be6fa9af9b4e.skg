@@ -1,0 +1,5 @@
+title: Should the forks you already have, whose text still equals the original's, be marked as following it?
+pid: fa8caa3a-e103-4e1a-ad8e-be6fa9af9b4e
+body: |2-
+  If you say nothing: yes, by a one-time migration that compares the
+  texts; a fork whose text differs is left as it is.

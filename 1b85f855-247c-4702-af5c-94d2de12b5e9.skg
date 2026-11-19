@@ -1,0 +1,6 @@
+title: When I reword a note after you replied under your fork of it, should your fork show my new words silently?
+pid: 1b85f855-247c-4702-af5c-94d2de12b5e9
+body: |2-
+  That is what "by reference" means, and in a dialog it puts your
+  reply under words you did not answer. If you say nothing: it
+  follows silently, and the diff view shows my change as mine.

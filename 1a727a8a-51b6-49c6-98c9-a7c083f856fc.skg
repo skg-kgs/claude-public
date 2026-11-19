@@ -1,0 +1,8 @@
+title: '"Forks should attribute" will be built as you wrote it, once the work on slow saves is out of the code: I take "author" to mean the skgrepo, so the herald reads ''⌂:<jeff-decid/claude-public>''.'
+pid: 1a727a8a-51b6-49c6-98c9-a7c083f856fc
+body: |2-
+  The fork's file records the skgrepo of the note it was forked from,
+  at the moment of forking, so the attribution survives if the
+  original is later deleted or its skgrepo is not loaded.
+  'skg-strip-attribution' removes the field. Say so if "author"
+  should be a person and not a skgrepo: a person owns several.

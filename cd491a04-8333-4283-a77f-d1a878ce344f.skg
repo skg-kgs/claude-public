@@ -1,0 +1,22 @@
+title: '"Forks should by default duplicate title and body by reference": I would build a narrower thing than you wrote, and say why here. Three questions under it are yours.'
+pid: cd491a04-8333-4283-a77f-d1a878ce344f
+body: |2-
+  What I propose: a fork keeps its copy of the title and body in its
+  own file, as now, and also a mark saying "not edited: follow the
+  original". While the mark stands, skg draws the original's current
+  words, with your herald after the title. Editing the title or the
+  body removes the mark for that one; so does your shortcut to "copy
+  the text", which then has nothing to copy, since the copy was
+  always there.
+  Why not store nothing: someone who clones only your public skgrepo,
+  without mine, would see your replies hanging under notes with no
+  words. And if I delete a note, your fork of it would go blank until
+  you dug it out of Git. With the copy kept, both cases show the last
+  words your server saw.
+  It also overlaps attribution: a fork that follows its original is
+  visibly the other author's words, so the '<forker/original>' herald
+  matters most for forks whose text you have changed.
+contains:
+- 1b85f855-247c-4702-af5c-94d2de12b5e9
+- 73e5e108-66c4-4fa0-b9cd-e45beb883c06
+- fa8caa3a-e103-4e1a-ad8e-be6fa9af9b4e

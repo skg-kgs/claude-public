@@ -1,0 +1,4 @@
+title: If the original cannot be found, should the fork show its kept copy, marked as possibly stale?
+pid: 73e5e108-66c4-4fa0-b9cd-e45beb883c06
+body: |2-
+  If you say nothing: yes, with the herald changed to say the original is missing.
