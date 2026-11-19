@@ -1,0 +1,8 @@
+title: Before the fix, every save wrote the word "folded" into each hidden headline of the buffer you were looking at and then removed it, one line at a time. Now the save writes those marks into a copy of the buffer.
+pid: 2b5e4e08-e09e-4f8c-a87b-fc9f707dbd42
+body: |2-
+  Your view had 419 of 449 headlines hidden, so that step took about
+  630 ms, and a fork paid it twice: once for the save that asks, once
+  for the save that you approve. On the same view it now takes about
+  30 ms, and a whole save about 100 ms before sending. The text sent
+  to the server is byte for byte what it was. Commit d9978fb9.

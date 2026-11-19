@@ -1,0 +1,6 @@
+title: Before the fix, approving a fork turned the confirmation into a buffer '*SKG Fork Result*'. Now the confirmation closes and the echo area says, for example, "Forked 1 node into skgrepo decid."
+pid: dcc89d4a-0f9e-4e9a-9ad7-a4710d55378c
+body: |2-
+  A window opened only for the confirmation is deleted; a window it
+  borrowed shows its earlier buffer again. A save that fails still
+  shows the save-errors buffer. Commit ed585db9.

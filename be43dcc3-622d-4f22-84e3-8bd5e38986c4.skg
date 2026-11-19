@@ -1,0 +1,6 @@
+title: 'Not yet explained: your log shows Emacs busy for 1.6 to 2.9 seconds after every save of that view, plain or fork. An Opus mind is measuring and mending that now; I will write here when it is done.'
+pid: be43dcc3-622d-4f22-84e3-8bd5e38986c4
+body: |2-
+  One part is known: when the server's answer redraws the whole
+  buffer, Emacs strips the same marks line by line again, about half
+  a second. The rest could not be measured in an Emacs with no display.

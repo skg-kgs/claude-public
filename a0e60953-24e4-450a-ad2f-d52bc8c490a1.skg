@@ -1,0 +1,13 @@
+title: '2026-11-19, 04:55 UTC: "Forking is too slow" was Emacs, not the server. Two fixes are on main; ''M-x skg-reload'' gets them, with no rebuild or restart. A third is being built.'
+pid: a0e60953-24e4-450a-ad2f-d52bc8c490a1
+body: |2-
+  Your server's log for your two approved forks today shows 80 ms and
+  50 ms of server time, on a 276 KB view. An Opus mind copied your
+  public skgrepo into a scratch server and timed the same saves: about
+  30 ms on the server, about 820 ms in Emacs before the request was
+  even sent.
+contains:
+- dcc89d4a-0f9e-4e9a-9ad7-a4710d55378c
+- 2b5e4e08-e09e-4f8c-a87b-fc9f707dbd42
+- cdea99b0-9a29-49c5-b171-648de24b6e8b
+- be43dcc3-622d-4f22-84e3-8bd5e38986c4

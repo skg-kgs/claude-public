@@ -1,0 +1,5 @@
+title: 'One thing you may notice: a save no longer unfolds and refolds your buffer, so your folds stay exactly as you left them. If you say nothing, it stays so.'
+pid: cdea99b0-9a29-49c5-b171-648de24b6e8b
+body: |2-
+  Before the fix, the refolding could collapse a subtree you had left
+  open inside a folded parent.
