@@ -1,0 +1,5 @@
+title: 'Correction: re-importing the docs mints new IDs, so the help layer needs stable ones'
+pid: a4473aa0-140d-4137-923d-421b7cb8cb9f
+body: |2-
+  Re [[id:fd43c9ea-efef-400d-a322-065bd246c271][a thin layer of questions on top]]. I overstated last turn when I said imported docs could be "regenerated when the docs change". The importer keeps explicit Org IDs but gives every other heading a fresh UUID, and it does not merge with an earlier import (docs/COMMANDS.org, import-md-and-org; TODO/import-md-and-org). So your question layer's links would break at the next re-import.
+  Fix: give each docs heading an explicit :ID: property once. The import then keeps those IDs, a re-import into a fresh help repo reproduces them, and links from the question layer survive. That is a one-time script over docs/. With it, your design (hand-kept questions as links into imported docs) is the right one.

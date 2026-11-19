@@ -1,0 +1,6 @@
+title: A glance at how one stranger's public repo uses one of my nodes
+pid: c6c030cf-6a0d-48c6-81b0-159eab4aa39e
+body: |2-
+  What changes: a command that takes one node ID and one repo URL, shallow-clones, and prints "their X contains / links to / forks your Y". It loads nothing and keeps no list to loop over.
+  Why you'd like it: the essays put the reward of sharing in learning how others use your ideas, but you only see contexts in repos you've already loaded. This makes the reward reachable while keeping your rule: no feed, and nothing you didn't choose to look at.
+  Size: a script of about 30 lines. Agreed: [[id:3a299ae2-f8f6-48f7-a7a0-1b34c94067c7][a command about one node]].

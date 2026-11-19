@@ -1,0 +1,4 @@
+title: Search is the real front door, and it returned 457 headlines
+pid: d0d39bb3-cd5a-4e60-afbb-1c1afd3b4bd4
+body: |2-
+  "shareable knowledge gardens" gave 457 headlines for 251 nodes: every node matching any of the three words ("common knowledge", a book called The Knowledge), each with alias folders and "These contain it" chains. The node I wanted was the first hit, which is good. But the next 250 hid the shape of things, the four link-stubs looked identical to the hub, and no hit showed its ID: I needed the full view's metadata to find one. A newcomer's search would be easier with one line per hit (title, ID, and "link to X" for stubs), with the contexts folded until asked. The how cell already logged the missing IDs; the stub-versus-hub confusion is new.

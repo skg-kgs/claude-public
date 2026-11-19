@@ -1,0 +1,6 @@
+title: 'A help graph: your docs, imported with stable IDs, behind the README''s questions'
+pid: 9343d334-9cc6-43cf-a45c-680946edbe5f
+body: |2-
+  What changes: a one-time pass gives each docs heading an explicit ID; the docs are imported as a foreign help repo, re-importable without breaking links; one small hand-kept node lists the README's newcomer questions (make a node? save? fork? share?), each a link into the docs.
+  Why you'd like it: you say the docs are fragmented and that newcomers need an AI. This teaches skg inside skg, and the first thing a newcomer forks would be yours. Stable IDs also let anyone link into your docs durably.
+  Size: a script plus one node. Agreed: [[id:a4473aa0-140d-4137-923d-421b7cb8cb9f][stable IDs first]].

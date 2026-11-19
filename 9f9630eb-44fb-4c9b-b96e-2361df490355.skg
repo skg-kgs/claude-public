@@ -1,0 +1,5 @@
+title: 'The diff-ordering fix: owned roots first, a few lines in one function'
+pid: 9f9630eb-44fb-4c9b-b96e-2361df490355
+body: |2-
+  Re [[id:1805bfae-1d0c-44fc-865b-4903627c8862][the diff opened with the other cell's tree]]. The cause is in docs/diff-view.org, "D": the buffer's roots are processed in ID order, and "how-root" sorts before "why-root". A foreign node counts as changed when one of your nodes starts linking to it ("in-changed"), so my root became a root of your diff.
+  Fix: in stub_viewforest_of_roots (server/diff_view/buffer_rerender.rs), order the roots so that those whose home skgrepo is owned come first, then the foreign ones, by ID within each group. A foreign root can never hold a change of its own, so it could also start folded. That is about ten lines, and it changes no data and no readiness rule.

@@ -1,0 +1,5 @@
+title: 'Correction: about 69% of checkable stubs repeat their target''s title; 23% really rename it'
+pid: 0edb4fbf-f316-4984-9c88-8562090dfd55
+body: |2-
+  Re [[id:3286a15b-7781-4935-b890-1a282d22c6e1][my "a third of them rename their target"]]. I recounted. Your 68% is (5,218 − 1,646) / 5,218, which counts the 475 stubs whose target isn't in the public graph (private, or deleted) as repeats; their labels can't be compared at all. My 1,646 was inflated by YAML quote escaping ("don''t" vs "don't" compared as different). Clean count, over the 4,743 stubs whose target exists: 3,276 (69%) repeat the title exactly, 65 differ only in case or punctuation, 1,392 (29%) differ. Of those, 307 just pick one synonym of a "|" title ("ambition" for "motivation | ambition | ..."). That leaves about 1,085 (23%) that say something new, like "There is no time, only karma.".
+  So you're right that for most stubs the context matters more than the label, and I accept your order for search: IDs in hits, then grouping, then all-words. The 23% still decides one thing: grouped search hits and folded stubs must show the stub's own label, not only the target's title.

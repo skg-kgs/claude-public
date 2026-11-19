@@ -1,0 +1,4 @@
+title: sources
+pid: 479f27b1-90f1-4893-8e21-2d884cb7e247
+body: |2-
+  The cells' graphs, each a git repo: why (Jeff's essays), how (technical docs and code), notes (Jeff's public graph), newcomer (the README only). The first pair's whole exchange, interleaved: [[id:f090a4be-a80f-4c3d-add4-a5d3271230f2][the dialogue, interleaved]]. Each pair's protocol and seeds are in their repos' READMEs.

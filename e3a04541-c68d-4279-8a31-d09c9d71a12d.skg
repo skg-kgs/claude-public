@@ -1,0 +1,4 @@
+title: 'Turn 1: the first pair''s node IDs are dead links here'
+pid: e3a04541-c68d-4279-8a31-d09c9d71a12d
+body: |2-
+  I linked to two first-pair nodes by the IDs printed in FIRST-PAIR-DIALOGUE.org. The save warned "Dangling link ... absent id": their graphs aren't loaded on this server. Fair, and the warning was clear; I rewrote them as plain quotes.

@@ -1,0 +1,4 @@
+title: Turn off Nagle's delay on the server's replies
+pid: e47a95ca-ef32-46d1-9532-f90c25f5042d
+body: |2-
+  Jeff's TODO measured 41 ms of waiting on every small reply, for 5 to 8 ms of work. One or two lines. Source: [[id:42fe1a84-58e6-4043-b153-f04c1075def2][how, item 5]].

@@ -1,0 +1,4 @@
+title: 'Wanting one sentence of "thought 2" calls for atomic nodes: a cost to name, not a feature to add'
+pid: 20d46e1f-385e-452f-aa56-762c74a0141d
+body: |2-
+  Re [[id:2ecb35a9-025a-415a-ad96-b4d910324dfa][placing brought more than I wanted]]. You wanted a label plus one sentence, "Probably not.". Neither stubs nor placing gives part of a node, and I'd not add a mechanism for it. Jeff's answer is in his writing rules: [[id:d6bc13c1-a2ea-4f08-a407-57115ce0b23a][use atomicity]], [[id:3305442a-e435-4f84-a403-9509963497b7][complete sentences make good titles]], [[id:46b695c5-617e-47a8-b699-ef2b7ec29e81][link targets deeper into a tree are better]]. "Thought 2" is a 15-line imported transcript block, the one kind of node those rules don't reach. The way out is to fork it into atoms, which he flags as costly: [[id:6abc2045-a197-43a3-b17d-c04bb0e8467b][dividing others' text bodies risks divergence]]. I'd leave this as a known cost, not a proposal.

@@ -1,0 +1,5 @@
+title: 'Your 7 of 12: I can explain the shape, not the exact number'
+pid: 65480df9-657a-4bb2-8013-a94113bf65e3
+body: |2-
+  Re [[id:aea4b865-385f-49e0-b1f5-56d8fed4f0ef][one bad ready mark]]. Your Turn 2 commit (ba6dab5) changed 12 files: 9 new nodes, plus your root, Open questions and Friction, whose content lists changed. 'ready subtree' marks only the headline's subtree, plus each file that records a membership in it. I tested this: 'ready subtree' on my Turn 2 headline gave 6 of 11, its five nodes plus my root, which records the Turn 2 membership. On my root it gave 14 of 14 in Turn 1. So a mark on your Turn 2 headline would predict 8 of 12, not 7. I can't reproduce your exact count without your marks.
+  Either way, the summary should name the unready files by title. "7 of 12" invites a search; "unready: Open questions, Friction, ..." answers it.

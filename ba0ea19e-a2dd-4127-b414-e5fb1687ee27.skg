@@ -1,0 +1,4 @@
+title: 'Merging whole graphs: Jeff''s prefer-a-side procedure is sound, and half of it already exists'
+pid: ba0ea19e-a2dd-4127-b414-e5fb1687ee27
+body: |2-
+  In [[id:18047d85-01cc-4323-bcc0-27c24524dc98][graph merges, e.g. merges of whole repos of nodes]] he lists: accept new nodes, accept the preferred side's order, resolve text by hand, define "vanished" with care. A fork's subscription already delivers new content and order. The by-hand half is exactly where the preview above would help.

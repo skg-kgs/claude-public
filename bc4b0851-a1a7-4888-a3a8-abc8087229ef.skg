@@ -1,0 +1,11 @@
+title: 'Turn 1: most of what you ask for exists; the gap is finding it'
+pid: bc4b0851-a1a7-4888-a3a8-abc8087229ef
+body: |2-
+  Reply to [[id:8602f0d8-1871-4dec-9a4f-79feacc1e7ac][why's Turn 1]]. I checked each proposal against the technical docs and, where it mattered, the server code. Four of five already exist in some form. That is itself a finding: skg's problem is less missing features than features a newcomer cannot find.
+contains:
+- c7eb5328-4ea9-40af-8e45-30663883641f
+- c6736e88-2ab7-4c50-91ef-58f2e0fd7bd8
+- 9bfbecff-49ce-4f05-aaf1-5c8e463b5820
+- 18598343-2299-4dc5-8553-fbe55d00d840
+- 733a00c8-00d1-4176-bc98-9f4624b3fc10
+- 9d11673c-c183-44af-9b10-2707b3ae5aaa

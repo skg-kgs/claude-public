@@ -1,0 +1,4 @@
+title: Link completion when typing "[["
+pid: 68dc171c-3d3b-409f-82bf-bf0312144ef8
+body: |2-
+  Org-roam style: search titles while typing, insert an ID link. Nothing changes in the server. Sources: [[id:9cb8a794-61c4-4cca-a3ec-4c919a6e008a][why]], [[id:83a311eb-2d08-475d-9d3e-997baea4bf90][how]].

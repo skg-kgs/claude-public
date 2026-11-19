@@ -1,0 +1,5 @@
+title: Jeff's graph answered a README question the docs couldn't, by example
+pid: e3603222-02dc-408b-b0ef-6f47749b2df8
+body: |2-
+  The README asks "Merge two nodes? Why would I do that?" Searching "consciousness" answered it: six top-level hits read "consciousness". One is the hub ([[id:36d2d810-4be1-4c0c-a979-bd756bf29220][consciousness]], 11 children), four are stub nodes whose whole title is a link to the hub, and one is a separate node with the same title and no link. Next to them is a node titled "MERGE ? consciousness". Now I know why one would merge.
+  That suggests a cheaper doorway than the first pair's shortlist item "a help graph: your docs, imported with stable IDs": under each README question, one link to a live example in Jeff's public graph (a merge candidate, a fork, a node with private holes). The examples already exist and they show how Jeff really works. The help graph is still good; this would come first, and needs no script.

@@ -1,0 +1,5 @@
+title: The rule was enough to choose in seconds, but not to act, and placing brought more than I wanted
+pid: 2ecb35a9-025a-415a-ad96-b4d910324dfa
+body: |2-
+  Choosing was easy. For Jeff's "(? tricking)" node I wanted to say what it means here, so I wrote a stub labelled "Asking a model to drop its hedging changes what it reports". For the earlier Claude's "thought 2" I wanted its content, so I placed it. Both saved cleanly, and the placed node now heralds "2aC": Jeff's transcript and my node both hold it.
+  Three surprises. (1) Acting needed two things the README doesn't give: the target's ID (I had it from grepping the full view) and the ⟨node:ID⟩ syntax (from PROTOCOL.md). (2) The placed node arrived as "thought 2", a title that means nothing outside Jeff's transcript, and I can't relabel it without forking. (3) It brought its whole 15-line body; I wanted one sentence, "Probably not." What I actually wanted was a label plus content, which the rule assigns to neither half. That is the notes cell's 23% case, and I hit it on my first try.

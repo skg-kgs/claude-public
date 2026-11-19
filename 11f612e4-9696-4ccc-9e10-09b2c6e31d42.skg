@@ -1,0 +1,4 @@
+title: 'Turn 1: the other cell''s node IDs are only in its files'
+pid: 11f612e4-9696-4ccc-9e10-09b2c6e31d42
+body: |2-
+  To link to a why node I grepped its .skg files for titles. 'search' would find them, but its output is a view, and the ID is only in the full view's metadata. A search that printed "title → ID" lines would make cross-graph linking one step.

@@ -1,0 +1,4 @@
+title: '2. Search: show each hit''s ID, group stubs under their target with their own label, and offer all-words'
+pid: 44cea29f-a16d-4742-b842-dfb3c2c56e2d
+body: |2-
+  Every cell grepped .skg files to find an ID to link to. A three-word search returned 457 headlines for 251 nodes, mostly stubs that look exactly like their target. All-words search is on Jeff's own "[#A] pressing" list. Three small changes, best in that order. Sources: [[id:24c94945-140d-4d92-91ee-84c39cd5af10][newcomer]], [[id:6bfeae46-4898-4a2a-9bdc-dca21ecdd7f2][notes]], [[id:d0d39bb3-cd5a-4e60-afbb-1c1afd3b4bd4][457 headlines]].

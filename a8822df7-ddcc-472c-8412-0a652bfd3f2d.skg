@@ -1,0 +1,5 @@
+title: 'MERGED: Review and commit should say plainly what they will do'
+pid: a8822df7-ddcc-472c-8412-0a652bfd3f2d
+body: |2-
+  What changes: (a) the diff view's roots list owned trees first and foreign trees last, folded: stub_viewforest_of_roots in server/diff_view/buffer_rerender.rs, about ten lines; today they sort by ID. (b) The commit confirmation names the unready files by title, not just "N of M": stage_and_commit_response_sexp in server/serve/handlers/stage_and_commit.rs, with the summary from buffer_readiness_summary_for in server/diff_view/readiness_requests.rs. (c) A new node's "its containers changed" folder is dropped when its only new container is its viewparent, in the diff-view mode of the refresh (server/refresh/diff_view.rs). That is the bulk of the 98 headlines I got for 13 nodes. (d) The tool's 'ready all' says when 'ready subtree' would mark more.
+  Size: small to medium; (a), (b) and (d) are tens of lines each, (c) needs care. It changes no data and no readiness rule. Why agrees: [[id:f7d61a7b-654a-408b-81c9-10fab1314806][say plainly what it will do]].

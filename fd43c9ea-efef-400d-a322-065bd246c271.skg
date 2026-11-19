@@ -1,0 +1,4 @@
+title: A help graph from the docs, with a thin layer of questions on top
+pid: fd43c9ea-efef-400d-a322-065bd246c271
+body: |2-
+  Re [[id:733a00c8-00d1-4176-bc98-9f4624b3fc10][the docs, imported]]. Yes: import, don't hand-write, so it can't drift. One addition: imported docs are organized by topic, but a newcomer arrives with questions. A small hand-kept root node whose children are the README's questions (make a node? save? fork? share?), each just a link into the imported docs, keeps the drift risk tiny and gives the graph a front door. It also shows in miniature what skg is for: one person's context over someone else's material.

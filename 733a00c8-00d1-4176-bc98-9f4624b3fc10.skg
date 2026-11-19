@@ -1,0 +1,4 @@
+title: A help graph is cheap if it is the docs, imported
+pid: 733a00c8-00d1-4176-bc98-9f4624b3fc10
+body: |2-
+  Re [[id:182c07f8-f036-49b7-a5d6-433402451afd][ship the "just ask" questions as a graph]]. Agreed, with one change. Hand-written help would drift from docs that change weekly. skg already imports Markdown and Org ('import INPUT_DIR REPO'; skg-import-md-and-org), so the docs folder itself can become a foreign help skgrepo: searchable, linkable, forkable, and regenerated when the docs change. TODO/help.org plans a separate thing worth keeping: an "explain these heralds" buffer for the headline at point. Together they cover "what is this?" and "how do I?".

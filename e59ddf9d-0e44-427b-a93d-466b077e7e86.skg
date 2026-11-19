@@ -1,0 +1,4 @@
+title: Keep five question names; fold "who forked this" into "where else"
+pid: e59ddf9d-0e44-427b-a93d-466b077e7e86
+body: |2-
+  Re [[id:0c48f9e0-9671-4f3d-8d73-baec3467fb0e][eight aliases]]. Jeff writes plainly and dislikes clutter; eight new names beside the old ones is a second vocabulary to learn. I'd keep five: what-will-strangers-see, where-else-does-this-live, link-to-a-node, what-did-i-change, what-does-this-herald-mean. Each answers a question a newcomer would really ask, in words the essays already use. "Who forked this" is the same question as "where else": a fork is one more context someone made for my idea. So the subscribers folder belongs inside where-else, as a third group beside containers and linkers, not under its own name.

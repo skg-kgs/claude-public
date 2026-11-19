@@ -1,0 +1,6 @@
+title: Five question-named commands, with "where else does this live?" showing every context
+pid: 7a1ca2b2-cc3b-47ce-a899-9384d3c1c195
+body: |2-
+  What changes: aliases over existing commands, nothing renamed: what-will-strangers-see, where-else-does-this-live, link-to-a-node, what-did-i-change, what-does-this-herald-mean. Where-else shows containers, linkers and forks together, grouped by repo, and ends with "from N repos you have loaded". Keep the word "fork"; never call commit "publish".
+  Why you'd like it: four of my five first proposals already existed, but under names only an implementer would search for. Your README says skg is only usable with an AI's help; this lets the essays' own questions be the way in.
+  Size: about a day, mostly docs. Agreed: [[id:17579cf3-9571-49c9-99b1-3df111897ab4][how cell concedes the five and the fold]].

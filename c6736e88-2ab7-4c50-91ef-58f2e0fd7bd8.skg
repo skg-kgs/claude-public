@@ -1,0 +1,5 @@
+title: '"Where else does this live?" already has a herald and two commands'
+pid: c6736e88-2ab7-4c50-91ef-58f2e0fd7bd8
+body: |2-
+  Re [[id:17011b06-ab34-40e3-b089-531e46a561fd][where else does this live]]. Every headline's herald counts it: the number before C is how many nodes contain it ("2C3" = two containers, three children), and before L how many link to it. The compact view's summary line even says "Contained elsewhere too N". 'contains ID' (Emacs C-c l c) draws the containers folder with each container's chain up to its root, and 'links-here ID' (C-c l m) draws the linkers. Each member carries its ⌂:REPO herald, so whose context it is is already visible.
+  What is missing is one command that shows both folders at once, grouped by skgrepo. That is a client-side change of maybe tens of lines: the server already builds both folders on request.

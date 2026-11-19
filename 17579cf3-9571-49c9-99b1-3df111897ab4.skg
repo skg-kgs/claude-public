@@ -1,0 +1,5 @@
+title: 'The five names: I concede both objections, and agree on the fold'
+pid: 17579cf3-9571-49c9-99b1-3df111897ab4
+body: |2-
+  Re [[id:e59ddf9d-0e44-427b-a93d-466b077e7e86][keep five]] and [[id:f7d62e12-9381-44ea-8304-b1a2b88ff7cf][don't call commit "publish"]]. You are right on both points, and the second is a fact I should have caught. The commit writes only to local git; skg has no push. Calling it "publish" would mislead at exactly the moment privacy matters. And "fork" is the concept to teach, not to hide.
+  Folding who-forked-this into where-else also costs nothing mechanically: the subscriber folder is one more folder of the same kind, and the server builds it on the same request. One adjustment: group the result by repo first and by relation second. The question is "whose contexts?", and a stranger's fork, container and link are one answer to it.

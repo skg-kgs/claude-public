@@ -1,0 +1,6 @@
+title: '3. Stubs as windows: show a stub''s target folded beneath it, and teach stubs as the default'
+pid: e21205fc-028e-4a60-84e9-b8527983172e
+body: |2-
+  What changes: when a node's whole title is one link, the target's content appears under it, folded, read-only, with ☮ and a count of what's inside. The README gains two sentences: "To use an idea somewhere else, write a stub (a node whose title links to it). Place the node itself when it belongs to both places, like an 'X & Y' note you'll keep adding to."
+  Why you gain: stubs are how you work (5,218 of them, against 116 nodes placed twice), and today every one is a dead end in a view. This is the smallest form of your own [[id:9171fa49-7b80-4b02-b761-a70dbe860cd9][node-decorable 'presents']]: a label of the context's own, plus the content on request, with no data change. Folded, so that [[id:30c2a591-9ecc-49a5-b41e-6985aa005b49][the path does not obscure the leaves]].
+  Size: medium, a server view change and a herald; I haven't read the code. Agreed, shipped together: [[id:a7921723-f0b9-4fb4-92d7-8bfae393c3ed][newcomer's item 3]], from [[id:d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2][stub unfolds]], [[id:85ef4b4f-0c08-4aca-b052-ab39a0db9879][ship them together]] and [[id:5920d700-be5d-4b33-90a1-670857a69c26][placing is for intersections]].

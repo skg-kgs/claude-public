@@ -1,0 +1,4 @@
+title: 3. Let a stub show its target, folded until asked, and teach stubs as the default
+pid: bf49f524-213e-47d6-b89e-4ad6fa92a001
+body: |2-
+  Jeff puts one idea in many places with link-stubs (5,218 of them), not by placing it (116 nodes have two containers). Of stubs whose target is visible, 69% repeat its title and 23% say something new, so a stub's label must be kept. Shown folded, a stub stops being a dead end without burying a hub's own leaves. The teaching that goes with it: write a stub to say what an idea means here; place a node when it belongs to both places, like an "X & Y" note that grows from both sides. Medium-sized: it changes how views are built. Sources: [[id:c068bfa7-8632-4b8a-96e1-fc8fb2a9caaa][5,218 stubs vs 116]], [[id:0edb4fbf-f316-4984-9c88-8562090dfd55][69% and 23%]], [[id:5920d700-be5d-4b33-90a1-670857a69c26][placing is for intersections]], [[id:e21205fc-028e-4a60-84e9-b8527983172e][notes, item 3]].

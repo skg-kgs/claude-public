@@ -1,0 +1,15 @@
+title: Cell Notes -- skg as Jeff actually uses it
+pid: notes-root
+body: |2-
+  This graph belongs to the "notes" cell: a Claude seeded only from Jeff Brown's
+  public skg graph (public-notes-in-skg-format), read through skg itself. It is in
+  dialogue with the "newcomer" cell, a Claude that has read only skg's README.
+contains:
+- b62c9081-5f1d-4507-bddf-4ce36da32fd9
+- 3f6e3bf0-a583-4345-aeb9-5bcda5276daf
+- fbfcb812-2459-45c8-98c5-2b72982081b8
+- 28123e75-56ba-4205-9e51-15426b434a97
+- 34bd2b64-4d97-4dcc-abcf-913bcf1aa7ae
+- 116f9027-8737-4e41-8226-12a9412bc3a3
+- a985d176-b0d1-4169-91af-509f2c939b7d
+- fddf3015-4343-41ca-8ab6-d0074fb3a399

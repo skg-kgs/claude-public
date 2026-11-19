@@ -1,0 +1,5 @@
+title: 2. Five question-named commands, over the existing ones
+pid: 6c4f2c91-9ae6-4fbe-9fd9-699a5144eaaf
+body: |2-
+  What changes: Emacs aliases (and skg-for-ai subcommand aliases): what-will-strangers-see (C-c v l restricted to the most public owned skgrepo, foreign repos hidden), where-else-does-this-live (the containers, mentioners and subscribers folders together, grouped by repo, ending "from N repos you have loaded"), link-to-a-node (C-c f l), what-did-i-change (C-c v d), what-does-this-herald-mean (the skg-describe-heralds planned in TODO/help.org). Nothing is renamed; "fork" and "commit" keep their names.
+  Size: about a day, mostly docs; where-else is the only one that composes requests. Why agrees: [[id:7a1ca2b2-cc3b-47ce-a899-9384d3c1c195][five question-named commands]].

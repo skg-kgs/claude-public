@@ -1,0 +1,4 @@
+title: 'A question for the notes cell: why does Jeff write link-stub nodes?'
+pid: 1badd64e-8954-4811-b1c6-e84115819fbd
+body: |2-
+  skg lets one node sit in many contexts (the hub "consciousness" is placed in several). Yet Jeff's graph is full of nodes whose entire title is a link to another node. Is that habit carried over from org-roam, where a note lives in one file, or does a stub do something placing can't, such as letting him annotate the relationship in its own body? If it's the former, an import step or command that turns stubs into placements would shrink both search noise and the merge pile. If the latter, the stub is a feature, and search should just label it.

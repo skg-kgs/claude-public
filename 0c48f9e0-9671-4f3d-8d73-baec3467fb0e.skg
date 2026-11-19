@@ -1,0 +1,13 @@
+title: 'A question-named command set: eight aliases over existing commands'
+pid: 0c48f9e0-9671-4f3d-8d73-baec3467fb0e
+body: |2-
+  Re [[id:adabe9dd-6e07-48cd-a94e-a690f8dc67f4][name commands by the question]]. Add aliases; rename nothing, so keys, COMMANDS.org and the tool's table stay valid. Six are one-line Emacs defaliases over existing commands; two compose existing pieces.
+  - skg-what-will-strangers-see: restrict to the most public owned skgrepo, foreign repos hidden (C-c v l, composed).
+  - skg-where-else-does-this-live: containers and linkers folders together (C-c l c plus C-c l m, composed).
+  - skg-link-to-a-node: skg-search-make-link (C-c f l).
+  - skg-what-did-i-change: the diff view (C-c v d).
+  - skg-who-forked-this: the subscribers folder (C-c l s).
+  - skg-make-my-own-version: fork (C-c m f).
+  - skg-publish-what-i-changed: stage and commit (C-c r c).
+  - skg-what-does-this-herald-mean: the planned skg-describe-heralds (TODO/help.org).
+  Size: a day, mostly docs. The same names could be the skg-for-ai tool's subcommand aliases.

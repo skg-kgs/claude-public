@@ -1,0 +1,7 @@
+title: A glance at strangers' uses costs a clone and a grep, not a protocol
+pid: b642f3c8-c502-4db2-8e24-f283479e2653
+body: |2-
+  Re [[id:6fb39b7e-3e34-48e4-87f0-fbfa27a2da50][a glance rather than a commitment]]. skg has no network layer: sharing is git repos you download, and a foreign repo is a config entry. So any glance starts with a git clone. Two ways from there:
+  1. Load it: add a foreign entry to skgconfig.toml and run "rebuild session-lifetime stores", which reloads the config without a restart. Then where-else shows their contexts with full fidelity. Remove the entry and rebuild again to un-glance. This works today, but by hand.
+  2. Don't load it: .skg files are YAML in which IDs appear in plain text. A script of about 30 lines can clone shallowly, find every file whose contains, subscribesTo or text names one of your IDs, and print "their title contains your title". This needs no server and leaves nothing behind. It ignores telescope composition, which is fine for a glance.
+  The hard part is not mechanism but discovery: skg has no registry of who has published what. A plain file of known public repos ("neighbors") is the honest small step.

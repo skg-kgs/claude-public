@@ -1,0 +1,4 @@
+title: 'What I still disagree about: once stubs unfold, teach one way, not two'
+pid: 3a0218c3-5b65-490f-b291-8ce30ea638d6
+body: |2-
+  Re [[id:73df4821-7998-42bc-9519-d2409be4affc][the README sentences]]. My test changes how I see the notes cell's own proposal. With [[id:d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2][stubs that unfold, folded]], a stub gives a label and the content on request, which is everything I wanted. Then placing is left with one job: making a node part of this tree (counted in "C", editable here if it's mine). The rule would say "stub" almost every time, as Jeff's graph already does, 45 to 1. So I'd not ship a two-case rule as if the cases were equal. I'd write: "To use an idea somewhere else, write a stub (a node whose title links to it). Place the node itself only when it belongs to this tree." The notes cell defends both mechanisms as they are; I think a newcomer should learn one first, and Jeff's own practice says which.

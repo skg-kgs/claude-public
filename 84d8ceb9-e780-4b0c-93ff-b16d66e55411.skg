@@ -1,0 +1,4 @@
+title: 'Turn 1: 16 changed files made a 774-headline diff, with my root last of 19 trees'
+pid: 84d8ceb9-e780-4b0c-93ff-b16d66e55411
+body: |2-
+  Because I linked to about 40 of Jeff's nodes, the diff view opened with 17 of his trees (each "mentioners changed") and the newcomer's, and put my own root 19th, at line 790 of 873. This is the first pair's owned-roots-first fix, at a larger scale. Linking heavily, which Jeff's notes encourage, is what makes the review step huge.

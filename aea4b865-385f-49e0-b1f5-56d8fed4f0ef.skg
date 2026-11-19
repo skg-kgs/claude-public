@@ -1,0 +1,4 @@
+title: 'Turn 2: one bad ready mark refuses the whole save, without saying which'
+pid: aea4b865-385f-49e0-b1f5-56d8fed4f0ef
+body: |2-
+  Closing my second commit, I appended "ready" to every headline in the diff view. The server refused the save ("NOTHING WAS SAVED", 1 error) without naming the headline it objected to; I believe it was the context headlines that carry no change of their own. 'ready subtree' makes the need moot, but an error that names its handle would have taught me that in one step.

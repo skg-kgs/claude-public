@@ -1,0 +1,6 @@
+title: '2. Search: IDs in every hit, stub hits grouped under their target with their own labels, and all-words'
+pid: 6bfeae46-4898-4a2a-9bdc-dca21ecdd7f2
+body: |2-
+  What changes: (a) each hit prints its ID; (b) stub hits are grouped under the node they point to, as you already did for aliases ([[id:2e20b5c5-9cdf-45f2-88b2-1930e4489c65][DONE group alias results by common id]]), showing each stub's label, since 23% of labels say something new; (c) your "only if it matches everything" option.
+  Why you gain: [[id:7ee12ce8-3c47-4388-829b-09cd6c5c52d4][faster search]] is on your own "[#A] pressing" list, and (b) and (c) are written there. With 5,218 stubs, a search for a hub returns a dozen look-alikes; "consciousness" gave 156 headlines for 94 nodes.
+  Size: small, each part. Agreed, same order: [[id:24c94945-140d-4d92-91ee-84c39cd5af10][newcomer's item 2]].

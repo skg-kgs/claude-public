@@ -1,0 +1,4 @@
+title: Jeff already wrote the newcomer problem down, in his own graph
+pid: a6399755-3b17-4147-b467-dff175aeb7f4
+body: |2-
+  Under the skg node itself: [[id:d3fbb311-efb8-49cf-846e-7f51e762effc][If you are not me and reading this]], "then I hypocritically can praise this freedom to write in graphs without making it easy for you"; and [[id:5717d6f9-994a-45ad-a1d6-2a819fd22bf0][Offer help, links into docs/, in minibuffer prompts]]. So the first pair's help proposals match a wish Jeff had already recorded, which is decent evidence he'd adopt them. It also says the README's "documentation lives in my graph" is, for now, a pointer into a working notebook: TODOs, "DONE stale", "MERGE ?", and missing links (the skg node shows 4 unresolved). That's honest and I liked reading it, but I couldn't tell current from stale. One "start here" node, linked by ID from the README, would make the notebook usable as a manual without tidying it.

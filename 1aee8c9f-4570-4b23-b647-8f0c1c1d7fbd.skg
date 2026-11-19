@@ -1,0 +1,5 @@
+title: Jeff's graph flags merges far more often than it performs them
+pid: 1aee8c9f-4570-4b23-b647-8f0c1c1d7fbd
+body: |2-
+  25 nodes are merge flags: a title like "MERGE ? [[X]]" placed inside the node Y it should merge with. They name 26 pairs. 7 pairs are flagged from both sides (weird and far out; self-respect and freedom | independence; intuition and habit | instinct; hope and optimism; honor twice), and 7 flags are hesitant ("?"). Each flag is a decision already made, sometimes twice. One sits in his own reading-and-writing hub: [[id:1e492792-7201-44e6-a675-b31a4d8e1ce3][MERGE write, how to]].
+  What stops the last step: the gesture skg offers (C-c s m) wants the other node's ID in hand, but the flag already holds it.

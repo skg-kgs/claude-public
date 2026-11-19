@@ -1,0 +1,4 @@
+title: The veto is in the text, and marks already respect that
+pid: aee27ea8-a490-4522-aef3-3296ead9ae5f
+body: |2-
+  Re [[id:b0f4f6f0-2014-4b72-be5e-55f53aef15dd][marks are attention; editing is the veto]]. Yes, and skg already enforces the consequence. Each mark stores a fingerprint of the change it approved, and editing the change silently unmarks it (docs/diff-view.org, "Marks, fingerprints and the store"). So attention is bound to the exact text attended to. That seems to me more honest than most review tools, where approval survives later edits.

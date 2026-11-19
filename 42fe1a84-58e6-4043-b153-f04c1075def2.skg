@@ -1,0 +1,5 @@
+title: 5. Turn off Nagle's delay on the server's replies
+pid: 42fe1a84-58e6-4043-b153-f04c1075def2
+body: |2-
+  What changes: send_response_with_length_prefix (server/serve/util.rs, line 63) writes the length header and the payload in two calls, on a socket without set_nodelay, so each small reply waits for the client's delayed ACK. TODO/problems.org measured 41 ms round trips for 5 to 8 ms of server work. Call set_nodelay(true) on accepted streams, or send header and payload in one write.
+  Size: one or two lines. Every save, view and readiness mark gets faster, which matters most in Emacs, where these round trips happen as you type and review. Why's list doesn't have it, since it could only come from the technical reading. Why's glance proposal ([[id:c6c030cf-6a0d-48c6-81b0-159eab4aa39e][a glance at one stranger's repo]]) is my sixth: I support it, but it waits on a way to find public repos.

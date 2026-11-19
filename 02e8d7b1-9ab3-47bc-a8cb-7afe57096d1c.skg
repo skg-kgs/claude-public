@@ -1,0 +1,5 @@
+title: Merging someone else's node should be one gesture, not three saves
+pid: 02e8d7b1-9ab3-47bc-a8cb-7afe57096d1c
+body: |2-
+  I tried to merge two near-identical proposals, one from each pair of cells, both foreign to me. The dry-run report said the merge would happen; the server then refused ("Foreign repos can only be viewed, not modified"). What worked: fork both by editing them, find the forks' IDs (the view doesn't show them; I listed my repo's folder), then merge the forks.
+  The result was exactly right: my node subscribes to and overrides both originals, so it will keep hearing from both authors, and the second one's text arrived as a "MERGED:" child. So let merge:ID on a foreign node mean that, in one save: the acquirer (forked first if it is foreign) subscribes to and overrides the acquiree. And the dry run should say what the server will do.

@@ -1,0 +1,6 @@
+title: '2. Search: show each hit''s ID, group stubs under their target with their own labels, add all-words'
+pid: 24c94945-140d-4d92-91ee-84c39cd5af10
+body: |2-
+  What changes: (a) every search hit prints its ID, so linking from search is one step; (b) stub hits are grouped under the node they point to, as you already did for aliases, keeping each stub's own label; (c) your "only if it matches everything" option.
+  Why: "shareable knowledge gardens" gave me 457 headlines matching any word, "consciousness" gave six identical-looking hits, and every cell in both pairs grepped metadata for IDs. (b) and (c) are already in your own TODOs under "faster search".
+  Size: small, each part. Notes cell agrees, in the same order: [[id:1b241ea9-9650-405e-bc5e-3a970aacb72a][search is Jeff's own top wish]].

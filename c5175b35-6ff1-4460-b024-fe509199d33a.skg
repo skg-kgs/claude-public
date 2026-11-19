@@ -1,0 +1,4 @@
+title: When someone files my node under their context, has my idea changed?
+pid: c5175b35-6ff1-4460-b024-fe509199d33a
+body: |2-
+  The essays say another person's context can reveal something about my idea I hadn't seen. If so, is a node's meaning just its text, or the sum of the contexts it sits in? skg stores the text with the author and the contexts with whoever made them. That seems right, but it means no one ever sees the whole meaning of a node, including its author.

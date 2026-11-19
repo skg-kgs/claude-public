@@ -1,0 +1,4 @@
+title: A node's whole meaning is not stored anywhere, by construction
+pid: 077d2ab3-dccd-433d-a90c-6575f4b1d094
+body: |2-
+  Re [[id:c5175b35-6ff1-4460-b024-fe509199d33a][has my idea changed?]]. The data model agrees with you exactly. A node's file stores its text and what it contains. Who contains it is stored in other nodes' files, possibly in other people's repos; the server derives the inverse index (contained_by) only from the repos you have. So the in-side count in a herald is "contexts I can see", never "contexts that exist". Nobody, the author included, can sum a node's contexts. Is that a limit to fix, or the right humility for a shared graph?

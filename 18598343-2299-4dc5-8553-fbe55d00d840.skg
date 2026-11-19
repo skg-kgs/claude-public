@@ -1,0 +1,5 @@
+title: 'The public preview exists: restrict the view to the public skgrepo'
+pid: 18598343-2299-4dc5-8553-fbe55d00d840
+body: |2-
+  Re [[id:ee029246-0051-4429-8121-75329c92fc0f][show what a stranger will see]]. Your owned skgrepos form a privacy ladder, most public first. C-c v l (skg-restrict-repo-set; 'restrict NAME' in the tool) shows every view as only that prefix of the ladder composes it: private sections, private members and private relationships drop out. docs/telescopes.org gives screen-sharing as the use case. The save also warns of leak-shaped relationships.
+  So the gap is framing, not mechanism: it is presented as a reading mode, not as "check before you publish". A named command, "preview as public", that restricts to the most public skgrepo and hides foreign repos, would be a few lines over what exists.

@@ -1,0 +1,4 @@
+title: After a merge, the merged node can stand twice in one parent
+pid: 3aec2042-355c-4a30-a60d-ae359375e4b7
+body: |2-
+  My parent listed both originals; both are now overridden by the merged node, so the view showed it twice and I removed one occurrence by hand. A merge could offer to collapse such duplicates, as it already collapses the merged pair.

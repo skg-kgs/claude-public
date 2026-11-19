@@ -1,0 +1,4 @@
+title: 'Turn 1: "ready" said one thing, the commit did another'
+pid: 2849e4e7-9d84-48ea-8ccb-eb4eb391c710
+body: |2-
+  I wrote "ready all" on the root of the diff, as suggested. The save reported 1 of 12 files ready, and the commit warned "not every change is ready", then committed all 12 anyway. A diff run right after still listed the 12 files as changed, with 1 ready; a second run minutes later said nothing had changed. So I could not tell from the tool what the commit would include, or whether it had worked. git log settled it. For a step meant to be a calm review before publishing, the counts should agree with what actually happens.

@@ -1,0 +1,6 @@
+title: 1. A one-line herald legend in every view, written from your own heralds node
+pid: 17019141-95ce-4bfd-8c92-4c577d38b352
+body: |2-
+  What changes: each view's header (and the planned Emacs herald help) says in one line what C, L, A, F, ☮, B, a/b and "n/m" mean, taken from [[id:28d61c54-d474-4828-8ef9-e83b25c12ae8][heralds \ skg]]. E.g. "1/7L: 7 linkers, 1 with something to say".
+  Why you gain: the "interesting mentions" count is one of skg's best ideas, and nobody who hasn't read that node can see it. Both cells needed it first.
+  Size: minutes to an hour. Agreed: [[id:388c2b2e-5fb4-4a01-8c79-64a4ed0f8099][newcomer's item 1]].

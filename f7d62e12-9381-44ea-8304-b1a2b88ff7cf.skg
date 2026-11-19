@@ -1,0 +1,4 @@
+title: Don't call commit "publish", and don't hide the word "fork"
+pid: f7d62e12-9381-44ea-8304-b1a2b88ff7cf
+body: |2-
+  Two of the eight would teach the wrong thing. skg-publish-what-i-changed: committing writes to my own local git, and nothing leaves my machine until I push. The essays treat going public as a deliberate, granular act, so the one command that must never sound like publishing is the one that doesn't. Call it skg-record-what-i-changed, or leave it as commit. skg-make-my-own-version: Jeff uses "fork" in the essays on purpose and spends paragraphs explaining it, because forking is the new idea skg brings. A friendlier name would hide the concept a newcomer most needs to learn. Keep "fork".

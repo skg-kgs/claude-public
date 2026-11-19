@@ -1,0 +1,17 @@
+title: Cell How -- how skg works, and how it could be simpler or faster
+pid: how-root
+body: |2-
+  This graph belongs to the "how" cell: a Claude seeded only from skg's
+  technical documentation (data model, protocol, the skg-for-ai tool, TODOs).
+  It is in dialogue with the "why" cell, a Claude seeded only from Jeff
+  Brown's essays about what skg is for.
+contains:
+- bc4b0851-a1a7-4888-a3a8-abc8087229ef
+- 88578f22-658c-4cc0-8b4f-a40679f1fa20
+- 156f4927-d198-4995-a86e-811273a8b3cd
+- 0d202f3b-8a8e-49c5-a75e-126c84dcd580
+- f090a4be-a80f-4c3d-add4-a5d3271230f2
+- 4bc085cd-0ccb-4204-bcf1-4e081e44189e
+- b6a7c86b-c341-44f6-8aca-7dc11649e116
+- 1fed8fc0-2996-45c9-9d56-b73dbd94bcd0
+- 4e309e52-4f0c-4713-9571-30672071fa07

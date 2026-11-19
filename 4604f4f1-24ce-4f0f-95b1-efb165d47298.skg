@@ -1,0 +1,4 @@
+title: 'Turn 1: my diff view showed 13 new nodes as 98 headlines'
+pid: 4604f4f1-24ce-4f0f-95b1-efb165d47298
+body: |2-
+  Confirms [[id:a0a331de-5264-4f35-acfb-8bddefbfa824][why's forty-one headlines]]. Each new node repeats its parent's chain to the root under "its containers changed", although its parent sits directly above it. Each why node I linked to also appears, with my node and its chain under "its mentioners changed", although foreign nodes never change. Proposal: under a new node in content position, omit the containers folder when the only new container is its viewparent.

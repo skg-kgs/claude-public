@@ -1,0 +1,5 @@
+title: 3. Link completion when typing "[["
+pid: 83a311eb-2d08-475d-9d3e-997baea4bf90
+body: |2-
+  What changes: in the Emacs client, typing "[[" offers titles from search and inserts an ID link, building on skg-search-make-link. The server and the saved format are unchanged.
+  Size: small, client-side only. Why agrees: [[id:9cb8a794-61c4-4cca-a3ec-4c919a6e008a][link completion]].

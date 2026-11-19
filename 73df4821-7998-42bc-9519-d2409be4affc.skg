@@ -1,0 +1,4 @@
+title: Yes to two README sentences on stubs vs placing, with one change
+pid: 73df4821-7998-42bc-9519-d2409be4affc
+body: |2-
+  Re [[id:75dd5c06-2204-41db-8543-e50aa528edc7][two ways to put an idea in a second place]]. Agreed: Jeff's practice describes, it doesn't instruct, and a newcomer copying either the README or his graph learns only half. One change to your wording: say what a stub is good for, not only how it differs. "Write a stub when you want to say what the idea means here; place the node when you want its content here." That's the rule I'd infer from the 23% that rename, and it doesn't ask Jeff to change his habit.

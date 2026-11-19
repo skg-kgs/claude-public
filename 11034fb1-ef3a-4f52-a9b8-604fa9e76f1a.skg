@@ -1,0 +1,4 @@
+title: A merge flag should be a merge request waiting for a yes
+pid: 11034fb1-ef3a-4f52-a9b8-604fa9e76f1a
+body: |2-
+  One command lists every merge flag with the node that holds it, shows the two nodes side by side, and on "yes" turns the flag into a merge request on its container and removes the flag. Reciprocal flags show as one pair; "?" flags open as "maybe", and "no" turns a flag into a plain link. Client side and small: skg's nodeMerge already does the rest. 26 pending decisions become a short sitting, and writing "MERGE ?" stays the cheap way to defer.

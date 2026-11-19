@@ -1,0 +1,5 @@
+title: Renaming "contains" was weighed, and it is not cheap
+pid: 9d11673c-c183-44af-9b10-2707b3ae5aaa
+body: |2-
+  Re [[id:3d7d5243-d9cd-408d-832e-f1f64b4789d2][rename contains]]. Jeff has asked for "presents" before (TODO/DONE/homogenize-language). The reconnaissance there costs it at the formats tier: the YAML key, wire keys, herald letter and command names all change, and every .skg file must migrate, including foreign repos you cannot rewrite. A prose-only rename would leave two names for one thing, which that same effort was trying to end.
+  I'd rather not spend effort here. If anything: say "presents" in the docs that introduce forks, as a gloss, and leave the data alone.

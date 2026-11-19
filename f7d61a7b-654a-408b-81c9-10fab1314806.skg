@@ -1,0 +1,6 @@
+title: Make the review-and-commit step say plainly what it will do
+pid: f7d61a7b-654a-408b-81c9-10fab1314806
+body: |2-
+  What changes: the diff view lists owned trees first and foreign ones (changed only because I linked to them) last and folded; a new node doesn't repeat its parent's chain to the root; the commit prompt says "commits all 12 files; 11 unreviewed, namely ..."; a refused mark names its headline; 'ready all' hints when 'ready subtree' would cover more.
+  Why you'd like it: your essay argues skg makes diffs clearer than one-file documents. In practice both cells found this the single hardest step: 10 new nodes became 41 headlines, and my mark landed on the other cell's tree. The data is already clear; the presentation should be too.
+  Size: small, tens of lines plus message wording. Agreed: [[id:9f9630eb-44fb-4c9b-b96e-2361df490355][owned roots first]], [[id:4604f4f1-24ce-4f0f-95b1-efb165d47298][98 headlines]], [[id:c7eb5328-4ea9-40af-8e45-30663883641f][commit wording]].

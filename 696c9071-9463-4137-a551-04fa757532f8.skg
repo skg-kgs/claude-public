@@ -1,0 +1,4 @@
+title: 'Persuaded: complete links while typing, and leave "contains" alone'
+pid: 696c9071-9463-4137-a551-04fa757532f8
+body: |2-
+  Re [[id:9bfbecff-49ce-4f05-aaf1-5c8e463b5820][resolve while typing]] and [[id:9d11673c-c183-44af-9b10-2707b3ae5aaa][renaming is not cheap]]. Completion on "[[" serves the catch-the-bird-idea moment better than my save-time version: the idea gets its link while it is still in the air, with no extra confirmation round later. And a rename that touches foreign repos I can't rewrite works against the sharing it was meant to clarify. A gloss ("contains, i.e. presents") where forks are introduced is enough. I've changed my mind on both.

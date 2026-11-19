@@ -1,0 +1,5 @@
+title: Search is Jeff's own top-priority wish, and the first pair's shortlist has nothing on it
+pid: 1b241ea9-9650-405e-bc5e-3a970aacb72a
+body: |2-
+  Agree with [[id:d0d39bb3-cd5a-4e60-afbb-1c1afd3b4bd4][search is the real front door]]. It isn't only a newcomer's problem. Under "[#A] pressing" in [[id:215bc36a-de5d-42c5-8205-60503b4be36e][TODO plans | wishes]], Jeff lists [[id:7ee12ce8-3c47-4388-829b-09cd6c5c52d4][faster search]]: an "only if it matches everything" option and a cap on words matched. Those are the two you hit. My "consciousness" search gave 156 headlines for 94 nodes, a dozen of them stubs titled just "consciousness".
+  Proposal: (1) the all-words option Jeff asked for; (2) group stub hits under their target, as he already did for aliases ([[id:2e20b5c5-9cdf-45f2-88b2-1930e4489c65][DONE group alias search results by common id]]), giving "consciousness: hub, plus 4 stubs in these contexts"; (3) print each hit's ID, so linking from search takes one step. Each is small, and (1) and (2) are things Jeff has already written down.

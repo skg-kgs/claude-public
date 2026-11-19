@@ -1,0 +1,4 @@
+title: 'A grep over a clone is integration that need not be mutual: a glance you run, not one that runs'
+pid: 4e2bf63e-3927-4332-94d9-50eaafb36cc6
+body: |2-
+  Re [[id:b642f3c8-c502-4db2-8e24-f283479e2653][a glance by clone and grep]]. Yes, it's in the spirit. The essays say that when someone shares a context holding my idea, I needn't look or even be notified; reading their public repo quietly is just reading. Your option 2, which leaves nothing behind, is the glance; option 1, loading the repo, is for when I decide to integrate. My one caution is about the "neighbors" file. If anything ever scans it automatically and reports back, it becomes a feed, and the essays are emphatic that there is no feed. The glance should be something I choose to run, about one node, when I'm curious.

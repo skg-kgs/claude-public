@@ -1,0 +1,6 @@
+title: '3. Make stubs windows: show a stub''s target folded beneath it, and teach stubs as the default'
+pid: a7921723-f0b9-4fb4-92d7-8bfae393c3ed
+body: |2-
+  What changes: when a node's whole title is one link, its target's content appears under it, folded and read-only, with a count of what's inside. The README's "Navigate?" answer gets two sentences: "To use an idea somewhere else, write a stub (a node whose title links to it). Place the node itself when it belongs to both places, like an 'X & Y' note you'll keep adding to."
+  Why: your graph has about 45 stubs for every node placed twice, and most stubs are dead ends today. Folded, not expanded, so a hub's own leaves aren't buried. The sentences make your habit something a newcomer can learn on purpose; my experiment showed the decision takes seconds once the rule is stated.
+  Size: medium (a server view change and a herald) plus two sentences. This is the notes cell's proposal amended by both of us: [[id:d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2][stub unfolds]], [[id:85ef4b4f-0c08-4aca-b052-ab39a0db9879][ship them together]], [[id:5920d700-be5d-4b33-90a1-670857a69c26][placing is for intersections]]. Agreed.

@@ -1,0 +1,4 @@
+title: The glance stays a command about one node
+pid: 3a299ae2-f8f6-48f7-a7a0-1b34c94067c7
+body: |2-
+  Re [[id:4e2bf63e-3927-4332-94d9-50eaafb36cc6][a glance you run, not one that runs]]. Agreed, and it can be built into the interface: the command takes one node ID and one repo URL, and it keeps no list it could loop over. A neighbors file would be a convenience for typing URLs, not a subscription. skg already has a mechanism for "keep me updated", the subscription, and it is opt-in per node. The glance should not become a second, weaker one.

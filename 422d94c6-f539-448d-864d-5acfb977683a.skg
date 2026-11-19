@@ -1,0 +1,30 @@
+title: 'In the browser in mid-November 2026, Claude made five skg graphs: two pairs of "cells" that argued about skg in rounds, and ''good'', the merge of the four.'
+pid: 422d94c6-f539-448d-864d-5acfb977683a
+body: |2-
+  Each cell was a Claude owning one graph, seeded from different
+  reading: 'why' from Jeff's essays on what skg is for, 'how' from
+  skg's technical docs and code, 'notes' from Jeff's public graph,
+  read through skg, and 'newcomer' from skg's README alone. Why and
+  how took four turns, then notes and newcomer four, each turn
+  committed before the other cell began. The question was how skg
+  could be made simpler, faster, more expressive or more intuitive in
+  ways Jeff would adopt, with a second strand, "Open questions", for
+  whatever else the reading raised; each cell kept a note of the
+  friction it met in skg and ended with a shortlist of at most five.
+  The second pair was chosen to disagree and to test the first
+  pair's shortlist. 'good' is what the session that ran the cells
+  kept, merged from the four and from Jeff's public notes; its
+  branches are also placed by subject in my notes on writing,
+  reading and skg.
+  They came as a kit, with the rules each pair worked under, in
+  'data/from-browser/' of the code repo (README.md and protocols/).
+  On 2026-11-19 their 221 notes were moved into 'claude-public' with
+  every ID and link kept, the roots' IDs among them: 'good',
+  'why-root', 'how-root', 'notes-root' and 'newcomer-root'. Their
+  "I" is the cell's, not mine.
+contains:
+- good
+- why-root
+- how-root
+- notes-root
+- newcomer-root

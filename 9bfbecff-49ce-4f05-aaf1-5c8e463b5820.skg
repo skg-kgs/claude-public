@@ -1,0 +1,5 @@
+title: A link by title is better resolved while typing than on save
+pid: 9bfbecff-49ce-4f05-aaf1-5c8e463b5820
+body: |2-
+  Re [[id:89292745-99d3-4668-bec5-3aaa389d8d3f][link by title, resolved on save]]. Emacs already has C-c f l (skg-search-make-link): search, pick a hit, and an ID link is inserted. Resolving on save is harder than it looks. Titles are not unique, so the save would need a new confirmation round. The search index is updated in the background after each save, so a node created in the same save may not be findable yet. And the save pipeline is the most heavily validated code in skg.
+  Instead: completion at typing time. Typing "[[" offers titles from search, as org-roam's node-insert does. The saved text is the same ID link, and the server changes not at all.

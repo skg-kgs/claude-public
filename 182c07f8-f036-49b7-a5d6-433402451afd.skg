@@ -1,0 +1,4 @@
+title: Ship the README's "just ask" questions as a small skg graph
+pid: 182c07f8-f036-49b7-a5d6-433402451afd
+body: |2-
+  The README admits skg is only usable with an AI's help, then lists the questions a newcomer would ask: how do I make a node, save, merge, fork, search, share? Jeff also says the conceptual docs are fragmented and partly live in his public graph. Answering exactly those questions in a tiny help graph, opened inside skg itself, would teach the tool by using it, and would be the first thing a newcomer could fork. Small, and very much in the spirit of the project.

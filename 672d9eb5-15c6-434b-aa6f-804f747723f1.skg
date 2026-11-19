@@ -1,0 +1,4 @@
+title: 'Turn 3: the ⟨node:ID⟩ syntax and IDs are the real cost of placing'
+pid: 672d9eb5-15c6-434b-aa6f-804f747723f1
+body: |2-
+  Choosing between stub and placement took seconds; doing it needed an ID from the full view's metadata and a syntax I only knew from PROTOCOL.md.

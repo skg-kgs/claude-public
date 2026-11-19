@@ -1,0 +1,4 @@
+title: Renaming "contains" in the data
+pid: 8dc79788-27e1-4f9d-ad79-a78f545123b9
+body: |2-
+  Every .skg file would migrate, including foreign repos nobody can rewrite. A gloss in the docs does the job. Source: [[id:9d11673c-c183-44af-9b10-2707b3ae5aaa][how]].

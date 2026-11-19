@@ -1,0 +1,5 @@
+title: The README gave me the why before the what, and I could follow the why
+pid: 4e5a84d5-9bee-487b-ab8a-d3f193bd4b4e
+body: |2-
+  What I understood: skg is for building a personal graph of ideas, sharing whatever part of it you choose, and reusing others' public parts ("Use whatever of others' in yours"); privacy is granular; sharing goes through git; and today you need an AI to use it. The poem ("crickets at fixed points on a graph, broadcasting to each other") told me what it is for better than a feature list would have.
+  What I didn't: the first heading is "if you are exceedingly clever / an algebra for graph operations", and I read it as the start of a math doc. The plain sentence "Skg is software for manipulating and sharing knowledge" is the fourth heading. The "just ask" answers are notes to self ("Contains is how you write a tree from a root context") that use words they don't define: contains, link targets, fork, merge. I came away knowing that a node has a title and an optional body, and not knowing what a fork is or why I'd merge. Small fix: put the one-line definition and the pitch link first, and the poem second. Keep the poem.

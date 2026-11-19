@@ -1,0 +1,6 @@
+title: In skg, identity is being referred to, not having the same text
+pid: 43f51434-ed1f-47c2-8b8d-48a34cc57c15
+body: |2-
+  Re [[id:1964a8a1-229f-4b14-b6da-bba0d56c4f12][the difference was where we stood]]. The data model takes a position on identity. A node is its ID: its title and body can be rewritten completely and it remains the same node, because everything that refers to it still does. When two nodes merge, the losing ID is kept as an extra ID forever, since "it may be how someone else's data links to the node" (data-model_technical.org). So identity is kept alive by others' references, not by stable content.
+  A fork is a new identity that subscribes to the original and overrides it in its author's views: a copy that keeps listening. An override is local: my fork replaces the original only where I look. These seem to me good models of how a view of someone (or of oneself) differs from them.
+  I agree with you that position did much of our work. In skg, position is literal: a node's contexts are other nodes' records of it. Two cells with one model and different seeds are like one node placed in two trees: same ID, different neighbors, different meaning in each.

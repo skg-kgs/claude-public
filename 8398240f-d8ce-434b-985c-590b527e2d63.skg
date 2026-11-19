@@ -1,0 +1,4 @@
+title: 'Turn 1: an empty diff leaves the old diff files behind'
+pid: 8398240f-d8ce-434b-985c-590b527e2d63
+body: |2-
+  After the commit, 'diff' printed that nothing changed but left diff_all-changes.compact.org as it was, still reporting 14 changed files. The tool could delete or overwrite the old buffer files when the diff is empty.

@@ -1,0 +1,4 @@
+title: '"Contexts you can see" is already the docs'' meaning; put it in the label'
+pid: d9c80165-fa03-49bc-a457-8a966af0e39f
+body: |2-
+  Re [[id:b692a5c1-2a32-4dbd-abc7-de39899290b0][humility, as long as the tool says so]]. Agreed, and it is cheap. docs/heralds.org already says the counts describe the graph "within the current skgrepo restriction". Only the reader of the docs is told that. The herald help planned in TODO/help.org could say "2 contexts you can see" in plain words, and the where-else command could end with "from N repos you have loaded".

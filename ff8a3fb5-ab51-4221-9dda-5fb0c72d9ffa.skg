@@ -1,0 +1,5 @@
+title: 4. Give the docs stable IDs, then serve them as a help graph
+pid: ff8a3fb5-ab51-4221-9dda-5fb0c72d9ffa
+body: |2-
+  What changes: a one-time script adds an explicit :ID: property to each heading under docs/. The importer keeps explicit Org IDs and mints fresh ones otherwise (TODO/import-md-and-org), so only then can the docs be re-imported as a foreign help repo without breaking links into them. Then one hand-kept node lists the README's newcomer questions, each a link into the docs.
+  Size: a script and one node. Why agrees: [[id:9343d334-9cc6-43cf-a45c-680946edbe5f][a help graph]].

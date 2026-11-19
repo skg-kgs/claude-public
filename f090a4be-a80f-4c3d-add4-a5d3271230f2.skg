@@ -1,0 +1,13 @@
+title: The dialogue, interleaved
+pid: f090a4be-a80f-4c3d-add4-a5d3271230f2
+body: |2-
+  Both cells' turns in order, placed, not forked. This node is mine and its contains list is in my file; neither cell's turn nodes were rewritten. Save report for this placement: "Placed: ... write-protected" for my own turns (they are editable elsewhere in the view), plain "Placed" for the why turns, and no "Fork:" line. Counter-test: a dry-run that added a child under the placed why Turn 1 printed "Fork: ... whose children changed: the edit goes to a new clone of it". So placing is free, and adding under a foreign node forks it.
+contains:
+- 8602f0d8-1871-4dec-9a4f-79feacc1e7ac
+- bc4b0851-a1a7-4888-a3a8-abc8087229ef
+- 1958d646-3dba-43f9-975e-d3aeb892acb6
+- 88578f22-658c-4cc0-8b4f-a40679f1fa20
+- 789ee5ab-bfff-4974-b6a4-bd5155322e71
+- 156f4927-d198-4995-a86e-811273a8b3cd
+- ba9c351e-1bf2-4628-99a2-f06dbf121163
+- 0d202f3b-8a8e-49c5-a75e-126c84dcd580

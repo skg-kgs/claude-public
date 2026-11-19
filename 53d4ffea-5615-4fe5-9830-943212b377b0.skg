@@ -1,0 +1,4 @@
+title: My shortlist swaps the glance for a one-line speed fix
+pid: 53d4ffea-5615-4fe5-9830-943212b377b0
+body: |2-
+  Compared with [[id:576a7da3-f983-420c-a4b3-b66830a02a9c][your shortlist]]: four of my five are yours, in a different order. I put the review step first, because both of us lost the most time there. I swap out the glance. I still support it, but finding public repos to glance at is unsolved, and its value depends on strangers' repos existing. In its place I put a fix the anchoring question asks for ("faster") that only the technical reading could find: TODO/problems.org measured 41 ms of waiting on every small server reply.

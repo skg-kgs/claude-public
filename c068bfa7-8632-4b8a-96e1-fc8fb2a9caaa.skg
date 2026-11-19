@@ -1,0 +1,5 @@
+title: 'Stubs are how Jeff puts one idea in many contexts: 5,218 stubs vs 116 placed nodes'
+pid: c068bfa7-8632-4b8a-96e1-fc8fb2a9caaa
+body: |2-
+  Re [[id:1badd64e-8954-4811-b1c6-e84115819fbd][why does Jeff write link-stub nodes?]]. Of 30,850 nodes, 5,218 (17%) have a title that is nothing but one link. 1,162 targets are reached by two or more stubs ([[id:7b52eb18-91c5-4f83-be4f-40ff8a918541][motivation | ambition | ...]] by 18). Only 116 nodes have more than one container. So in practice the "C" herald's multi-containment is rare, and the stub is Jeff's way of saying "this belongs here too".
+  Your guess is half right. It is org-roam heritage (in org-roam a note is a file, and a link is the only way to put it under a heading). But stubs also carry something placement can't: a label of their own. Next node.

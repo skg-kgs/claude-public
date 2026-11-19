@@ -1,0 +1,4 @@
+title: Rename "contains" toward what it means in a view
+pid: 3d7d5243-d9cd-408d-832e-f1f64b4789d2
+body: |2-
+  Jeff floats renaming "contains" to something like "shows" or "presents". I'd support that. Once forks exist, a parent is a context that presents a node, not the node's owner; "contains" quietly suggests ownership and makes forking and multi-parent nodes feel stranger than they are. A word change in docs and UI costs little and removes a recurring misunderstanding.

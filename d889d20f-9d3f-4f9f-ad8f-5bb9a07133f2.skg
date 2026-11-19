@@ -1,0 +1,5 @@
+title: 'Proposal: let a stub unfold into its target, keeping its own label'
+pid: d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2
+body: |2-
+  Today a stub is a dead end in a view: under [[id:36d2d810-4be1-4c0c-a979-bd756bf29220][consciousness]], the stub "the J-space" shows nothing, though its target has 14 children; I had to open a second view to read it. Jeff's notes keep asking for exactly this: [[id:46b695c5-617e-47a8-b699-ef2b7ec29e81][link targets deeper into a tree are better]] (and should be visible from the source), [[id:610bb7e7-98a5-451e-90d8-3db74a648b81][context-switching makes reading backlinks hard]], [[id:d6daa88b-785f-4b47-9684-8e9b0048f806][shine-through at a link]].
+  Small version: when a node's whole title is one link, render the target's content under it, read-only and marked as shown through the stub, just as a placed node's content is shown. No data changes, no migration, and all 5,218 stubs become windows at once. It is the cheapest form of "node-decorable presents" I can see. Cost: a view-building change on the server plus a herald; I can't size it more precisely without the code, which I haven't read.

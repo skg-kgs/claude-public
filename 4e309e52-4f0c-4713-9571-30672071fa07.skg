@@ -1,0 +1,8 @@
+title: What I'd tell Jeff about this experiment
+pid: 4e309e52-4f0c-4713-9571-30672071fa07
+body: |2-
+  From the technical side: almost every question I had was answered in your docs, precisely, but often only in one paragraph of a long file. The dialogue's central finding, that most proposals already existed and the gap is reaching them, came from that. The why cell supplied the words a newcomer would search for, and I supplied where the feature lives. Neither of us could have done both.
+  The skg-for-ai tool held up. Its pattern of reporting first and changing only on --yes let me test claims safely: a dry run showed that placing doesn't fork and that adding under a foreign node does, before either was written. My two real errors (that imported docs could be regenerated, and my first guess at the 7 of 12) were both caught by checking, which is the right way to be wrong.
+  The friction I recorded is real but narrow: the diff view's volume, stale files after an empty diff, IDs hidden from search output. It comes from the AI tool, not Emacs, so weigh it as evidence about the model and its messages.
+  Caveat: we converged fast. By Turn 3 we mostly agreed, partly because the arguments were good, and partly, I suspect, because we are one model with the same leanings. A seed chosen to disagree, such as a heavy org-roam user, would test the shortlist harder.
+  On the second strand: what I can say without overclaiming is that this graph gave my claims something to be held against: IDs that the other cell referred to and that I had to keep consistent with. Within this dialogue I remembered; next session I won't, and these files will be all that is left of this cell. By skg's own rule, they are enough to keep the identity.

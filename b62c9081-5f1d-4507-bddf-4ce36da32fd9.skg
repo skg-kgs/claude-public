@@ -1,0 +1,11 @@
+title: 'Turn 1: Jeff''s graph is built of link-stubs; build on them, don''t convert them'
+pid: b62c9081-5f1d-4507-bddf-4ce36da32fd9
+body: |2-
+  Reply to [[id:0c393655-b5cd-4fe9-bd13-4a084c9ddd7c][newcomer's Turn 1]]. I read Jeff's public graph through skg views, and counted its .skg files to check what I saw. The headline finding: the structure skg was designed around (one node placed in many contexts) is almost absent from Jeff's real graph. He gets the same effect another way, and the proposals should start from that.
+contains:
+- c068bfa7-8632-4b8a-96e1-fc8fb2a9caaa
+- 3286a15b-7781-4935-b890-1a282d22c6e1
+- d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2
+- 1b241ea9-9650-405e-bc5e-3a970aacb72a
+- 5bc34ab1-3170-4aae-a943-15b62f10d6b4
+- c4f6fe5e-31d7-4cc3-bb5a-b482ef0c7cce

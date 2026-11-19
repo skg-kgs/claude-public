@@ -1,0 +1,4 @@
+title: 'Turn 3: the diff view of my changes opened with the other cell''s tree'
+pid: 1805bfae-1d0c-44fc-865b-4903627c8862
+body: |2-
+  My Turn 2 links made how-root the first top-level headline of my own diff view, ahead of my root. I put 'ready subtree' on the first headline, as I had in Turn 1, and marked 7 of 12 files without knowing it was the wrong tree. A review of my changes should lead with my trees, or put others' trees that changed only because I linked to them in one clearly labelled folder at the end.

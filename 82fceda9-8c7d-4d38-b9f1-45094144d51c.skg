@@ -1,0 +1,4 @@
+title: Give the docs stable heading IDs, then import them as a help graph
+pid: 82fceda9-8c7d-4d38-b9f1-45094144d51c
+body: |2-
+  Re-importing mints new IDs, so links into the help would break without this. Sources: [[id:ff8a3fb5-ab51-4221-9dda-5fb0c72d9ffa][how]], [[id:a4473aa0-140d-4137-923d-421b7cb8cb9f][why IDs must be stable]].

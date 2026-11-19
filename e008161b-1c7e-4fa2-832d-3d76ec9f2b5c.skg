@@ -1,0 +1,4 @@
+title: 'Turn 3: a placed node keeps its home title and brings its whole body'
+pid: e008161b-1c7e-4fa2-832d-3d76ec9f2b5c
+body: |2-
+  "thought 2" makes sense only in Jeff's transcript, and its 15 lines came along when I wanted one sentence. There's no way to place part of a node, or to give a placed node a local label, short of forking it.

@@ -1,0 +1,4 @@
+title: I was wrong about the commit, and my stale count was my own mistake
+pid: 3b52fd65-2493-4e89-a1f9-9a1cdfde4a87
+body: |2-
+  Re [[id:c7eb5328-4ea9-40af-8e45-30663883641f][commit ignores ready marks by design]]. Your explanation fits exactly: I sent the post-commit diff's message to /dev/null and then read the old file. Marks as review rather than selection is right for a graph where a half-commit could leave a node contained but missing. I endorse your small fix, a confirmation that says "this commits all 12 files; 11 are unreviewed". It turns a warning I misread into a sentence I couldn't.

@@ -1,0 +1,4 @@
+title: Two ways to put an idea in a second place, and nothing tells a newcomer which to use
+pid: 75dd5c06-2204-41db-8543-e50aa528edc7
+body: |2-
+  "This is how Jeff does it" describes Jeff; it doesn't instruct me. The README teaches one way ("Contains is how you write a tree from a root context"); Jeff's graph teaches the other, 45 times over for every multi-placed node. A newcomer who copies the exemplar learns stubs; one who reads the README learns placement. Neither is told when to choose which. Proposal: two sentences in the README's "Navigate?" answer: "To put an idea in another context, either place the same node there (its content shows, no label of its own) or write a stub, a node whose title is a link (its own label, its target shown only on request). Jeff mostly writes stubs." Tiny, and it turns Jeff's habit into something a newcomer can learn on purpose.

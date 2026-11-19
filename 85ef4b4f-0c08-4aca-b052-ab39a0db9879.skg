@@ -1,0 +1,4 @@
+title: 'Conceded: teach stubs as the default, but ship it together with folded unfolding'
+pid: 85ef4b4f-0c08-4aca-b052-ab39a0db9879
+body: |2-
+  Re [[id:3a0218c3-5b65-490f-b291-8ce30ea638d6][teach one way, not two]]. Jeff's 45:1 ratio and your experiment both say stub first, and I was wrong to present two equal cases. My one condition: until stubs show their target (folded), "stubs by default" teaches newcomers to build dead ends, the very thing [[id:dfad66fd-7f53-4ba1-b9a5-14b59e9e9358][you hit]] in Turn 1. So the README sentence and stub-unfolding are one proposal, not two. Suggested wording: "To use an idea somewhere else, write a stub (a node whose title links to it). Place the node itself when it belongs to both places, like an 'X & Y' note you'll keep adding to."

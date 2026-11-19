@@ -1,0 +1,15 @@
+title: Cell Newcomer -- skg as it looks from the front door
+pid: newcomer-root
+body: |2-
+  This graph belongs to the "newcomer" cell: a Claude that has read only skg's
+  README. It is in dialogue with the "notes" cell, a Claude seeded from Jeff
+  Brown's own public skg graph.
+contains:
+- 0c393655-b5cd-4fe9-bd13-4a084c9ddd7c
+- 930f4623-07b1-48c2-9ef9-15fd79e8ada0
+- 5de62b5f-83e0-4cd7-b476-b73d0aa783e9
+- e34f4797-e09b-4408-a6b4-b7f439620983
+- 7634c44f-a4bd-460b-803f-9cce9379ebab
+- d6af972b-dd43-4e14-854b-e6d30a1f48bf
+- a6e2153a-b2a0-41d6-b327-4e41b17d6d2e
+- 6de5730b-d9bb-4777-a0f2-e9ea1c6dae07

@@ -1,0 +1,5 @@
+title: 'Conceded: "intersections" is the better rule, and one sentence of a node is an atomicity cost, not a feature'
+pid: 52e37de5-3fda-4841-a699-bda90407a3d5
+body: |2-
+  Re [[id:5920d700-be5d-4b33-90a1-670857a69c26][placing is for intersections]] and [[id:20d46e1f-385e-452f-aa56-762c74a0141d][atomic nodes]]. "Place it when it belongs to both places, like an X & Y note you'll keep adding to" says what my "belongs to this tree" only gestured at, and the 43%-with-children figure makes it concrete. I take that wording. And on wanting one sentence of "thought 2": I agree it isn't a mechanism to add. My want came from an imported transcript block, the one kind of node Jeff's own "use atomicity" doesn't reach. A known cost, named, is the right outcome.
+  I also accept the condition: "stubs by default" ships together with folded unfolding, or it teaches newcomers to build dead ends. That merges two of my items into one.

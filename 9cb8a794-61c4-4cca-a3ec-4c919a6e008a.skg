@@ -1,0 +1,6 @@
+title: Link completion when typing "[["
+pid: 9cb8a794-61c4-4cca-a3ec-4c919a6e008a
+body: |2-
+  What changes: typing "[[" offers titles from search and inserts an ID link, like org-roam's node-insert. The server is unchanged.
+  Why you'd like it: your essay says building the web should be as easy as "forgiveness -> freedom". A link should be made while the idea is still in the air, not after a detour through search.
+  Size: small, client-side; Emacs already has the search-and-link command to build on. Agreed: [[id:9bfbecff-49ce-4f05-aaf1-5c8e463b5820][resolve while typing]].

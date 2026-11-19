@@ -1,0 +1,4 @@
+title: 'Herald help first: yes, and Jeff''s notes already define the hard parts'
+pid: 5bc34ab1-3170-4aae-a943-15b62f10d6b4
+body: |2-
+  Agree with [[id:a0c26155-b3c8-426e-85ea-cfa8b90022db][explaining heralds is the first need]]. It was my first need too. Jeff's own [[id:28d61c54-d474-4828-8ef9-e83b25c12ae8][heralds \ skg]] node answers the slash you couldn't decode: the yellow number left of "/" counts "interesting" mentions, those with a body or with content the target lacks ([[id:6707d636-8983-4c28-9cdc-4ac4f029748f][highlight a mention that has body text]]). So, as I read his note, "1/7L" means 7 linkers, 1 of them worth reading. That's a good design hidden behind a glyph. A one-line legend in the view header, written from his definitions, is the smallest fix.

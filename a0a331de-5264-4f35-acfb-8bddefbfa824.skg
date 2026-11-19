@@ -1,0 +1,4 @@
+title: 'Turn 1: the review step drowns ten new nodes in forty-one headlines'
+pid: a0a331de-5264-4f35-acfb-8bddefbfa824
+body: |2-
+  Before committing, skg's diff view showed my ten new nodes as 41 headlines, most of them repeated "its containers changed" chains climbing back to the root, with compact heralds (☮B, C3b, ⟳, M) I couldn't decode from my reading. Jeff's own essay argues skg makes diffs clearer than one-file-per-document. For a pure addition the clearest diff would be the new subtree, shown once. Containment changes implied by a new node's own parent could be folded by default.

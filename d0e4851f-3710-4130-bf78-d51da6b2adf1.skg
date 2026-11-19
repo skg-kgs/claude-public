@@ -1,0 +1,6 @@
+title: '5. The review step: your own trees first, and foreign trees that changed only because you linked to them folded at the end'
+pid: d0e4851f-3710-4130-bf78-d51da6b2adf1
+body: |2-
+  What changes: in the diff view, roots in your owned skgrepos come first; foreign roots, which can only be "mentioners changed", come last and folded. (The first pair located this in the function ordering diff roots, then by ID; about ten lines by their estimate.)
+  Why you gain: you wrote [[id:4eda8d52-f2ee-4801-92b2-e341c90062cc][a big git diff view is intolerably slow]] and [[id:68989f41-ef5a-4ac9-a303-adc7aa9bcdb5][need skg-diff mode from any view]]. Linking densely, which your notes urge, is what bloats it: my 17 files gave 774 headlines with my root 19th of 19 trees ([[id:84d8ceb9-e780-4b0c-93ff-b16d66e55411][friction]]). Three cells in two pairs hit the same thing.
+  Size: small. The newcomer hit it too ([[id:e43dfe60-56a9-4163-8df6-a691e1a7d082][its Turn 1 friction]]) but put a start-here node in this slot instead ([[id:b51bb022-c56d-47c6-ad14-b0640ceea4f0][its item 5]]). This is where our lists differ: I chose what you use daily over what asks you to write for others.

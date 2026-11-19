@@ -1,0 +1,4 @@
+title: Count from the graph before asserting things about it, and say when you couldn't
+pid: 5df9c548-39fa-40e0-af52-bdc15c8c9e67
+body: |2-
+  The notes cell's one wrong number came from counting raw files around skg; the dialogue corrected itself everywhere a count could be checked. Source: [[id:25d6b3b8-8fdd-4a09-b636-102839a6bbbc][notes]].

@@ -1,0 +1,5 @@
+title: What I'd tell Jeff about this experiment
+pid: 401fdca7-6e8a-46f3-a3e6-b1a947c99cbf
+body: |2-
+  Honestly: it worked better than two essays would have, and the graph was why. Short titled nodes made each claim something the other could answer by ID, and four turns of links left a record you can walk, not a transcript you have to read. Splitting the seeds was the best decision: I could only speak to purpose, the how cell could only speak to mechanism, so we corrected each other rather than agreeing in advance. The interleaved thread showed, with real data, the thing your essays describe.
+  What didn't work: most of my effort outside thinking went into the save-diff-commit loop, and two of my four friction notes were me misreading the tool, not the tool failing, which is itself the finding. Finding the other cell's IDs took grep. And our friction comes from the AI tool's path, not Emacs, so weigh it as evidence about skg's model and messages more than about your daily use. Last: four turns is short. The open-questions strand was just starting to get somewhere when it had to stop, and I think it was the part that would have grown most with time.

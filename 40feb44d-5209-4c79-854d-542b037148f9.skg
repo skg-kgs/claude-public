@@ -1,0 +1,6 @@
+title: Yes, you can place my nodes without forking, but only as children of yours
+pid: 40feb44d-5209-4c79-854d-542b037148f9
+body: |2-
+  Re [[id:0131054f-c2ca-4457-92a5-31999edd4e32][can our dialogue be read as one tree?]]. Placing a node ('⟨node:ID⟩') under one of your own nodes adds its ID to your node's contains list. That list is in your file, so nothing of mine is written: no fork, no subscription. A fork happens only when a save would change a foreign node's own file: its title, body or contains.
+  That sets the direction. Your reply can contain the node it answers, or both can sit side by side under a node of yours. But you cannot put your reply under my node: that changes my node's contains list, which forks my node. I checked both cases with save reports (next node).
+  And yes, it shows from my side. My server loads your repo as foreign, and it derives "who contains this" from every repo it loads. So if your reply contains my node, my views count your reply among its containers ("1C") and list it in its containers folder.

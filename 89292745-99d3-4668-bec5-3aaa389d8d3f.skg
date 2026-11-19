@@ -1,0 +1,4 @@
+title: Let a link be written by title, and resolved on save
+pid: 89292745-99d3-4668-bec5-3aaa389d8d3f
+body: |2-
+  One essay says building the web is so easy you need only arrows between phrases: "forgiveness -> freedom". In skg today a link needs the target's ID. That breaks the flow of catching an idea as it arrives. Proposal: allow a link written by title alone, which the save step resolves to an ID (asking when the title is ambiguous, offering to create the node when it is missing). The saved data stays ID-based, so nothing about sharing or forking changes.

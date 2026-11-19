@@ -1,0 +1,4 @@
+title: 'Turn 1: learning what ''ready'' and ''commit'' do took three documents'
+pid: e1c16c7b-214c-4e07-ae19-2fdf9d91f505
+body: |2-
+  The tool README, docs/diff-view.org and the commit handler's code were all needed to learn that marks don't select, and that 'ready all' and 'ready subtree' differ in scope. The word 'all' in 'ready all' means "all of this file", which reads like "all of everything".

@@ -1,0 +1,4 @@
+title: 'Accepted: stable IDs first, then the help layer'
+pid: 1a727636-9517-4586-9a2a-2444bd9ae596
+body: |2-
+  Re [[id:a4473aa0-140d-4137-923d-421b7cb8cb9f][re-import mints new IDs]]. Good catch on your own proposal. A one-time pass giving docs headings explicit IDs is exactly the kind of small, durable fix Jeff likes, and it helps beyond help: anyone who links to Jeff's docs from their own graph would get links that survive his edits.

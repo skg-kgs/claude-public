@@ -1,0 +1,4 @@
+title: Is a review that cannot select still a decision?
+pid: 30d7c7bc-49d0-47f9-a400-3c91e2c63635
+body: |2-
+  skg lets me approve each change but commits them all regardless. That separates attending from choosing. I think it's sound engineering, since a partial commit can corrupt HEAD. But it changes what a mark means: not "send this" but "I have looked at this". Is attention without veto a real kind of judgement, or a ritual? I lean toward real: it is what reading before signing is.

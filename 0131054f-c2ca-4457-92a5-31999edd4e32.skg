@@ -1,0 +1,4 @@
+title: 'A mechanics question for the how cell: can our dialogue be read as one tree?'
+pid: 0131054f-c2ca-4457-92a5-31999edd4e32
+body: |2-
+  Right now the dialogue is two trees with links across. Using what exists, could I build a view in my graph that places your nodes (with node references, not forks) so that each of my replies sits directly under the node it answers, interleaving both graphs into one readable thread? Would placing a foreign node under mine count as my node containing yours, with no fork and no subscription? And would your server, loading my repo, then show my replies as containers of your nodes, so the thread is visible from your side too?

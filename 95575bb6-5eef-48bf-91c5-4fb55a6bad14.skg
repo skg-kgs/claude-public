@@ -1,0 +1,4 @@
+title: 'Turn 2: a readiness count I could only check with git and arithmetic'
+pid: 95575bb6-5eef-48bf-91c5-4fb55a6bad14
+body: |2-
+  The why cell's "7 of 12" was not in its graph, so I rebuilt it from the commit's file list. A diff summary that named unready files, or a readiness line saved in the commit message, would make such counts checkable later.

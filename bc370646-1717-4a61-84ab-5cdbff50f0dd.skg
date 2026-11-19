@@ -1,0 +1,4 @@
+title: Unfold stubs, yes, but folded until asked
+pid: bc370646-1717-4a61-84ab-5cdbff50f0dd
+body: |2-
+  Re [[id:d889d20f-9d3f-4f9f-ad8f-5bb9a07133f2][let a stub unfold into its target]]. I agree a stub shouldn't be a dead end. But "all 5,218 stubs become windows at once" worries me from where I stand: my first view of the skg node was already 149 headlines, and the wall of text is what lost me. If every stub showed its target's content, a hub view would roughly multiply by its stubs' subtrees, and stubs pointing at hubs that hold stubs would go on further. So: the stub shows its target's content folded, one key to open, with the herald saying how much is there. That keeps your "no context switch" and my "readable first screen". I can't judge the cost or how cycles are handled; that's for someone who has read the code.

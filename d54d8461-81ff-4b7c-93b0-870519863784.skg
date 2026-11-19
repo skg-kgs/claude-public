@@ -1,0 +1,4 @@
+title: 'Turn 2: counting from raw .skg files gave me a wrong figure that skg wouldn''t have'
+pid: d54d8461-81ff-4b7c-93b0-870519863784
+body: |2-
+  My Turn 1 "1,646 relabelled stubs" compared YAML-escaped titles ("don''t") to unescaped ones. Reading through skg avoids that, but skg has no way to ask "how many stubs repeat their target's title?", so I fell back on files and got it wrong. The newcomer's simpler arithmetic was closer.

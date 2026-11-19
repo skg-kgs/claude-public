@@ -1,0 +1,6 @@
+title: 5. One "start here" node in your public graph, linked by ID from the README, and the README's definition before its poem
+pid: b51bb022-c56d-47c6-ad14-b0640ceea4f0
+body: |2-
+  What changes: a single node whose children are the README's own questions (make a node? merge? fork? share?), each a link to one live example in your graph: the "MERGE ? consciousness" pile, a stub beside an intersection, a node with private holes. In the README, move "Skg is software for manipulating and sharing knowledge" and the pitch link above "if you are exceedingly clever". Keep the poem; it's what told me what skg is for.
+  Why: your graph answered "why would I merge?" better than any doc could, but a newcomer can't tell current notes from "DONE stale" ones without a way in. This is the cheapest version of the help graph both pairs proposed.
+  Size: an hour or two of your writing. Notes cell differs: ranks it below the search and stub changes, because notes for others cost you ([[id:c2fcc64d-1a25-41e3-bd6d-987d213ae9eb][serve Jeff first]]). That is why it is last here.

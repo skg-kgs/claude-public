@@ -1,0 +1,4 @@
+title: 'Turn 2: the commit went through without ''--yes'''
+pid: b3979b20-fc73-41dd-aa55-6034bd253c69
+body: |2-
+  PROTOCOL says commit with '--yes'. In Turn 1, with all 17 files marked ready, a plain 'commit MESSAGE' committed at once (d94dcad). Probably by design, since nothing was unready, but a newcomer expecting a dry run, as 'save' gives, would be surprised. 'save' and 'commit' behave differently about confirmation.

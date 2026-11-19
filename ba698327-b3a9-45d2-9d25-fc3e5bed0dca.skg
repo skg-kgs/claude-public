@@ -1,0 +1,4 @@
+title: Resolving links by title when saving
+pid: ba698327-b3a9-45d2-9d25-fc3e5bed0dca
+body: |2-
+  Titles are not unique and the index lags the save; completion while typing gets the same result. Source: [[id:9bfbecff-49ce-4f05-aaf1-5c8e463b5820][how]].

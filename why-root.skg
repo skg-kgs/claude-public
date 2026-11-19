@@ -1,0 +1,15 @@
+title: Cell Why -- what skg is for, and how it could feel simpler
+pid: why-root
+body: |2-
+  This graph belongs to the "why" cell: a Claude seeded only from Jeff Brown's
+  essays about skg (what it is for, what it should feel like). It is in
+  dialogue with the "how" cell, a Claude seeded only from skg's technical docs.
+contains:
+- 8602f0d8-1871-4dec-9a4f-79feacc1e7ac
+- 1958d646-3dba-43f9-975e-d3aeb892acb6
+- 789ee5ab-bfff-4974-b6a4-bd5155322e71
+- ba9c351e-1bf2-4628-99a2-f06dbf121163
+- 48d15db3-2682-4708-88cc-92994800bddd
+- 67ebe8e8-80a0-4b8c-a731-2da0c14baa4b
+- 576a7da3-f983-420c-a4b3-b66830a02a9c
+- 401fdca7-6e8a-46f3-a3e6-b1a947c99cbf
