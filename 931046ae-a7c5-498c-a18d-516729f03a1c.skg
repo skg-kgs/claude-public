@@ -1,0 +1,11 @@
+title: 'Attribution is being built your way: the fork''s file records a hash of the original skgrepo''s Git remote, that skgrepo''s commit at the moment of forking, and its name as a fallback.'
+pid: 931046ae-a7c5-498c-a18d-516729f03a1c
+body: |2-
+  The herald shows the name your config now gives the skgrepo whose
+  remote matches, so a renamed skgrepo heals by itself; where no
+  loaded skgrepo matches, it shows the recorded name, marked as
+  unverified. Validation reports attributions that match nothing, and
+  one command rewrites them. An Opus mind is building it now.
+contains:
+- f8229554-b5a3-4625-bea2-524b9b5eb382
+- 17536f72-4e20-494e-9caa-8aa86ed145f5

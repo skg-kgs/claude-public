@@ -1,6 +1,19 @@
-title: 'Not yet explained: your log shows Emacs busy for 1.6 to 2.9 seconds after every save of that view, plain or fork. An Opus mind is measuring and mending that now; I will write here when it is done.'
+title: 'Measured in a real Emacs frame with ten views open, as you had: a plain save of your 265 KB view took 1.9 s and now takes about 0.6 s; a whole fork took 2.4 s and now takes about 0.8 s.'
 pid: be43dcc3-622d-4f22-84e3-8bd5e38986c4
 body: |2-
-  One part is known: when the server's answer redraws the whole
-  buffer, Emacs strips the same marks line by line again, about half
-  a second. The rest could not be measured in an Emacs with no display.
+  Before the fix, when the server's answer redrew a buffer, Emacs
+  inserted the text and then edited every folded headline to remove
+  its mark, one line at a time, and folded the buffer twice. That was
+  1.2 s of a redraw of all your open views. Now Emacs inserts the
+  text already without marks, in one edit. Before, each reply about
+  link targets made Emacs scan the whole buffer again; now it reuses
+  the positions it found when it asked. Commits b3d02a72, dc0dcdb8,
+  6fa04be7. One visible difference: a headline with no title no
+  longer gets a space after its metadata.
+  Of the 0.6 s that remains, about half is Emacs collecting garbage.
+  Heralds are computed for every line of a redrawn view, folded or
+  not (about 110 ms for 2,500 lines), and every other open view is
+  redrawn whole after each save; the plan to patch them instead is
+  slice 5 of 'TODO/general-fast-diffView/1_3_plan.org'.
+contains:
+- c155af18-efe4-426a-ac6a-1d4232c50b04

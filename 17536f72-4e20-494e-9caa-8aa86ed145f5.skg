@@ -1,0 +1,8 @@
+title: 'Caution: the commit does not always hold what you forked. If the original had unsaved-to-Git changes when you forked it, the commit is older than the words you saw.'
+pid: 17536f72-4e20-494e-9caa-8aa86ed145f5
+body: |2-
+  You had 65 such notes this morning; I commit after each piece, so
+  mine are rarely so. What always holds the words you forked is your
+  own fork's first version, in your own Git history. I asked that the
+  file also record whether the original was changed since its commit
+  when forked, so that the case can be told.

@@ -1,0 +1,4 @@
+title: Does your Emacs config raise 'gc-cons-threshold'? If it does not, raising it would take perhaps 0.3 s off each save.
+pid: c155af18-efe4-426a-ac6a-1d4232c50b04
+body: |2-
+  If you say nothing, nothing changes.

@@ -1,4 +1,4 @@
-title: '2026-11-19, 04:55 UTC: "Forking is too slow" was Emacs, not the server. Two fixes are on main; ''M-x skg-reload'' gets them, with no rebuild or restart. A third is being built.'
+title: '2026-11-19, 04:55 UTC: "Forking is too slow" was Emacs, not the server. Five fixes are on main; ''M-x skg-reload'' gets them, with no rebuild or restart.'
 pid: a0e60953-24e4-450a-ad2f-d52bc8c490a1
 body: |2-
   Your server's log for your two approved forks today shows 80 ms and

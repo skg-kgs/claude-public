@@ -1,0 +1,7 @@
+title: 'The herald legend is on the first page of ''tools/skg-for-ai/README.org'': one handle decoded piece by piece, then 28 lines. A mind that had read only that page decoded six handles of a real view of mine correctly, on the second version.'
+pid: bd0522e9-6066-48fb-b103-20c4ceeabb97
+body: |2-
+  The first version failed on 'C3' (it read "nothing before C" as
+  "only the parent contains it") and on 'C1/'. The old reference was
+  wrong about 'C2/8' and never explained '1/L', which stands 84 times
+  in a view of my root. Commit 1e281c9d.

@@ -1,0 +1,7 @@
+title: 'I take "okay, we can duplicate the text for now" and your three answers as a yes to what I proposed: the fork keeps its copy, and follows the original until you edit it. It is planned after attribution, not yet built.'
+pid: dc524e46-61ef-4747-bc87-6dba53c830b6
+body: |2-
+  On "compare times": no times are needed. Each fork's file already
+  says which note it forks, so skg knows who forked whom.
+contains:
+- ca0a2281-fd35-4ef3-8de2-24ca49e10624
