@@ -1,0 +1,11 @@
+title: '2026-11-19, 07:00 UTC: ''bash/stop-servers.sh'' now stops the server that ''bash/start-servers.sh'' started, with the same optional config argument, from any folder.'
+pid: 58291f38-792e-4d4a-9225-d054636a51f4
+body: |2-
+  Before the fix, 'bash/stop-servers.sh' was a file left over from
+  2026-11-09, hidden from Git, that tried to stop a process long gone.
+  The start script has since written its stop script into the
+  config's own '.running' folder. No symlink was involved, and your
+  uncommitted edits to the two scripts are untouched. Before it
+  signals, the new script checks that the process still belongs to
+  that start, so it cannot stop my server or a stranger's. Tested on
+  two scratch servers; yours was not stopped. Commit 0411ee60.

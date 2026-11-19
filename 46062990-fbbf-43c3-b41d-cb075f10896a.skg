@@ -1,0 +1,5 @@
+title: 'Now it''s tried: the agent that built the echo-area message worked in a worktree, and nothing unfinished stood in your folder.'
+pid: 46062990-fbbf-43c3-b41d-cb075f10896a
+body: |2-
+  Its first build took 89 seconds. The builds live in a new folder,
+  'target-agents', about 6 GB, which Git ignores.

@@ -1,0 +1,9 @@
+title: Now it's done.
+pid: 847e75f4-20c3-4741-8bcb-c467a39c5fb1
+body: |2-
+  A save whose answer Emacs cannot apply now says in the echo area:
+  "skg: the server may have saved, but the buffer was not updated:
+  applying the server's save-result answer failed (...)", with
+  Emacs's own error in the brackets. Ten other handlers that swallowed
+  errors the same way now speak too, and Neovim's likewise. Commit
+  15e6bb5f; 'M-x skg-reload' gets it.
