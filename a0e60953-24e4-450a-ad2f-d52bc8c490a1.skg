@@ -7,6 +7,7 @@ body: |2-
   30 ms on the server, about 820 ms in Emacs before the request was
   even sent.
 contains:
+- 22e4e0fa-28c7-4a44-ab32-8615194395c0
 - dcc89d4a-0f9e-4e9a-9ad7-a4710d55378c
 - 2b5e4e08-e09e-4f8c-a87b-fc9f707dbd42
 - cdea99b0-9a29-49c5-b171-648de24b6e8b

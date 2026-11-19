@@ -1,0 +1,8 @@
+title: Now it's done.
+pid: 22e4e0fa-28c7-4a44-ab32-8615194395c0
+body: |2-
+  The measurements and the three later fixes are in the child that
+  begins "Measured in a real Emacs frame". I reworded that child's
+  title when the work finished, which is the thing your note says you
+  would gloss over; from now on I add a child and leave sent titles
+  alone. One question in it is yours, about 'gc-cons-threshold'.
