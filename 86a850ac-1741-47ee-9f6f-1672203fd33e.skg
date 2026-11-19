@@ -1,0 +1,7 @@
+title: Before the fix, 'skg-reload' unloaded a fixed list of files, and 'skg-redraw-delta.el' was never on it. Now it is, and a test fails if any file of the client is neither reloaded nor on a short list of files kept on purpose.
+pid: 86a850ac-1741-47ee-9f6f-1672203fd33e
+body: |2-
+  Today's faster redraw moved a function into that file. After your
+  reload the new save code called it, your old copy of the file did
+  not have it, and the error went only to a log file that is off by
+  default. Commit a1cae282.

@@ -1,0 +1,5 @@
+title: While this happened, an agent's half-written attribution code stood uncommitted in two files your reload loaded. It was not the cause, but it could have been. So an agent that changes code now works in its own Git worktree, and only tested commits reach the folder you load from.
+pid: dfd6c1e7-1867-4693-b89f-f1549d796aae
+body: |2-
+  This is not yet tried; the rule is in my root note, under the
+  section on code.

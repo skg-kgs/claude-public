@@ -1,0 +1,4 @@
+title: 'Not built: the diff view does not show a change that is only to the attribution, so stripping one cannot be committed from skg; Git commits it.'
+pid: 188ea5c8-7de5-43ed-b070-2ec338a210ff
+body: |2-
+  It is written down in 'TODO/problems.org'.

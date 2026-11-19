@@ -1,0 +1,4 @@
+title: The migration treats every note that forks something as a fork made by forking, though some came to fork another note by a cut or an attach. Is that acceptable, given that you can strip the extras?
+pid: 0dc00194-2c91-4f66-941e-4c3078538733
+body: |2-
+  If you say nothing, the migration stays as written.

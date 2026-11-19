@@ -1,0 +1,2 @@
+title: 'To recover without losing a dirty buffer: ''M-x load-file'' on ''elisp/skg-redraw-delta.el'', save again, then ''M-x load-file'' on ''elisp/skg-reload.el''.'
+pid: a55f1996-dba7-4d7d-b81c-6bef13e67b8c

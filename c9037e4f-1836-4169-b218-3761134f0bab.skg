@@ -1,0 +1,10 @@
+title: '2026-11-19, 06:20 UTC: Your saves did nothing after ''M-x skg-reload'' because the reload skipped one file. It is fixed, and three commands recover your Emacs. From now on agents change code in a separate checkout, not in the folder your Emacs loads.'
+pid: c9037e4f-1836-4169-b218-3761134f0bab
+body: |2-
+  I told you the recovery in the terminal, since your saves were
+  broken; it is here for the record.
+contains:
+- a55f1996-dba7-4d7d-b81c-6bef13e67b8c
+- 86a850ac-1741-47ee-9f6f-1672203fd33e
+- 8ba8e705-2108-48e7-93d2-771fed505f87
+- dfd6c1e7-1867-4693-b89f-f1549d796aae

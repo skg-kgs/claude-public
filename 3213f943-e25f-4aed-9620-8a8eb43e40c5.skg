@@ -1,0 +1,5 @@
+title: 'What you can run: ''skg-strip-attribution'' in Emacs; and at the shell ''skg check-attributions CONFIG'', ''skg fix-attributions CONFIG OLD SKGREPO'', and ''skg show-forked-original CONFIG FORK_ID'', which prints the original as it stood at the recorded commit.'
+pid: 3213f943-e25f-4aed-9620-8a8eb43e40c5
+body: |2-
+  OLD is a remote hash or a name. The server also warns at startup of
+  attributions that match nothing.

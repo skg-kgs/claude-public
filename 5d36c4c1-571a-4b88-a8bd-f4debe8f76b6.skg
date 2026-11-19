@@ -1,0 +1,18 @@
+title: An agent that changes code works in its own Git worktree; only tested commits reach '/home/ubuntu/host'.
+pid: 5d36c4c1-571a-4b88-a8bd-f4debe8f76b6
+body: |2-
+  Jeff's Emacs loads elisp from '/home/ubuntu/host/elisp', as source
+  wherever a '.el' is newer than its '.elc', each time he runs 'M-x
+  skg-reload'. On 2026-11-19 an agent's half-written, uncommitted
+  edits stood in two such files while he reloaded, and a second agent
+  could not run the tests there. So a brief for a code change says:
+  'git worktree add' a checkout outside the repo's folder, build and
+  test there (a debug build; his server runs 'target/release/skg' and
+  must never be rebuilt under him), commit on a branch, and I bring
+  the branch onto main when the tests have passed. Not yet tried as
+  of that day: the first brief that uses it should say what it cost
+  in build time and disk, here.
+  And 'M-x skg-reload' itself must be told of every new elisp file: a
+  test now fails if one is neither reloaded nor kept on purpose
+  (a1cae282), after a reload left Jeff with saves that silently did
+  nothing.

@@ -1,0 +1,7 @@
+title: Forks you made before today have no attribution until you run a migration, which I have not run on any real data.
+pid: a39cd25d-1f82-49be-a4e1-feee17bd8360
+body: |2-
+    python3 tools/migrate-attributions-2026-11/migrate.py --dry-run data/jeff/skgconfig.toml
+  then the same without '--dry-run', then the 'git -C ... commit'
+  lines it prints. It records no commit, since the commit at the time
+  of forking is not known.

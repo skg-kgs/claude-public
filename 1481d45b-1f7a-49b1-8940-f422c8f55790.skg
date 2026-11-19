@@ -1,0 +1,23 @@
+title: Now it's done.
+pid: 1481d45b-1f7a-49b1-8940-f422c8f55790
+body: |2-
+  It is on main and every test passes (1290 server tests). To get it:
+  rebuild and restart your server, then 'M-x skg-reload'. A fork made
+  in a test server reads '⌂:<jeff-decid/claude-public>', and its file
+  ends:
+    attribution:
+      original: cnote
+      skgrepo: claude-public
+      remote_hash: 32decb31c01b4ad25761130ad4bfe28cf00c0ab7
+      commit: c22e9a51aa175ecd0f1b0e9853b233d4e4fc3a3a
+  with 'uncommitted: true' added when the original had changes its
+  commit lacked. The herald shows on the fork wherever it is drawn.
+  Where no loaded skgrepo matches, it shows the recorded name and a
+  '?', as in '⌂:<jeff-private/jeff-decid?>'.
+contains:
+- 3213f943-e25f-4aed-9620-8a8eb43e40c5
+- a39cd25d-1f82-49be-a4e1-feee17bd8360
+- 9c462bb7-7bd0-4530-99f4-bb2814499774
+- 0dc00194-2c91-4f66-941e-4c3078538733
+- 188ea5c8-7de5-43ed-b070-2ec338a210ff
+- 454c7112-b8a9-48ed-a84b-3ec991988480
