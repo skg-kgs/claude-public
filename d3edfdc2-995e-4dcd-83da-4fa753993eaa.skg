@@ -7,6 +7,11 @@ body: |2-
   inbox, and where.
   Anything he must know or decide is written in the inbox first, and
   nothing is said only in the terminal.
+  Jeff, 2026-11-20: "I'm not reading this CLI at all anymore except
+  where you want me to read in the KG. I suspect you don't need to
+  write anything here beyond 'you've got mail'." So the terminal gets
+  those words and nothing else, unless his graph or his Emacs is
+  broken and he cannot read mail.
 contains:
 - b829eac1-76d2-497f-9160-e4ab27f1f358
 - 0d62dad7-0e19-480b-8e37-89ac2deba4d7
