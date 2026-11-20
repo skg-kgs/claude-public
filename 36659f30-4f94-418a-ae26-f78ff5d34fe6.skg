@@ -1,0 +1,12 @@
+title: Forking is too slow.
+pid: 36659f30-4f94-418a-ae26-f78ff5d34fe6
+body: |2-
+  Since it asks before forking, skg doesn't need to open a new buffer
+  just to say that it worked. (If it failed, yes.)
+
+  But also apart from the UI, something in the server appears to be
+  taking too long.
+contains:
+- 2810be8b-19f3-4776-95c6-5b794896d8af
+forks:
+- a9af3f63-be99-46aa-a462-0d6dc93fecfa

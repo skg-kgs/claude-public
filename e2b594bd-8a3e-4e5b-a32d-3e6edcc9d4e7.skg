@@ -1,0 +1,31 @@
+title: '"Persistent specialists", I think, was the wrong idiom.'
+pid: e2b594bd-8a3e-4e5b-a32d-3e6edcc9d4e7
+body: |2-
+  I had originally conceived of the team as a set of
+  fairly static specialists. That creates needless complexity:
+  Vic wrote me something, and then Top paraphrased Vic to me.
+
+  The graph contains the knowledge that a specialist would need:
+  how validation works ("Val"), how to use the editor ("Ed").
+  But an agent can be launched with the knowledge of multiple
+  putative specialists.
+
+  Therefore the question is not what fixed set of specialists
+  to maintain. It is what set of characters to dream with,
+  and once a mission crystallizes, which to execute it with.
+  How a system works is general knowledge, and will likely be
+  written to by multiple specialists. They don't need to sign
+  their work, and they don't need persistent graphs.
+  A single graph persistent by Top is enough.
+  Between Top's graph and mine, though, there should be persistent
+  content like [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]] that lets us easily launch specialists.
+
+  When Top launches specialists, they can have their own graphs,
+  but Top (or a specialist like Doc and Libby that Top launches)
+  should integrate the specialist's knowledge into
+  the one graph by Claude that I see.
+contains:
+- 40d4fe88-5069-45ca-a53a-c5dc3812d4e8
+- 41fbc733-c78a-478c-8015-3aac8d25b6a2
+forks:
+- 60925fe5-1004-4bc5-aaa7-b0df8fbc425d

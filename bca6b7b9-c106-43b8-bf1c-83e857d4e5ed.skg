@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: bca6b7b9-c106-43b8-bf1c-83e857d4e5ed
+body: |2-
+  Done as I read it, "all public except claude-private", in the push script (commit
+  0cd234b8). Check that reading before you run the script; nobody has run it yet:
+  [[id:a8f2769a-032c-47cc-847d-98792457c6f8][I read your words as all public except claude-private]].

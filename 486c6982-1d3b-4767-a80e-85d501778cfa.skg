@@ -1,0 +1,8 @@
+title: Let's make all private except claude-private.
+pid: 486c6982-1d3b-4767-a80e-85d501778cfa
+body: |2-
+  That one should be the only one that mentions my private nodes.
+contains:
+- bca6b7b9-c106-43b8-bf1c-83e857d4e5ed
+forks:
+- ebd61f55-1792-44a7-bbb5-d5a89a7acfa6

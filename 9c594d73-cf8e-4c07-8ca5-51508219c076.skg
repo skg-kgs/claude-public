@@ -1,0 +1,9 @@
+title: Let's use the name skg-kgs, not kgs-in-skg
+pid: 9c594d73-cf8e-4c07-8ca5-51508219c076
+body: |2-
+  I named the new org that: https://github.com/skg-kgs
+  Please adjust the script accordingly.
+contains:
+- c9fe4c0a-8e20-4fd7-9116-f9169e26222f
+forks:
+- 74889b33-29ef-40a2-af7b-8730271b73c4

@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: 7f068ee7-3364-465e-923c-e742d51bb2b4
+body: |2-
+  Done on 2026-11-16: 'data/claude/' and, at your "you do it", 'data/jeff/' are Git repos
+  with one submodule per skgrepo. Nothing is pushed:
+  [[id:989f1dd5-2555-4971-a40b-197b00b5b37b][both config folders are Git repos, and what to run is under this]].

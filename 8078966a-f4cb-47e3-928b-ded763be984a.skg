@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: 8078966a-f4cb-47e3-928b-ded763be984a
+body: |2-
+  Built on 2026-11-16 in plan 3 of the merge into forks: a forks folder is flat, and
+  nothing in it draws a forks folder of its own unless you ask; what you keep elsewhere
+  is integrated, not hidden: [[id:16efd0f1-398f-495f-b786-dfe592f3e79a][plan 3 is built, reviewed and mended, in 21 commits]].

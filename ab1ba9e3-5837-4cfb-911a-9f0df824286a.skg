@@ -1,0 +1,8 @@
+title: Let's make following foreign overrides possible.
+pid: ab1ba9e3-5837-4cfb-911a-9f0df824286a
+body: |2-
+  Also, let's have a contentward view rooted at a foreign node follow overrides as if the viewer were that foreign author. (Viewing contentward from one's own fork of it would continue to follow one's own overrides.)
+contains:
+- 2cd76d6a-806d-4eca-bb6e-3229dc0c2d88
+forks:
+- cf937aed-c55e-4dd0-8916-729d226d0d04

@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: 2810be8b-19f3-4776-95c6-5b794896d8af
+body: |2-
+  The slowness was in Emacs, not in the server; five fixes to the clients
+  are on main since 2026-11-19, and 'M-x skg-reload' gets them:
+  [[id:a0e60953-24e4-450a-ad2f-d52bc8c490a1][a fork that took 2.4 s now takes about 0.8 s]].

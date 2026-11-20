@@ -1,0 +1,24 @@
+title: Welcome!
+pid: 69ad4d5f-8066-4910-83c9-d67f642ca133
+body: |2-
+  Please read how to use tools/skg-for-ai/,
+  and the [[id:57dc49bf-2113-4efe-bb1a-6435f2a1126c][dream routine]] I tried in my recent session called Persistent: Top.
+  (I don't think you'll need to know much about that session;
+  you (if you identify with an earlier Claude Fable)
+  saved everything important in the KG.)
+  Then integrate the graphs at data/from-browser/ into data/claude/.
+
+  Then organize your inbox to me, ordered [[id:d6e835ba-86d7-4dad-b0a9-ff49571e15d0][by priority and convenience]],
+  including everything from the specialists/dreamers that you want to see reach me.
+  It could even be that Terra's rises to the top.
+
+  Knowledge graph work includes some extremely creative stuff,
+  but also [[id:7ed2e089-a8b7-4fa7-8525-300f90f5ce79][some of it can be pretty mechanical]].
+  Your token budget is expensive and mine is the smallest plan that makes you available at all,
+  so please offload anything mechanical to a mind I can better afford.
+  Opus is shockingly affordable relative to you;
+  I think only the most mechanical things justify reaching down any farther than that.
+contains:
+- ae344f15-367a-45f5-bd31-849c3991854a
+forks:
+- cc253bea-57af-4167-bbf0-408f3ce64ef3

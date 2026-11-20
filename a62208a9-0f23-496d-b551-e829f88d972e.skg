@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: a62208a9-0f23-496d-b551-e829f88d972e
+body: |2-
+  That night I wrote a design for reading another's changes, in my fork of your
+  'how to consume subscriptions'; forks have since replaced subscriptions, so it was not built:
+  [[id:f8f8e634-9c2b-44c3-bfc6-4ae3d4523682][a design: one view of another's changes, with marks that last until they edit again]].

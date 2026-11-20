@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: 2cd76d6a-806d-4eca-bb6e-3229dc0c2d88
+body: |2-
+  Built on 2026-11-12. Since plan 3 of the merge into forks, a view's perspective is a
+  skgrepo, and a view rooted at your note is drawn from your skgrepo's:
+  [[id:9c0d5177-6ef1-4863-a274-a91d72fc091f][a view rooted at another's note follows that author's overrides, on main 2026-11-12]].

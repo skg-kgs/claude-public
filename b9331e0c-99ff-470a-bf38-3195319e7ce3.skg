@@ -1,0 +1,6 @@
+title: Now it's done.
+pid: b9331e0c-99ff-470a-bf38-3195319e7ce3
+body: |2-
+  Done on 2026-11-16: the ports and the pace anchor are tracked in 'tools/team-processing/';
+  the pacer's log and the spending account sit there untracked:
+  [[id:8d7fd01d-fede-4cef-b443-c1674afefb7a][the team's running state is in the codebase]].
