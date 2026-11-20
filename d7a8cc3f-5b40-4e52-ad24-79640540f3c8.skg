@@ -1,5 +1,7 @@
-title: I'm on it.
+title: Now it's done.
 pid: d7a8cc3f-5b40-4e52-ad24-79640540f3c8
 body: |2-
-  An Opus mind is building it: a child shows no home herald only when
-  its own would read exactly as its parent's does.
+  A child's home herald is now left out only when it would say
+  exactly what the nearest note above it says, so a plain note of
+  yours under '<jeff/claude>' shows its own. Folders in between do
+  not count. To get it: restart your server on a new build.

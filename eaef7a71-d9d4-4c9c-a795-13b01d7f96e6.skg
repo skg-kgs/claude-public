@@ -1,5 +1,12 @@
-title: I'm on it.
+title: Now it's done.
 pid: eaef7a71-d9d4-4c9c-a795-13b01d7f96e6
 body: |2-
-  I am having the answer read out of the code and the docs, so that
-  it says what you see in Emacs and not only what the AI tool calls it.
+  It means you marked that headline to leave its parent: 'C-c s t'
+  ('skg-detach') puts it there. The next save takes it out of the
+  parent's list, or, in a forks folder, ends the fork. The note is not
+  deleted, and the headline stays in the buffer marked with the
+  up-tack sign. If you did not mean it, 'C-c s a' ('skg-attach')
+  cancels it before you save.
+  If you see it where you marked nothing, that is a fault: three ways
+  it might happen are suspected and none reproduced, in
+  'TODO/problems.org'. Tell me what you had done just before.

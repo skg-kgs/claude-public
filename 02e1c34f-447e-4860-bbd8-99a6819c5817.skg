@@ -1,4 +1,5 @@
-title: I'm on it.
+title: Now it's done.
 pid: 02e1c34f-447e-4860-bbd8-99a6819c5817
 body: |2-
-  The same Opus mind is changing the message to your words.
+  The question now reads as you wrote it, in Emacs and in Neovim.
+  To get it: 'skg-reload'.

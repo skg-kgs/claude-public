@@ -1,9 +1,12 @@
-title: I'm on it.
+title: Now it's done.
 pid: 1b15d6fc-be4a-4ad2-b7e2-e9bcc3d8af0a
 body: |2-
-  Where you wrote it is the child below. I take what you write here
-  as replacing the one-letter title: where a fork and the note it
-  forks stand in one view and their titles are equal, the later one
-  reads "<b's title, unchanged>", and likewise for the body, 'b'
-  being the letter of the other's headline as in heralds. It is being
-  built as drawing only: each file keeps its full text.
+  It is drawn as you asked: where a member of a forks folder has the
+  same title as its note, an overlay reads "<b's title, unchanged>",
+  black on white, and likewise one line for an equal body. The real
+  text stays in the buffer, so a save is as before. The buffer's
+  variable 'skg-fork-dedup-overlay' is on by default and 'C-c v u'
+  toggles it. An edit that makes the two differ removes the overlay.
+  On my view of your mail it hides 27 lines. To get it: 'skg-reload'.
+  One thing to know: with heralds off ('C-c v h') the overlays go
+  too. Say so if they should stay.

@@ -1,6 +1,5 @@
-title: I'm on it.
+title: Now it's done.
 pid: a178b3df-3487-4fb1-b48c-cb4da83e3d06
 body: |2-
-  The Opus mind already building the "unchanged" drawing has your
-  answer: an overlay over the real text, in the message font, with
-  'skg-fork-dedup-overlay' to toggle it, on by default.
+  Built as an overlay with your variable; the account is under
+  "Where did I write about deduplicating the text of forks?".
