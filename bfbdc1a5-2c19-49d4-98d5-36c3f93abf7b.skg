@@ -1,0 +1,4 @@
+title: 'Still not markable: a file not formatted as skg writes it. Should the diff view read changed files from Git, so that this too can be marked? It would cost file reads at every refresh.'
+pid: bfbdc1a5-2c19-49d4-98d5-36c3f93abf7b
+body: |2-
+  If you say nothing, such a file goes in only with 'C-c r C' or Git.

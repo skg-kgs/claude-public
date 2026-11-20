@@ -4,3 +4,5 @@ body: |2-
   The mark will be one extra line on the note in the diff view, saying
   in words what changed that nothing else shows, which you mark
   processed like any change.
+contains:
+- 5f1b6aae-ce98-4415-a7cd-aae0b33d6a63
