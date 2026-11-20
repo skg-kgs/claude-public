@@ -1,0 +1,14 @@
+title: Now it's done.
+pid: 99c2796a-d9ec-4fc1-b528-e659f861472f
+body: |2-
+  It is on main; to get it, restart your server on a new build and
+  run 'M-x skg-reload'. Before, 'C-c r c' committed a note whose file
+  had changed in a way the diff view shows nothing to mark for. Now
+  it leaves that note out, whatever marks it carries, and says why,
+  for example: "1 changed node is left; 1 of them changed in a way no
+  mark covers, which C-c r C or Git can commit: 'hidden title' (its
+  text moved between a private and a public section)." 'C-c r C',
+  which commits everything, is as it was. Commits 99563577, a08cb291.
+contains:
+- 956d6f6f-e2ba-491d-b4e7-563094378a8c
+- 675b20cf-b9a6-40a5-9fca-f77da0f8344a

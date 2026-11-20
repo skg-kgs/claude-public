@@ -1,0 +1,6 @@
+title: 'A consequence you will meet at once: a note whose content you only reordered is now left out by ''C-c r c'', because nothing in the diff view can mark a reorder. An Opus mind is building that mark now; until it lands, such a note goes in with ''C-c r C''.'
+pid: 956d6f6f-e2ba-491d-b4e7-563094378a8c
+body: |2-
+  The mark will be one extra line on the note in the diff view, saying
+  in words what changed that nothing else shows, which you mark
+  processed like any change.

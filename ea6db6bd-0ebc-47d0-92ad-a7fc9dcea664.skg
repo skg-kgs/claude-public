@@ -1,0 +1,11 @@
+title: If something about a file changed and was not marked, whether or not it could be marked, it should not be considered commit-ready.
+pid: ea6db6bd-0ebc-47d0-92ad-a7fc9dcea664
+contains:
+- 99c2796a-d9ec-4fc1-b528-e659f861472f
+forks:
+- 197ac133-e4d5-406d-abcc-6bd62a4a6566
+attribution:
+  original: 197ac133-e4d5-406d-abcc-6bd62a4a6566
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

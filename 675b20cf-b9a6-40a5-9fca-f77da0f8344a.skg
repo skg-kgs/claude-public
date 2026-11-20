@@ -1,0 +1,5 @@
+title: 'The check is exact to the byte: a ''.skg'' file written by hand, even with its fields only in another order, is left out by ''C-c r c'' until it has gone in once with ''C-c r C''. Should a difference in the order of fields alone be let through?'
+pid: 675b20cf-b9a6-40a5-9fca-f77da0f8344a
+body: |2-
+  Of the 59,012 files in your skgrepos and mine, one is not written
+  as skg would write it. If you say nothing, the strict check stays.

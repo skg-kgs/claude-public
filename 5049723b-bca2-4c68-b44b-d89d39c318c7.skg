@@ -1,0 +1,10 @@
+title: 'No. The restricted view is not involved: the diff view and every commit already refuse a connection that is restricted. The gap was in the diff view alone, and it was wider than the one case I named.'
+pid: 5049723b-bca2-4c68-b44b-d89d39c318c7
+body: |2-
+  A note's file can change in five ways for which the diff view shows
+  nothing to mark: its text moves between a private and a public
+  section; its attribution changes; an alias moves to another
+  skgrepo; the order of a list changes (content, forks, hidden notes,
+  aliases); or the file changes only in formatting. Before, skg
+  counted a note changed only so as processed. What became of that is
+  under your ruling, beside this.
