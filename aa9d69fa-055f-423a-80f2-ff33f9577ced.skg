@@ -1,0 +1,17 @@
+title: how to push this code
+pid: aa9d69fa-055f-423a-80f2-ff33f9577ced
+body: |2-
+  on host:
+    gh auth login
+    tools/team/pacer.sh pause
+    tools/team/push-graphs-to-github.sh
+contains:
+- 9b0d9f75-8a03-4c7e-91aa-f54681c1f0dc
+- a0ca8e33-a349-485a-82be-8c10bb125cc5
+forks:
+- daab895a-14d6-46d9-bc1c-4d13480dc381
+attribution:
+  original: daab895a-14d6-46d9-bc1c-4d13480dc381
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

@@ -1,0 +1,5 @@
+title: I read it.
+pid: 9b0d9f75-8a03-4c7e-91aa-f54681c1f0dc
+body: |2-
+  Your steps are right, with one step added, 'tools/team/pacer.sh pause', which you have
+  since written in. Nobody has run the push yet; running it is yours.

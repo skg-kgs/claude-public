@@ -1,0 +1,15 @@
+title: '[[id:8383e9c6-d96c-4ea3-8017-ad3754f4fcc5][Write on (a fork of) your mail.]]'
+pid: 43a108cf-d43e-4f5d-8c59-7da66a1fdef6
+body: |2-
+  Please do that to every piece of mail currently in [[id:c6b5b3bc-5fd8-4cbe-98ab-61f703d5250d][to (Top) Claude]]
+contains:
+- c7fab23f-27a5-46a0-8147-f02876bdcf15
+- b829eac1-76d2-497f-9160-e4ab27f1f358
+forks:
+- f0d6b1ab-0ba3-4cd6-aa68-5b1675304e14
+attribution:
+  original: f0d6b1ab-0ba3-4cd6-aa68-5b1675304e14
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -4,6 +4,7 @@ body: |2-
   Raises the question of whether a partially-processed node's changes
   can be partially staged. Would require parsing the diff.
 contains:
+- ffe369de-a920-46b2-b590-02e56f4cc79b
 - 124fb48b-2117-4a87-802e-b10dc9b0e6b2
 forks:
 - 25fb2a5a-a686-4518-95fa-d83500aaa607

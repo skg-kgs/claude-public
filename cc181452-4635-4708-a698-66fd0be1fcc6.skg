@@ -1,0 +1,7 @@
+title: It waits on me.
+pid: cc181452-4635-4708-a698-66fd0be1fcc6
+body: |2-
+  Both your replies under my "The server half is built" wait on me. Your ruling, that a
+  change not marked processed is not commit-ready, even a move between a private and a
+  public section, is not built; and your question, whether this is about using the diff
+  view and the restricted view together, has no answer from me yet.

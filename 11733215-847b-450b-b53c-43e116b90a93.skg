@@ -1,0 +1,20 @@
+title: Forks should by default duplicate title and body by reference.
+pid: 11733215-847b-450b-b53c-43e116b90a93
+body: |2-
+  It would be neat if, after the title, a good herald (handshake? wink?)
+  indicated that a node depended on another like that,
+  and if the user had a shortcut to copy the text
+  (in case they're afraid the other will delete it and don't want
+  to have to go through git to resurrect it if they need it later).
+contains:
+- c674d0d9-d893-4e92-afa6-97032b409814
+- cd491a04-8333-4283-a77f-d1a878ce344f
+- dc524e46-61ef-4747-bc87-6dba53c830b6
+forks:
+- 99e563bd-b8b7-4b5b-b114-9484e29bda2a
+attribution:
+  original: 99e563bd-b8b7-4b5b-b114-9484e29bda2a
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

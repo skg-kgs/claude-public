@@ -1,0 +1,16 @@
+title: Let's change the herald of the hidden folders
+pid: 1e3350fa-11ba-47f5-bf8d-b2908699d4ec
+body: |2-
+  hiddenOutsideOfSubscribeeFolder and hiddenInSubscribeeFolder
+  both currently say "the subscribing ancestor".
+  They should just write "b" or "c" instead, in the "high" (yellow) font.
+contains:
+- 70fba6d7-82b3-4e13-9812-0500314f2e72
+- b8c17af3-98e6-4865-8c85-bb3ed97c424f
+forks:
+- 00796510-2f64-41cc-b461-ef84987aa361
+attribution:
+  original: 00796510-2f64-41cc-b461-ef84987aa361
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

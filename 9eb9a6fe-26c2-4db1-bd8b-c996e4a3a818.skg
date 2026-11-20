@@ -1,0 +1,14 @@
+title: 'I think you were right: I only want to talk to you.'
+pid: 9eb9a6fe-26c2-4db1-bd8b-c996e4a3a818
+body: |2-
+  I'll likely never have time to get to
+  my inboxes from the specialists.
+contains:
+- e0bfeb82-5aae-4b21-bd77-db5ccf3f67b9
+forks:
+- f5175f5c-0da0-4617-b206-2581664d7e11
+attribution:
+  original: f5175f5c-0da0-4617-b206-2581664d7e11
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
