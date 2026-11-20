@@ -1,0 +1,12 @@
+title: What does it mean when 'detach' appears in a branch's heralds?
+pid: e1d63370-8f15-4ea0-ab66-f3e77b4fd009
+contains:
+- eaef7a71-d9d4-4c9c-a795-13b01d7f96e6
+forks:
+- d8d8c164-e01e-4a1f-a488-056f5b1c4653
+attribution:
+  original: d8d8c164-e01e-4a1f-a488-056f5b1c4653
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

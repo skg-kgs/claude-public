@@ -1,0 +1,18 @@
+title: Compound homeskgrepo inheritance from view-ancestors should be strict.
+pid: e3593632-73bb-4683-b377-7230109d4e3d
+body: |2-
+  Currently, if a note says <repo1/repo2> in its herald,
+  and its child is in repo1, no homeskgrepo herald appears for the child.
+  That should only be the case if the child would also say <repo1/repo2>.
+  Otherwise the full herald should appear for the child.
+  This way I know when the speaker's voice switches.
+contains:
+- d7a8cc3f-5b40-4e52-ad24-79640540f3c8
+forks:
+- 0687a4b8-ca8b-4112-bd5d-952e736716d0
+attribution:
+  original: 0687a4b8-ca8b-4112-bd5d-952e736716d0
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

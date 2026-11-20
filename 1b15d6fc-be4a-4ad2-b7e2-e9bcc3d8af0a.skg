@@ -1,0 +1,9 @@
+title: I'm on it.
+pid: 1b15d6fc-be4a-4ad2-b7e2-e9bcc3d8af0a
+body: |2-
+  Where you wrote it is the child below. I take what you write here
+  as replacing the one-letter title: where a fork and the note it
+  forks stand in one view and their titles are equal, the later one
+  reads "<b's title, unchanged>", and likewise for the body, 'b'
+  being the letter of the other's headline as in heralds. It is being
+  built as drawing only: each file keeps its full text.

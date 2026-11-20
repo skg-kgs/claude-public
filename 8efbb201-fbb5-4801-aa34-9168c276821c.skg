@@ -1,0 +1,16 @@
+title: The message when making a title with a link into a link
+pid: 8efbb201-fbb5-4801-aa34-9168c276821c
+body: |2-
+  is "Are you sure?" It should provide context: "Are you sure you want to make
+  that title, which contains a link, into a link? (There's nothing wrong
+  with that, and sometimes it's appropriate, but it can be confusing.)
+contains:
+- 02e1c34f-447e-4860-bbd8-99a6819c5817
+forks:
+- 61a5d9a3-0c37-4cf6-a1e4-303c186cacf8
+attribution:
+  original: 61a5d9a3-0c37-4cf6-a1e4-303c186cacf8
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

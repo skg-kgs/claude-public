@@ -1,0 +1,18 @@
+title: Where did I write about deduplicating the text of forks?
+pid: 128da942-f444-45aa-8173-65bad9ceb28e
+body: |2-
+  Sometimes a forkee-as-such restates the bunch of its forker,
+  or vice-versa. If they are equal it should instead just say
+  <b's title, unchanged>, or <b's body, unchanged>'.
+  Both might appear, or only one, or of course neither if both things changed.
+contains:
+- 1b15d6fc-be4a-4ad2-b7e2-e9bcc3d8af0a
+- 23b14277-0b2a-4cc8-8931-518083e9b5dd
+forks:
+- 96830a31-df07-4436-b268-45df909faf2a
+attribution:
+  original: 96830a31-df07-4436-b268-45df909faf2a
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
