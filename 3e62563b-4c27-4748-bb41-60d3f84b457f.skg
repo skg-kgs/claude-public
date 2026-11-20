@@ -1,0 +1,4 @@
+title: The three Markdown files are 'architecture.md', 'common-gotchas.md' and 'some-good-refactors.md' in 'coding-advice/'. I would convert them to Org in the repo before the import, and mend what names them, sooner than build a second export format.
+pid: 3e62563b-4c27-4748-bb41-60d3f84b457f
+body: |2-
+  If you say nothing, I do that when the import runs.

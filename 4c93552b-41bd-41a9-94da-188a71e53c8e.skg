@@ -1,0 +1,5 @@
+title: Before the fix, the link in 'docs/README.org' whose label wraps over two lines came back as a raw ID. Now the export reads a label that wraps. The rest of skg still does not count such a link as a link.
+pid: 4c93552b-41bd-41a9-94da-188a71e53c8e
+body: |2-
+  That is written in 'TODO/problems.org'. Changing it would change
+  what counts as a link everywhere, in both clients.

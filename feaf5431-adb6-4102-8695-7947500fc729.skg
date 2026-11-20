@@ -1,0 +1,12 @@
+title: 'The mending is done: no file changes structure or loses a link now. Of 72 files, 15 come back identical, 52 differ only in blank lines beside headings or in how a link to a file is spelled, and the 3 Markdown files still come back as Org.'
+pid: feaf5431-adb6-4102-8695-7947500fc729
+body: |2-
+  Neither difference changes meaning: Org ignores those blank lines,
+  and 'file:x.org' and 'x.org' become './x.org', which resolves to
+  the same file in Org and on GitHub. Importing the exported files
+  and exporting again gives the same bytes. Five commits on main, up
+  to 95b31e5e; every test passes.
+contains:
+- bd94a4e2-27ba-4926-b91c-98fb35296c8f
+- 4c93552b-41bd-41a9-94da-188a71e53c8e
+- 3e62563b-4c27-4748-bb41-60d3f84b457f

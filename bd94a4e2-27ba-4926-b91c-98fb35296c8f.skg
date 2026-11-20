@@ -1,0 +1,2 @@
+title: Before the fix, a file with opening text or several top headings came back under a new heading. Now the import marks such a file, and the export writes it with its old shape; in the graph its root is still titled by the file's '#+title' or name.
+pid: bd94a4e2-27ba-4926-b91c-98fb35296c8f
