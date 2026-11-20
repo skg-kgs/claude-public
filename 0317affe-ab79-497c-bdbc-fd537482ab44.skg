@@ -1,0 +1,25 @@
+title: doc imports
+pid: 0317affe-ab79-497c-bdbc-fd537482ab44
+body: |2-
+  2026-11-20, 01:20 UTC: The docs are not imported yet. A trial round trip of all 72 files lost one link and reshaped 31 files; that is being mended first. Then the real import waits on four choices of yours, the first of which I would make differently from the plan.
+
+  "skg-system" exists nowhere yet. I found it only in
+  'TODO/team/Ed/1_plan.org', as a skgrepo to be made, and in your
+  note "TODO/import-md-and-org/, and using it on the docs". The trial
+  ran in a scratch folder: nothing in the repo or under 'data/' was
+  touched.
+contains:
+- 0539e44f-982b-46ee-a848-001fcd7db08a
+- 3c57d24d-6bf0-4255-9342-b03fe44356f7
+- a86e172b-9960-429c-81f8-725092545455
+- 0856f05f-743e-49e7-9589-5436e72bdc41
+- 82813ae9-b749-4aee-bcd0-15f97960d003
+- 14f0942c-f4b4-4b9d-8709-c486288ae501
+forks:
+- 26072ae9-763a-4563-8531-c79391c22c02
+attribution:
+  original: 26072ae9-763a-4563-8531-c79391c22c02
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
