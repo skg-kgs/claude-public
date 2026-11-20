@@ -1,0 +1,9 @@
+title: 'A commit may be refused: a fault of mine'
+pid: 0f2c1ec0-c8ba-46dc-aeb7-dea0e4603123
+body: |2-
+  I'm on it. Since yesterday's change to what is commit-ready, my own
+  server refused a commit of everything, twice, saying "the commit
+  would not leave exactly the changes of the nodes left out". Yours
+  may do the same on 'C-c r C' or 'C-c r c' once you rebuild. If it
+  does, nothing is lost: commit with Git, or wait for the fix, which
+  an Opus mind is finding now.
