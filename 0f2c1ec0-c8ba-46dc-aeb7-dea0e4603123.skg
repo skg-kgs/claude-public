@@ -1,9 +1,13 @@
 title: 'A commit may be refused: a fault of mine'
 pid: 0f2c1ec0-c8ba-46dc-aeb7-dea0e4603123
 body: |2-
-  I'm on it. Since yesterday's change to what is commit-ready, my own
-  server refused a commit of everything, twice, saying "the commit
-  would not leave exactly the changes of the nodes left out". Yours
-  may do the same on 'C-c r C' or 'C-c r c' once you rebuild. If it
-  does, nothing is lost: commit with Git, or wait for the fix, which
-  an Opus mind is finding now.
+  Now it's done: it is fixed on main (8118750a). Your running server
+  is older than the fault, so you never had it. Rebuild from main as
+  it is now and you never will.
+  The fault: since yesterday's change to what is commit-ready, a
+  server refused any commit that held a fork made since that server
+  started, saying "the commit would not leave exactly the changes of
+  the nodes left out". A new fork was held in memory with an empty
+  list of hidden notes, where its file has no such list, and the
+  commit's safety check took that for a change. Now the server holds
+  an empty list as no list. Two tests cover it.
