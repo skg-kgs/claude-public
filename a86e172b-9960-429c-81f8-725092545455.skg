@@ -1,0 +1,14 @@
+title: Where should 'skg-system' live? The plan says 'data/skg-system/', yours alone to commit. I would put it inside the code repo, as a folder 'skg-system/' tracked by the same Git.
+pid: a86e172b-9960-429c-81f8-725092545455
+body: |2-
+  My reason: agents change the docs with nearly every change to the
+  code. If the docs live in a skgrepo only you can write, an agent
+  cannot mend a doc in the commit that changes the behaviour. Inside
+  the code repo, an agent's worktree has its own copy of the notes;
+  it edits them through a scratch server, exports, and commits code,
+  notes and exported files together, and Git merges them as it merges
+  code. Your server would own it and mine would read it.
+  The cost: when such a commit lands, the notes change under your
+  running server, as they do after a 'git pull', and your server
+  needs a restart to see them.
+  If you say nothing, nothing is imported.

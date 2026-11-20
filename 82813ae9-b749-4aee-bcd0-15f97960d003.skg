@@ -1,0 +1,4 @@
+title: 'Three export marks in your public skgrepo are stale and could claim paths the import will use: ''docs/setup'', ''docs/OVERVIEW-old'' and ''org_export_is_partial''. Will you delete them, or tell me they should stay?'
+pid: 82813ae9-b749-4aee-bcd0-15f97960d003
+body: |2-
+  They are yours, so I do not touch them.

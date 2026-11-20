@@ -1,0 +1,13 @@
+title: 'The trial: of 72 files, 11 came back identical and 32 with only cosmetic differences; 28 gained a top heading; 3 Markdown files came back as Org; one link in ''docs/README.org'' broke. Code blocks, tables, drawers, keywords and order were all unchanged.'
+pid: 3c57d24d-6bf0-4255-9342-b03fe44356f7
+body: |2-
+  A file with text before its first heading, or with several top
+  headings, came back under a new heading named after the file, with
+  every heading one level deeper. The broken link was split over two
+  lines, which skg's link pattern does not cross. The cosmetic
+  differences are 776 blank lines beside headings and 134 links
+  respelled. An Opus mind is now making the round trip exact where
+  that is cheap, and will say what remains.
+  The import made 1,173 notes, of median size 396 characters; 147
+  links between files became skg links. One note, "Save buffer", is
+  33,600 characters.

@@ -1,0 +1,9 @@
+title: After the import, are the files under 'docs/' and 'coding-advice/' generated, never edited by hand?
+pid: 0856f05f-743e-49e7-9589-5436e72bdc41
+body: |2-
+  I would say yes: the notes are the source, the export runs without
+  a server ('skg export-org'), and a test fails if the exported files
+  differ from what is committed. Everything that reads a doc by its
+  path keeps working: the verify skill, the search help in both
+  clients, 'bash/run-plan-slices.sh'.
+  If you say nothing: yes.
