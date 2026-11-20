@@ -1,7 +1,8 @@
-title: I'm on it.
+title: Now it's done.
 pid: 0539e44f-982b-46ee-a848-001fcd7db08a
 body: |2-
-  With your answers the real import can run: 'skg-system/' inside the
-  code repo, the files generated, 'en-espanol.org' included. An Opus
-  mind is doing it. The list of containers you asked for comes under
-  your request below.
+  The docs are imported: 'skg-system/' in the code repo holds 1264
+  notes, and every '.org' file under 'docs/' and 'coding-advice/' is
+  generated from them by 'bash/export-docs.sh'. A test fails if a file
+  and its notes disagree. What you must do, and the list you asked
+  for, are under your replies below.

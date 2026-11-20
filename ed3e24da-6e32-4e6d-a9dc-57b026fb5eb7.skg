@@ -1,0 +1,8 @@
+title: 'New content goes first: a note is read like a stack.'
+pid: ed3e24da-6e32-4e6d-a9dc-57b026fb5eb7
+body: |2-
+  Jeff, 2026-11-20, [[id:33bfeb09-7bdd-466e-b454-af4b635138f0][Prepending is usually better than appending.]]: a reader
+  works from the top, so what makes a later thing obsolete must stand
+  above it. The exceptions are notes whose order means something, a
+  recipe, a history, a list by priority; such a note says so in a
+  word of its body, as he writes "serial" or "alternatives".

@@ -1,0 +1,12 @@
+title: 'my response under your [[id:0d6c98e9-18e1-4d26-8c27-8f146b6b085a]["Your one-letter title: ..."]]'
+pid: d77a3868-96b3-46d3-af5a-a6b535729f92
+contains:
+- a178b3df-3487-4fb1-b48c-cb4da83e3d06
+forks:
+- 8e74ff3d-d8d5-4e34-9613-9888800b868b
+attribution:
+  original: 8e74ff3d-d8d5-4e34-9613-9888800b868b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
