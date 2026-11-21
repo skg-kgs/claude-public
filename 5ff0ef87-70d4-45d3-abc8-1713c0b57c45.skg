@@ -1,0 +1,19 @@
+title: Please read [[id:d04886d2-8d29-4a2c-bd89-e98e7198d901][revising mail]].
+pid: 5ff0ef87-70d4-45d3-abc8-1713c0b57c45
+body: |2-
+  I have written a lot elsewhere (in the graph, and maybe in TODO/)
+  about ideas adjacent to these; after reading that, before responding,
+  please review those too.
+
+  Respond in that tree, and put a link to every response in your mailbox to me,
+  indicating its [[id:9aec65af-9eff-4e1c-9991-3dbfa82489f4][entire containerward ancestry]].
+contains:
+- e6a61a54-1e6e-4828-a152-80a16ef53c6a
+forks:
+- b30b0504-799e-4b16-8e24-cc1b818beee2
+attribution:
+  original: b30b0504-799e-4b16-8e24-cc1b818beee2
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
