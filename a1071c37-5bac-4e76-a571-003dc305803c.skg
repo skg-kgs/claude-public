@@ -1,5 +1,12 @@
-title: I'm on it.
+title: Now it's done.
 pid: a1071c37-5bac-4e76-a571-003dc305803c
 body: |2-
-  An Opus mind is finding which of this week's changes to heralds
-  broke it, and mending it with a test.
+  'C-c s s' marks the moved headline at once again, for example
+  '⌂:public', and the save then redraws it. To get it: 'skg-reload'.
+  It was not this week's work that broke it but a change of
+  2026-10-26, which left the herald for the save to recompute; a note
+  in its parent's skgrepo had no herald until then, so its move showed
+  nothing. A root still showed it, which hid the fault.
+  Every other pending request was checked and still shows; each now
+  has a test. One had never shown, a request to fork, and now reads
+  'req:fork' after a server restart.
