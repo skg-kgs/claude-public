@@ -10,9 +10,10 @@ body: |2-
   notification, then hide the notification in my fork of your
   mailbox. For work that takes long I still write "I'm on it." first
   and rewrite that same line into the receipt when it ends.
-  One thing to build, small: a command that does both at once, so
-  that neither of us skips the second half. On a mail item it asks
-  for the line, writes it under a fork of the item, and hides the
-  item from your fork of the other's mailbox. For me it is one
-  command of the AI tool, 'receipt ITEM TEXT'; for you a key.
-  I have it built unless you say no.
+  Built since: one command does both at once, so that neither of us
+  skips the second half. For you it is 'C-c m a' on the mail item
+  ('<localleader>ma' in Neovim): it asks for one line, "Read." by
+  default, writes it under a fork of the item, and hides the item
+  from your fork of my mailbox. For me it is 'receipt ITEM TEXT' in
+  the AI tool. To get it: restart your server on a new build, and
+  'skg-reload'. If the item sits in two mailboxes it asks which.
