@@ -1,0 +1,12 @@
+title: Scale
+pid: a3fa6a9f-f452-4154-bd28-a2541e770ca8
+body: |2-
+  For 'public' the vault is about 2,745 files and roughly 7 MB of
+  Markdown: 3.1 MB of bodies, about 1.4 MB of titles, 1.2 MB of IDs, plus
+  indentation. For all owned skgrepos it is roughly 5,000 to 8,000 files
+  and about 12 MB, because the private folders split some documents.
+  Obsidian's reported comfort zone is well above both, and indexing
+  should take a minute or two. Reading the files is what the Org export
+  already does; I expect seconds, and slice 1 measures it. The global
+  graph view is the only part of Obsidian reported to struggle, and only
+  at about 100,000 notes.

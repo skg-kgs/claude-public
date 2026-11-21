@@ -1,0 +1,7 @@
+title: 'Slice 4: several skgrepos and privacy'
+pid: 42964dd3-e70f-426e-b9d4-bf5a5f810efe
+body: |2-
+  Folders per skgrepo, sections, the broken-links note, the
+  confirmation for public notes whose text is private, and the
+  planted-marker test that no private text leaks.
+  Jeff tries: a two-skgrepo export.

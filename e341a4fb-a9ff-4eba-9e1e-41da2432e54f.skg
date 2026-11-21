@@ -1,0 +1,8 @@
+title: How large?
+pid: e341a4fb-a9ff-4eba-9e1e-41da2432e54f
+body: |2-
+  The plugin needs a parser for this dialect (or the Rust one compiled to
+  WebAssembly), the tree join, the view and navigation. I estimate 1,500
+  to 3,000 lines of TypeScript and one to three weeks with agents.
+  Publishing takes the new automated review, which usually finishes in
+  minutes; BRAT can serve testers before that.

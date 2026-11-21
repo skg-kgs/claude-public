@@ -1,0 +1,12 @@
+title: Why not one file per note
+pid: 5a964184-a253-4a35-9400-f033b88f9f67
+body: |2-
+  One file per note would mean 31,000 small files named after sentences,
+  78 of them "see also", with every document stitched together from
+  embeds. Obsidian stops nested embeds at about five levels, can't edit
+  them in place, and readers would open fragments instead of documents.
+  Files per document give 2,745 files for 'public', a median of 4 notes
+  each.
+  A note does get its own file in exactly three cases: it is a root; it
+  forks something (see "Forks and attributions get their own file"); or
+  it is an export root under the marked export.

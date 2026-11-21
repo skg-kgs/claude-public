@@ -1,0 +1,9 @@
+title: Not in the first version
+pid: e341c2fd-8a9b-4642-a229-d1f928cc37bc
+body: |2-
+  I agree with the coordinator. The plugin is built on the format, so the
+  format must settle first, through the round-trip test and real
+  responses. Readers with plain Obsidian are the audience to reach first.
+  And Jeff already has the merged view, inside skg.
+  The format already makes the plugin cheap: IDs on every bullet, and
+  forks as property links.

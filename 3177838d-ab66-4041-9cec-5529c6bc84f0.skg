@@ -1,0 +1,9 @@
+title: Privacy holds by construction
+pid: 3177838d-ab66-4041-9cec-5529c6bc84f0
+body: |2-
+  Each folder is written only from its own skgrepo's files. A test
+  plants marker strings in the private titles and bodies of the fixtures
+  and fails if any of them appears anywhere in a public-only vault. A
+  link from public text to a private note keeps its label, which is
+  already public text, and the ID, which the public .skg file already
+  holds, and points to the broken-links note.

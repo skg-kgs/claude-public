@@ -1,0 +1,5 @@
+title: Link
+pid: e847f372-4979-4cf8-a394-335368778171
+body: |2-
+  '[[JeffDoc#^E|label]]' becomes '[[id:E][label]]'. The converter
+  resolves the link by the block ID, so it survives Jeff renaming a file.

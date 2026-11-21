@@ -1,0 +1,9 @@
+title: 'Slice 6: responses, written explicitly'
+pid: bb67a805-cab1-4b07-adf2-88ba4c256fe3
+body: |2-
+  The converter for 'mine/' covering the whole vocabulary except
+  copy-and-edit, plus stamping and validation against Jeff's graph.
+  Tested: one fixture vault per operation, compared with the expected
+  .skg files.
+  Jeff tries: play the responder himself in Obsidian, convert, add the
+  result as a foreign skgrepo, and view R' from its perspective.

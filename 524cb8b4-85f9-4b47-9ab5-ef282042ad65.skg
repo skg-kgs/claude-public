@@ -1,0 +1,10 @@
+title: Can a plugin do it?
+pid: 524cb8b4-85f9-4b47-9ab5-ef282042ad65
+body: |2-
+  Yes. A plugin can register a custom view, read both files, and use
+  Obsidian's metadata cache, which already knows every list item and
+  block ID. Because every bullet in both files carries an ID, the merge
+  is a join on IDs: one tree, with each node marked as in both, only in
+  R, only in R', or changed. Text is rendered with Obsidian's own
+  Markdown renderer. That is skg's forks folder, computed on the
+  responder's machine.

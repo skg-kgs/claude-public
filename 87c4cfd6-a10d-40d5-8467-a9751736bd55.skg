@@ -1,0 +1,5 @@
+title: Anchors and sections
+pid: 87c4cfd6-a10d-40d5-8467-a9751736bd55
+body: |2-
+  A '- anchor: ID' entry becomes a bullet holding only the comment
+  '%%skg anchor: ID%%'. Only two exist.

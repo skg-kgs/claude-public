@@ -1,0 +1,6 @@
+title: Delete, detach
+pid: 572263ff-0221-4940-b443-b0bd2b92e4ac
+body: |2-
+  Delete the bullet. If its ID appears nowhere else in 'mine/', the note
+  is gone; if it appears elsewhere, it was only detached. One of Jeff's
+  notes cannot be deleted, only hidden by a fork, as in skg.

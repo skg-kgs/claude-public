@@ -1,0 +1,8 @@
+title: A fallback that keeps it lossless
+pid: b002c88e-ad52-4d46-bba2-5ed79621c81c
+body: |2-
+  After writing a note, the exporter parses its output back and compares
+  it to the note. If they differ, it writes the body in a fence marked
+  'skg-verbatim', or the title in 'skg-title', and counts it in the
+  report. Losslessness therefore holds by construction, and the fallback
+  count measures how readable the output is.

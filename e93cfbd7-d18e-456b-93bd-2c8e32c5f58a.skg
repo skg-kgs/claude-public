@@ -1,0 +1,12 @@
+title: What plain Obsidian cannot show
+pid: e93cfbd7-d18e-456b-93bd-2c8e32c5f58a
+body: |2-
+  These need a plugin:
+  - Jeff's later additions to R showing under R' as unintegrated content;
+  - R' shown in R's place inside Jeff's documents (mirror substitution);
+  - R and R' in one deduplicated view;
+  - warnings while typing, such as a cycle or a note that both forks and
+    contains the same note (the converter reports these instead);
+  - stamping IDs while typing.
+  Plain Obsidian still shows the fork link both ways (Properties and
+  backlinks), and embeds stay current.

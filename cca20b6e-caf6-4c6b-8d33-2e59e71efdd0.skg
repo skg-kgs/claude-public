@@ -1,0 +1,7 @@
+title: 'For a bullet: one comment'
+pid: cca20b6e-caf6-4c6b-8d33-2e59e71efdd0
+body: |2-
+  A bullet whose note has any of the same metadata carries one comment,
+  '%%skg {...}%%', with the same keys in YAML's one-line form. Reading
+  view hides it. In 'public', about 12% of notes would carry one, mostly
+  for the import flags.

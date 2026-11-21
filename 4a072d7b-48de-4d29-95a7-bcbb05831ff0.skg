@@ -1,0 +1,7 @@
+title: (c) An operation log
+pid: 4a072d7b-48de-4d29-95a7-bcbb05831ff0
+body: |2-
+  A file of commands ("fork R as R'; hide E from R'"). skg has no
+  operation log: saves are diffs of state. Replaying a log against a
+  graph that changed since would need conflict rules skg does not have.
+  Rejected.

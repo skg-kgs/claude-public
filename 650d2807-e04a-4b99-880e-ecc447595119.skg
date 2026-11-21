@@ -1,0 +1,12 @@
+title: Links
+pid: 650d2807-e04a-4b99-880e-ecc447595119
+body: |2-
+  '[[id:X][label]]' becomes '[[Doc#^X|label]]', or '[[Doc|label]]' when X
+  is a document's root. The label is always written, so it comes back
+  exactly as it was.
+  When X is an extra ID, or is not a legal block ID, the link targets the
+  note's ID and the comment after it records the raw ID.
+  A link to a note that is not in the vault points to the vault's copy of
+  the "Some links might be broken" note, as the Org export does. The ID
+  goes along with it, so nothing is lost and following the link opens an
+  explanation rather than an empty new file.

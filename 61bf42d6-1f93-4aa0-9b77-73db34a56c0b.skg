@@ -1,0 +1,6 @@
+title: Contain, reorder, move
+pid: 61bf42d6-1f93-4aa0-9b77-73db34a56c0b
+body: |2-
+  Nesting is containment and order is order. To contain one of Jeff's
+  notes, write a bullet holding '![[JeffDoc#^E]]'. To move a note, cut
+  and paste its bullet; the ID goes with it.

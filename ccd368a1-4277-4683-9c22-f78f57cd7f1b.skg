@@ -1,0 +1,10 @@
+title: What the importer already does
+pid: ccd368a1-4277-4683-9c22-f78f57cd7f1b
+body: |2-
+  'server/import_md_and_org/' parses Markdown with pulldown_cmark and
+  keeps byte ranges into the original text. It reads front-matter
+  'title' and 'aliases', and Org ':ID:' properties. It turns headings into
+  notes, gives fresh UUIDs to notes that had no ID, and refuses any ID
+  that already exists anywhere. It writes into an owned skgrepo through a
+  preview and an approval. That suits importing someone's notes once, but
+  not a round trip, which must reproduce existing IDs.

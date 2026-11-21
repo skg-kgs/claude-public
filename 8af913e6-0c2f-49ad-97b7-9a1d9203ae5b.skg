@@ -1,0 +1,8 @@
+title: A partial answer without a plugin
+pid: 8af913e6-0c2f-49ad-97b7-9a1d9203ae5b
+body: |2-
+  Once Jeff holds a response as a foreign skgrepo, his export could write
+  the fork comparison as static Markdown: a bullet list under R of what
+  each fork adds and hides, computed by skg. Responders would then see
+  the merged view after Jeff's next export, with no plugin. This is an
+  optional slice after the core.

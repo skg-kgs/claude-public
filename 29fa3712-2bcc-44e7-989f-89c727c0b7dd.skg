@@ -1,0 +1,20 @@
+title: Jeff's graph in numbers
+pid: 29fa3712-2bcc-44e7-989f-89c727c0b7dd
+body: |2-
+  I measured these on 2026-11-21, reading the files directly.
+  - The 'public' skgrepo has 31,178 notes. All six owned skgrepos together
+    have 56,416, of which 60 have more than one section.
+  - In 'public', 10,733 notes have a body. The median body is 97
+    characters and the largest is 1.15 MB. 21% of titles contain a link,
+    29% contain a colon and 2% a slash. 5,685 notes share their title with
+    another note, for example 78 notes titled "see also".
+  - A *root* is a note nothing contains. Counting containment within
+    'public' alone, there are 2,745 roots; a root's tree has a median of 4
+    notes, at most 383, and is at most 9 levels deep. Counting it across
+    all owned skgrepos, there are 4,462 roots, with trees of at most 578
+    notes. 232 notes have more than one container. Every note can be
+    reached from some root, so cycles are rare or absent.
+  - One ID, '21c9d917-f75a-4983-bc0e“-a95d31384856', holds a curly quote.
+    Every other ID is a UUID.
+  - 'skg-system/', the skgrepo that holds skg's documentation, has 1,267
+    notes.

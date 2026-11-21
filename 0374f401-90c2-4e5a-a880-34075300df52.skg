@@ -1,0 +1,8 @@
+title: Merge
+pid: 0374f401-90c2-4e5a-a880-34075300df52
+body: |2-
+  Among the responder's own notes only. Delete B, and add B's ID to A's
+  'skg-extra-ids'. The converter checks that nothing else still claims
+  B's ID.
+  A responder cannot merge one of Jeff's notes: acquiring his ID would
+  create a second section of his note in their skgrepo.

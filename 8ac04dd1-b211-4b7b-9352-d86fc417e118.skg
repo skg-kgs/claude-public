@@ -1,0 +1,17 @@
+title: What the Org export already does
+pid: 8ac04dd1-b211-4b7b-9352-d86fc417e118
+body: |2-
+  'server/export_org.rs', run by 'skg export-org' or the "export to org"
+  request, finds *export roots*. An export root is a note one of whose
+  children, an *export marker*, has a title that links to
+  '3d9aa9be-d95a-48bc-b362-33f9e7ebdf6f' and a body with a
+  'target_filepath = ...' line. It writes each root's tree to
+  '<target_filepath>.org', limited to one skgrepo restriction, stripped of
+  metadata. A note with several containers is written once, in the first
+  file that reaches it, and linked from the others ('build_homes'). Links
+  to notes that were not exported point to the note
+  '9ff04e25-01e8-4634-8aa5-f5849bc1eb81' ("Some links might be broken").
+  Before writing anything, it asks for confirmation if a public note's text
+  comes from a private section ('export_candidate_pids').
+  It is meant for reading, not for round trips: it drops IDs and
+  relationships.

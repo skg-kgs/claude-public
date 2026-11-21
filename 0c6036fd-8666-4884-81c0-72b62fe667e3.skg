@@ -1,0 +1,4 @@
+title: Should one export marker serve both formats?
+pid: 0c6036fd-8666-4884-81c0-72b62fe667e3
+body: |2-
+  Yes or no. Default: yes, with an optional 'formats =' line to limit it.

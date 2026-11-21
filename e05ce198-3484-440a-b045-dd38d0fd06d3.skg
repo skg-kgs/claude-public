@@ -1,0 +1,10 @@
+title: Imported Markdown and Org from /tmp/claude-1000/-home-ubuntu-host/6e2073a9-53a7-4735-aa19-021177e01734/scratchpad/planstage
+pid: e05ce198-3484-440a-b045-dd38d0fd06d3
+body: |2-
+  Input directory: /tmp/claude-1000/-home-ubuntu-host/6e2073a9-53a7-4735-aa19-021177e01734/scratchpad/planstage
+  Host root: none
+  Destination repo: claude-public
+  UTC execution time: 2026-11-21T01:16:19.606664034Z
+
+  Imported documents:
+  - [[id:45ba7fb9-52da-4b63-a5d3-6051e22240fb][TODO/export-obsidian/plan.org]]

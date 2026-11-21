@@ -1,0 +1,8 @@
+title: Forks and attributions get their own file
+pid: c8851404-1ff8-4155-80c0-56189440bdc9
+body: |2-
+  A note that forks something becomes its own file, so that 'skg-forks'
+  is a real property link. Obsidian then shows "R' forks R" in R''s
+  Properties panel and in R's backlinks, which is the visibility Jeff's
+  "shortcomings" paragraph assumes. 'public' has only 75 such notes. In a
+  responder's vault they are the main event (see part 4).

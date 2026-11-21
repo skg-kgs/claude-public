@@ -1,0 +1,20 @@
+title: What is reused
+pid: 29bd20db-1a0d-4465-b021-77f9e15dc85b
+body: |2-
+  - From 'server/export_org.rs': 'discover_roots',
+    'parse_target_filepath' and 'parse_root_headline' (markers);
+    'collect_events' (the tree walk under a restriction, with a visited
+    set); 'build_homes' (one home per note with several containers);
+    'export_candidate_pids' (the privacy preflight); the broken-links
+    note; the CLI plumbing of 'skg export-org'.
+  - From 'server/types/links.rs': link parsing, and its
+    'org_literal_ranges', which says where link syntax is only an example.
+  - From 'server/types/nodes/fs.rs': 'GraphnodeOnDisk' and 'to_yaml',
+    which define the normal form.
+  - From 'server/import_md_and_org/parse.rs': pulldown_cmark parsing with
+    byte ranges and front-matter reading, for files the responder writes
+    freely, with headings.
+  - The graph validator ('validate_complete_graph') to check a response
+    against Jeff's graph; 'server/from_text/fork.rs' as the reference for
+    what an edit to a foreign note means; 'server/attribution.rs' for
+    remote hashes.

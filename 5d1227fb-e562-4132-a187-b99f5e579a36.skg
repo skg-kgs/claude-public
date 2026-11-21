@@ -1,0 +1,15 @@
+title: What this plan is for
+pid: 5d1227fb-e562-4132-a187-b99f5e579a36
+body: |2-
+  Jeff's note "export to Obsidian" asks for three things. The first is a
+  lossless export of the graph into Obsidian, one command for all of it
+  and one for what is marked. The second is a way for an Obsidian user to
+  answer it, using all of skg's operations. The third is a view on what
+  Obsidian cannot do. The aim behind it is to reach people who already
+  use Obsidian: they should be able to read Jeff's graph there and answer
+  it without installing skg.
+
+  This is a plan only; nothing is built. Each numbered part below settles
+  one of the questions it was asked to settle. The last part holds the
+  questions only Jeff can answer, each with the default taken if he says
+  nothing.

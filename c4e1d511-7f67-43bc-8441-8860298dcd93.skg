@@ -1,0 +1,7 @@
+title: Links live in the text
+pid: c4e1d511-7f67-43bc-8441-8860298dcd93
+body: |2-
+  Links are not a field. They are Org links, '[[id:ID][label]]', in titles
+  and bodies, and the graph derives 'linksTo' from them. Titles and bodies
+  are Org text. Markdown imported by the md/Org importer stays Markdown
+  text, so a body can be either.

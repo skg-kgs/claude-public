@@ -1,0 +1,6 @@
+title: Filenames
+pid: 31a0087e-b78e-409e-9909-5cba86fd598e
+body: |2-
+  The app refuses '* " \ / < > : | ?' (the Windows rules) and '# ^ [ ]'
+  (which break links). No official list exists. Paths should stay under
+  Windows' 260 characters.

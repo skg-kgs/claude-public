@@ -1,7 +1,11 @@
 title: I'm on it.
 pid: 05fdc1d5-b2be-4f0d-97d6-fa2aff2ffc94
 body: |2-
-  First a plan, not code: an Opus mind is reading how Obsidian stores
-  notes, links, embeds and properties, and how skg's export to Org
-  works, and writing what a lossless export and a way to answer from
-  Obsidian would take. The plan and its questions for you come here.
+  The plan is the next note here. Its last part is six questions for
+  you, each with the answer I take if you say nothing. In short: a
+  document becomes one Markdown file, each note in it a bullet that
+  carries its ID; someone answers you by writing in their own folder
+  of the vault, which a converter turns into a skgrepo of theirs.
+  I am having the first slice built on those defaults: a command that
+  exports one skgrepo as a vault you can open in Obsidian. Only the
+  first question, a short ID in every filename, touches that slice.

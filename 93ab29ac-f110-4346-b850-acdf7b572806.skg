@@ -1,0 +1,14 @@
+title: 'Privacy: one folder per skgrepo'
+pid: 93ab29ac-f110-4346-b850-acdf7b572806
+body: |2-
+  The vault has one folder per exported skgrepo, for example
+  'jeff-public/'. Each folder holds that skgrepo's sections and nothing
+  else, so the relRepo of every relationship is just the folder it is
+  written in.
+  A section in a more private folder, for a note whose home is more
+  public, becomes a bullet with no title of its own. It shows an embed of
+  the home and the comment '%%skg section%%', and the private children
+  nest under it. Only 60 notes have such sections.
+  I rejected one merged vault: it reads better, but it cannot be shared
+  one privacy level at a time, which is how skg shares. Merging sections
+  for reading is what skg is for.

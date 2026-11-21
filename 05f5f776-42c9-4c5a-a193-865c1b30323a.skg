@@ -1,0 +1,9 @@
+title: A reversible rewrite
+pid: 05f5f776-42c9-4c5a-a193-865c1b30323a
+body: |2-
+  The exporter applies a rewrite E to each body and title, and the
+  importer applies its inverse. Slice 1 has only escapes: backslashes
+  before structural characters, with existing backslashes doubled so the
+  rewrite can be undone. Slice 3 adds readable conversions where they
+  can be undone: Org bracket links to Markdown links, '#+begin_src' blocks
+  to fenced code, '=code=' to backticks.

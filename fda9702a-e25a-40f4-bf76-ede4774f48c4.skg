@@ -1,0 +1,11 @@
+title: What Jeff does with a response
+pid: fda9702a-e25a-40f4-bf76-ede4774f48c4
+body: |2-
+  He pulls the responder's vault and runs the converter, which writes a
+  skgrepo in a Git repository of its own. He adds it to 'skgconfig.toml'
+  with 'foreign = true'. Then he views R from the responder's
+  perspective ('C-c v o'): R' stands in R's place, and its forks folder
+  shows what R' adds and what it hides, in one view, without duplication.
+  That is the comparison Jeff's note says Obsidian lacks. Later responses
+  are new commits to that skgrepo, so the diff view ('C-c v d') shows
+  what changed.

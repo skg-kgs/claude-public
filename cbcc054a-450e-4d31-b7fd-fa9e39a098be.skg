@@ -1,0 +1,23 @@
+title: A file
+pid: cbcc054a-450e-4d31-b7fd-fa9e39a098be
+body: |2-
+  #+begin_example
+  ---
+  skg-id: 6f3e…
+  aliases: [threads]
+  ---
+  # Threads
+  The root's body, as paragraphs.
+
+  - First child's title ^0a1b2c3d-…
+    The first child's body, indented to sit inside the bullet.
+    - A grandchild ^1b2c…
+  - Second child, with a [[Feelings (41ec1d8d)#^41ec…|link]] ^2c3d…
+    %%skg aliases: [x], forks: [5d6e…]%%
+  - ![[Other document (77aa01b2)#^9f8e…]]
+  #+end_example
+  The root's title is the H1 line, and its ID and file-level metadata are
+  properties. Each child is a bullet: its title, then ' ^ID'. Its body
+  follows, indented to the bullet's content column, and its children
+  nest below. A bullet that holds nothing but an embed means "contains
+  that note, which is written elsewhere".

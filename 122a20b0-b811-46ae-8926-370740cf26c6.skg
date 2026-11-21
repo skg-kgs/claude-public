@@ -1,0 +1,10 @@
+title: Which skgrepos
+pid: 122a20b0-b811-46ae-8926-370740cf26c6
+body: |2-
+  By default it exports only the most public owned skgrepo. A more
+  private one is exported only when named, and then it behaves as the
+  Org export does: under a restriction it refuses to write anything that
+  would release private text, unless the flag
+  '--include-overPrivateText-telescopes' is given; it reuses
+  'export_candidate_pids'. Foreign skgrepos (Claude's and the team's)
+  are left out unless asked for (question 3).

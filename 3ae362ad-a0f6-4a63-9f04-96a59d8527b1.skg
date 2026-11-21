@@ -1,0 +1,9 @@
+title: 'For a file''s root: properties'
+pid: 3ae362ad-a0f6-4a63-9f04-96a59d8527b1
+body: |2-
+  The properties are 'skg-id', 'aliases' (Obsidian's own, which
+  autocomplete and search already use, as skg uses aliases),
+  'skg-extra-ids', 'skg-forks' and 'skg-hides' (lists of quoted links,
+  so they show in backlinks), 'skg-flags', 'skg-attribution' (a small
+  mapping, shown in source mode only), 'skg-skgrepo', and 'skg-title'
+  when the title cannot be rendered exactly.

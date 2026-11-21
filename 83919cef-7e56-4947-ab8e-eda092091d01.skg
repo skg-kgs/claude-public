@@ -1,0 +1,10 @@
+title: Export everything
+pid: 83919cef-7e56-4947-ab8e-eda092091d01
+body: |2-
+  'skg export-obsidian CONFIG SKGREPO-RESTRICTION OUTPUT-DIR' writes
+  the vault. Its skgrepo restriction is named as the Org export's is, by
+  its most private owned skgrepo.
+contains:
+- 122a20b0-b811-46ae-8926-370740cf26c6
+- 3177838d-ab66-4041-9cec-5529c6bc84f0
+- a3fa6a9f-f452-4154-bd28-a2541e770ca8

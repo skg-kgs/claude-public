@@ -1,0 +1,9 @@
+title: 'Slice 2: the round trip'
+pid: e0aa1ffc-033e-4c74-a25d-f7b97f048345
+body: |2-
+  'skg import-obsidian VAULT-FOLDER OUT-DIR' is the pure importer,
+  together with both halves of the round-trip test.
+  Tested: fixtures, 'skg-system/' in 'bash/all-tests.sh', and the
+  property-based graphs.
+  Jeff tries: the round trip on 'public', expecting an empty
+  'diff -r'.

@@ -1,0 +1,19 @@
+title: Fork, by copying and editing
+pid: ef87969b-94de-4a18-a427-c8c184834a74
+body: |2-
+  Copy Jeff's file into 'mine/' and edit it. In the copy, a bullet that
+  keeps Jeff's ID is that note of Jeff's.
+  - Unchanged, it is a reference: the parent contains Jeff's note.
+  - If its title, body or list of children changed, the converter does
+    what skg's save does for an edit to a foreign note. It mints a clone,
+    re-stamps the bullet with the clone's ID, and adds
+    'forks: [that note]' and an attribution, taken from the manifest's
+    remote hash and commit.
+  - Children removed from the clone become 'skg-hides', unless the
+    responder keeps them somewhere else in 'mine/'. Moving E out of R and
+    into another note is therefore "R' hides nothing; E is kept
+    elsewhere", exactly as in Jeff's "move" example.
+  - Unchanged children are rewritten as embeds, so the clone stays a
+    shallow copy that follows Jeff's later edits.
+  After this one conversion, the implicit fork is written out explicitly
+  in the files, as skg's save rewrites a buffer.

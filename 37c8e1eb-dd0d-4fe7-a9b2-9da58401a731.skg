@@ -1,0 +1,17 @@
+title: The definition
+pid: 37c8e1eb-dd0d-4fe7-a9b2-9da58401a731
+body: |2-
+  Take a skgrepo S. Its *normal form* is each of its .skg files parsed
+  and written again by skg's own writer, 'GraphnodeOnDisk::to_yaml'
+  (which already normalizes the body). The test has two halves:
+  - import(export(S)) writes exactly the normal-form files of S, byte for
+    byte, and no others;
+  - export(import(V)) = V, byte for byte, for every vault V the exporter
+    wrote. The vault is therefore a normal form too, and re-exports
+    produce clean diffs.
+  For a marked export, the first half holds for the sections of every
+  note the export shows, in the skgrepos it shows.
+  Files written by skg are already in normal form. A hand-edited file
+  may differ only in YAML quoting. Obsidian's rewriting of front matter
+  (dropping quotes, turning '[a, b]' into one item per line) does not
+  matter, because the importer parses the YAML instead of comparing it.

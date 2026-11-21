@@ -1,0 +1,17 @@
+title: Export what is marked
+pid: 6b79bae7-9264-4eb3-a83a-3cae9cf4a020
+body: |2-
+  Use the same export markers, so that one marker means "publish this
+  document", whichever command runs. 'skg export-obsidian --marked'
+  reuses 'discover_roots' and 'parse_target_filepath' and writes
+  '<target_filepath>.md'. A marker body may add 'formats = org' or
+  'formats = obsidian' to limit a document to one format; when the line
+  is absent, the marker means both.
+  'root_headline = false' omits the H1 and keeps the title in
+  'skg-title'. A nested export root becomes an embed of its own file,
+  where the Org export writes a link.
+  The marker itself is kept as an ordinary bullet; unlike in the Org
+  export, dropping it would lose a note.
+  I rejected a second instruction node for Obsidian: it would mean two
+  markers per document, duplicated discovery code, and the existing
+  "several markers" warning firing on purpose.

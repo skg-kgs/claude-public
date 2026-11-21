@@ -1,0 +1,13 @@
+title: Block IDs and embeds
+pid: 33f487fe-8a5a-43bf-9324-e08908980b6a
+body: |2-
+  A *block ID* is '^id' at the end of a paragraph or of a list item.
+  Obsidian's rule is "Block identifiers can only consist of the letters
+  A-Z and a-z, the digits 0-9, and dashes", so a UUID qualifies. They are
+  matched without regard to case, and no length limit is documented.
+  Putting one on a heading is not documented; one forum report says that
+  embedding it then shows only the heading line.
+  An *embed*, '![[Note]]' or '![[Note#^id]]', shows the target in place
+  and stays current. Nested embeds render. Users report a depth limit of
+  about 5 or 6, which is also what stops loops; this is not documented.
+  Core Obsidian cannot edit an embed in place.

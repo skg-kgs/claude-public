@@ -1,0 +1,5 @@
+title: 'Slice 8: client commands'
+pid: eee9e1f7-8c94-4752-a911-81f732baff3f
+body: |2-
+  A server request and Emacs and Neovim commands, as the Org export has.
+  This is optional; the CLI is enough to start.

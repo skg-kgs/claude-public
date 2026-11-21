@@ -1,0 +1,5 @@
+title: Should "export everything" include foreign skgrepos (Claude's, the team's)?
+pid: 0244e6aa-3995-49fa-90d7-df999a1c0014
+body: |2-
+  Yes or no. Default: no; only owned skgrepos, starting from the most
+  public.

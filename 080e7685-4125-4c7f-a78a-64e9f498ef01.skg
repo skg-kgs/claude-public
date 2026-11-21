@@ -1,0 +1,12 @@
+title: How a responder works under (a)
+pid: 080e7685-4125-4c7f-a78a-64e9f498ef01
+body: |2-
+  The responder clones Jeff's vault into their own, as 'jeff/' (a Git
+  submodule or a plain clone), and writes in 'mine/'. They write in the
+  same dialect: bullets are notes, embeds are containment, wikilinks are
+  links. Then the converter runs:
+  'skg obsidian-response VAULT/mine --export VAULT/jeff --out SKGREPO-DIR'.
+  It reads 'mine/' and Jeff's manifest, and writes the skgrepo.
+  The converter is a pure function of the responder's folder, so a
+  deleted note is simply absent the next time it runs. There are no
+  requests to replay.

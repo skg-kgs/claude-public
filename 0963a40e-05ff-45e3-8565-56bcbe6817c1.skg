@@ -1,0 +1,7 @@
+title: (b) A file format the responder or a plugin writes directly
+pid: 0963a40e-05ff-45e3-8565-56bcbe6817c1
+body: |2-
+  The responder, or a plugin, writes .skg YAML files in the vault. This
+  is exact, but people do not write YAML with UUIDs by hand, and Obsidian
+  cannot even open such files without a plugin. It is a good format for
+  a later plugin to write, and reading (a) already produces it.

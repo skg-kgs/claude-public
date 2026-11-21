@@ -1,0 +1,5 @@
+title: Flags, strip attribution
+pid: 7b9be300-0699-49ef-9f88-0a7f1bcf280d
+body: |2-
+  'skg-flags: [NoSearchMatching]', or delete the 'skg-attribution'
+  property.

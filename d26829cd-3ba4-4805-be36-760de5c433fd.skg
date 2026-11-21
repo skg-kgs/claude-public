@@ -1,0 +1,15 @@
+title: (a) The responder's folder becomes their own skgrepo (recommended)
+pid: d26829cd-3ba4-4805-be36-760de5c433fd
+body: |2-
+  The *responder* is the Obsidian user who answers. Their vault holds
+  Jeff's export, unedited, in one folder, and their own writing in
+  another. A converter turns their folder into a skgrepo of their own,
+  whose notes contain, link to, fork and hide Jeff's notes by ID. The
+  response is that skgrepo: .skg files, shareable by Git, which Jeff adds
+  as a foreign skgrepo, exactly as he adds Claude's and the team's today.
+  "A .skg file protocol" then means that the wire format of an answer is
+  .skg files, and the Markdown conventions are how a person writes them.
+  I recommend this reading because every skg operation is defined by the
+  files it leaves behind. If the response is files, the whole vocabulary
+  is available, and each operation needs only a Markdown way to write
+  its resulting state.

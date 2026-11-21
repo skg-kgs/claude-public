@@ -1,0 +1,37 @@
+title: Sources
+pid: ff50b15e-88e1-410a-8586-c4d87082c9fe
+body: |2-
+  - File formats: https://obsidian.md/help/file-formats
+  - Configuration folder: https://obsidian.md/help/configuration-folder
+  - Showing all files: https://forum.obsidian.md/t/show-all-files-in-file-explorer/71369
+  - Links and block IDs: https://obsidian.md/help/links
+  - Link format setting: https://forum.obsidian.md/t/settings-new-link-format-what-is-shortest-path-when-possible/6748
+  - Case in links: https://forum.obsidian.md/t/case-sensitivity/52331
+  - Case in block IDs: https://forum.obsidian.md/t/custom-block-references-containing-capital-letters-fail-and-fall-back-to-whole-page-matches/8140
+  - MetadataCache API: https://docs.obsidian.md/Reference/TypeScript+API/MetadataCache
+  - Aliases: https://obsidian.md/help/aliases
+  - Embeds: https://obsidian.md/help/embeds
+  - Embed depth: https://forum.obsidian.md/t/make-rendering-limit-of-nested-embedded-notes-adjustable/89866
+  - Editing embeds: https://forum.obsidian.md/t/edit-transcluded-embedded-notes-blocks-in-place-likely-requires-wyswyg-first/15339
+  - Properties: https://obsidian.md/help/properties
+  - Links in properties: https://obsidian.md/changelog/2023-08-31-desktop-v1.4.5
+  - Property rewriting: https://forum.obsidian.md/t/yaml-properties-api-processfrontmatter-removes-alters-string-quotes-comments-types-formatting/65851
+  - Comments and syntax: https://obsidian.md/help/syntax
+  - Filenames: https://forum.obsidian.md/t/valid-characters-for-file-names/55307
+  - Scale: https://forum.obsidian.md/t/maximum-number-of-notes-in-vault/1509?page=5
+  - Many links: https://forum.obsidian.md/t/performance-improve-support-for-vaults-with-more-than-1-million-links/88602
+  - Bases: https://obsidian.md/help/bases
+  - JSON Canvas: https://jsoncanvas.org/
+  - URIs: https://obsidian.md/help/uri
+  - Sync collaboration: https://obsidian.md/help/sync/collaborate
+  - Obsidian Git: https://github.com/Vinzent03/obsidian-git
+  - Publish: https://obsidian.md/help/publish
+  - InterVaults: https://community.obsidian.md/plugins/intervaults
+  - Building a plugin: https://docs.obsidian.md/Plugins/Getting+started/Build+a+plugin
+  - Plugin API: https://docs.obsidian.md/Reference/TypeScript+API/Plugin
+  - Submitting a plugin: https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin
+  - The future of plugins: https://obsidian.md/blog/future-of-plugins/
+  - BRAT: https://github.com/TfTHacker/obsidian42-brat
+  - Compare plugin: https://community.obsidian.md/plugins/compare
+  - Obsidian-flavored Markdown: https://obsidian.md/help/obsidian-flavored-markdown
+  - Changelog: https://obsidian.md/changelog/

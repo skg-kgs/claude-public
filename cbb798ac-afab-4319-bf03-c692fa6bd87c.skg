@@ -1,0 +1,13 @@
+title: Why bullets, not headings
+pid: cbb798ac-afab-4319-bf03-c692fa6bd87c
+body: |2-
+  Jeff asked for an ID on every paragraph, and Obsidian puts IDs on
+  bullets and paragraphs, not on headings. Bullets also nest without the
+  six-level limit of headings (Jeff's trees reach nine levels). Embedding
+  a bullet's block ID brings its children along, which is exactly how a
+  contained subtree should look. Jeff's titles are mostly sentences, so a
+  document reads naturally as an outline.
+  I rejected headings with the ID on a comment line under each one. Links
+  to headings are made from heading text, which breaks on the 5,685
+  repeated titles and on titles that hold links. It also adds a line per
+  note.

@@ -1,0 +1,5 @@
+title: Alias
+pid: 3f6d002f-e9ae-4161-b5d6-4785cb413a42
+body: |2-
+  Obsidian's own 'aliases' property on a file. On a bullet, put it in the
+  '%%skg%%' comment.

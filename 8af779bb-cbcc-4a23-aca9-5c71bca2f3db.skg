@@ -1,0 +1,11 @@
+title: Files and links
+pid: 8af779bb-cbcc-4a23-aca9-5c71bca2f3db
+body: |2-
+  A vault is a folder of Markdown files; settings live in '.obsidian/'.
+  Files that are not Markdown, such as '.skg', are hidden unless "Detect
+  all file extensions" is on, and even then Obsidian cannot open them.
+  Links are '[[Note]]', '[[Note|shown text]]', '[[Note#Heading]]' and
+  '[[Note#^blockid]]'. Obsidian resolves a link by filename, ignoring
+  case, and falls back to a path when two files share a name. Following a
+  link to a missing note creates that note. Core Obsidian cannot link to
+  a property or an ID.

@@ -1,0 +1,24 @@
+title: A note's fields
+pid: dba7be24-b733-4108-acbc-72bf36fad948
+body: |2-
+  A note is one ID, recorded in .skg files. Each file is a *section*: the
+  part of the note recorded in one skgrepo (a skgrepo is a folder of .skg
+  files at one privacy level). The section in the most public skgrepo is
+  the note's *home*, and only it carries the title and body.
+  'GraphnodeOnDisk' in 'server/types/nodes/fs.rs' defines the fields, in
+  the order a file writes them.
+  - 'title': one line, no newlines.
+  - 'aliases': a list of strings; each section may add some.
+  - 'pid': the ID. It is also the filename.
+  - 'extra_ids': IDs this note acquired by merging.
+  - 'body': text, possibly many lines.
+  - 'contains': an ordered list of child IDs. It may hold '- anchor: ID'
+    lines, which place a more private section's children among a more
+    public one's.
+  - 'forks': an ordered list, also with anchors.
+  - 'hides': an unordered list.
+  - 'flags': 'Had_ID_Before_Import', 'Was_Overloaded', 'NoSearchMatching'.
+  - 'attribution': a small mapping a fork records of what it forked
+    (original, skgrepo, remote_hash, commit, uncommitted).
+  Which skgrepo records a relationship, its *relRepo*, is simply the
+  skgrepo of the file that lists it.

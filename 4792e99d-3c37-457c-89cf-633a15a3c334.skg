@@ -1,0 +1,9 @@
+title: The manifest and the README
+pid: 4792e99d-3c37-457c-89cf-633a15a3c334
+body: |2-
+  The vault's top level holds '.skg-export.toml'. Obsidian ignores it.
+  It records the format version, each folder's skgrepo name, its remote
+  hash and commit (needed to attribute a responder's forks), the
+  "broken links" note, and a map from ID to file. It holds no timestamps,
+  so two exports of the same data are identical byte for byte.
+  'README.md' explains the format to readers and to responders.

@@ -1,0 +1,5 @@
+title: Fork, explicitly
+pid: 5f72750e-2b95-47af-855e-deb30f1e7a55
+body: |2-
+  A file whose 'skg-forks' property lists '"[[JeffDoc#^R]]"', with
+  bullets of its own. This is R', the responder's version of R.

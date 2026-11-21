@@ -1,0 +1,11 @@
+title: 'IDs for new notes: stamping'
+pid: d255bc4b-def2-4e7c-971d-bd25c0e5b0cd
+body: |2-
+  A new bullet has no ID. Its ID must stay the same across conversions,
+  or Jeff's view of the conversation breaks each time it is run. So the
+  converter *stamps* the responder's folder: it adds a UUID block ID to
+  each new bullet and 'skg-id' to each new file, writes those files, and
+  reports which ones it changed. The stamps must reach the responder's
+  copy, through a commit or a pull request (question 4). Short block IDs
+  that Obsidian generates itself, like '^a1b2c3', are kept as they are
+  when unique within the responder's skgrepo. They are legal skg IDs.

@@ -1,0 +1,12 @@
+title: Plugins
+pid: f20df8e7-3aba-484c-b570-9c9654f237c9
+body: |2-
+  Plugins are written in TypeScript. They can register views
+  ('registerView'), file extensions ('registerExtensions', which could
+  show '.skg' files), processors for Markdown and code blocks, and
+  editor extensions. They read each note's metadata, including block IDs,
+  list items, embeds and links. Since May 2026 plugins are submitted
+  through community.obsidian.md, with an automated review that usually
+  takes minutes; BRAT installs beta plugins straight from GitHub. Several
+  plugins (Compare, Side-by-Side Diff, File Diff) compare two notes as
+  text. None compares them by structure.

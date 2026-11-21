@@ -1,0 +1,7 @@
+title: 'Slice 3: bodies that read well'
+pid: b12492b7-3578-4386-b02b-797bddc7865c
+body: |2-
+  Reversible conversions of Org links, comment lines, source blocks and
+  '=code=', each checked by the parse-back guard. The aim is a fallback
+  count near zero on 'public'.
+  Jeff tries: reading his bodies in Obsidian.

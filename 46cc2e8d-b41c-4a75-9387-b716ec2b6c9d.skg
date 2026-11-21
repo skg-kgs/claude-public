@@ -1,0 +1,12 @@
+title: Properties and comments
+pid: 46cc2e8d-b41c-4a75-9387-b716ec2b6c9d
+body: |2-
+  In Obsidian, *properties* are YAML front matter. Their types are text, list, number,
+  checkbox, date, date and time, and tags; 'aliases', 'tags' and
+  'cssclasses' are built in. A link inside a property, quoted as
+  '"[[X]]"', shows in backlinks. Nested maps are not shown in the
+  Properties panel. Editing properties through that panel rewrites the
+  YAML: it drops quotes and comments and turns '[a, b]' into one item per
+  line.
+  A *comment*, '%% ... %%', may be inline or span several lines. Reading
+  view hides it; the editing views show it; the file keeps it.

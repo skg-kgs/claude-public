@@ -1,0 +1,14 @@
+title: 'Slice 1: a vault Jeff can open'
+pid: f16c0710-ac81-4603-876a-4f3f7bc9278f
+body: |2-
+  'skg export-obsidian' for one owned skgrepo. It covers the H1 and
+  bullets with block IDs, the properties and comments, links and embeds
+  for notes with several containers, the escapes-only rewrite with its
+  fallback, filenames, the manifest and the README.
+  Tested: one fixture per field; determinism, meaning two runs are equal
+  byte for byte; the fallback count.
+  Jeff tries: export 'skg-system/' (skg's own documentation) and then
+  'public', open each in Obsidian, follow links, and judge how the IDs
+  and comments look in Reading view and in Live Preview.
+  Live Preview probably shows the block IDs, which is unverified. A CSS
+  snippet could dim them; that is a small follow-up.

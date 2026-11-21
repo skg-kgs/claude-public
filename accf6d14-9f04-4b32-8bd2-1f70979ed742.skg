@@ -1,0 +1,15 @@
+title: Filenames
+pid: accf6d14-9f04-4b32-8bd2-1f70979ed742
+body: |2-
+  A file's name is its root's title made safe: links reduced to their
+  labels; the forbidden characters '* " \ / < > : | ? # ^ [ ]' replaced
+  by a space or a similar character; cut at a word boundary near 80
+  characters; then followed by the first 8 hex digits of the ID, as in
+  'Feelings (41ec1d8d).md'. The suffix lengthens if it collides.
+  The true title is the H1 line, or 'skg-title' when the H1 cannot hold
+  it exactly.
+  I recommend the ID suffix always, not only when names collide, for
+  three reasons. A name then never changes because some other note was
+  added. Bare-name links stay unique across the vault. And links written
+  by responders keep resolving after Jeff re-exports. The cost is eight
+  hex digits in every name, so this is a question for Jeff.

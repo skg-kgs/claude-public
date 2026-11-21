@@ -1,0 +1,11 @@
+title: 'Recommendation: one Markdown file per document, one bullet per note'
+pid: c3fd39ca-12a1-4afb-943d-3fef34f9c3b9
+body: |2-
+  In this plan a *document* is a root together with the tree it contains.
+  Each document becomes one Markdown file. Inside it, every contained
+  note is a list item (a *bullet*) that ends with the note's ID as a block
+  ID.
+contains:
+- cbcc054a-450e-4d31-b7fd-fa9e39a098be
+- cbb798ac-afab-4319-bf03-c692fa6bd87c
+- 5a964184-a253-4a35-9400-f033b88f9f67

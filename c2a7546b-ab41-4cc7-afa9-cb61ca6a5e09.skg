@@ -1,0 +1,6 @@
+title: Should in-place edits of Jeff's files count as forks?
+pid: c2a7546b-ab41-4cc7-afa9-cb61ca6a5e09
+body: |2-
+  Yes or no. Default: no. The converter reads only the responder's own
+  folder and warns about edits inside Jeff's, which would conflict with
+  his next export when the responder pulls it.

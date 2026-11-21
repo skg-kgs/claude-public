@@ -1,0 +1,23 @@
+title: What the importer needs
+pid: cb50f799-5f83-461b-871e-2a4f37a06cfe
+body: |2-
+  The existing md/Org importer is the wrong base for this path, for
+  three reasons. It mints IDs where it finds none. It refuses IDs that
+  already exist. And it writes through the server's preview and approval
+  into a live graph.
+  The lossless importer is a pure function from a vault folder to a
+  folder of .skg files, a CLI subcommand that needs no server. It needs
+  six new parts:
+  - a parser for the dialect: properties, H1, bullets ending in block
+    IDs, indented bodies, embed bullets, '%%skg%%' comments,
+    'skg-verbatim' fences;
+  - the inverse of the link rendering, resolved by block ID and the
+    manifest rather than by filename;
+  - the inverse of the body rewrite E;
+  - a reader for the metadata keys;
+  - one 'GraphnodeOnDisk' per section, written with 'to_yaml';
+  - an ordering rule, in which a bullet's children are its 'contains',
+    in order.
+  Inside a bullet, the body ends at the first child bullet that carries
+  an ID or an embed. Bullets with no ID before that point belong to the
+  body, so lists in bodies survive.

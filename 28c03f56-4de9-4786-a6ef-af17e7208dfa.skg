@@ -1,0 +1,13 @@
+title: Notes with several containers, and cycles
+pid: 28c03f56-4de9-4786-a6ef-af17e7208dfa
+body: |2-
+  A note with several containers is written once, inside the document of
+  its first container, using the Org export's 'build_homes' rule with a
+  stable order. Every other container gets a bullet holding the embed
+  '![[Thatdoc#^ID]]', so the note shows in full everywhere it belongs.
+  A containment that closes a cycle is written the same way, as an embed.
+  Obsidian's depth limit stops the loop, and the importer reads it as a
+  'contains' entry like any other. A cycle that no root reaches gets a
+  document rooted at its smallest ID.
+  The importer reads the embed, not the rendering, so how Obsidian draws
+  it does not matter to correctness.
