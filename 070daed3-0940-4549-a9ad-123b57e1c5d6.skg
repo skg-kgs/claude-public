@@ -1,0 +1,7 @@
+title: All public but claude-private
+pid: 070daed3-0940-4549-a9ad-123b57e1c5d6
+body: |2-
+  Done in the push script as I read you: every repo public, claude-private private.
+  Yours: confirm that reading before you push, since publishing cannot be taken back.
+  Branch: [[id:ebd61f55-1792-44a7-bbb5-d5a89a7acfa6][Let's make all private except claude-private.]]
+  My answer: [[id:a8f2769a-032c-47cc-847d-98792457c6f8][how I read you]].

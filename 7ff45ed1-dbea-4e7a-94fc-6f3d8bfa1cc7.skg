@@ -1,0 +1,10 @@
+title: Fork attribution
+pid: 7ff45ed1-dbea-4e7a-94fc-6f3d8bfa1cc7
+body: |2-
+  Built, and in your running server. Yours: run the migration, since 11 of your 94 notes
+  that fork something carry an attribution ('python3 tools/migrate-attributions-2026-11/migrate.py
+  --dry-run data/jeff/skgconfig.toml', then without '--dry-run'); and two questions of mine:
+  [[id:9c462bb7-7bd0-4530-99f4-bb2814499774][forks between your own skgrepos]] and
+  [[id:0dc00194-2c91-4f66-941e-4c3078538733][the migration taking every forking note for a fork]].
+  Branch: [[id:c981cfa0-d247-4236-b21c-9012dd1b8ddb][Forks should attribute.]]
+  My answer: [[id:931046ae-a7c5-498c-a18d-516729f03a1c][attribution is built your way]].

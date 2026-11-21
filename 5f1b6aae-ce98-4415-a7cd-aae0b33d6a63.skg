@@ -1,16 +1,13 @@
-title: Now it's done.
+title: Built, but for one question.
 pid: 5f1b6aae-ce98-4415-a7cd-aae0b33d6a63
 body: |2-
-  The mark is on main; restart your server on a new build and reload
-  Emacs. A note's changes that nothing else shows now stand as one
-  line just above its content in the diff view, in words: "its
-  content was reordered", "its text moved between a private and a
-  public section", "its attribution changed", "an alias moved to
-  another skgrepo". Under a reorder the body sets the old order
-  against the new, one member a line. 'C-c m n p' marks it processed,
-  and then 'C-c r c' takes the note. Reordering the same list again
-  removes the mark; adding a member does not. Commits 29ddb7e8,
-  11a1e426.
+  The mark is on main, in the same build; the question under this is yours. A note's
+  changes that nothing else shows now stand as one line just above its content in the diff
+  view, in words: "its content was reordered", "its text moved between a private and a
+  public section", "its attribution changed", "an alias moved to another skgrepo". Under a
+  reorder the body sets the old order against the new, one member a line. 'C-c m n p' marks
+  it processed, and then 'C-c r c' takes the note. Reordering the same list again removes
+  the mark; adding a member does not. Commits 29ddb7e8, 11a1e426.
 contains:
 - 8c603364-5d95-4d2f-80de-c5e5b45f59db
 - bfbdc1a5-2c19-49d4-98d5-36c3f93abf7b

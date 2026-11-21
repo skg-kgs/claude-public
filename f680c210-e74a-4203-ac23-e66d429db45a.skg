@@ -1,7 +1,7 @@
-title: Now it's done.
+title: Built; your steps remain.
 pid: f680c210-e74a-4203-ac23-e66d429db45a
 body: |2-
-  Built and on main since 2026-11-19: a fork records a hash of the original's Git
-  remote and its commit, the herald reads '⌂:<forker/original>', and
-  'skg-strip-attribution' removes the record. Two questions of mine wait on you:
-  [[id:931046ae-a7c5-498c-a18d-516729f03a1c][attribution is built your way, and two questions and a migration are yours]].
+  Built, and in your running server: [[id:931046ae-a7c5-498c-a18d-516729f03a1c][attribution is built your way]].
+  Yours: the migration for the forks you made before it, and two questions,
+  [[id:9c462bb7-7bd0-4530-99f4-bb2814499774][forks between your own skgrepos]] and
+  [[id:0dc00194-2c91-4f66-941e-4c3078538733][the migration taking every forking note for a fork]].

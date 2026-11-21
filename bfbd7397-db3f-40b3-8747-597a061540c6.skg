@@ -1,0 +1,10 @@
+title: Slow forks
+pid: bfbd7397-db3f-40b3-8747-597a061540c6
+body: |2-
+  A fork that took 2.4 s takes about 0.8 s, a save of your big view 0.6 s. Yours: about half
+  of that is Emacs collecting garbage, and
+  [[id:c155af18-efe4-426a-ac6a-1d4232c50b04][does your config raise 'gc-cons-threshold'?]] is unanswered.
+  Mine: patching your other open views after a save, instead of redrawing each, is planned
+  (slice 5 of 'TODO/general-fast-diffView/1_3_plan.org') and not built.
+  Branch: [[id:a9af3f63-be99-46aa-a462-0d6dc93fecfa][Forking is too slow.]]
+  My answer: [[id:a0e60953-24e4-450a-ad2f-d52bc8c490a1][five fixes]].

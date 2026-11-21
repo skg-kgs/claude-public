@@ -1,0 +1,10 @@
+title: Diff view's bare M
+pid: 575f42fc-27ba-4f27-8395-57ac3502e6ec
+body: |2-
+  Yours: choose one of three remedies for a changed note drawn with an M and no old title
+  (I recommend drawing the old text under every occurrence); nothing is built until you say.
+  Mine: you asked the server to keep only your last ten or so views' text; it keeps the last
+  exchange of every view and never deletes, so that is not built.
+  Branch: [[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][bug ? diff view was missing the modified text indicators]]
+  My answers: [[id:985bf0c8-c99e-4acd-b500-273e64ef6c48][the three remedies]] and
+  [[id:87ab808d-3a20-44a5-ada3-cc75ea208114][Tracy's three questions]].

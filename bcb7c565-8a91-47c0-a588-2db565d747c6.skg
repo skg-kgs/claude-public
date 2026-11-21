@@ -1,6 +1,7 @@
-title: Now it's done.
+title: 'No: 17 of 26 are.'
 pid: bcb7c565-8a91-47c0-a588-2db565d747c6
 body: |2-
-  Classified on 2026-11-20, and nothing executed: two branches wait on you, three on me,
-  one is partly done, one stale, eighteen done and three not requests:
-  [[id:06511635-15ab-434a-a5a7-4d70a402f7f0][every branch, classified]].
+  Counting each request inside a branch as its own, 26 branches stand under your message:
+  17 are entirely done, and 9 still wait on you or on me. 'Not entirely done' has one
+  child per branch, saying what remains and who acts, yours first, then mine.
+  'Entirely done' lists the rest, which you can file away.

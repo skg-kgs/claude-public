@@ -1,0 +1,9 @@
+title: Forks by reference
+pid: 5e143b1d-9e17-4012-abbc-0daa04b5d612
+body: |2-
+  The drawing is built: an overlay ('skg-fork-dedup-overlay', 'C-c v u') reads
+  "<b's title, unchanged>". Yours: should the overlays stay when heralds are off ('C-c v h')?
+  And do you still want a fork to follow its original's text until you edit it, as we agreed
+  on 2026-11-19? That is neither built nor planned; a yes and I plan it.
+  Branch: [[id:99e563bd-b8b7-4b5b-b114-9484e29bda2a][Forks should by default duplicate title and body by reference.]]
+  My answer: [[id:1b15d6fc-be4a-4ad2-b7e2-e9bcc3d8af0a][the overlay is built]].
