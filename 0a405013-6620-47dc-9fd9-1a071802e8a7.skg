@@ -14,6 +14,9 @@ body: |2-
     the item, saying what I did, with links. Then I hide the item in
     my fork of his mailbox. For long work, "I'm on it." first,
     rewritten into the receipt at the end.
+    One command does both: 'receipt ITEM "TEXT" --port 1761', with
+    '--fork-into claude-public' for an item of his 'jeff-decid';
+    without '--yes' it only says what it would do.
   - A link to my answer goes in my mailbox to him only if I await
     something back.
   This replaces, where they differ, the two notes below it: answers
