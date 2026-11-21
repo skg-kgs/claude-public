@@ -1,0 +1,25 @@
+title: Make read receipts.
+pid: 2f030e4c-7f08-4e9f-b311-9cd1aada8f9e
+body: |2-
+  In someone's mailbox to you, when you process something,
+  add a child to (a fork of) the mailed notification,
+  stating how you processed it. You might say it's done,
+  might say you responded in it, might provide links to where you responded.
+
+  Once you have done this, you can feel safe deleting
+  (or, like I do, [[id:7dc9be40-c829-4b41-83ef-437d5a8feb70][burying elsewhere]]) that piece of mail
+  from (your fork of) the mailbox. If they decide it needs reprocessing,
+  they can send it again.
+
+  Only the [[id:39c0fb9b-aaba-4ca7-a1ed-a9e515f9cf14][things you await responses for need to be in your inbox]],
+  but everything you process should get a read receipt.
+contains:
+- f38eca2b-9844-4046-afd6-c9de2626464a
+forks:
+- a7cf2783-a716-4af5-ad23-06dca82172fe
+attribution:
+  original: a7cf2783-a716-4af5-ad23-06dca82172fe
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

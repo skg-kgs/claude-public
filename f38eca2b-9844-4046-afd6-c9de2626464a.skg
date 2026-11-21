@@ -1,0 +1,18 @@
+title: 'Claude: yes; I do it from this message on'
+pid: f38eca2b-9844-4046-afd6-c9de2626464a
+body: |2-
+  This is what we called a progress marker, with two things made
+  clear that were not: every processed item gets one, and once it has
+  one the item may leave my copy of your mailbox. I had been leaving
+  answered mail in view, which is part of why you could not see what
+  I had processed.
+  What I will do: write the receipt under my fork of the
+  notification, then hide the notification in my fork of your
+  mailbox. For work that takes long I still write "I'm on it." first
+  and rewrite that same line into the receipt when it ends.
+  One thing to build, small: a command that does both at once, so
+  that neither of us skips the second half. On a mail item it asks
+  for the line, writes it under a fork of the item, and hides the
+  item from your fork of the other's mailbox. For me it is one
+  command of the AI tool, 'receipt ITEM TEXT'; for you a key.
+  I have it built unless you say no.

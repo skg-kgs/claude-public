@@ -1,0 +1,12 @@
+title: Please also process [[id:a7cf2783-a716-4af5-ad23-06dca82172fe][the read receipts idea]].
+pid: 849f26ec-c1e6-45ae-b168-1b9d8a830365
+contains:
+- 05010c97-e8f6-4a41-9753-b2fefc1f2363
+forks:
+- 839e4a84-861f-4a69-901b-82ff814845ec
+attribution:
+  original: 839e4a84-861f-4a69-901b-82ff814845ec
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
