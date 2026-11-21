@@ -1,0 +1,15 @@
+title: 'BUG : herald no longer shows pending source changes'
+pid: 0519f470-fd63-4172-bdef-45f79f0c9427
+body: |2-
+  If you ask to change a source, before Emacs sends to Rust,
+  it should be herald-visible.
+contains:
+- a1071c37-5bac-4e76-a571-003dc305803c
+forks:
+- 2d537e4f-ed48-4559-ba0a-0748eee4ad78
+attribution:
+  original: 2d537e4f-ed48-4559-ba0a-0748eee4ad78
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
