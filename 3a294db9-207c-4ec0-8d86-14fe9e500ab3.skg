@@ -1,0 +1,18 @@
+title: to answer mail
+pid: 3a294db9-207c-4ec0-8d86-14fe9e500ab3
+body: |2-
+  should include marking the mail answered.
+  That should probably be a formal relationship:
+  '<new node> answers <old node>'.
+  Multiple answer-nodes might answer the same request-node.
+  An answer might itself be a request ("you said jump, I say how high").
+contains:
+- 309688cf-0fd6-40f8-a548-b5e27035deea
+forks:
+- c381d162-c4e0-46ad-b9cf-20fcab339f03
+attribution:
+  original: c381d162-c4e0-46ad-b9cf-20fcab339f03
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

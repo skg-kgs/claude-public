@@ -1,0 +1,12 @@
+title: 'Claude: yes, marked on the mail, not on each link'
+pid: e3bf9226-8fa0-432d-8e77-20cb2101aa0a
+body: |2-
+  Without this, mail made of links makes things worse: a chain links
+  five notes, and each would show it as a mention worth reading.
+  I would not ask you to choose a boring link each time. A note can
+  carry a mark saying "my links are not mentions", and the command
+  that makes mail sets it. That is your older "Some nodes do not want
+  to pollute what they link to". 'C-c o b' can still exist for a
+  single link.
+  One hide relation serves, as you later concluded. The asterisk on
+  the herald is right.

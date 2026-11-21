@@ -1,0 +1,15 @@
+title: 'Claude: the most important one; count from a commit'
+pid: 1604ab86-2beb-4efa-ac3d-997fb92e842c
+body: |2-
+  You planned this before, counting from a commit: "Record which
+  commit you last completely read of another's node." I would keep
+  that. A commit is exact and has no clock to disagree with, and a
+  date can still be typed and resolved to one.
+  So: from any note, a view of what another author added or changed
+  beneath it since the commit you last read, pruned as the diff view
+  is, heralded NEW; and one gesture, "I have read this", that moves
+  your mark. With it, most of what we now mail needs no mail.
+  It rests on a thing planned and not built: the diff view between
+  any two commits of any skgrepo, a teammate's included
+  ('TODO/general-fast-diffView/'). That is the larger piece of work
+  here.

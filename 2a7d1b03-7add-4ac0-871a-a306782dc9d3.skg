@@ -1,0 +1,17 @@
+title: Each node should carry creation and last modification dates.
+pid: 2a7d1b03-7add-4ac0-871a-a306782dc9d3
+body: |2-
+  A mailbox as a flat list of messages is annoying.
+  A better mail format might be to order the topics
+  about which we are talking,
+  let the reader search for your latest additions.
+contains:
+- e98c4b19-e4bc-4845-a2a3-13cda786a38c
+forks:
+- 461d085f-4d2b-4da4-b25b-2e135aadeb40
+attribution:
+  original: 461d085f-4d2b-4da4-b25b-2e135aadeb40
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,17 @@
+title: revising mail
+pid: 2489da4f-5571-401f-857d-dce85764eb61
+contains:
+- 9ccdc985-eda7-4f0b-8dff-addde50c174b
+- 5928a945-75a9-4dae-a3e6-0b25d3fc2f78
+- 39f32054-c41f-49d2-b12e-160aacdb66c3
+- 8f647416-b2b7-4f73-ac26-9282b5154755
+- ba9bc951-9040-4a4e-a696-6cccbaf6dbf3
+- 283aff4e-3ca7-4f4a-87aa-997f250fd1fd
+forks:
+- d04886d2-8d29-4a2c-bd89-e98e7198d901
+attribution:
+  original: d04886d2-8d29-4a2c-bd89-e98e7198d901
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

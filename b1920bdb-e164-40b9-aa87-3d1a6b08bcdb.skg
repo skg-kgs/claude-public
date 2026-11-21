@@ -1,0 +1,16 @@
+title: to see your mail answered
+pid: b1920bdb-e164-40b9-aa87-3d1a6b08bcdb
+body: |2-
+  should prompt you (this is a cognitive habit I ask of the user)
+  to remove it from your outbox.
+  The category in your outbox it lies under might remain.
+contains:
+- 6028da00-06eb-4d55-bebb-06dc2a792e5d
+forks:
+- d80a6c65-ead3-4d01-9a14-f8fc6345f349
+attribution:
+  original: d80a6c65-ead3-4d01-9a14-f8fc6345f349
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

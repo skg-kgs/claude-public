@@ -1,0 +1,17 @@
+title: to answer mail
+pid: fddbac00-2818-43eb-a9b2-12d7451c9724
+body: |2-
+  give (a fork of) the notification a content-child with a progress report like
+  'I responded to that [here]', where [here] is a link, or some links.
+  You should duplicate that in your outbox to me *only* if you await
+  my processing of it.
+contains:
+- 8d3a9be9-12c9-4b43-b169-32985a807218
+forks:
+- d9de95ef-4cf4-407b-b183-9a2df014cd26
+attribution:
+  original: d9de95ef-4cf4-407b-b183-9a2df014cd26
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

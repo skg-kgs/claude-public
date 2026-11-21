@@ -1,0 +1,20 @@
+title: Topics should be searchable for new content.
+pid: 41873de7-2187-48b6-9de2-cd671706fe64
+body: |2-
+  It takes two pieces of information to run a 'new content' search:
+  the node to search contentward from, and a timestamp.
+  A pruned content view (ala the diff view) is created,
+  pruned to reveal all the new content, which is heralded NEW
+  (in the same font diffed content is heralded different).
+  By default, that set-to-reveal includes only other authors,
+  but a variant (option, whatever) lets you include things you yourself made, too.
+contains:
+- 1604ab86-2beb-4efa-ac3d-997fb92e842c
+forks:
+- 5a6ef826-6614-4251-82a2-2af7cf9f2d13
+attribution:
+  original: 5a6ef826-6614-4251-82a2-2af7cf9f2d13
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

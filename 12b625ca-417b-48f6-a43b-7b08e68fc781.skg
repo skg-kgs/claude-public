@@ -1,0 +1,18 @@
+title: everything in a mail collection belongs in at least one more
+pid: 12b625ca-417b-48f6-a43b-7b08e68fc781
+body: |2-
+  Without this, the mail becomes a mist of tiny confusing islands.
+  Any item of mail serves a goal, so it should be filed under a
+  (hopefully evergreen) node representing that goal.
+  The mail notifications, and usually the discussion they enable,
+  are not evergreen.
+contains:
+- a6a07860-309e-4d4b-88e8-203fac23b253
+forks:
+- 57277a05-a662-41c1-9481-2106f8eefb4d
+attribution:
+  original: 57277a05-a662-41c1-9481-2106f8eefb4d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,12 @@
+title: mail = what its writer awaits for another to process
+pid: 7366f5e4-ac01-4081-8161-c9680d859578
+contains:
+- 3ed2b53d-5f90-4cae-adfa-51deb95d065b
+forks:
+- 39c0fb9b-aaba-4ca7-a1ed-a9e515f9cf14
+attribution:
+  original: 39c0fb9b-aaba-4ca7-a1ed-a9e515f9cf14
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

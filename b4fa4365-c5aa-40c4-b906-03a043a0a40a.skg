@@ -1,0 +1,13 @@
+title: 'Claude: times on the stack yes; in the link, no'
+pid: b4fa4365-c5aa-40c4-b906-03a043a0a40a
+body: |2-
+  The stack can show when each entry was pushed and when its note
+  last changed; that is cheap.
+  A timestamp inside the link I would not add. It is not Org, so
+  every other reader of the file shows it wrong, as Emacs does now.
+  And it is a copy that goes stale. What I think you want from it is
+  "what did this say when I sent it", and Git answers that exactly:
+  the commit that added the mail's link is the moment of sending, as
+  a fork already records its original's commit. If you still want
+  the time visible, I would put it in the mail note's body, by the
+  command that makes the mail.

@@ -1,0 +1,28 @@
+title: Links should be markable 'boring', and link sources hideable.
+pid: a29741c5-b044-474f-a6c8-f8c14fe836d9
+body: |2-
+  A link I use to mail you something is boring, in the sense that it is
+  not informative about the thing. Someone trying to learn about the thing
+  learns little by seeing that I mailed it to you. I should therefore
+  be able to make 'boring links', which by default are foldered 'boring'
+  in a mentionerward view from the mentioned, and the folder is born folded.
+
+  Moreover, deleting something from the mentioners folder
+  should hide it. The same 'hide' relationship can be used as elsewhere.
+  An 'and these mentioners are hidden' subfolder should appear in any
+  mentioner folder whenever it would be nonempty.
+
+  C-c o b should paste a boring link.
+  Deleting it from the mentioned folder should also mark it boring.
+  Boring mentioners should be excluded from the mentioned's links herald,
+  but the herald should gain an asterisk (on the incoming side).
+contains:
+- e3bf9226-8fa0-432d-8e77-20cb2101aa0a
+forks:
+- 826d4772-09a9-476b-b405-d149423e65d3
+attribution:
+  original: 826d4772-09a9-476b-b405-d149423e65d3
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

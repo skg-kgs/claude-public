@@ -1,0 +1,30 @@
+title: Mail should indicate the context a reader would need.
+pid: 23bb130c-2ae7-4e0a-83cd-27367e58ba2f
+body: |2-
+  Consider a big tree with a substructure like this:
+  #+begin_example
+    - project
+    -- areas
+    --- some specific area
+    ---- a feature
+    ----- a question about the feature
+  #+end_example
+  If I mail you the question alone, it's confusing.
+  I sohuld instead mail you the entire contentward chain from the question
+  required to know what's going on.
+  It should be easy to make such a chain, as a string of links.
+  That is, my mail might be the single node:
+  #+begin_example
+    - [project] / [areas] / [area] / [feature] / [question]
+    (Maybe more detail here in the body about how to process the question.)
+  #+end_example
+contains:
+- 02f62111-89a8-47dd-816f-c0a9775099bb
+forks:
+- 9aec65af-9eff-4e1c-9991-3dbfa82489f4
+attribution:
+  original: 9aec65af-9eff-4e1c-9991-3dbfa82489f4
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

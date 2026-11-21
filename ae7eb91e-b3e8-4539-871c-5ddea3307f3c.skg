@@ -1,0 +1,17 @@
+title: mail is a request to process soemthing, not the thing to process
+pid: ae7eb91e-b3e8-4539-871c-5ddea3307f3c
+body: |2-
+  If I mail you X, I put a link to X in my mailbox to you.
+  You can then respond by writing on X,
+  and then put a link to your response in your mail to me.
+  The dialog is separate from the system of alerts about it.
+contains:
+- a2400283-1fec-4fb3-a565-cdc790f7c6fe
+forks:
+- 6bb8a518-a8ff-4662-a112-07aa39fdb3fa
+attribution:
+  original: 6bb8a518-a8ff-4662-a112-07aa39fdb3fa
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

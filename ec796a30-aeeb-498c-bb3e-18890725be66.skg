@@ -1,0 +1,12 @@
+title: 'constaint : don''t be overly demanding of user'
+pid: ec796a30-aeeb-498c-bb3e-18890725be66
+contains:
+- 5c3413b5-a8c0-4054-a2d6-89291efe7e62
+forks:
+- 8f647416-b2b7-4f73-ac26-9282b5154755
+attribution:
+  original: 8f647416-b2b7-4f73-ac26-9282b5154755
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

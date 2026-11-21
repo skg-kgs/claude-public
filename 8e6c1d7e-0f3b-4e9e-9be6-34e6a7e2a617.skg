@@ -1,0 +1,40 @@
+title: write mail as a content tree from topic, maybe through layers of subtopics, to leaves that need processing
+pid: 8e6c1d7e-0f3b-4e9e-9be6-34e6a7e2a617
+body: |2-
+  Only the leaves need processing,
+  but the hierarchy above them provides context that might be useful to the reader.
+  The leaves should be links to the things that need processing,
+  not the things themselves.
+  (This lets you delete mail without deleting what it's about.)
+  The higher categories above the leaves might have links or not.
+
+  For instance, consider a note like this:
+  #+begin_example
+    - project
+    -- areas
+    --- some specific area
+    ---- a feature
+    ----- a question about the feature
+  #+end_example
+  An outbox could then reasonably look like this:
+  #+begin_example
+    - to claude
+    -- <link to the project>
+    --- <link to the question>
+  #+end_example
+  Once you have answered my question,
+  I might delete the link to it from my mailbox.
+  (But note that if I remove it,
+  leaving a leaf with only a link to the project as a whole,
+  I am asking you to process the entire project,
+  which might not be what I want.)
+contains:
+- 1c877bcd-0f51-4c85-8132-db7d9fcf51ab
+forks:
+- db0b8bac-e1a9-417a-b3b4-8aeae15c1579
+attribution:
+  original: db0b8bac-e1a9-417a-b3b4-8aeae15c1579
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

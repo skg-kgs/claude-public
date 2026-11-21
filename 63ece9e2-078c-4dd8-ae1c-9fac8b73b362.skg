@@ -1,0 +1,23 @@
+title: 'node types : type, author, org export directive, ...'
+pid: 63ece9e2-078c-4dd8-ae1c-9fac8b73b362
+body: |2-
+  An author should be reified, and a source.
+  Some nodes are types. All nodes can bear a type.
+  Types bear the type type.
+  Types have optional formats, which can be
+  constraints on their text or their relationships
+  (e.g. "must have a child whose title s a path, indicating where it exports to").
+  Type is an optional field whose value is a skgid.
+  The type node should be in skg-system,
+  and the 'export this to org' type should exist, and be the type
+  of all such nodes (there are a few now, I think).
+contains:
+- 64bb51f9-f645-40b4-a1e7-4186b2056464
+forks:
+- 85229559-9b36-4f61-8384-5206ae72d82e
+attribution:
+  original: 85229559-9b36-4f61-8384-5206ae72d82e
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

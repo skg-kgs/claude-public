@@ -1,0 +1,13 @@
+title: 'Claude: in short'
+pid: 9ccdc985-eda7-4f0b-8dff-addde50c174b
+body: |2-
+  Most of this needs habits and little code, and I would start the
+  habits today. Three things need code, and I would build them in
+  this order: a key that mails the note at point, with its context;
+  links that do not count as mentions; and a view of what the other
+  added under a topic since you last read it. I think that last view
+  matters more than the mailbox, and that it should count from a
+  commit, as you planned before, not from dates stored in notes.
+  Where I disagree it is with three things: dates written into every
+  note, a timestamp inside a link, and one mailbox link per answer.
+  Each answer below sits under the point it answers.

@@ -1,0 +1,18 @@
+title: problems
+pid: 0258b46b-3265-41ad-b423-24013a89b877
+body: |2-
+  I get lost reading the mail.
+  I'll lose the context. An item of mail might not link to
+  the thing it is about. From the thing mail is about,
+  I might not see all the mail about it.
+  It's hard to see what I've responded to, what you've processed.
+contains:
+- 0f8f7a12-90cb-4425-9dbe-900ebf3150a2
+forks:
+- 5928a945-75a9-4dae-a3e6-0b25d3fc2f78
+attribution:
+  original: 5928a945-75a9-4dae-a3e6-0b25d3fc2f78
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

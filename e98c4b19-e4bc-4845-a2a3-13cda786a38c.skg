@@ -1,0 +1,16 @@
+title: 'Claude: have the dates, but take them from Git'
+pid: e98c4b19-e4bc-4845-a2a3-13cda786a38c
+body: |2-
+  Git already knows when each note's file was first and last
+  committed. skg can read that once at startup and keep it current,
+  and show it wherever you want it, with the file's own time standing
+  in for a note not yet committed.
+  I would not write dates into the '.skg' files. A last-modified
+  field changes on every save, so every commit would touch it, a fork
+  and its original would conflict over it, and the lossless exports
+  would have to carry it. You also wrote that data about when you
+  wrote something is not worth analysing; taking it from Git keeps it
+  out of your notes unless you ask.
+  "Order the topics, and let the reader search for the latest
+  additions" I agree with entirely; my answer under "Topics should be
+  searchable for new content" is how.
