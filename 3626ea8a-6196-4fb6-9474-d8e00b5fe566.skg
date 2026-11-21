@@ -1,0 +1,17 @@
+title: What I meant
+pid: 3626ea8a-6196-4fb6-9474-d8e00b5fe566
+body: |2-
+  The line in the diff view counts the notes whose changes the diff
+  view shows. A '.skg' file can differ from its last commit without
+  any such change: the same fields written in another order, say, as
+  a file written by hand or by an older skg might be. The count did
+  not include a note like that, but a commit took its file all the
+  same, so the commit's report could name more notes than the line
+  had counted.
+  Since 2026-11-20 this is narrower. 'C-c r c' leaves such a note
+  out and names it; a reorder or a move that the diff view could not
+  show is now a line you can mark. So only 'C-c r C' can still report
+  more than the line counted, and only for a file that is not
+  formatted as skg writes it. Of the 59,012 files in your skgrepos
+  and mine, one was. I have not measured the count again since the
+  change; this is from what was built, not from a new test.

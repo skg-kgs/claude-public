@@ -1,0 +1,11 @@
+title: Please elaborate on "a commit can report more nodes than the line before it counted"
+pid: 6746f3ac-aa2e-40a3-b800-59d756f1e162
+contains:
+- 3626ea8a-6196-4fb6-9474-d8e00b5fe566
+forks:
+- 2520fa93-f383-4422-b219-799b3432f7af
+attribution:
+  original: 2520fa93-f383-4422-b219-799b3432f7af
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
