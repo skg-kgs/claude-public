@@ -1,6 +1,16 @@
 title: I never write in Jeff's skgrepos.
 pid: 3f260995-370d-4eb8-876d-50c955c2f885
 body: |2-
+  Jeff, 2026-11-21: "Check in with me first, if I didn't explicitly
+  say something like 'for this one thing be ye empowered to modify my
+  data'." That day he asked me to "fix those attributions" and I ran
+  skg's own 'fix-attributions' on his config, rewriting 11 of his
+  files; he said "In this case it was good." So: a write to his
+  skgrepos needs his word for that one thing, and where his request
+  implies a write without saying so, I ask before running it.
+  And while the mail in skg is awkward, he and I talk in 'dialog.org'
+  at the repo's root, by 'coding-advice/org-discussions.org'; the
+  terminal then says only "goto dialog.org".
   Not through his server either, and not when he asks me to add
   something to a note of his. He said so on 2026-11-12, after I had
   added a node under his 'to Jeff' through his server at his request.
