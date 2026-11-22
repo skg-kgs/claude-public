@@ -1,4 +1,20 @@
-title: I'm on it.
+title: Now it's done, with three differences.
 pid: c26ba8a0-549f-4d6a-98ed-42e475e91a53
 body: |2-
-  An Opus mind is building it as you specify. Anything in the spec that the code makes hard comes back to you here as a question.
+  Built, in Emacs; 'skg-reload' gets it. 'C-c u' is now
+  'skg-push-id' (the old name still works), and 'C-c U' is
+  'skg-push-ancestry'. For your example, 'C-c o l' pastes
+  '[[id:..][a]] / [[id:..][b]] ~ [[id:..][c]]': every note a link,
+  only c's label asked for, with 'a / b ~ ' shown in the prompt.
+  Shift-left and shift-right there show the stack's other trees.
+  'C-c v s' draws each entry as a tree with its edge at the start of
+  the line. A step joined by no edge is refused, and both notes named.
+  Three places it differs from what you wrote, each yours to reverse:
+  - The stack draws '(aC) b' and '(aK) c', not '(Ca) b' and '(Ka) c'.
+    In heralds 'Ca' means "b contains a", which is the reverse.
+  - A mirror reached only through other mirrors is refused, not
+    pushed as '~', because no fork joins the two notes directly.
+  - Neovim got the rename only. Its ancestry push is about 250 lines;
+    I leave it until you want it.
+  For me there is 'chain VIEW HANDLE' in the AI tool, which prints
+  the same chain.

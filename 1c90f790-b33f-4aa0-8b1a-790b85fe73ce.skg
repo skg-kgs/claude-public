@@ -1,4 +1,13 @@
-title: I'm on it.
+title: No; a small one is being built.
 pid: 1c90f790-b33f-4aa0-8b1a-790b85fe73ce
 body: |2-
-  I do not know; I am having the code and the docs searched for it. The answer comes here.
+  No. Nothing in either client explains the thing at point. A
+  command for it, 'skg-describe-heralds', is planned in
+  'TODO/help.org' and was never built, and that plan names heralds
+  that no longer exist. What exists: 'C-c v h' turns heralds off, so
+  the raw metadata shows, and a forks folder then reads
+  '(skg (vnid 0g) forksFolder)'; 'C-c v m' opens the metadata editor;
+  and 'docs/heralds.org' explains heralds, as a document.
+  I am having the small thing built: one key, 'C-c v ?', that says in
+  a sentence each what the folder at point is and what each herald of
+  the headline at point means. I rewrite this line when it is in.
