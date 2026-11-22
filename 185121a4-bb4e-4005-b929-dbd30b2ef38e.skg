@@ -1,0 +1,54 @@
+title: let's implement push-to-ID-stack for ancestry chains
+pid: 185121a4-bb4e-4005-b929-dbd30b2ef38e
+body: |2-
+  The ID stack is a forest.
+  So far each tree has been depth 1, but that needn't be.
+  Let's rename skg-id-push -> skg-push-id,
+  and alongside it add skg-push-ancestry.
+  Pushing this buffer from "here"
+  (parentheticals are subsets of the heralds):
+  #+begin_e
+    - a
+    -- (aC) b
+    --- its mirrors
+    ---- (aK) c // here
+    ----- (aC) d
+  #+end_e
+  it would insert this into the stack:
+   #+begin_example
+    - a
+    -- (Ca) b
+    --- (Ka) c
+  #+end_example
+  Thus the stack records not just the view-ancestry,
+  but the graph structure that justifies it.
+  When the user pastes it, it looks like this:
+  #+begin_example
+    a / b ~ c
+  #+end_example
+  "/" represents containment, "~" represents forking,
+  and "->" represents mentions. Two of those can be
+  naturally reversed: "\" and "<-".
+  For hides, just use the text "hides" or "is hidden by".
+  If the ancestry is not connected by edges in the graph,
+  do not allow it to be pushed.
+
+  The pushed ancestry can go stale,
+  if the user edits the graph; don't try to keep it current.
+
+  When it is pasted or popped, the user can edit the label
+  only of the last item in the chain (c) in the minibuffer.
+
+  Also there should be shift-<left|right> in the minibuffer
+  that cycles through different top-level trees in the minibuffer
+  when popping or pasting.
+contains:
+- c26ba8a0-549f-4d6a-98ed-42e475e91a53
+forks:
+- f350efdb-cbd5-41bd-9ed1-5ad411bc8a9d
+attribution:
+  original: f350efdb-cbd5-41bd-9ed1-5ad411bc8a9d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

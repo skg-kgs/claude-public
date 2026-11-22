@@ -1,0 +1,14 @@
+title: let's relabel the text on the fork folder
+pid: 20617981-ca41-4572-8777-249026c4f833
+body: |2-
+  from the verbose 'it forks these ...' to 'its mirrors are these'.
+contains:
+- cfdf7160-5403-49d0-9d40-d90b1bd2ec5d
+forks:
+- 6952d528-3e70-4af5-872e-5dc15e501a5d
+attribution:
+  original: 6952d528-3e70-4af5-872e-5dc15e501a5d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

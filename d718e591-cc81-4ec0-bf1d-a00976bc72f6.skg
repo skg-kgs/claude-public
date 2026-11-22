@@ -1,0 +1,15 @@
+title: Was some kind of help not recently implemented?
+pid: d718e591-cc81-4ec0-bf1d-a00976bc72f6
+body: |2-
+  So that things like the fork folder label can be investigated
+  by the user interactively?
+contains:
+- 1c90f790-b33f-4aa0-8b1a-790b85fe73ce
+forks:
+- 60e3fc3c-061c-4b55-ab91-0e7a24022222
+attribution:
+  original: 60e3fc3c-061c-4b55-ab91-0e7a24022222
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
