@@ -1,0 +1,18 @@
+title: Most kinds of forest should traverse through mirrors.
+pid: 129f2dd0-3cf9-4ac5-bc98-917ede2843d8
+body: |2-
+  There might be a good case for ceratin exceptions,
+  but I haven't thought of one so far.
+  For instance, the user sometimes requests a containerward forest.
+  That thing should traverse not just in the containerward
+  direction, but also in any mirrorward direction.
+contains:
+- 71c2b531-80b9-495f-9381-e4c9036da13e
+forks:
+- 8c440053-a2c8-4fef-9d41-17f2db327e27
+attribution:
+  original: 8c440053-a2c8-4fef-9d41-17f2db327e27
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
