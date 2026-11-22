@@ -1,4 +1,31 @@
-title: I'm on it.
+title: Done for containers; three choices remain.
 pid: 71c2b531-80b9-495f-9381-e4c9036da13e
 body: |2-
-  An Opus mind is reading how each kind of forest is built now, and will build this where what it should do is plain. Where a kind raises a real choice, the choice comes back to you here before anything is built for that kind.
+  A containers forest now passes through mirrors. Each note it
+  reaches also lists its mirrors, in the same "Its mirrors are these."
+  folder a search hit shows, and their containers follow in turn. A
+  set of mirrors is listed once in a view, so a cycle ends. The same
+  holds for the chains of containers drawn under mentioners, hidden
+  notes, members of a mirrors folder and search hits. To get it:
+  restart your server on a new build.
+    * N
+    ** These also contain it.
+    *** MN
+    **** Its mirrors are these.
+    ***** TA  bK  (in another's skgrepo)
+    ****** These also contain it.
+    ******* TR
+    **** MR
+  Here MN contains N; TA is a mirror of MN; TR contains TA; MR
+  contains MN.
+  On your public skgrepo and mine together, the forests most changed
+  grew from 3-18 headlines to 30-49, and took no longer to draw.
+  Three kinds I did not have built, because each is a real choice;
+  each is a question below. The drawn alternatives are in
+  'TODO/forests-through-mirrors.org'. Building this also found and
+  mended a fault: members of a mirrors folder under a write-protected
+  note lost their place on the second redraw.
+contains:
+- e44e837c-bd55-4d03-ac48-ee4ea5b289d7
+- ebd4f992-e947-4702-8419-f0d3dc528e5c
+- c75270f1-a56b-4cbd-aec1-fcd05a907a96
