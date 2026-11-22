@@ -20,6 +20,12 @@ body: |2-
     minutes when warm. Commit there; then
     git -C /home/ubuntu/host merge --ff-only agent/NAME
     and remove the worktree and delete the branch.
+  Two agents at once must not share a build folder: on 2026-11-22
+  one's build replaced the binary another's tests were running, and
+  one killed the other's test run, taking it for its own. So the
+  'ln -s' above is for an agent working alone; when two work at once,
+  each builds in a plain 'target/' inside its own worktree, about
+  six GB and a few minutes, deleted with the worktree.
   A new elisp function must not go in a file 'skg-reload' keeps
   loaded ('skg-log', 'skg-buffer', 'skg-keymaps-and-aliases'): it
   would be void after a reload.
