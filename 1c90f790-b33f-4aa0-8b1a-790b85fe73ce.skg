@@ -1,13 +1,20 @@
-title: No; a small one is being built.
+title: There was none; now 'C-c v ?' is.
 pid: 1c90f790-b33f-4aa0-8b1a-790b85fe73ce
 body: |2-
-  No. Nothing in either client explains the thing at point. A
-  command for it, 'skg-describe-heralds', is planned in
-  'TODO/help.org' and was never built, and that plan names heralds
-  that no longer exist. What exists: 'C-c v h' turns heralds off, so
-  the raw metadata shows, and a forks folder then reads
-  '(skg (vnid 0g) forksFolder)'; 'C-c v m' opens the metadata editor;
-  and 'docs/heralds.org' explains heralds, as a document.
-  I am having the small thing built: one key, 'C-c v ?', that says in
-  a sentence each what the folder at point is and what each herald of
-  the headline at point means. I rewrite this line when it is in.
+  Nothing explained the thing at point: a command for it was planned
+  in 'TODO/help.org' and never built. Now 'C-c v ?' on any headline
+  says, a sentence each, what kind of folder it is and what each of
+  its heralds means, with that headline's own numbers and letters
+  read out. In Neovim it is '<localleader>v?'. To get it: restart
+  your server on a new build, then 'skg-reload'.
+  On the mirrors folder it says: "its mirrors: the notes this one
+  forks or is forked by, and the notes joined to those by forks. On a
+  member, 'bK' says this note (b, two levels up) forks it, 'Kb' that
+  it forks this note ..."
+  On an ordinary headline, for example: "1C2b: 1 note contains this
+  one; this note contains 2 notes, among them the headline two levels
+  up (b)."
+  The sentences live in the server, one place for both clients and
+  the AI tool, and a test fails if a herald or a folder has none. A
+  herald added later without one reads "No description yet".
+  'TODO/help.org' now holds only what is still unbuilt.
