@@ -1,0 +1,15 @@
+title: '[[id:e58a5d1d-c385-4c09-b0cd-1163dd924d2e][I wasn''t able to restart the server.]]'
+pid: e92a305d-3f8c-45e5-81b8-ff9a125ee6b6
+body: |2-
+  Please figure out what went wrong, explain that in the issue (the link target),
+  and restart the server for me.
+contains:
+- dc6b28ae-e4ac-44a5-8d01-62591c878532
+forks:
+- f4edc294-2613-40b1-a531-de60fb903b20
+attribution:
+  original: f4edc294-2613-40b1-a531-de60fb903b20
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

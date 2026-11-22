@@ -1,0 +1,21 @@
+title: I wasn't able to restart the server.
+pid: 85b02c2f-91c1-421d-8a18-e3fd89abce2f
+body: |2-
+  This happened:
+  #+begin_example
+  $ ./bash/stop-servers.sh
+  Not stopping PID 345 for /home/ubuntu/host/data/jeff/skgconfig.toml: it started after /home/ubuntu/host/data/jeff/skgconfig.toml.running/stop-servers.sh was written.
+  Its start seems to have ended, and the number to name some other
+  process now. Find the start yourself, with 'ps -eo pid,pgid,args'.
+  ~/host [2026-11-22 07:45:26]
+  #+end_example
+contains:
+- d38d2374-1f21-4262-a4fd-341980d0153e
+forks:
+- e58a5d1d-c385-4c09-b0cd-1163dd924d2e
+attribution:
+  original: e58a5d1d-c385-4c09-b0cd-1163dd924d2e
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

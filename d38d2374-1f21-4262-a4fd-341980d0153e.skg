@@ -1,0 +1,21 @@
+title: Now it's done.
+pid: d38d2374-1f21-4262-a4fd-341980d0153e
+body: |2-
+  'bash/stop-servers.sh' no longer refuses a start that is its own.
+  It was a false alarm. Before the fix, the script reckoned when the
+  start script began as "now, minus how long 'ps' says it has run", and
+  refused if that fell after the time the stop file was written. Those
+  two times come from different clocks, which had drifted seven seconds
+  apart in the 29 hours since the container booted.
+  Since the fix, 'bash/start-servers.sh' writes into the stop file the
+  start time the kernel records for it, a number that never changes,
+  and 'bash/stop-servers.sh' stops the process only if its number is
+  that one. No clock is read. Tried on a scratch server: it stops its
+  own start, and refuses a stop file with the wrong number or none.
+  A stop file written before the fix has no number, and is refused
+  with words saying how to stop that start by hand. Your container
+  restart ended every such start, so you should not meet that.
+  I also committed, unchanged, the edit of 2026-11-19 that had stood
+  uncommitted in 'bash/': the rerun loop gives up after five quick
+  exits in a row. The new work touched the same file.
+  Commits 817a97535 and 71ae55542.

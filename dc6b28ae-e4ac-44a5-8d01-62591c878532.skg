@@ -1,0 +1,4 @@
+title: Done.
+pid: dc6b28ae-e4ac-44a5-8d01-62591c878532
+body: |2-
+  The explanation is under [[id:85b02c2f-91c1-421d-8a18-e3fd89abce2f][my fork of the issue]], the check is rebuilt, and I started your server after the container restart: it is up on port 1730, running the new build.
