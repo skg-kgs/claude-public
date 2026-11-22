@@ -1,0 +1,7 @@
+title: Read through the module comments this pass kept.
+pid: 5c690f29-44c1-4766-b2ba-33ec15e19615
+body: |2-
+  Those of the diff view, the Obsidian code, the repo watcher and most
+  request handlers were checked only for names that exist, not read
+  against the code; some long ones would read better opening with a
+  short what-it-is. Safe; a few hours.

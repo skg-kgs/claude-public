@@ -1,0 +1,6 @@
+title: Delete 'server/abandoned/'.
+pid: ae4334d2-dcce-435d-a7cc-7ca3c378625c
+body: |2-
+  Nothing compiles it: no module declares it, and the folder it names is
+  gone. Its comment now says so. Safe, since it is dead by construction,
+  but it is a code change; minutes.

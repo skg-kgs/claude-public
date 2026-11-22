@@ -1,0 +1,5 @@
+title: '? Delete remove-code with the plan that uses it.'
+pid: e7b85f9e-6674-470e-a902-e4cca1ca2b71
+body: |2-
+  Deletes a function by name. Only 'TODO/delete-this-code-rewriting-tests.org',
+  open since June, names it, by paths that are wrong.

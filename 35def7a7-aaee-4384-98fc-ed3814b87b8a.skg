@@ -1,0 +1,7 @@
+title: A graph lookup that cannot fail says so.
+pid: 35def7a7-aaee-4384-98fc-ed3814b87b8a
+body: |2-
+  Two lookup functions took a config, and one a skgrepo, that they
+  ignored, and one wrapped a plain answer as if it could fail. Their
+  callers use the plain lookup; a dead error branch went with them.
+  Commit 7688b93d3.

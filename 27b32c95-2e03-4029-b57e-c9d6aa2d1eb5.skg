@@ -1,0 +1,6 @@
+title: '? Unify a save and a node merge, which share their shape.'
+pid: 27b32c95-2e03-4029-b57e-c9d6aa2d1eb5
+body: |2-
+  Both prepare a graph update, prepare the files, warn, apply and
+  emit, but they treat the search index differently on purpose. Not
+  safe until that difference is stated as a contract.

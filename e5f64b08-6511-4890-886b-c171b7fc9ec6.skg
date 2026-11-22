@@ -1,0 +1,5 @@
+title: '''graphnode_from_graphnodeInRust'' left ''server/save.rs'' for the node types.'
+pid: e5f64b08-6511-4890-886b-c171b7fc9ec6
+body: |2-
+  By the agent for 'server/types/' and 'server/dbs/': it is a
+  conversion beside the node types. Commit 28eaa588d.

@@ -1,0 +1,5 @@
+title: '? Delete reformat_parens_and_dot_in_rust.py.'
+pid: 6809f52a-f0cc-4ead-a13d-5f2ae9bb8064
+body: |2-
+  A one-time reformat in March; the formatting advice now says to
+  reformat nothing for its own sake.

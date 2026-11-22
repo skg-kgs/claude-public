@@ -1,0 +1,7 @@
+title: Give each of the 110 test files a two-line comment.
+pid: a217d0da-7807-408d-aa28-1a2376bd4977
+body: |2-
+  A failing test's file would then say what behaviour it pins and which
+  server file serves it, saving a read of the whole test. Most files
+  already open with a paragraph to turn into it. Safe, comments only;
+  about a session.

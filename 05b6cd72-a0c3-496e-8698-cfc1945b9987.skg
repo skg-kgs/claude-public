@@ -1,0 +1,8 @@
+title: Two queries copied outside this part now live in it once.
+pid: 05b6cd72-a0c3-496e-8698-cfc1945b9987
+body: |2-
+  Whether a skgrepo is foreign was copied in save validation; it is the
+  config's method now (commit 2615961a7). A note's list of one relation
+  was spelled in the save's stranded-relationship check and in the diff
+  view's restore; 'Graphnode::rel_partners_for_relation' gives it
+  (commit 526194bcf). Done by the agent of all of 'server/'.

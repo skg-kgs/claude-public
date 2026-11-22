@@ -1,0 +1,6 @@
+title: '? Delete find-danglers, or point it at today''s data.'
+pid: 1a8cc42b-1138-450b-abe2-6ace87d4c9a0
+body: |2-
+  Found links to notes deleted from git, once, in April. Every path it
+  reads and writes is outside the repo and gone; later commits only
+  renamed its words.

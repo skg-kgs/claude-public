@@ -1,0 +1,13 @@
+title: fourth review
+pid: 20ba7303-5213-4070-b318-07fe2afadbca
+body: |2-
+  A fourth independent review, of the seven commits merged after the
+  third, from 61eaf7d41 to 1db64bc7d. Six split a long function into
+  named pieces: four in the server, one in the Emacs client's linkstack
+  check, one in the AI reader's fork prediction; the seventh is a plan.
+  It found no behaviour change. Nothing was fixed.
+  'TODO/refactor-for-dev/review.org' in the code repo says the same,
+  and why each kind of slip is absent. Commit 086e5c78c.
+contains:
+- 874067d6-4577-4e40-8fe4-40d00f1d926a
+- df994138-a47a-4266-9dcc-65bc9bc00fa4

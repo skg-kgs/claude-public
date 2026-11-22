@@ -1,0 +1,6 @@
+title: A test that checks nothing after its client ends in one call.
+pid: fda9c252-f615-4c7e-ab10-135dba62562d
+body: |2-
+  34 scripts ended with the same six lines that start the server, run
+  the client and exit with its result; they now call
+  'run_server_and_client_test_then_exit'. Commit 4d1fefb2b.

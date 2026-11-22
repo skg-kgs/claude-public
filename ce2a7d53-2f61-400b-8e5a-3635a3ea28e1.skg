@@ -1,0 +1,7 @@
+title: Two comments sent a reader to the wrong Emacs file
+pid: ce2a7d53-2f61-400b-8e5a-3635a3ea28e1
+body: |2-
+  Two docstrings in 'tools/skg-for-ai/save.py' said that two linkstack
+  functions were in 'elisp/skg-id-search.el', which they left in
+  commit 4a4562718. They now name 'elisp/skg-linkstack.el'. Commit
+  db505d15f.

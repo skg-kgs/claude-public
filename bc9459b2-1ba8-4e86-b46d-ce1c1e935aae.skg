@@ -1,0 +1,6 @@
+title: Both clients' rerender handlers are functions.
+pid: bc9459b2-1ba8-4e86-b46d-ce1c1e935aae
+body: |2-
+  The handlers for the start and the end of a rerender stream were
+  lambdas forty lines long; they are named functions now, which the
+  lambdas call. Commit 251a6789c.

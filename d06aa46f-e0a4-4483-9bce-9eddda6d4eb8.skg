@@ -1,0 +1,5 @@
+title: Move a test helper out of the text search.
+pid: d06aa46f-e0a4-4483-9bce-9eddda6d4eb8
+body: |2-
+  'search_buffer_for_skgrepo_set_for_test' sits in production code and
+  serves one test file. Moving it there is safe and small.

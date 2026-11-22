@@ -1,0 +1,5 @@
+title: Read a view's sidecar file through one function.
+pid: 2c53cf35-0e76-4303-9937-d0bcc49bd5bc
+body: |2-
+  Four places open and parse the sidecar; two cut its suffix to find
+  the base name. Safe; small gain.

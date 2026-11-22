@@ -1,0 +1,10 @@
+title: found
+pid: 18055dc1-8858-430b-aeda-31eaf1ba7f04
+body: |2-
+  Nothing. Every refusal a piece can make still returns from the
+  handler, before what it returned before; every message sent, log
+  line and error text is the same, in the same order and module; the
+  save's warnings are joined in the same order. In the clients, the
+  save's nine handlers keep their types, one-shot flags and captured
+  values, and the new Neovim functions use no name that was local to
+  the function they left.

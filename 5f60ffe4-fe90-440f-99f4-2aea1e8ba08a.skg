@@ -1,0 +1,13 @@
+title: 'TODO/problems.org, audited: 63 of 79 entries remain, filed by part'
+pid: 5f60ffe4-fe90-440f-99f4-2aea1e8ba08a
+body: |2-
+  'TODO/problems.org' is the list of known problems that every agent is
+  told to read and add to. Each entry was checked against the code on
+  main. Where code had moved, its paths, names and line numbers were
+  corrected; no problem was fixed and no entry's substance changed. The
+  63 that remain stand under ten parts of the code, the parts here,
+  newest first, so an agent reads only its own part. Commits 86262e08b,
+  774b15c62 and 5f0dc5c4f.
+contains:
+- 9bb411d4-22f2-4e64-9e52-05c0eed64664
+- 7308c925-be8b-4909-ba41-d99a0af43644

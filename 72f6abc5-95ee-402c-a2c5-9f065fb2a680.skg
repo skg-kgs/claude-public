@@ -1,0 +1,21 @@
+title: Now it's done.
+pid: 72f6abc5-95ee-402c-a2c5-9f065fb2a680
+body: |2-
+  Stopped at 14:30 UTC with 97% of the week used. 219 commits are on
+  main; each was merged only after every test passed. To get them,
+  restart your server ('bash/stop-servers.sh', then
+  'bash/start-servers.sh') and run 'M-x skg-reload'.
+  Every part of the code had at least one pass: files and long
+  functions split along their seams, duplicated code merged, names
+  corrected, tests made shorter to read. Every server module, client
+  file and tool now opens with what it is for, 'skg_for_ai.py' is
+  modules, 'TODO/problems.org' is audited, and what the day taught
+  about running many agents is in 'coding-advice/'.
+  Five reviews read the changes that touch logic. They found five
+  slips, none of which a client or the protocol would show; three
+  are repaired, two were cosmetic and stand.
+  Thirty-two things wait for your yes, each a headline beginning '? '
+  in the notes: sixteen are tools that look finished or abandoned,
+  which I would delete, and the rest are changes that are not
+  completely safe. All of it, by part of the code, with why, how safe
+  and how much work: [[id:f86ab1a2-25fe-43fd-ad2e-4236021715ee][refactoring for cheaper development]].

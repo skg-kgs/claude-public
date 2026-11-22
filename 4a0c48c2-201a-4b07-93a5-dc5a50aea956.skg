@@ -1,0 +1,6 @@
+title: The title lookup's git function lives in the git layer.
+pid: 4a0c48c2-201a-4b07-93a5-dc5a50aea956
+body: |2-
+  'compute_diff_for_every_skgrepo', which only the title lookup calls,
+  moved from the save handler's file into 'server/git_ops/diff.rs'.
+  Commit 6f5c4af38.

@@ -1,0 +1,17 @@
+title: review of the day's commits
+pid: 7cb38424-abb3-4bbd-bd06-01e525e935ea
+body: |2-
+  An independent review of the 136 commits from a4fe3fbcc to
+  725612186, all claimed safe, that looked for what the tests cannot
+  catch. It found no change that a running editor client or the
+  server's protocol would show. The only behaviour changes are in the
+  start scripts, the AI client's launch and the logs. Nothing was
+  fixed. 'TODO/refactor-for-dev/review.org' in the code repo says the
+  same.
+contains:
+- 568c0898-2933-4c54-9dde-2d5937fd8980
+- 400f5b19-6771-4014-a867-6165f72861ee
+- 19492c50-b953-4b3d-b08e-7d5b05d282ae
+- 343149dc-8e07-4e6f-8617-3be7c62044ae
+- 20ba7303-5213-4070-b318-07fe2afadbca
+- b26c35b7-f25b-4acf-bf83-2f87358b9ad3

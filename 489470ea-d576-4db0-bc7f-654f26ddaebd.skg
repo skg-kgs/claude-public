@@ -1,0 +1,7 @@
+title: The problem list's entry on hidden relationships is probably obsolete.
+pid: 489470ea-d576-4db0-bc7f-654f26ddaebd
+body: |2-
+  "Hidden relationships participate in path and ancestry topology"
+  names two functions that no longer exist, and the third it names is
+  now called only by tests. Whoever owns the view redraw should confirm
+  it and move it to the done list. Work: a quarter hour of reading.

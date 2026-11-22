@@ -1,0 +1,15 @@
+title: The AI client no longer runs under 'python3 -I' or from a lone copy
+pid: 62ba024d-5f3b-464b-a7c5-a7a0566b80fb
+body: |2-
+  Line 88 of 'tools/skg-for-ai/skg_for_ai.py' now opens with 'from
+  server_connection import ...'. It changed in the split into modules,
+  598fa8c66 to 7b26bba0c. Before, the script was one file that used
+  only the standard library, so it ran however it was started. Now it
+  needs its own folder on 'sys.path'. Under 'python3 -I' (which implies
+  '-P') or with 'PYTHONSAFEPATH=1', or when 'skg_for_ai.py' is copied
+  alone to another folder, it stops at once with "ModuleNotFoundError:
+  No module named 'server_connection'". A reviewer reproduced this on
+  scratch copies. Nothing in the repo runs it so, but agents are often
+  told to run Python with '-I'. Sure it happens; little sure it matters.
+contains:
+- 6571edc2-0c86-4f35-b4fd-3255c0c42d9e

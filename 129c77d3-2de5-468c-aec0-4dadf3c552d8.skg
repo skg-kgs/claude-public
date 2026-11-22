@@ -1,0 +1,7 @@
+title: The Org export builds its lookup tables in one place.
+pid: 129c77d3-2de5-468c-aec0-4dadf3c552d8
+body: |2-
+  The Org export looks a note up by its ID, or by an extra ID that
+  stands for it. Three functions each built those two tables, and one
+  repeated the extra-ID lookup; one helper per table replaces them.
+  Commit f623a17a3.

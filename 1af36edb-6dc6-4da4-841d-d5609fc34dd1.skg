@@ -1,0 +1,8 @@
+title: Suites run at once from separate worktrees give the AI reader's tests separate ports.
+pid: 1af36edb-6dc6-4da4-841d-d5609fc34dd1
+body: |2-
+  A worktree is a second checkout of the code. The tests of the AI
+  reader ('tools/skg-for-ai/') start servers on port 1793, so suites
+  run at once collided there. In a worktree, 'bash/all-tests.sh' now
+  takes a port derived from the worktree's path; the main checkout
+  keeps 1793. Commit f8e6f4e20.

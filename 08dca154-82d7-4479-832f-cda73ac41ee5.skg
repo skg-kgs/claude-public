@@ -1,0 +1,8 @@
+title: Share what the forkee and forker steps compute alike.
+pid: 08dca154-82d7-4479-832f-cda73ac41ee5
+body: |2-
+  Both compute what the view drew under a member, what to show again,
+  and the refusal for a foreign note, with differences that matter
+  (where the set-aside folders are subtracted; the forker step adds a
+  fork). A helper for what to show again is small and safe; merging
+  the rest is not, without tests aimed at each difference.

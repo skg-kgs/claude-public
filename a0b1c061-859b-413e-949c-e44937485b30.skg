@@ -1,0 +1,4 @@
+title: Repaired.
+pid: a0b1c061-859b-413e-949c-e44937485b30
+body: |2-
+  The warning names its old target again, 'skg::serve::handlers::save_buffer'. Commit b59a9f73b.

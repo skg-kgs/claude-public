@@ -1,0 +1,6 @@
+title: Give the heralds' pass one setter for a headline's stats.
+pid: 76ec317a-2b56-44dd-b7b8-fc102701a252
+body: |2-
+  Six functions end with the same three lines writing one field of a
+  headline's stats; a helper would make each of them one line. Safe;
+  a small gain; half an hour.

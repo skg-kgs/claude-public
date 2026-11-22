@@ -1,0 +1,6 @@
+title: A view the tool writes has a named type, not a dictionary of strings.
+pid: 34b6b63d-ced7-4cbf-b601-39262612ba42
+body: |2-
+  Each view a command fetches or rewrites is a 'RenderedView', whose
+  fields and defaults are written in one place; they were dictionary
+  keys, some optional, found only by reading their readers. Commit b1eca926c.

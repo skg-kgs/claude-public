@@ -1,0 +1,7 @@
+title: An imported link is read in two named steps.
+pid: e9a9d1a4-4610-4124-ac42-8615cef14b7c
+body: |2-
+  When an imported Markdown or Org file links to another, the importer
+  reads the link's path and its '#' or '::' part in one function, then
+  finds the note that part names in another; 'resolve_link' fell from 94
+  lines to 46. Commit 61eaf7d41.

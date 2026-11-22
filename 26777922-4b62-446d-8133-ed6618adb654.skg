@@ -1,0 +1,5 @@
+title: The git snapshot's timing helper is written once.
+pid: 26777922-4b62-446d-8133-ed6618adb654
+body: |2-
+  A second copy, differing only in its type, is gone. Commit
+  5aca8efff.

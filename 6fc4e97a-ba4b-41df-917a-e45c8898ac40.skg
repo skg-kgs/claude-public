@@ -1,0 +1,6 @@
+title: Aliases get their relRepos from a function of their own.
+pid: 6fc4e97a-ba4b-41df-917a-e45c8898ac40
+body: |2-
+  'apply_sticky_relRepos_to_aliases' is the alias part of the 187-line
+  'apply_sticky_relRepos_in_graph_with_prospective_homes', moved
+  unchanged. Commit 1da62efc1.

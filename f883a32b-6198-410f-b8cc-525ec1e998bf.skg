@@ -1,0 +1,6 @@
+title: '? Stop calling a tree to be committed "HEAD" in an error.'
+pid: f883a32b-6198-410f-b8cc-525ec1e998bf
+body: |2-
+  When reading the tree a git-commit would leave fails, the message
+  says "Walking HEAD tree". A message a user can see, so it needs your
+  yes. If you say nothing, it stays.

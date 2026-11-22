@@ -1,0 +1,8 @@
+title: Split 'server/serve/parse_metadata_sexp.rs', 1106 lines.
+pid: 37b14deb-a1c9-4045-aec4-c7a731c22cb1
+body: |2-
+  It holds the metadata types, the function that builds a headline's
+  viewnode from them, and the parser. The docs say the grammar and its
+  parser live in this file, so the parser should stay; the types or the
+  builder could move out, which changes the imports of about eight test
+  files. Safe, a move; a moderate gain; an hour.

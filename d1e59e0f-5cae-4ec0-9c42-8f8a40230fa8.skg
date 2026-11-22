@@ -1,0 +1,7 @@
+title: One function picks the handler for a request.
+pid: d1e59e0f-5cae-4ec0-9c42-8f8a40230fa8
+body: |2-
+  The loop that reads a client's requests held a 150-line match on the
+  request's type; 'dispatch_request' in 'server/serve.rs' holds it now,
+  and the loop's doc comment no longer names two handlers that do not
+  exist. Commit 7c2716f0c.

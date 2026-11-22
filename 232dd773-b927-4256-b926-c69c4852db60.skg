@@ -1,0 +1,5 @@
+title: '? Delete function_conversions_for_refactor and refactor_conversion_site_prioritizer.py.'
+pid: 232dd773-b927-4256-b926-c69c4852db60
+body: |2-
+  Aids for January's big refactor of the in-Rust graph; their inputs
+  are gone. The first is still a binary, so every build compiles it.

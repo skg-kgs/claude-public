@@ -1,0 +1,6 @@
+title: A text search's answer is computed by one function.
+pid: 32b172d4-56fb-45fc-bdce-32440c499362
+body: |2-
+  The text search handler nested five matches deep and sent its answer
+  from eight places. Now it sends what 'text_search_response' returns,
+  a list of steps, each refusal an early return. Commit 1530607d1.

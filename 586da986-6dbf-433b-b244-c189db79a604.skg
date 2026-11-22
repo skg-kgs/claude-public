@@ -1,0 +1,6 @@
+title: A handle's words, read against the outline, have a module of their own.
+pid: 586da986-6dbf-433b-b244-c189db79a604
+body: |2-
+  'outline_words.py' (682 lines) checks what each word asks of where it
+  stands and expands 'subtree'; 'edited_compact_view.py', which reads
+  the edited view, went from 1176 lines to 512. Commit 6c242f916.

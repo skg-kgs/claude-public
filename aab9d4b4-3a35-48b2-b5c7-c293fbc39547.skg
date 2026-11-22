@@ -1,0 +1,9 @@
+title: Split 'resolve_visibility.rs' (890 lines) by step.
+pid: aab9d4b4-3a35-48b2-b5c7-c293fbc39547
+body: |2-
+  Good: it is now an orchestrator and one function per step (the
+  conflict check, the hides inferred from removals, the forkee and
+  forker steps, the forks folder, the hidden-outside folder); a file
+  per step lets an agent changing one read a fifth as much. Safe, a
+  move, but six shared helpers widen to the folder, and the module's
+  long policy comment must be divided with the code. Work: an hour.

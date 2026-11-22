@@ -1,0 +1,7 @@
+title: Reloading files changed on disk reads its nodes in one function.
+pid: 0bd52faf-f9e5-4bb6-8362-73b4e74d7e72
+body: |2-
+  'read_changes_of_pids' in 'server/repo_watch/reload.rs' returns a
+  named value where three loose accumulators were, and one helper
+  replaces three copies of the walk from notes to their files. Commit
+  764d5a682.

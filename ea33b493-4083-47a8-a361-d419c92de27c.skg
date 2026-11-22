@@ -1,0 +1,6 @@
+title: What an Org property drawer says is one named type.
+pid: ea33b493-4083-47a8-a361-d419c92de27c
+body: |2-
+  When the Markdown and Org import reads a property drawer, its ID,
+  CUSTOM_ID and aliases were passed around as unnamed tuples, in two
+  different orders; 'OrgDrawerMetadata' names them. Commit c440233bb.

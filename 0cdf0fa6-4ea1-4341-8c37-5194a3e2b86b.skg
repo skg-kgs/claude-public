@@ -1,0 +1,8 @@
+title: The linkstack's error on a last line without a newline is old
+pid: 0cdf0fa6-4ea1-4341-8c37-5194a3e2b86b
+body: |2-
+  The third batch noted in 'TODO/problems.org' that saving the
+  linkstack buffer signals an error when its last headline has no body
+  and the file no final newline. That is so, and the split did not
+  cause it: the same code has read the body that way since December
+  2025, and the version from before 2026-11-22 signals the same error.

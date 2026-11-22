@@ -1,0 +1,6 @@
+title: Composing a note's sections reads as named steps.
+pid: e927e659-7cd0-4bf2-b15c-36c94839f757
+body: |2-
+  The parse of one section's list into a prepend and runs after anchors,
+  and the composing of aliases, are functions of their own; a list the
+  parse filled and nobody read is gone. Commit 7c104abee.

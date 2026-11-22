@@ -1,0 +1,20 @@
+title: refactoring for cheaper development
+pid: f86ab1a2-25fe-43fd-ad2e-4236021715ee
+body: |2-
+  What would make skg's code easier for an agent to find, read and
+  change: what was done, and what was seen and left, each with why it
+  is worth doing, how safe it is and how much work. Begun 2026-11-22
+  at Jeff's request ([[id:9bf96360-796c-441f-a9ca-f5a5573b50c2][Please refactor to make dev easier.]]).
+  One child per part of the code. Newest first within each.
+  The day's work ended at 14:30 UTC on 2026-11-22 with 97% of the week
+  used: 219 commits on main, each merged only after every test passed,
+  and five reviews that read the logic-touching ones line against line.
+  The reviews found five slips, none visible to a client or the
+  protocol; three were repaired and two left as cosmetic. Every part
+  of the code had at least one pass. Thirty-two headlines here begin
+  '? ': each is a change that is not completely safe, or a deletion,
+  and waits for Jeff's yes. The splitting of long functions is nearly
+  worked out; what each part still holds is in its "left".
+contains:
+- 4630f50b-e5e8-47a9-a373-7cdcd78eb881
+- 3724713e-8471-45b8-b22f-1451e1daa961

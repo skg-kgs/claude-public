@@ -1,0 +1,7 @@
+title: The pass that computes each headline's heralds takes its inputs as one value.
+pid: 99afde33-35ed-4a77-b404-c63a54bae916
+body: |2-
+  That pass ('server/refresh/viewnodestats.rs') handed the same eight
+  inputs down through every call, eleven or twelve arguments to a
+  function; they now travel as one 'ViewnodestatsPass'.
+  Commit 18b9151e6.

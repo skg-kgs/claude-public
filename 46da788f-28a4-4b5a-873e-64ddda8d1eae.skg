@@ -1,0 +1,6 @@
+title: The save's module lost its retyped headlines and its talk with the server.
+pid: 46da788f-28a4-4b5a-873e-64ddda8d1eae
+body: |2-
+  'save.py' went from 1380 lines to 853: 'retyped_headlines.py' holds
+  the title matching, 'save_dialogue.py' what '--yes' does once the
+  save is sent. Commit 9fa5a8147.

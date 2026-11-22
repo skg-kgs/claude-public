@@ -1,0 +1,8 @@
+title: '"Completely safe" was taken to mean that nothing a user or a running client can see changes.'
+pid: 905dd99f-a292-457b-97f7-189a46c5120b
+body: |2-
+  No feature and no bug fix. The protocol, the file formats, the
+  words skg prints, the key bindings and the command names stay as
+  they are, so that Jeff's server and clients go on working without
+  a restart. A bug an agent finds goes into 'TODO/problems.org',
+  unfixed. No test is weakened; one changes only to follow a rename.

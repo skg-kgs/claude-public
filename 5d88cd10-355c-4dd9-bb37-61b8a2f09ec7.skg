@@ -1,0 +1,6 @@
+title: The import's link resolution is three named steps.
+pid: 5d88cd10-355c-4dd9-bb37-61b8a2f09ec7
+body: |2-
+  For each document, a 94-line function converted its links, then its
+  footnotes, then wrote each section's text into its note; each step is
+  now a function of its own, its code unchanged. Commit 40fd284f4.

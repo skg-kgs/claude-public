@@ -1,0 +1,6 @@
+title: The import request's preview and its approval are two functions.
+pid: b07d5581-0cef-4bb5-8012-ab380fd5bd65
+body: |2-
+  Importing Markdown and Org files first answers with a preview, then
+  writes when the user approves; each answer is a function, and the
+  request's handler fell from 76 lines to 22. Commit 9122fd02a.

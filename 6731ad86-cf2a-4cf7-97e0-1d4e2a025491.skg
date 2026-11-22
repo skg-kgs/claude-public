@@ -1,0 +1,7 @@
+title: The composition picks a note's title and its body with one function.
+pid: 6731ad86-cf2a-4cf7-97e0-1d4e2a025491
+body: |2-
+  'compose_sections' spelled the pick twice, differing only in the
+  warnings; 'select_text_scalar' does both, and the one loop stays, so
+  the warnings come in the same order. Done by the agent of all of
+  'server/'. Commit cf537cebb.

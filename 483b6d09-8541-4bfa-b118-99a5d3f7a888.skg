@@ -1,0 +1,5 @@
+title: The search buffer's builder no longer takes the search terms it ignored.
+pid: 483b6d09-8541-4bfa-b118-99a5d3f7a888
+body: |2-
+  'build_search_viewforest' and a test helper that only passed the
+  terms on took them and never read them. Commit 6d4f52d41.

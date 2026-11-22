@@ -1,0 +1,8 @@
+title: the server's request loop and handlers, 'server/serve.rs' and 'server/serve/'
+pid: e4d3b61e-6547-4ec5-8ffe-70ee1970e9b0
+body: |2-
+  The code that reads each request a client sends, picks its handler,
+  and writes the answer; the wire protocol did not change by a byte.
+contains:
+- 0a9eb98e-98cf-4913-87e2-93033ecd5d00
+- 830006a5-d5b3-4683-8b3f-f929363643be

@@ -1,0 +1,15 @@
+title: covered
+pid: 51d7adda-de5e-4843-8d8f-0cdc596d2bda
+body: |2-
+  Read closely, old body against new pieces: the server's identity
+  check, a node's field intents, the save handler and its pipeline
+  (three commits), the single-root view, the search index's prominence
+  update, the server's start, text search and titles by IDs; the
+  clients' save handlers and their rerender lock and done handlers.
+  Also read, merged meanwhile, and doing what their messages say: the
+  AI reader's tests take a port of their own in a linked worktree; the
+  file-writing test writes in a temporary folder of its own, which
+  settles the second review's shared folder; and a failed test run's
+  summary names its failures first, and a failed build now writes one.
+  Not read: the plans commits, which are documents. Nothing was built
+  or run.

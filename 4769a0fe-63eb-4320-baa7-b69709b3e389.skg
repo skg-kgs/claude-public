@@ -1,0 +1,6 @@
+title: '? Give a team tool''s test more time when suites run at once.'
+pid: 4769a0fe-63eb-4320-baa7-b69709b3e389
+body: |2-
+  'tools/team/test_pacer.py' waits at most 15 seconds, which ran out
+  when three suites ran together; that folder is outside this part.
+  If Jeff says nothing, it stays as it is.

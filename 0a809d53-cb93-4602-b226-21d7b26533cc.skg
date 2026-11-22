@@ -1,0 +1,8 @@
+title: The config has a file of its own, 'server/types/config.rs'.
+pid: 0a809d53-cb93-4602-b226-21d7b26533cc
+body: |2-
+  The config type, its skgrepos, the types that order foreign
+  skgrepos, and the functions that place the server's run folder moved
+  unchanged out of 'server/types/misc.rs'; about two hundred import
+  lines follow them. Done by the agent of 'server/serve/'. Commit
+  a9aa46e4b.

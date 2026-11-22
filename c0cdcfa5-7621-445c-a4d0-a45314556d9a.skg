@@ -1,0 +1,6 @@
+title: '? Delete ''config_path'', which the client sets and never reads.'
+pid: c0cdcfa5-7621-445c-a4d0-a45314556d9a
+body: |2-
+  Good: one less thing that looks used and is not. Not completely safe:
+  a user's own Neovim config could read it, so it needs your yes. If you
+  say nothing, it stays.

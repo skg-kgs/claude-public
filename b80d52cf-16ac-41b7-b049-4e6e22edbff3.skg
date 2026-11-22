@@ -1,0 +1,6 @@
+title: 'introspect/code-map, call-graph and change-forest: alive.'
+pid: b80d52cf-16ac-41b7-b049-4e6e22edbff3
+body: |2-
+  A map of 'server/' as Org, the call tree of one function, and the
+  smallest call forest joining the definitions a git diff changed.
+  'coding-advice/to-save-tokens.org' tells agents to use them.

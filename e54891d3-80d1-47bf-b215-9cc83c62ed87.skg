@@ -1,0 +1,12 @@
+title: This vein is nearly worked out.
+pid: e54891d3-80d1-47bf-b215-9cc83c62ed87
+body: |2-
+  After four rounds every function longer than about 80 lines in the
+  server, both clients and the AI reader has been read. Those still long
+  are one table or one match, already a list of named calls, or long
+  because their parts share closures over many locals; splitting by
+  length alone no longer pays. Worth doing still: the export's root
+  discovery (small and safe), and, only when someone next changes them,
+  the closure-sharing functions named above (the hide report, the
+  relRepo choice, the hide inference, the AI reader's change lines).
+  Nothing else here is.

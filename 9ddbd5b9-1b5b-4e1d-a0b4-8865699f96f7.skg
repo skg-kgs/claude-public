@@ -1,0 +1,5 @@
+title: An Emacs test points itself at its server in one call.
+pid: 9ddbd5b9-1b5b-4e1d-a0b4-8865699f96f7
+body: |2-
+  35 copies of the code that reads the test server's port became
+  'skg-test-use-test-port', in 'test-wait.el'. Commit 9f8d11b5d.

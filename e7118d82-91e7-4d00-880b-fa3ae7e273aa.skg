@@ -1,0 +1,5 @@
+title: A save request's yes-or-no fields are read by one function.
+pid: e7118d82-91e7-4d00-880b-fa3ae7e273aa
+body: |2-
+  Three readers of a '(KEY . "true")' field repeated one shape;
+  'request_field_is_true' replaces them. Commit 34e6342c7.

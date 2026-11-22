@@ -1,0 +1,19 @@
+title: The rerun loop counts a clean shutdown as a failed start, and gives up after five
+pid: 1b20b272-f70d-434b-a37a-feb8ae4deb11
+body: |2-
+  The rerun loop is 'bash/run-skg-rerunning-on-exit.sh', lines 52 and
+  58. Commit 817a97535 meant to change behaviour, so it is not a
+  refactor. Before, the loop reran the server forever, pausing at most
+  a minute. Now it exits with status 1 after five runs in a row that
+  each end within 30 s. It counts a run as quick whatever its exit
+  status, so a 'shutdown' request or a kill by PID counts the same as
+  a crash. Two cases show the difference. First, a server shut down or
+  killed five times, each within 30 s of its start: before, the loop
+  reran it each time; now 'start-servers.sh' exits and prints "ERROR:
+  skg kept failing to start" though nothing failed. Second, with
+  '--hot-reload', a server that cannot start because its port is held:
+  before, it came back within a minute of the port being freed; now it
+  stays down until the next edit under 'server/'. Sure of how it works;
+  medium sure it matters.
+contains:
+- 7b53719c-cf61-43f4-9315-2773ebf72be7

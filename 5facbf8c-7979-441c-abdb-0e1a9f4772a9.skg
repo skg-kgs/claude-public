@@ -1,0 +1,8 @@
+title: Every removal of a response handler goes through one function.
+pid: 5facbf8c-7979-441c-abdb-0e1a9f4772a9
+body: |2-
+  The text search, the export to org, the single-root view, the
+  rerender stream, the import and the absent-reference cleanup call
+  'state.unregister_response_handlers' instead of clearing the handler
+  table by hand, two of them with their own count balancing. As in the
+  Emacs client. Commit ae87d98be.

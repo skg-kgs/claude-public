@@ -1,0 +1,7 @@
+title: '? Delete migrate-forks-2026-11 and migrate-skg-keys-2026-10 once the server stops naming them.'
+pid: 4fa8cb07-d655-43b8-af94-7ae5e75cc9e5
+body: |2-
+  Finished migrations of '.skg' keys, but the server's refusal of an
+  old file tells the user to run them
+  ('server/dbs/filesystem/retired_keys.rs'), and tests and
+  'docs/api-and-formats.org' say the same.

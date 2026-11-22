@@ -1,0 +1,5 @@
+title: 'introspect/machine-measures: alive, new.'
+pid: e7eb43fe-8367-42f5-83dc-65d800ada138
+body: |2-
+  Measures a command's time, cores and memory, and where sessions
+  wait. Written 2026-11-15; nothing cites it yet.

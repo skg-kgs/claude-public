@@ -1,0 +1,7 @@
+title: A failed save is answered by two named functions.
+pid: a56103d1-2df5-4f04-8b25-d3c9719515f2
+body: |2-
+  The save request's handler sends its early lock, and answers a
+  pipeline error (as a preview's refusal or a save's), through named
+  functions; it fell from 133 lines to 94, every message word for word.
+  Commit 692252ddc.

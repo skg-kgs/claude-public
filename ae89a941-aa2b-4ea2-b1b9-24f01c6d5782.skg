@@ -1,0 +1,8 @@
+title: The rule of what a git-commit takes has a file of its own.
+pid: ae89a941-aa2b-4ea2-b1b9-24f01c6d5782
+body: |2-
+  Which changed notes a git-commit of the processed ones takes, and
+  which wait, moved unchanged out of 'change_leaves.rs' (now 720
+  lines) into 'server/diff_view/commit_choice.rs'; the two docs that
+  cite it follow. Done by the agent of all of 'server/'. Commit
+  47ad428e7.

@@ -1,0 +1,6 @@
+title: A save's instructions are coalesced in one place.
+pid: 4ab9b4a2-3a01-4605-a3ee-f038e3996b7c
+body: |2-
+  Two functions in 'server/dbs/' kept only the last instruction for
+  each node, one by reference, one by value; the second now calls the
+  first. Commit 727083ab0.

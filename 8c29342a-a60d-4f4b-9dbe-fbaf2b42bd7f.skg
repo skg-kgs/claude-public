@@ -1,0 +1,6 @@
+title: The specialist script reads its ports file in one place.
+pid: 8c29342a-a60d-4f4b-9dbe-fbaf2b42bd7f
+body: |2-
+  'tools/team/specialist.sh' looked up a specialist's port or home note
+  with five copies of one awk line; 'recorded_port' and
+  'recorded_home' replace them. Commit 381721d69.

@@ -1,0 +1,5 @@
+title: Each test binary says which behaviours its tests cover.
+pid: 0c726c2a-07b5-442e-b620-86de51d298ff
+body: |2-
+  The five 'tests/grouped_*.rs' list their test modules by behaviour,
+  and say where the library's own unit tests are. Commit 5ccc58e87.

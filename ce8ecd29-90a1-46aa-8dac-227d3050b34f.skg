@@ -1,0 +1,10 @@
+title: the server's types and databases, 'server/types/' and 'server/dbs/'
+pid: ce8ecd29-90a1-46aa-8dac-227d3050b34f
+body: |2-
+  The types every part of the server shares, and the stores behind
+  them; a change here forces edits wherever they are used, so the
+  agent also edited call sites across 'server/'. Nothing a user sees
+  changed.
+contains:
+- baa170b9-c2ce-45f2-b10a-83fc8b6aafe6
+- 94272952-d838-4f47-8f17-27089894d6c4

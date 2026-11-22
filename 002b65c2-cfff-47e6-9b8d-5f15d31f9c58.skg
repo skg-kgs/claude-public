@@ -1,0 +1,6 @@
+title: Put the prompts of 'skg-config.el' in a file of their own.
+pid: 002b65c2-cfff-47e6-9b8d-5f15d31f9c58
+body: |2-
+  Done: the minibuffer prompts for a skgrepo or a rung, and
+  'skg-view-repo-list', are 'skg-picker.el', the twin of 'picker.lua';
+  'skg-config.el' only reads the config. Commit e6a230902.

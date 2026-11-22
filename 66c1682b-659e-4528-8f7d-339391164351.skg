@@ -1,0 +1,7 @@
+title: Name the import batch's pairs.
+pid: 66c1682b-659e-4528-8f7d-339391164351
+body: |2-
+  The Markdown and Org import keeps its export targets and its record's
+  documents as unnamed pairs of a path and a string or an ID. Named
+  types would say which is which. Safe, used in one file. Work: half
+  an hour.

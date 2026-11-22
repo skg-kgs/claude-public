@@ -1,0 +1,6 @@
+title: Reading a saved buffer prepares its headlines, and words a level jump's error, in two functions.
+pid: 83fa2f05-4c6f-43c9-9d0a-f1bf3893201a
+body: |2-
+  Dropping a repeated viewnode ID and resolving each note's ID, and the
+  error for a headline indented past its parent, are functions; 82 lines
+  became 58, the error word for word. Commit 8f6eb1e96.

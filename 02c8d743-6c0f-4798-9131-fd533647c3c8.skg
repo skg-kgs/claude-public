@@ -1,0 +1,6 @@
+title: The problem list's entries on the test harness are current.
+pid: 02c8d743-6c0f-4798-9131-fd533647c3c8
+body: |2-
+  One entry described a test suite since deleted, one named test
+  helpers by their old names, and a new one says the completion sound
+  of 'bash/all-tests.sh' never plays. Commit 66acf06fc.

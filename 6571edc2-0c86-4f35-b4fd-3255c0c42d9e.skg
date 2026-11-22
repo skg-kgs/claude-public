@@ -1,0 +1,4 @@
+title: Repaired.
+pid: 6571edc2-0c86-4f35-b4fd-3255c0c42d9e
+body: |2-
+  The entry file puts its own folder on 'sys.path', so 'python3 -I' works from any folder (a lone copy still does not); a test runs it so. Commit 79b65d7b1.

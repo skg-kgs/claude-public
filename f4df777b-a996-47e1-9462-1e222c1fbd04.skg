@@ -1,0 +1,5 @@
+title: A save's alternative endings share one function.
+pid: f4df777b-a996-47e1-9462-1e222c1fbd04
+body: |2-
+  'skg--end-save-without-save-result' replaces six copies of the same
+  handler removal. Commit 31dcda5a4.

@@ -1,0 +1,8 @@
+title: '? Print the function''s name for the nineteen sub-tests whose printed name differs.'
+pid: 415320aa-f8f4-4211-8c9b-ec0f1ef21f6c
+body: |2-
+  Nineteen sub-tests print a name saying 'repo' where their function
+  says 'skgrepo', so the macro above cannot take them and a reader
+  searching for the printed name misses the function. Printing the
+  function's name changes what a failing run reports, so it needs a
+  yes; if no one gives it, they stay. Mechanical, half an hour.

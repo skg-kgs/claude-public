@@ -1,0 +1,6 @@
+title: The heralds have a module of their own.
+pid: 6f427db4-5cd5-4979-8c3e-b02b8ad485f6
+body: |2-
+  'heralds.py' (630 lines) renders a headline's heralds and needs
+  nothing of the compact view; 'compact_view.py' went from 990 lines
+  to 374. Commit dad5ce9df.

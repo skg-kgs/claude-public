@@ -1,0 +1,5 @@
+title: '? Delete transplant-changes-from-one-repo-to-repo.'
+pid: bc4b2fbc-59e8-404b-a291-e1703633c411
+body: |2-
+  Carried changes between two imports of the org-roam notes; its own
+  README says it is stale, and it uses retired keys.

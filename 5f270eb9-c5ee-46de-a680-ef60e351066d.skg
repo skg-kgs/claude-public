@@ -1,0 +1,11 @@
+title: the AI reader, measured the same way
+pid: 5f270eb9-c5ee-46de-a680-ef60e351066d
+body: |2-
+  The AI reader ('tools/skg-for-ai/', the tool agents use to read and
+  edit the graph as files) was measured too, its tests left out. Its
+  longest function is its command-line parser, a declaration that reads
+  best whole; one of the next four was split. The list is in
+  'TODO/refactor-for-dev/server-longest-functions.org'.
+contains:
+- 0879d0c4-561e-4c22-b88b-6609208165ce
+- 28036975-6f3f-4faa-a2a9-53c6f561ed11

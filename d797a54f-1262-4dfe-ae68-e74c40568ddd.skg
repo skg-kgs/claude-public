@@ -1,0 +1,7 @@
+title: '? Let the import''s preview read one snapshot of the graph.'
+pid: d797a54f-1262-4dfe-ae68-e74c40568ddd
+body: |2-
+  The preview reads the graph twice, so the two reads could see
+  different moments. Reading once is simpler, but changes what a
+  preview may see in a race; the approval re-checks anyway. If you say
+  nothing, it stays.

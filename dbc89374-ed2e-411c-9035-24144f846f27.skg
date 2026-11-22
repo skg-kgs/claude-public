@@ -1,0 +1,9 @@
+title: the Neovim client, 'nvim/'
+pid: dbc89374-ed2e-411c-9035-24144f846f27
+body: |2-
+  The Lua files under 'nvim/lua/skg/' and their tests. No command,
+  key binding, option or message changed.
+contains:
+- b9d79536-91bc-4792-ba8d-1c5fc8612bee
+- 7f864523-c280-4d8c-9269-caea7d59fe0b
+- 7d00f4ab-7801-4100-8d7b-77ff0d134058

@@ -1,0 +1,8 @@
+title: The entry points only tests call, in 'server/from_text.rs'.
+pid: a27f7cb6-c17e-4505-b4da-9cc7ec3bb2ed
+body: |2-
+  'buffer_to_validated_saveplan' and its '_with_fork_skgrepos' twin
+  are called by tests alone, and the module comment names the first
+  as the module's purpose, where production calls another form.
+  Moving the tests to the production entry is a change to tests, so
+  not completely safe.

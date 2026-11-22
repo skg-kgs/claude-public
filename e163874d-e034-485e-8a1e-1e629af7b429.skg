@@ -1,0 +1,4 @@
+title: The relationship-at-point command may still misclassify
+pid: e163874d-e034-485e-8a1e-1e629af7b429
+body: |2-
+  It now refuses more, but not a child that claims nothing.

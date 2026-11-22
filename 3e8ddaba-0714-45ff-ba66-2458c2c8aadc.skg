@@ -1,0 +1,6 @@
+title: Whether a relationship's record may be shown is decided in one place in the heralds' pass.
+pid: 3e8ddaba-0714-45ff-ba66-2458c2c8aadc
+body: |2-
+  Two functions each spelled out whether the skgrepo restriction (the
+  choice of which skgrepos a view may show) shows a relationship's
+  record. Commit 39e882222.

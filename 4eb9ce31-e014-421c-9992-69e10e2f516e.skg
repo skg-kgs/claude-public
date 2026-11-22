@@ -1,0 +1,10 @@
+title: Name the rest of the hide inference's steps.
+pid: 4eb9ce31-e014-421c-9992-69e10e2f516e
+body: |2-
+  Two functions that infer hides when a save cuts a child (85 and 79
+  lines) still hold blocks that each compute one set of notes: what the
+  view drew under a forker, what a removal hides, what a re-added child
+  unhides. Named, an agent changing the hide rules would read four short
+  functions instead of two long loops. Each block computes without side
+  effects, so it is safe, but each reads four to six locals, so the
+  names must carry the meaning the comments carry now. An hour.

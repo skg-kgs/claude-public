@@ -1,0 +1,7 @@
+title: A (KEY "VALUE") entry of an answer is built by one function.
+pid: 35086781-9353-42dc-b124-883ab7ef6442
+body: |2-
+  Three handlers and two save confirmations each defined their own
+  helpers to build an answer's entries; two in 'server/serve/util.rs'
+  replace them and the entries util.rs spelled out by hand. Commit
+  b5a667466.

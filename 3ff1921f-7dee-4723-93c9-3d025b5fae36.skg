@@ -1,0 +1,6 @@
+title: Give the skgrepo-set test runner the same lock and cleanup as the others.
+pid: 3ff1921f-7dee-4723-93c9-3d025b5fae36
+body: |2-
+  It takes neither the lock that serializes tests nor the guard that
+  cleans up after a panic. Adding them changes only how a failing test
+  cleans up, which must be checked. An hour or two.

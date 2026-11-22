@@ -1,0 +1,13 @@
+title: second review
+pid: 19492c50-b953-4b3d-b08e-7d5b05d282ae
+body: |2-
+  A second independent review, of the 40 commits merged after the
+  first, from 36dbb58c2 to 3f93a106a, all claimed safe. It too found
+  no change that a running editor client or the server's protocol
+  would show, nor any test that checks less or no longer runs. What
+  it found is cosmetic, or in the advice. Nothing was fixed but two
+  comments. 'TODO/refactor-for-dev/review.org' in the code repo says
+  the same. Commit db505d15f.
+contains:
+- 2972cfec-f691-4db2-8ffa-492e90b52728
+- f41b42e8-901d-43db-bdc8-b8fb1f4d31c8

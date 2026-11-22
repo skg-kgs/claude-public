@@ -1,0 +1,6 @@
+title: A save without node merges no longer pretends to return a search index.
+pid: b2d143b1-4b2c-4823-a2ca-fb06eb2cba5a
+body: |2-
+  'update_graph_minus_nodeMerges' returned a search index that was
+  never there; it returns nothing, and four tests lost the dead
+  branches that waited for one. Commit ad39cad69.

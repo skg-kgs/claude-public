@@ -1,0 +1,5 @@
+title: Updating a note's search prominence rebuilds each entry in one function.
+pid: 783cc6b7-82b0-479a-90d0-cfd5b5ef5d6f
+body: |2-
+  Eight copies of the same field read became one, reusing the search
+  index's existing reader. Commit e5f18ea16.

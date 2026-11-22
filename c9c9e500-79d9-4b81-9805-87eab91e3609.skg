@@ -1,0 +1,8 @@
+title: '? Remove dead code that a user could reach or that was kept on purpose.'
+pid: c9c9e500-79d9-4b81-9805-87eab91e3609
+body: |2-
+  'skg-visit-link' has no caller and no key, but a user could call it
+  by M-x. 'elisp/abandoned/' is loaded by nothing and broken, and
+  'elisp/experim/' is scratch, but 'skg-init.el' says both are kept on
+  purpose. Safe in behaviour; needs your yes. If you say nothing, they
+  stay. (The hidden 'cl-lib' dependency once listed here is fixed.)

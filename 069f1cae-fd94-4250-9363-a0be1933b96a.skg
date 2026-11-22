@@ -1,0 +1,6 @@
+title: A test now fails if a command's table entry names a missing function.
+pid: 069f1cae-fd94-4250-9363-a0be1933b96a
+body: |2-
+  The ':Skg*' commands find their code by module and function name, so
+  a function moved without its entry used to fail only when a user ran
+  the command. Commit 9bbe290eb.

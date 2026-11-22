@@ -1,0 +1,7 @@
+title: A test's server config is written by one call.
+pid: 1e580f9f-5007-4647-bce0-21f0d8fcea74
+body: |2-
+  Every 'run-test.sh' picked a port, made a config file and wrote the
+  same three opening lines; 39 now pass only their own skgrepos to
+  'make_temp_config_in_data_folder' or 'write_test_config'. Each config
+  written is byte for byte the same as before. Commit 6abdfc2b6.

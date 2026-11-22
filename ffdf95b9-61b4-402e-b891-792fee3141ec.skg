@@ -1,0 +1,9 @@
+title: Turn two functions' shared closures into small structs.
+pid: ffdf95b9-61b4-402e-b891-792fee3141ec
+body: |2-
+  The hide report ('hide_report_lines', 157 lines) and the choice of
+  a relationship's skgrepo when saving (142 lines) are long because
+  their parts share closures over many locals. A struct with methods
+  would let each part be a function, which helps whoever next changes
+  the hide report's wording or the relRepo rules. The texts users see
+  must stay; moderate risk. Work: two to three hours each.

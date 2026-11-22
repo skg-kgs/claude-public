@@ -1,0 +1,8 @@
+title: Split the export's discovery of its roots in two.
+pid: d8dabca3-bd6c-43d8-9399-8b1763f562e6
+body: |2-
+  Finding which notes Org export writes ('discover_roots', 78 lines)
+  first finds the export markers, then the notes they mark; the two
+  loops would each be a function, so an agent changing either reads
+  half as much. It only computes and gathers warnings, whose words and
+  order must stay, so it is safe. Half an hour.

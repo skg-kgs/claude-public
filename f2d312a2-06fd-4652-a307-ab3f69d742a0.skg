@@ -1,0 +1,12 @@
+title: Give the forty integration tests a shared beginning.
+pid: f2d312a2-06fd-4652-a307-ab3f69d742a0
+body: |2-
+  An integration test is a folder under 'tests/integration/' whose
+  script starts a server and drives an editor against it. Each of the
+  forty scripts repeats the same twenty-odd lines: find a port, write
+  a config, start the server, run the editor, exit. Helpers in the
+  shared 'test-lib.sh' would leave each script only its test's own
+  parts, and make a new test cheaper to write. Safe if done
+  mechanically, but the diff touches forty files with many small
+  variants, and every test must run under both editors. Work: two or
+  three hours.

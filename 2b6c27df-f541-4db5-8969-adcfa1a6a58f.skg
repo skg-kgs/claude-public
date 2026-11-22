@@ -1,0 +1,6 @@
+title: The answer to "titles of these IDs" is four named steps.
+pid: 2b6c27df-f541-4db5-8969-adcfa1a6a58f
+body: |2-
+  Reading the IDs, keeping the titles the restriction shows, finding
+  the overPrivateText notes among them, and writing the answer are
+  functions; 93 lines became 41. Commit 7262ba7f1.

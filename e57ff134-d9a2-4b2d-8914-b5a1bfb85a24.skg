@@ -1,0 +1,7 @@
+title: '? Bundle a save''s five retry answers into one value.'
+pid: e57ff134-d9a2-4b2d-8914-b5a1bfb85a24
+body: |2-
+  Good for the reason given under the Emacs client; the two clients
+  share the shape and should change together. Not completely safe:
+  the save command's function takes them as optional arguments and
+  the tests assert their positions. If you say nothing, it stays left.

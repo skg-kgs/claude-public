@@ -1,0 +1,5 @@
+title: An obsolete entry left the problem list.
+pid: ceb8f55e-f081-40f1-b5b8-d259b6c93854
+body: |2-
+  'TODO/problems.org' still named a problem in code that the refresh
+  rewrite deleted. Commit ef7a43928.

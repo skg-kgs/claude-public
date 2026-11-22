@@ -1,0 +1,7 @@
+title: A test that reads what a save sent alongside its answer does it in one call.
+pid: 7a34e63f-3dc0-49b1-a25b-fd711c621bdc
+body: |2-
+  A save also sends the views it redrew and other messages first.
+  'save_and_read_streamed_messages' returns them with the answer; the
+  shared collateral helper and five places that read the socket by
+  hand use it. Commit 56e0eda95.

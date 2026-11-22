@@ -1,0 +1,9 @@
+title: Split the save report's change lines by kind.
+pid: b4052cce-db26-40f1-b950-e6ec39b79e22
+body: |2-
+  The function that writes one report line per change (130 lines) is a
+  loop per kind of change (removed, moved, reordered, new and so on),
+  sharing six helper closures. Turning those into a small class would
+  let each kind be a function, which helps an agent adding a kind. The
+  lines are what other agents read, so they must stay byte for byte, in
+  order. Moderate risk; two hours.

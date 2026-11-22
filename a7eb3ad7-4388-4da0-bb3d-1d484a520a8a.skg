@@ -1,0 +1,7 @@
+title: Silence the byte-compiler's dozen standing warnings.
+pid: a7eb3ad7-4388-4da0-bb3d-1d484a520a8a
+body: |2-
+  Done: compiling the client prints three warnings, not twelve. A
+  missing 'cl-lib' require was added, magit's and shell's names are
+  declared, and an unused variable is gone. Three 'Unknown slot'
+  warnings on magit sections remain. Commit 1a26cf07f.

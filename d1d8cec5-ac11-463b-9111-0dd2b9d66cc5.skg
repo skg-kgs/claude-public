@@ -1,0 +1,8 @@
+title: Give the tests' shared context a named type.
+pid: d1d8cec5-ac11-463b-9111-0dd2b9d66cc5
+body: |2-
+  Every test case takes a dictionary with string keys ('scratch',
+  'daemon_folder', 'main_repo', ...), each group adding its own; only
+  its group's first function says which keys a case may use. Named
+  fields would say it at a glance. Safe: tests only. An hour or two,
+  about 90 uses.

@@ -1,0 +1,9 @@
+title: Make the two ways of preparing a Rust test's stores clean up alike.
+pid: 6b77db7b-d99b-4a7a-a73d-4365cb89f3fe
+body: |2-
+  'server/test_utils.rs' has two functions that copy a test's
+  fixtures and make a search index for it; one cleans up after a
+  test that panics and keeps tests in one process apart, the other
+  does neither, so its temporary folders leak. Sharing one path would
+  change behaviour only when a test panics, for the better; four test
+  files call it. Work: an hour.

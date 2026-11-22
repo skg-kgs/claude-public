@@ -1,0 +1,6 @@
+title: Let each test module describe its own checks.
+pid: 0e08ac58-8352-44de-bb72-8492696f3205
+body: |2-
+  The test entry lists the groups, then describes them again at
+  length; each description could move into its module's opening lines,
+  leaving the list. Safe: prose only. Small gain, half an hour.

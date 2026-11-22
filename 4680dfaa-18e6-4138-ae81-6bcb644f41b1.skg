@@ -1,0 +1,7 @@
+title: '? Let this part''s next agent into ''elisp/'' for the unit tests'' shared macro.'
+pid: 4680dfaa-18e6-4138-ae81-6bcb644f41b1
+body: |2-
+  About a hundred Emacs unit tests open a scratch Org buffer, insert
+  text and go to its start in the same four lines. The macro for it
+  belongs in 'elisp/skg-test-utils.el', outside this part. If Jeff says
+  nothing, it stays left.

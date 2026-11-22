@@ -1,0 +1,10 @@
+title: Split 'skg-metadata.el' and its Neovim twin alike.
+pid: db30205d-3382-4eab-91c5-c89542393f57
+body: |2-
+  Good: 'skg-metadata.el' (about 1000 lines) still holds detach and
+  attach, the pending detachment, skgrepo moves, the merge request and
+  the metadata readers and rewriters; an agent changing one reads all.
+  'metadata.lua' holds the same mix, so the two clients should split
+  along the same seams in one pass (see the Neovim client's first
+  candidate). Safe, moves; the heralds read the pending detachment, so
+  each side's requires need checking. Work: an hour per seam per client.

@@ -1,0 +1,5 @@
+title: '? Make the completion sound of ''bash/all-tests.sh'' play.'
+pid: 69f65d12-98a0-4476-8ea7-44f368c0f2cd
+body: |2-
+  A bug fix, so it needs Jeff's yes. If he says nothing, the script
+  stays silent.

@@ -1,0 +1,7 @@
+title: Split the longest files.
+pid: 9d8caa37-af73-4355-85ed-a07e53206ef9
+body: |2-
+  'server/types/viewnode.rs' (1702 lines) and the save request's file
+  (1231) are the longest; the latter's reply builders could move beside
+  its request reader. Moving code unchanged is safe. Not yet surveyed
+  for other seams.

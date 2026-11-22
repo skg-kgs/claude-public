@@ -1,0 +1,8 @@
+title: '? Correct docstrings that name wrong arguments or tell history.'
+pid: 36addf48-218b-43a3-8e17-89bab274ed46
+body: |2-
+  Good: an agent trusts a docstring; five name arguments that do not
+  exist (FORK-APPROVED for APPROVED-FORKS, say) or describe a fetch the
+  code no longer does. Safe in behaviour, but docstrings show in
+  'C-h f', so this is user-visible text and needs your yes. Work:
+  minutes. If you say nothing, it stays left.

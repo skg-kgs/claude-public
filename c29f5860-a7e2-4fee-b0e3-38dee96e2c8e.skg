@@ -1,0 +1,5 @@
+title: A test that wants only a view's text gets it in one call.
+pid: c29f5860-a7e2-4fee-b0e3-38dee96e2c8e
+body: |2-
+  56 places took apart a three-part result to keep only the text; they
+  now call 'single_root_view_text'. Commit fee2544c0.

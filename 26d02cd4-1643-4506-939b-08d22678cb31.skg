@@ -1,0 +1,6 @@
+title: The search for IDs a note merge re-points is written once.
+pid: 26d02cd4-1643-4506-939b-08d22678cb31
+body: |2-
+  Two functions that build the diff view's list of changes each
+  spelled out the same search; one now calls the other. Commit
+  0b2c2f354.

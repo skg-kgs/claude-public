@@ -1,0 +1,8 @@
+title: Split placing and fork prediction out of the save's module.
+pid: e0b6365e-5a3a-4090-af63-c710f41efdfa
+body: |2-
+  Its sections on placing an existing node and predicting forks (about
+  265 lines) are a third concern beside the report and the rebuild; an
+  agent changing either would read a third of 'save.py'. Safe: code
+  moves unchanged, as in the other splits, once checked to need nothing
+  else of 'save.py'. Under an hour.

@@ -1,0 +1,7 @@
+title: Rebuilding the stores names its reading of the files and its prominence pass.
+pid: 4dafb6c4-d75a-48cc-97de-b30937e82f76
+body: |2-
+  The rebuild (re-read the config and every '.skg' file) reads,
+  validates and reports the graph in one function and recomputes each
+  note's search prominence in another; 84 lines became 62, its log lines
+  and failure messages unchanged. Commit 4521f274a.

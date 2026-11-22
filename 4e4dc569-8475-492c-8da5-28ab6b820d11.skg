@@ -1,0 +1,6 @@
+title: what an agent here must know
+pid: 4e4dc569-8475-492c-8da5-28ab6b820d11
+body: |2-
+  A new elisp file must be listed in 'skg--reload-unloaded-features',
+  or a test fails; a new function must not go in a file the reload
+  keeps ('skg-log', 'skg-buffer', 'skg-keymaps-and-aliases').

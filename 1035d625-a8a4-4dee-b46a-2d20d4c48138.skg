@@ -1,0 +1,24 @@
+title: Please refactor to make dev easier.
+pid: 1035d625-a8a4-4dee-b46a-2d20d4c48138
+body: |2-
+  TODO/problems.org lists lots of problems you've noticed.
+  Look at that, and look through the codebase,
+  and do all the completely safe things you consider most important.
+  The goal is not features, nor working through problems.org;
+  it is to make the codebase easier for you to work with.
+  Anything that increases the code's
+  clarity (as complex as refactoring types, or as simple as improving names)
+  or modularity, or decreases its redundancy, is good.
+  Doubtless many other things would be good, too.
+  I've got 20% of my weekly budget left and only about 13 hours left;
+  please keep going until there's only 2% left.
+contains:
+- 72f6abc5-95ee-402c-a2c5-9f065fb2a680
+forks:
+- 9bf96360-796c-441f-a9ca-f5a5573b50c2
+attribution:
+  original: 9bf96360-796c-441f-a9ca-f5a5573b50c2
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,8 @@
+title: The diff view's restore requests and change facts have files of their own.
+pid: b5dbb575-cad4-4772-883a-a4933ffcc0d3
+body: |2-
+  'skg-restore-requests.el' (the two restore commands, and where a
+  restoreRel may stand) and 'skg-change-facts.el' (what a headline's
+  '(diff ...)' says changed, and a folder's change) left
+  'skg-metadata.el', which is down to about 960 lines; each matches its
+  Neovim twin. Commit 150a12ebc.

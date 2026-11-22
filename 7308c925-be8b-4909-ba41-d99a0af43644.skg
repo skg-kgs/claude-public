@@ -1,0 +1,14 @@
+title: Eight entries could not be confirmed, and say so
+pid: 7308c925-be8b-4909-ba41-d99a0af43644
+body: |2-
+  Each keeps a line "Checked 2026-11-22: could not confirm ..." saying
+  why.
+contains:
+- 121977e4-e018-442b-9270-273f0a3e6300
+- 388d8ea0-ec1a-4062-bbed-20bef7a32f4d
+- dd89851d-4fb8-4a4a-9b40-d5a3c4ec608c
+- 0fa738fd-6c41-4bc7-86e3-b526f8cf6dc5
+- e163874d-e034-485e-8a1e-1e629af7b429
+- e2c2904e-160e-48d3-991a-480f7c70f47e
+- 3399aef7-617b-4fd8-89e6-264fa521654d
+- 6f516900-04d9-4252-9486-24281e334111

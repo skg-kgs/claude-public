@@ -1,0 +1,8 @@
+title: A save's redraw carries the saved view as one value.
+pid: 152e2043-13d4-4fd8-9407-33ffb509b5fd
+body: |2-
+  After a save the server redraws the saved view and the other views
+  it touched. The saved view's four parts went separately through
+  three functions, one of them taking ten arguments; they are one
+  'SavedView' now, and the two checks of whether the redraw may show
+  private text share one function. Commit 6f9ef2835.

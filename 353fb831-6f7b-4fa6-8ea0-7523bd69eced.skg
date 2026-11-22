@@ -1,0 +1,6 @@
+title: An overPrivateText confirmation's prompt and retry are shared.
+pid: 353fb831-6f7b-4fa6-8ea0-7523bd69eced
+body: |2-
+  Two helpers in 'length_prefix.lua', as in the Emacs client, serve
+  the rerender, the title lookup, the export to org and the
+  single-root view. Commit c7f850808.

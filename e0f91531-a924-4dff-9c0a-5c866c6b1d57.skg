@@ -1,0 +1,8 @@
+title: Record load violations the same way at startup and in the rebuild.
+pid: e0f91531-a924-4dff-9c0a-5c866c6b1d57
+body: |2-
+  The server's start and the rebuild both record the telescope
+  violations found reading the files, merge and sort them the same way;
+  one function would keep the two from drifting. Only the handling of a
+  failed report differs (the start warns, the rebuild fails), and it
+  stays. Safe; half an hour.

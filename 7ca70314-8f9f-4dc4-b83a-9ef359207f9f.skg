@@ -1,0 +1,6 @@
+title: Visibility resolution names each of its steps.
+pid: 7ca70314-8f9f-4dc4-b83a-9ef359207f9f
+body: |2-
+  Visibility resolution decides what a save hides or shows again
+  through a fork; its forkee step sat inline in the 100-line
+  orchestrator, and is 'resolve_forkee_visibility' now. Commit 492b58a3f.

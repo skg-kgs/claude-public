@@ -1,0 +1,8 @@
+title: A group of sub-tests names each sub-test once.
+pid: 237d4096-19e1-48c3-afc1-70696fed537a
+body: |2-
+  A group of sub-tests shares one set of stores and runs each in turn,
+  printing its name. 256 sub-tests in 37 files wrote that name twice;
+  a macro, 'reset_then_run_subtest!', now takes it from the function
+  called. A script made the change and a second checked it; the tests
+  and the names they print are as before. Commit 36dbb58c2.

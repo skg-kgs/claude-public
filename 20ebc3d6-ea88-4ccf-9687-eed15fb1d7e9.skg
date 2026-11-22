@@ -1,0 +1,6 @@
+title: What a saved headline asks for depends on its position, in two functions.
+pid: 20ebc3d6-ea88-4ccf-9687-eed15fb1d7e9
+body: |2-
+  A headline in a forks folder (a member as such) and any other
+  editable headline ask for different writes; each case is now its own
+  function. Commit 747eeb0ca.

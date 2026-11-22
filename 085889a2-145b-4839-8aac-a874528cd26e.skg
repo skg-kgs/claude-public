@@ -1,0 +1,9 @@
+title: Two of the refresh's steps have files of their own.
+pid: 085889a2-145b-4839-8aac-a874528cd26e
+body: |2-
+  Showing a note's mirror in its place, and settling which headlines
+  claim a place in their parent, moved unchanged out of
+  'server/refresh/visit.rs' (1521 lines, now 953) into 'substitution.rs'
+  and 'claims.rs' beside it. The notes behind 'docs/' that named the old
+  file were edited, and the docs exported again. Commits a2f07474b and
+  1e8578f81.

@@ -1,0 +1,6 @@
+title: Split 'server/export_org.rs', 850 lines, into its parts.
+pid: 996f696c-8b99-4352-8042-22f9fe6d1150
+body: |2-
+  Its header, its search for export roots, and its rendering are clear
+  parts. Safe, a move; but its unit tests reach private functions, so
+  those must become visible to the new files. Work: an hour.

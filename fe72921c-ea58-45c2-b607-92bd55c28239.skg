@@ -1,0 +1,9 @@
+title: the view redraw and the heralds, 'server/refresh/' and its neighbours
+pid: fe72921c-ea58-45c2-b607-92bd55c28239
+body: |2-
+  The refresh, which redraws a view from the graph; the rerender pass,
+  which redraws the open views after a save; and the heralds, the
+  short marks beside each headline. Nothing a user sees changed.
+contains:
+- 19ebc202-fe16-4163-9b7b-0a7c14510999
+- fb084090-a6e2-4c02-a056-68a592ebe744

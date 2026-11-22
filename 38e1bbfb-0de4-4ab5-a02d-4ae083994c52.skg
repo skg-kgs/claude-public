@@ -1,0 +1,9 @@
+title: Split 'server/types/viewnode.rs', 1702 lines.
+pid: 38e1bbfb-0de4-4ab5-a02d-4ae083994c52
+body: |2-
+  Good: the largest file of this part mixes the view's node types with
+  the diff view's change facts and change viewnodes (some 400 lines),
+  which an agent working on either reads past. Safe, a move; but about
+  45 files import those types, most outside this part (the diff view,
+  the refresh, the heralds, the parser, tests), so do it when no other
+  agent works there. Work: an hour.

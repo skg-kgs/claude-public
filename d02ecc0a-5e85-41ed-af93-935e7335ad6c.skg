@@ -1,0 +1,6 @@
+title: Both clients name the registration of a save's answers.
+pid: d02ecc0a-5e85-41ed-af93-935e7335ad6c
+body: |2-
+  Sending a save registered nine answer handlers inline (123 lines in
+  Emacs, 84 in Neovim); a function of its own now does, called at the
+  same point, before anything is sent. Commit 0cae1bce7.

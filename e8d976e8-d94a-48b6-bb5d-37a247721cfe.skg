@@ -1,0 +1,7 @@
+title: A test that wants only a save's answer saves in one call.
+pid: e8d976e8-d94a-48b6-bb5d-37a247721cfe
+body: |2-
+  61 places made a pair of connected sockets, saved through one end,
+  and never read the other; 'save_ignoring_streamed_messages' does
+  that. The socket-pair helper moved into 'server/test_utils.rs', so
+  every test binary has it. Commit bb80278e9.

@@ -1,0 +1,7 @@
+title: The report buffers have a file of their own.
+pid: 9d5af132-6083-4194-b612-f1a238acd45e
+body: |2-
+  The buffers that show the server's errors and warnings
+  ('skg-big-nonfatal-message' and three kin) moved from the save to
+  'skg-messages.el'; ten files that required the whole save for them
+  now require that. Commit 969d23c7b.

@@ -1,0 +1,7 @@
+title: A text search reads its request in a function of its own.
+pid: a5bd0be5-47c2-4d74-aa2e-9469d023d6fc
+body: |2-
+  Reading the request, finding the hits the restriction shows, and
+  registering the drawn search as a view are three functions, each
+  refusal with its own text and log line; 120 lines became 84.
+  Commit c6758cd36.

@@ -1,0 +1,4 @@
+title: The org-roam import builds a config for every note it writes.
+pid: cd35cf34-0bff-47f7-b70a-1b1bbb117558
+body: |2-
+  Building it once is a small, safe speed-up. Work: a quarter hour.

@@ -1,0 +1,8 @@
+title: Give the linkstack a file of its own.
+pid: 64bc0d15-453e-4c29-a364-c0db9f48c6a3
+body: |2-
+  Done: pushing, pasting and popping the linkstack, its trees and its
+  editable buffer are 'skg-linkstack.el', the twin of Neovim's
+  'linkstack.lua'; 'skg-id-search.el' fell from about 900 lines to 390,
+  and the doc of the two clients' differences was corrected through its
+  note. Commit 4a4562718.

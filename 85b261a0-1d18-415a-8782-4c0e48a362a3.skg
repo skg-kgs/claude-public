@@ -1,0 +1,7 @@
+title: A search-index entry's shown title is read by one function.
+pid: 85b261a0-1d18-415a-8782-4c0e48a362a3
+body: |2-
+  A note's title in the search index is its raw title, else its title
+  or alias. That fallback was written three times, in two title lookups
+  and in the search's grouping of hits; 'displayed_title_of_document'
+  in 'server/dbs/tantivy.rs' holds it now. Commit bc4089d44.

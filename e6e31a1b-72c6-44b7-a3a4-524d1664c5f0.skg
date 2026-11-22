@@ -1,0 +1,7 @@
+title: Three small helpers copied between files now exist once.
+pid: e6e31a1b-72c6-44b7-a3a4-524d1664c5f0
+body: |2-
+  A line finder in three partner-folder test files (commit 5320a60e0);
+  a builder of a bare note and one of an ordered config of owned
+  skgrepos in four unit-test files (commit 73ee2f114); and two copies
+  of "save, then read the views redrawn alongside" (commit 3c7cf5c7d).

@@ -1,0 +1,6 @@
+title: Lean debug builds keep the project under its 30 GB ceiling
+pid: 1eacd33a-f3a1-4429-9e97-1c7bda326159
+body: |2-
+  Building with little debug information and no incremental cache
+  makes a build a third the size; stale test binaries pile up in
+  'target/debug/deps'. In 'docker.org', "Running and testing skg here".

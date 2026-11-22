@@ -1,0 +1,9 @@
+title: Looking up the titles of new and deleted notes no longer reads every changed file twice.
+pid: 11046b16-08e2-46dd-986f-e7a0652010cf
+body: |2-
+  When the search index lacks a note's title, the server asks git
+  which '.skg' files were added or deleted. Its answer also held a
+  comparison of every changed file, read twice and never used; it now
+  keeps only the added and deleted notes. A modified file is still
+  read, only so that the server logs a warning when it fails to parse.
+  Commits d2db709d5 and 564211acb.

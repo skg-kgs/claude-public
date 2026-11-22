@@ -1,0 +1,5 @@
+title: Every removal of the overPrivateText handler uses the shared function.
+pid: 2ee2e62c-17bc-4a88-bfe9-48a46ca5c35b
+body: |2-
+  The six hand-written removals call 'skg--unregister-response-handlers'.
+  Commit 68aa504b8.

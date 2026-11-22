@@ -1,0 +1,7 @@
+title: The save's confirmation handlers have a module of their own.
+pid: f1dfdc32-3e20-4184-94b6-d7ca053b5aef
+body: |2-
+  'nvim/lua/skg/save/confirmations.lua' holds the fork, hoist,
+  delete-from, strandeds and text-release handlers and the fork
+  buffer's approve and decline. 'save.lua' fell from 1420 lines to
+  about 890. Commit bd7450f11.

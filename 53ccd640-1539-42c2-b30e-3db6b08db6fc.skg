@@ -1,0 +1,10 @@
+title: The advice no longer warns that two suites at once share a temp path
+pid: 53ccd640-1539-42c2-b30e-3db6b08db6fc
+body: |2-
+  'coding-advice/orchestration.org' (commit eeb7bd7e9) now says to
+  serialize full runs only within one worktree. But 'tests/file_io.rs'
+  deletes and rewrites the fixed folder '/tmp/file_io_test', so two
+  worktrees' suites that reach that test at the same moment can break
+  each other. The other store tests are safe: their folders are per
+  process. Sure the folder is shared; the window is small; no user
+  sees it.

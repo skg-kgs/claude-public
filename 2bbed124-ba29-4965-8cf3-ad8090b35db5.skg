@@ -1,0 +1,6 @@
+title: The tool is fifteen small modules, one concern each.
+pid: 2bbed124-ba29-4965-8cf3-ad8090b35db5
+body: |2-
+  To change one command, an agent now reads one module of 100 to 1400
+  lines, not a 6800-line file: 'skg_for_ai.py' keeps 'main' and an
+  index naming the module of each command. Commits 598fa8c66 to 7b26bba0c.

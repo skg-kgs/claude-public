@@ -1,0 +1,6 @@
+title: A save under a restriction keeps or refuses its note merges in one named function.
+pid: da2d2dfb-a801-4886-9d54-6cc8d882286e
+body: |2-
+  When the user saves with some skgrepos hidden, a request to merge two
+  notes is dropped or refused if either is hidden; that rule is a
+  function now, beside its twin for ordinary writes. Commit b22b3b5c3.

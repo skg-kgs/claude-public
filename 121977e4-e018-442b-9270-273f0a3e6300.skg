@@ -1,0 +1,4 @@
+title: '"detach" may show where no save would detach'
+pid: 121977e4-e018-442b-9270-273f0a3e6300
+body: |2-
+  The line it cited moved, and the ID member now carries a claim.

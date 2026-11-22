@@ -1,0 +1,6 @@
+title: A graph update's identity check is six steps.
+pid: 92f2037e-d99f-46c4-bb37-997db0777d5b
+body: |2-
+  The check that no two notes claim one ID, that no note silently loses
+  an extra ID, and which notes must be reindexed, was one 132-line
+  function; it now calls a function per step. Commit 9d03b7902.

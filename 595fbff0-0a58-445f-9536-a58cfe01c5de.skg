@@ -1,0 +1,8 @@
+title: A save's answer, and a refused save's, are each sent by one function.
+pid: 595fbff0-0a58-445f-9536-a58cfe01c5de
+body: |2-
+  After a save, the server answers with a preview, one of five
+  confirmations, or the result. 'send_save_response' holds the order
+  in which it picks, and 'send_save_refusal' replaces four copies of
+  the refusal. A doc comment that sat above the wrong function moved.
+  Commit a40343164.

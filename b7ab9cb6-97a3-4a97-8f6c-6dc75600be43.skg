@@ -1,0 +1,7 @@
+title: A Rust test of node files writes in a folder of its own.
+pid: b7ab9cb6-97a3-4a97-8f6c-6dc75600be43
+body: |2-
+  The node-io test in 'tests/file_io.rs' wrote in the fixed folder
+  '/tmp/file_io_test', which suites run at once from separate worktrees
+  emptied under each other. It now writes in a fresh temporary folder;
+  what it checks is unchanged. Commit 71400b93f.

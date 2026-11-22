@@ -1,0 +1,10 @@
+title: No split changes behaviour
+pid: dca66464-7493-413d-ad05-ee9d50b5aa8d
+body: |2-
+  Every refusal a piece can make still returns from the function it
+  left, through an 'Err' or a '?'; the rebuild still writes its
+  telescope report and its log lines in the same order; every error
+  text is word for word. The Emacs pieces run in the caller's buffer
+  and move point in the old order; six buffers run through the old and
+  new code in batch Emacs gave the same answers. The AI reader's piece
+  reads only what its caller passes it.

@@ -1,0 +1,6 @@
+title: A Neovim test finds a buffer in one call.
+pid: db2cc82f-693f-4365-a20d-8723906cc829
+body: |2-
+  Sixteen loops over the open buffers became 'first_buffer_where', and
+  four identical copies of a search for the view showing a node became
+  'view_buffer_showing'. Commit dc0330c0b.

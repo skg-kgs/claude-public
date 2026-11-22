@@ -1,0 +1,6 @@
+title: '''graphnode_by_gnid'' no longer takes a config it ignored.'
+pid: d66ce1a6-07fc-4915-bb89-aaaa38b0df82
+body: |2-
+  The lookup of a node by its ID in the in-Rust graph took the config
+  and never read it; it and its eleven callers, four of them tests,
+  drop it. Done by the agent of 'server/serve/'. Commit 2d3bc7047.

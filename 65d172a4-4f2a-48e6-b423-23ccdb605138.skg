@@ -1,0 +1,6 @@
+title: Looking up what a save plan saves is written once, under names that say what it does.
+pid: 65d172a4-4f2a-48e6-b423-23ccdb605138
+body: |2-
+  Eleven local copies in six files became four shared helpers. One
+  copy named 'save_gnids' counted deletes too, unlike two others of
+  that name; it is now 'instruction_gnids'. Commit bf9dbe960.

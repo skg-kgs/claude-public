@@ -1,0 +1,6 @@
+title: '''server/lib.rs'' maps every module by what a user does.'
+pid: dd8f6fd4-d681-4618-a8f9-d29f031d5c78
+body: |2-
+  Its comment groups the modules into requests, data, drawing views,
+  saving, the diff view, and import and export, a phrase each; 'main.rs'
+  lists the subcommands it runs. Commit 218d20039.

@@ -1,0 +1,8 @@
+title: '? Merge the import''s two ways of reading a link''s file path.'
+pid: 025ba75f-3a4c-4ded-aec4-cda73e811d9a
+body: |2-
+  'server/import_md_and_org/resolve.rs' splits a link into path and
+  search twice, with small differences ('data:' links, and an Org
+  search with no file). Merging them saves an agent from learning both,
+  but may change which links the import asks a host mapping for. If
+  you say nothing, both stay.

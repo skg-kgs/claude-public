@@ -1,0 +1,8 @@
+title: Split the 340-line function at the heart of the save handler.
+pid: 58b62dd2-7e1b-4f40-b5aa-ab018c32435d
+body: |2-
+  'update_from_and_rerender_buffer_with_approvals_or_preview' checks
+  each confirmation at a fixed point. Extracting the steps in place is
+  safe and makes the function readable; the order of the checks still
+  matters, and making them independent of it (a problem Jeff deferred)
+  is a separate question. Work: half a day, mostly reading.

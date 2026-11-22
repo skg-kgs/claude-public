@@ -1,0 +1,6 @@
+title: Split the search's grouping of hits.
+pid: e9e7538a-c476-4981-9507-4414bb773ddf
+body: |2-
+  'group_matches_by_gnid' is still eighty lines; the score of one hit
+  (its coverage times its prominence) is a natural function. Safe.
+  Work: a quarter hour.

@@ -1,0 +1,6 @@
+title: An unattended agent must never wait on a person or end its turn early
+pid: ae3c646c-8362-473a-b873-cc450bcbac16
+body: |2-
+  A command needing a human's approval hangs it for good, and nobody
+  resumes a turn that ends, so the whole suite runs in the foreground.
+  A new headline of 'when-to-stop.org'.

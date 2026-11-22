@@ -1,0 +1,5 @@
+title: Save planning reads as its stages.
+pid: adf8f22a-3820-49d5-b2b5-858bafbc37ad
+body: |2-
+  The 233-line function in 'server/from_text.rs' is four helpers:
+  parse and validate, flag edits, clone skgrepo inputs. Commit 43282e4a2.

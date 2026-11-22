@@ -1,0 +1,5 @@
+title: '''NodeInstruction'' says its saved graphnode and its deleted ID.'
+pid: 53c7ed95-a4df-4725-8448-b08b5e08e608
+body: |2-
+  By the agent for 'server/types/' and 'server/dbs/', with a third
+  method, 'gnid'. Commit d33b79107.

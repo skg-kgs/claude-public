@@ -1,0 +1,6 @@
+title: A node read from the in-Rust graph becomes a full node one way.
+pid: 79239c00-fb7e-46f9-af2d-c6add9932129
+body: |2-
+  The in-Rust graph is the server's in-memory copy of the graph. Three
+  functions copied its node into the full node type field by field;
+  one conversion beside the node types replaces them. Commit 28eaa588d.

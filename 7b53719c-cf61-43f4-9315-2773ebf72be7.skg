@@ -1,0 +1,4 @@
+title: Repaired.
+pid: 7b53719c-cf61-43f4-9315-2773ebf72be7
+body: |2-
+  A quick run now counts toward giving up only if skg exited non-zero; a 'shutdown' or a plain kill exits 0 and is just rerun. Commit 86331aa08.

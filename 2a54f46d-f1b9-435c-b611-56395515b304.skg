@@ -1,0 +1,7 @@
+title: Drop a test's private copy of the node conversion.
+pid: 2a54f46d-f1b9-435c-b611-56395515b304
+body: |2-
+  'tests/mutation_gate.rs' keeps its own copy of the conversion from
+  an in-Rust graph node to a full node, which the server now has once.
+  Good: one fewer copy to keep in step. Safe, a test edit that checks
+  no less. Work: minutes.

@@ -1,0 +1,10 @@
+title: '? Split two more steps out of ''server/refresh/visit.rs'', now 953 lines.'
+pid: 4311952e-4561-4dde-a930-4507106bb79c
+body: |2-
+  Fulfilling the view requests (about 160 lines) and drawing what the
+  goal names that no headline shows (about 230) are the next seams; each
+  would make a file an agent could read alone. Safe as code, a move; but
+  notes behind 'docs/' name 'visit.rs' as the home of four of their
+  functions, and must change in the same commit, as they did for the two
+  steps moved. Whether an agent may edit those notes is the
+  coordinator's call; if no one says, it stays left. Work: an hour.

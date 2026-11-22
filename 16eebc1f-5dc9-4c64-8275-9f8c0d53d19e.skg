@@ -1,0 +1,8 @@
+title: An agent changing one command finds and runs its tests alone.
+pid: 16eebc1f-5dc9-4c64-8275-9f8c0d53d19e
+body: |2-
+  The 4200-line test file is now a short entry and, in 'tests/', one
+  module per group of checks (one per scratch server, one needing no
+  server) beside a shared harness; naming a group, as in
+  'test_skg_for_ai.py daemon_checks', runs it alone in seconds. The
+  same 138 checks run in the same order. Commits bd0c61dd8 and 1437a08b0.

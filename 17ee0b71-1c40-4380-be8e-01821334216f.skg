@@ -1,0 +1,8 @@
+title: A save's confirmations and refusals are steps with names.
+pid: 17ee0b71-1c40-4380-be8e-01821334216f
+body: |2-
+  The save request's central function was 333 lines. The refusal of
+  restore requests under a restriction, the restore, the question of
+  where to delete hidden records, the question about stranded
+  relationships, the refusal of conflicting dirty views and the
+  narrowed lock are now functions; it is 247 lines. Commit 6fffd8ca1.

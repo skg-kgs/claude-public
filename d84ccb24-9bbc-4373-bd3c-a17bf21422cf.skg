@@ -1,0 +1,7 @@
+title: Split the rest of 'apply_sticky_relRepos_in_graph_with_prospective_homes', 140 lines.
+pid: d84ccb24-9bbc-4373-bd3c-a17bf21422cf
+body: |2-
+  Its contains, forks and hides parts share its closures, which would
+  become a small struct first. The checks of an explicit relRepo for
+  relations and for aliases differ in their words to the user, which a
+  shared check must keep letter for letter. Safe with care; an hour.

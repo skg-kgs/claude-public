@@ -1,0 +1,5 @@
+title: 'rust-field-tags: alive.'
+pid: d73715f5-ad83-4e01-b4bf-7bc91e626fa6
+body: |2-
+  Tags Rust struct fields and enum variants for Emacs;
+  'bash/etags-rebuild.sh' builds and runs it.

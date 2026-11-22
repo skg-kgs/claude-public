@@ -1,0 +1,6 @@
+title: Removing response handlers is one function, in 'skg-state.el'.
+pid: f6a1c69a-742d-4828-bd7d-a9d0d28b32ae
+body: |2-
+  'skg--unregister-response-handlers' sits beside the registration it
+  undoes; three files that each had a loop of their own call it.
+  Commit 4758bb8da.

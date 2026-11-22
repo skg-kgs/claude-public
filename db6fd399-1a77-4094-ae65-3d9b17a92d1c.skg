@@ -1,0 +1,7 @@
+title: The relationship a headline stands for under its parent has a function of its own.
+pid: db6fd399-1a77-4094-ae65-3d9b17a92d1c
+body: |2-
+  'relationship_member_stands_for' says which note records the
+  relationship a headline's position implies. It was worked out inside
+  'set_relRepo', which decides whether a headline shows that this
+  relationship is stored in an unusual skgrepo. Commit 42e865e29.

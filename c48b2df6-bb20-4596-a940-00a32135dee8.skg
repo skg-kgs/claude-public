@@ -1,0 +1,6 @@
+title: The import's preview and its approval share one check.
+pid: c48b2df6-bb20-4596-a940-00a32135dee8
+body: |2-
+  Both check that the files on disk match the graph in memory and that
+  no existing export already claims a new file's path; one function now
+  holds that check. Commit 9cdb424b9.

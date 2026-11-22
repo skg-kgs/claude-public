@@ -1,0 +1,4 @@
+title: Folders may still drop a member whose node is missing
+pid: 6f516900-04d9-4252-9486-24281e334111
+body: |2-
+  New accessors keep raw IDs beside old ones; which folders use which was not traced.

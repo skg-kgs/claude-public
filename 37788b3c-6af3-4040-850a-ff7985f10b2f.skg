@@ -1,0 +1,8 @@
+title: Back up and restore the tests' note files with two shared helpers.
+pid: 37788b3c-6af3-4040-850a-ff7985f10b2f
+body: |2-
+  Fifteen 'run-test.sh' each write their own pair of functions that
+  save a test's '.skg' files aside and put them back. Two helpers would
+  make each a line. Safe if each script's variant is kept (some delete
+  a file that had no backup, some do not); check the fixtures are clean
+  after each run. An hour or two.

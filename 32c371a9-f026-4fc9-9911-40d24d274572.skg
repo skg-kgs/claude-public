@@ -1,0 +1,7 @@
+title: Let the text search use the shared overPrivateText registration.
+pid: 32c371a9-f026-4fc9-9911-40d24d274572
+body: |2-
+  Not worth doing: its hand-written removals now use the shared
+  function (see "done"), and the shared registration does not fit it,
+  since its answer is 'include' or 'exclude', not approved IDs, and its
+  prompt's buttons are its own. Leave it.

@@ -1,0 +1,7 @@
+title: The AI reader's tests, run alone in a worktree, take the worktree's own port too.
+pid: 03e02c0f-7431-4d75-bc90-0604690c126b
+body: |2-
+  Before, only the whole-suite script derived a worktree's port; run by
+  themselves, the AI reader's tests still took 1793 and could collide
+  with another worktree's. They now ask the same function. The main
+  checkout keeps 1793. Commit d17f7cc79.

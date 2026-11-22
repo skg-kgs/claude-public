@@ -1,0 +1,6 @@
+title: Filling in a saved note from the graph treats new and existing notes in two functions.
+pid: 06632108-0d73-4eb5-af7f-d9c5c6ddaf2b
+body: |2-
+  What the buffer leaves out of a saved note comes from the graph; a
+  note the graph lacks and one it has are now a function each, and the
+  caller fell from 82 lines to 22. Commit 6707d4f4b.

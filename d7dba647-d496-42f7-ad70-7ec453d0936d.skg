@@ -1,0 +1,13 @@
+title: The handler-removal helpers rely on every type they name being one-shot
+pid: d7dba647-d496-42f7-ad70-7ec453d0936d
+body: |2-
+  This is fragile, not wrong today. The helpers are
+  'skg--unregister-response-handlers' in Emacs and
+  'unregister_response_handlers' in Neovim, from 4758bb8da and
+  13a4f805e; the save endings and the overPrivateText retries were
+  built on them. The old copies lowered the pending-request count for
+  any handler they removed. The new ones lower it only for a handler
+  registered one-shot. Every type they are given today is one-shot, so
+  nothing changes. If a type is ever registered otherwise, the count
+  will stay high and the next request may hang. Sure it is not a bug
+  today.

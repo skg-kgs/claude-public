@@ -1,0 +1,12 @@
+title: the Rust tests, 'tests/' and 'server/test_utils.rs'
+pid: 4541450d-9e91-4370-9618-93586fbf6977
+body: |2-
+  The Rust test code: the files the grouped test binaries declare,
+  the unit tests in 'tests/unit/', the helpers in 'tests/shared/' and
+  'server/test_utils.rs'. An agent changing the server reads these
+  tests and writes new ones by copying old ones, so the work made a
+  test shorter to read and cheaper to copy. No test checks less or
+  other than before, no fixture changed, and the whole suite passed.
+contains:
+- 2f5850b5-93c0-44b6-bef2-1dd0546eeff8
+- 4bb5708a-3fdf-4090-822b-0c90fdaaa284

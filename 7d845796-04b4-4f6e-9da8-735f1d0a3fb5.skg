@@ -1,0 +1,6 @@
+title: The relRepo gesture's helpers moved beside the command that drives them.
+pid: 7d845796-04b4-4f6e-9da8-735f1d0a3fb5
+body: |2-
+  About 500 lines (the relRepo menu, the relationship at a line, the
+  recursive gesture) left 'metadata.lua' for 'relRepo_info.lua'.
+  'metadata.lua' fell from 2012 lines to about 1500. Commit 0ca77b029.

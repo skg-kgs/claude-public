@@ -1,0 +1,8 @@
+title: '? Let one function parse a ''.skg'' file read from git.'
+pid: b219619b-2428-4f3b-86a4-1fd40611e760
+body: |2-
+  Two do, with different rules: one checks the note's ID against the
+  file's name and fails, the other does not check and skips the file.
+  One would save an agent from learning both, but unifying them
+  changes what the title lookup finds for a misnamed file. If you say
+  nothing, both stay.

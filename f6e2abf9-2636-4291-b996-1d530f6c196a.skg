@@ -1,0 +1,7 @@
+title: Read a request's other fields through a shared helper.
+pid: f6e2abf9-2636-4291-b996-1d530f6c196a
+body: |2-
+  About fifteen handlers walk the request's s-expression by hand, each
+  its own way. A reader in 'server/serve/util.rs' that returns one
+  field's whole form could serve most of them; their refusal texts must
+  stay word for word. Safe; a small gain; an hour.

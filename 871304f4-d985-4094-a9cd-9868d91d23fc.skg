@@ -1,0 +1,9 @@
+title: The pacer's test waits long enough under load, and says at once when the pacer misbehaves.
+pid: 871304f4-d985-4094-a9cd-9868d91d23fc
+body: |2-
+  'tools/team/test_pacer.py' waited at most 15 seconds; at the low
+  priority the suite gives it, with every core busy, one of its tests
+  needs 18. It now waits up to two minutes. Its other timeouts came from
+  a real race in the pacer, now in 'TODO/problems.org' and below under
+  "left"; the test now fails at once, with the pacer's log, when it
+  meets it. Commit 19bc30f0d.

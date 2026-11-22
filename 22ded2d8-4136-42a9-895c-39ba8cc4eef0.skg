@@ -1,0 +1,4 @@
+title: The editable-view budget tests save under a view limit in one call.
+pid: 22ded2d8-4136-42a9-895c-39ba8cc4eef0
+body: |2-
+  Ten eight-line blocks became one call each. Commit ca2a2fbcb.

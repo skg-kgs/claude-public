@@ -1,0 +1,6 @@
+title: 'emit-herald-rules: alive.'
+pid: 9983250c-049d-447c-b0f3-cd90d9c2321e
+body: |2-
+  Prints the herald rule table, to regenerate the clients' test fixture
+  'tests/shared/herald-rules.sexp'; a unit test's failure message says
+  to run it. A binary.

@@ -1,0 +1,4 @@
+title: Neovim's repo move may still drift from Emacs's
+pid: 0fa738fd-6c41-4bc7-86e3-b526f8cf6dc5
+body: |2-
+  Both now skip write-protected headlines; the policy tables are copied.

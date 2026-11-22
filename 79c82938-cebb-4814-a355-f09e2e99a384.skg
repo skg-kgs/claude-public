@@ -1,0 +1,11 @@
+title: the telescope, the text search, 'server/main.rs' and the rest of 'server/'
+pid: 79c82938-cebb-4814-a355-f09e2e99a384
+body: |2-
+  The code that composes a note from its sections in several
+  skgrepos ('server/telescope/'), reloads files changed on disk
+  ('server/repo_watch/'), answers a text search, and starts the server
+  ('server/main.rs'), plus the top-level files of 'server/' no other
+  part claims. Nothing a client receives changed by a byte.
+contains:
+- 8c9b0d11-3445-4ab0-a69c-e152c68f0980
+- ca9932f9-3691-46ba-998f-936f093b075d

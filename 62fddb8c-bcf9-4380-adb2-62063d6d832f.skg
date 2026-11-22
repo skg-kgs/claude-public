@@ -1,0 +1,10 @@
+title: the diff view and the git layer, 'server/diff_view/', 'server/git_ops/' and 'server/graph_straddle/'
+pid: 62fddb8c-bcf9-4380-adb2-62063d6d832f
+body: |2-
+  The server side of the diff view (the view of every change since
+  the last git-commit), the code that reads and commits git, and the
+  graph straddle, the pair of graphs (as committed, and as now) that
+  the diff view compares. Nothing a user or a client sees changed.
+contains:
+- a6e5aa77-18b9-4d1c-856f-b10597ea936a
+- b8509ad6-cb93-4d37-8de5-06d3385b6e5a

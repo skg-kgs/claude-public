@@ -1,0 +1,7 @@
+title: The save request's central function names four more steps.
+pid: 6a53a173-7ae2-464e-a789-bfe5aa54a9c0
+body: |2-
+  The check of a buffer the connection does not hold, the refusal of
+  a stale write, the fork question and the order of the warnings the
+  user reads are functions now, each where its code stood; the function
+  is 220 lines. Commit ca3b92acf.

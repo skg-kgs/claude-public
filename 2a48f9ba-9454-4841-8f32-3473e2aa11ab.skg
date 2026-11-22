@@ -1,0 +1,5 @@
+title: '? Delete introspect/skg_filenames_match_pids.rs, or fix it.'
+pid: 2a48f9ba-9454-4841-8f32-3473e2aa11ab
+body: |2-
+  Checks that each '.skg' file is named by its ID, but reads a key no
+  file has, so it finds nothing ('TODO/problems.org'). A binary.

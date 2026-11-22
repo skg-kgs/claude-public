@@ -1,0 +1,13 @@
+title: the AI team's scripts and the other tools, 'tools/' but 'tools/skg-for-ai/'
+pid: e319130f-b16b-48a1-a184-9a58e527b242
+body: |2-
+  The scripts that run Claude's team ('tools/team/': the pacer, which
+  starts Claude's unattended sessions; 'specialist.sh', which runs the
+  specialists' servers; the check of Jeff's files; the spending
+  account) and their tests, and every other tool in 'tools/'. Nothing
+  the pacer does or prints changed; the other tools were read, not
+  changed, but two were given a header.
+contains:
+- 62ba7bfb-b837-4d66-96ed-ab7150e014c7
+- 6ef2b315-26e5-4572-a2e8-066d1b075dec
+- be4e1e77-da6f-4f21-bba3-85c82e47edc2

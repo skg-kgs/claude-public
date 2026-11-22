@@ -1,0 +1,6 @@
+title: An Emacs test arms its timeout in one call.
+pid: 797da675-f6e6-4cf2-9ccd-6a87b7f49129
+body: |2-
+  23 copies of the timer that fails a hung test, naming its last phase,
+  became 'skg-test-arm-timeout', the twin of the Neovim one. The
+  timeouts are unchanged. Commit 47845fb12.

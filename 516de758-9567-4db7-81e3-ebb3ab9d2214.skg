@@ -1,0 +1,32 @@
+title: the server's longest functions, measured
+pid: 516de758-9567-4db7-81e3-ebb3ab9d2214
+body: |2-
+  The other parts were chosen by place; this one by length. A script
+  measured every function in 'server/', tests left out, and the twenty
+  longest were read: eleven are long because they run steps in
+  sequence or treat two cases, nine because they are one table or one
+  match, which reads best whole. Six of the first kind were split: each
+  piece is a function named for what it does, called where its code
+  stood, so nothing runs in another order and no message changes. The
+  list, with each function's length and verdict, is
+  'TODO/refactor-for-dev/server-longest-functions.org'. The whole suite
+  passed.
+  A second round measured again and split four more the same way, then
+  measured the Emacs and Neovim clients and split two there, each in
+  both clients at once. The whole suite passed again.
+  A third round measured all three again, and the AI reader
+  ('tools/skg-for-ai/') for the first time, and split six more: four in
+  the server, one in Emacs, one in the AI reader. Each piece either
+  computes without side effects or is a block moved whole to where it is
+  now called, so no message, log line or step moved. The whole suite
+  passed.
+  A fourth round read every function the third had measured but not
+  read, and some just below them, and split six more, all in the
+  server; nothing in the clients or the AI reader still had a stage
+  long enough to be worth naming. The whole suite passed.
+contains:
+- 808f6c2b-6d8a-423c-8709-0f47309bd3e8
+- 52b4a905-e167-4075-a364-ff728c80b4ec
+- 1e4f1560-5d05-49bb-9f74-025c4e104be8
+- 5f270eb9-c5ee-46de-a680-ef60e351066d
+- e54891d3-80d1-47bf-b215-9cc83c62ed87

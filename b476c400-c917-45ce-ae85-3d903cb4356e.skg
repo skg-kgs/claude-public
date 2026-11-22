@@ -1,0 +1,8 @@
+title: Integration tests print a little more, which nothing reads
+pid: b476c400-c917-45ce-ae85-3d903cb4356e
+body: |2-
+  Eight integration tests' 'run-test.sh' now print one more blank
+  line, and fourteen Emacs tests print "Using test port: N" (commits
+  6abdfc2b6 and 9f8d11b5d). 'bash/all-tests.sh' judges these tests by
+  exit status alone, and the two that record messages clear the
+  record before checking it. Sure; cosmetic.

@@ -1,0 +1,6 @@
+title: '? Delete elisp-to-caller-order and find_untyped_lets.rs, or name them in the formatting advice.'
+pid: d2ca17cb-1f80-4b0c-8cf8-34d5a9f6c169
+body: |2-
+  They check two rules of 'coding-advice/formatting.org' (callers before
+  callees; every 'let' typed), but nothing names them, and neither has
+  changed since January.

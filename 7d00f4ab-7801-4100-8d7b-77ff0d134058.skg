@@ -1,0 +1,9 @@
+title: what an agent here must know
+pid: 7d00f4ab-7801-4100-8d7b-77ff0d134058
+body: |2-
+  The ':Skg*' commands find their functions by module and function
+  name in 'keymaps.lua', so moving a command's function means editing
+  that table; 'tests/nvim/keymaps_spec.lua' fails if an entry no
+  longer resolves. Never use 'git stash' in a worktree: the stash is
+  shared and holds Jeff's old entries. 'nvim/README.org', "Where
+  things live", is the map of the modules.

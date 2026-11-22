@@ -1,0 +1,19 @@
+title: 17 entries left the list, each with its evidence
+pid: 9bb411d4-22f2-4e64-9e52-05c0eed64664
+body: |2-
+  Each went to 'TODO/DONE/problems.org' with a line saying what showed
+  it fixed or moot.
+  - Eight named code that is gone: the old git diff view (three
+    entries, two of them flaky tests), the diff report, the parent kind
+    and birth that the redraw no longer has, the old path and ancestry
+    functions, a repair warning, and a column of herald glyphs.
+  - Five were fixed by a commit found for each: the import test's
+    fixture, the start script's kills (now scoped to one config), the
+    save's lock (narrowed to the views it redraws), a save that dropped
+    an unknown member, and an ignored config argument.
+  - Three said one thing, that the logs grow without end; one log per
+    start and one folder per server run ended it.
+  - One, about the Windows starter scripts, was resolved by the commit
+    that filed it.
+  The config-argument entry was half fixed; its other half stays as its
+  own entry, about 'tests/mutation_gate.rs'.

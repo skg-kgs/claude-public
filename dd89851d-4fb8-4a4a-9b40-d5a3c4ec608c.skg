@@ -1,0 +1,4 @@
+title: Repo moves may still do graph logic in the client
+pid: dd89851d-4fb8-4a4a-9b40-d5a3c4ec608c
+body: |2-
+  The client part looks gone (0fcd22704); the server gap was not checked.

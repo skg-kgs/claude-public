@@ -1,0 +1,7 @@
+title: skg's 'main' only picks a subcommand or the server.
+pid: cc2cd624-fc07-4a54-89a9-c0b90bc3bf6f
+body: |2-
+  The 200-line 'main' also started the server; 'run_server' does that
+  now, and the config check and two blocks of the start are named
+  functions. The default config path, written four times, is one
+  constant. Commit 2ef871e22.

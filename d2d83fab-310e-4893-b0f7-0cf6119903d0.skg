@@ -1,0 +1,7 @@
+title: Writing a note's files refuses foreign sections, then lists writes and deletions, in three steps.
+pid: d2d83fab-310e-4893-b0f7-0cf6119903d0
+body: |2-
+  Before a save writes a note's files, it refuses any part bound for a
+  skgrepo the user does not own, then lists the files to write and the
+  stale ones to delete; each is a function, and 79 lines became 41.
+  Commit e3179bca5.

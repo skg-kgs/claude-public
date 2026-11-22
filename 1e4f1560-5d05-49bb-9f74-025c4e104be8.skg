@@ -1,0 +1,13 @@
+title: the clients, measured the same way
+pid: 1e4f1560-5d05-49bb-9f74-025c4e104be8
+body: |2-
+  Every function of the Emacs client ('elisp/') and the Neovim client
+  ('nvim/') was measured too. The two longest in Emacs are long by their
+  docstrings, which explain the herald rule grammar; the reload command
+  is long but is the reload machinery itself, which a test guards. Of the
+  rest, the two longest real sequences were split, in both clients at
+  once so the twins still match. The measured lists are in
+  'TODO/refactor-for-dev/server-longest-functions.org'.
+contains:
+- 0b0dd1f5-db6b-4f5a-91a1-035ee21598f6
+- 361cd5c8-d0d9-4a52-8025-0b004312a208

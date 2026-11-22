@@ -1,0 +1,6 @@
+title: 'top-contents and top-contentward-descendants: alive.'
+pid: a95be4f7-2af0-4e92-b652-23dbaf3274c1
+body: |2-
+  Print the notes with the most contents, or the most descendants,
+  from the '.skg' files. Nothing runs them, but they were kept compiling
+  through every change to the code, today's included. Binaries.

@@ -1,0 +1,12 @@
+title: '? Bundle a save''s five retry answers into one value.'
+pid: 9bdb029c-4ddd-4ab2-939e-7c181f256684
+body: |2-
+  Good: 'skg-request-save-buffer' and some eight functions pass
+  APPROVED-FORKS, FORK-SKGREPOS, APPROVED-HOIST-PIDS,
+  STRANDEDS-REVIEW and DELETE-FROM by position, each handler passing
+  four of them on; adding a sixth answer means touching all of them.
+  Not completely safe: it changes the optional arguments of an
+  interactive command, which an init file could call, and the tests
+  assert the positions, so they change by more than a rename. Work:
+  half a day of an agent. Left until you say yes; if you say
+  nothing, it stays left.

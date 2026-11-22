@@ -1,0 +1,12 @@
+title: third review
+pid: 343149dc-8e07-4e6f-8617-3be7c62044ae
+body: |2-
+  A third independent review, of the 14 commits merged after the
+  second, from 9d03b7902 to c04d79ce1. Twelve split a long function
+  into named pieces, nine in the server and three in the Emacs and
+  Neovim clients; two are plans. It found no behaviour change. Nothing
+  was fixed. 'TODO/refactor-for-dev/review.org' in the code repo says
+  the same, and why each kind of slip is absent.
+contains:
+- 18055dc1-8858-430b-aeda-31eaf1ba7f04
+- 51d7adda-de5e-4843-8d8f-0cdc596d2bda

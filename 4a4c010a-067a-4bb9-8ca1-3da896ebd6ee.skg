@@ -1,0 +1,6 @@
+title: Check that the pacer's wake prompt is what the spending account looks for.
+pid: 4a4c010a-067a-4bb9-8ca1-3da896ebd6ee
+body: |2-
+  'spending_account.py' tells which sessions the pacer started by the
+  start of the pacer's prompt, which it copies into a constant; nothing
+  checks the copy against 'pacer.sh'. A few lines of test; safe.

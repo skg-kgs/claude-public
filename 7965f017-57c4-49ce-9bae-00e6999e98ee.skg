@@ -1,0 +1,10 @@
+title: the test harness and the scripts of 'bash/'
+pid: 7965f017-57c4-49ce-9bae-00e6999e98ee
+body: |2-
+  The scripts that run the tests ('bash/all-tests.sh' and its
+  helpers), the integration tests' shared harness, and the Rust tests'
+  support code. What a test checks did not change, nor did anything a
+  user of skg sees.
+contains:
+- a4813e10-455f-4522-a9e9-728568661642
+- 75d2c00d-9415-475c-b74b-81286b2f712d

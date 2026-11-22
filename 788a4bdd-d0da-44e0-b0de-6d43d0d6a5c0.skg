@@ -1,0 +1,5 @@
+title: An overPrivateText confirmation's prompt and retry are shared.
+pid: 788a4bdd-d0da-44e0-b0de-6d43d0d6a5c0
+body: |2-
+  Used by the export to org, the single-root content view and the
+  title lookup. Commit 62c9e1929.

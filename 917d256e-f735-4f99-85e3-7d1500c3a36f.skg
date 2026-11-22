@@ -1,0 +1,6 @@
+title: The shutdown handler exits the process itself.
+pid: 917d256e-f735-4f99-85e3-7d1500c3a36f
+body: |2-
+  A helper called 'cleanup_and_shutdown' cleaned nothing up and ignored
+  its argument; its two lines joined the shutdown handler. Commit
+  e0a0a9d51.

@@ -1,0 +1,6 @@
+title: 'bench-prominence-inmemory: alive, but its default config is gone.'
+pid: 2a2361dc-528b-49b8-89b4-67da0ec3c603
+body: |2-
+  Times computing prominence from the '.skg' files alone. Kept
+  compiling like the two above; when given no config it reads
+  'data/real/', which no longer exists ('TODO/problems.org'). A binary.

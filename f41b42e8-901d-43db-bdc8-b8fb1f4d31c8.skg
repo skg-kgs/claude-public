@@ -1,0 +1,19 @@
+title: covered
+pid: f41b42e8-901d-43db-bdc8-b8fb1f4d31c8
+body: |2-
+  Read closely, with nothing more to report: the three repairs of the
+  first review's findings (b59a9f73b, 79b65d7b1, 86331aa08); the
+  server's logic commits (search hits as named types, the foreign
+  check, the relation list, the title and body selection); the
+  clients' merges of copies, and the Neovim handler removals, each of
+  whose handler types lowers the pending count exactly where the old
+  code did; the advice. Two helpers reviewed every test edit: the
+  Rust sub-test rewrites expanded back into the old code by script
+  matched it file for file, and the integration tests' helpers match
+  the blocks they replaced in config, port, timeout, message and exit
+  status. By machine: the Emacs file splits and the server's
+  'commit_choice.rs' move are pure moves; the AI reader's test split
+  and three module splits keep every function's syntax tree, run the
+  same checks in the same order, and leave no name unresolved. Not
+  read: the plans and problems commits, which are documents. Nothing
+  was built; the AI reader's tests ran for the merge.

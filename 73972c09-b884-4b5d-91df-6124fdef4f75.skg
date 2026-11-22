@@ -1,0 +1,8 @@
+title: The test summary's Emacs and Neovim FAIL lines gain a space
+pid: 73972c09-b884-4b5d-91df-6124fdef4f75
+body: |2-
+  Line 338 of 'bash/all-tests.sh' now pads with "printf '%-14s'" and a
+  space, since commit 7a21540ac. On a failed run, the terminal summary's
+  "Emacs tests" and "Neovim tests" FAIL lines now have one more space
+  before "(see"; 'ALL.org' is the same byte for byte. The commit's
+  message says so. Sure; cosmetic.

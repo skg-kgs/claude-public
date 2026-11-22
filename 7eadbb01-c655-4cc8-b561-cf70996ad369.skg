@@ -1,0 +1,6 @@
+title: A save error's two texts are in one file.
+pid: 7eadbb01-c655-4cc8-b561-cf70996ad369
+body: |2-
+  Each refusal of a save has a one-line text and the Org message the
+  editor shows; the second moved beside the first, into
+  'server/types/errors.rs'. Commit f8887ec4d.

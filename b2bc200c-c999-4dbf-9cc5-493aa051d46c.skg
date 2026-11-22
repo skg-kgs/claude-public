@@ -1,0 +1,9 @@
+title: the AI agents' client, 'tools/skg-for-ai/'
+pid: b2bc200c-c999-4dbf-9cc5-493aa051d46c
+body: |2-
+  'skg_for_ai.py', the entry, and the modules beside it (about 7000
+  lines in all), its tests and its README. Everything it prints or
+  writes stayed byte for byte.
+contains:
+- b85ea21c-3e4e-4bf1-9e32-f30f77edfd54
+- 5f60832d-fa80-4846-a895-d1c30375ff66

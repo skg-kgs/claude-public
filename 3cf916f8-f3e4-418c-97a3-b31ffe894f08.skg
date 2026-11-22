@@ -1,0 +1,7 @@
+title: The save's confirmation handlers have a file of their own.
+pid: 3cf916f8-f3e4-418c-97a3-b31ffe894f08
+body: |2-
+  'elisp/skg-request-save/skg-save-confirmations.el' holds the fork,
+  delete-from, strandeds, hoist and text-release handlers, moved
+  unchanged. 'skg-request-save.el' fell from 1555 lines to 942.
+  Commit fbde7474d.

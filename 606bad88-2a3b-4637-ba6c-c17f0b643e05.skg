@@ -1,0 +1,5 @@
+title: 'trim-node-bodies: a migration Jeff still runs.'
+pid: 606bad88-2a3b-4637-ba6c-c17f0b643e05
+body: |2-
+  Gives a node without a body no body at all, in a folder of '.skg'
+  files. A script of Jeff's in 'data/bash/' runs it. A binary.

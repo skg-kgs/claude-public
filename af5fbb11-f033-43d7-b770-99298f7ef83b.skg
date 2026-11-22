@@ -1,0 +1,5 @@
+title: The server's start names its busy-signal thread and its file watcher.
+pid: af5fbb11-f033-43d7-b770-99298f7ef83b
+body: |2-
+  Two blocks of the start are named functions, called at the same
+  point of the one visible sequence. Commit 350d53bbb.

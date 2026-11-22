@@ -1,0 +1,11 @@
+title: Move detach, attach and the pending detachment out of 'metadata.lua'.
+pid: c99a46d6-8387-487a-a62f-26079e507a77
+body: |2-
+  Good: the code saying when a child leaves its parent's list at the
+  next save (some 250 lines, which the heralds also read) would be in
+  one module, as the change facts now are. Safe, a move: two command
+  entries follow it, and the new test checks them; the heralds must
+  load the new module late, as they load 'metadata.lua'. Work: an
+  hour. The skgrepo moves ('set_repo' and its helpers, about 140
+  lines) are a second seam of the same kind. Split Emacs's
+  'skg-metadata.el' along the same seams in the same pass.

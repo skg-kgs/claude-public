@@ -1,0 +1,8 @@
+title: A search hit's parts are named.
+pid: 87519c40-f233-4efb-8b08-f313014ca517
+body: |2-
+  'MatchGroups' in the text search mapped each note to unnamed tuples,
+  read as '.0', '.1' and '(s, _)'; a 'MatchGroup' of 'SearchMatch'es
+  says which part is the skgrepo, the score and the matched text. The
+  four tests that build one follow the type. Done by the agent of all
+  of 'server/'. Commit 72fd02b87.

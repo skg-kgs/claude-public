@@ -1,0 +1,11 @@
+title: 'module headers: finding code from the module tree'
+pid: c84f3d79-4c1f-485c-8e8a-f8d2b44346b4
+body: |2-
+  Every module of the server now opens with a short comment saying what
+  it is for, what it owns, its main functions by name, and where what
+  it does not do lives; each parent lists its children. An agent reads
+  'server/lib.rs', then one module's comment, and is at the right file.
+  Only comments changed.
+contains:
+- 4c1841ed-b429-4321-b35c-33f43a2f65aa
+- a42ff861-7e31-48e3-b650-cb0d6526077a

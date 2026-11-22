@@ -1,0 +1,5 @@
+title: Every way a save can end goes through one function.
+pid: 32d88595-3e92-400f-af5c-3a8fc284c39a
+body: |2-
+  'save.end_save_stream' replaces seven copies of the same handler
+  removal, pending-count balancing and unlock. Commit 5689bce9e.

@@ -1,0 +1,6 @@
+title: Preparing a save names what both of its phases leave.
+pid: a22fb95c-fb40-4bf0-a94f-749e56979688
+body: |2-
+  The graph a save will leave, the notes it saves and affects (which the
+  telescope check reads) and every ID it will write are three functions
+  that compute without side effects; 95 lines became 83. Commit e85ee6aea.

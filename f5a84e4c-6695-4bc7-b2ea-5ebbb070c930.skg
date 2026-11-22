@@ -1,0 +1,9 @@
+title: Move the diff view's predicates out of 'metadata.lua'.
+pid: f5a84e4c-6695-4bc7-b2ea-5ebbb070c930
+body: |2-
+  Done in part: what a headline's '(diff ...)' part says changed, and
+  whether it is processed, is read in 'change_facts.lua' (commit
+  72f5a62ab); the diff view's two restore commands and where a
+  restoreRel may stand are 'restore_requests.lua' (commit 3f2b3dcc6).
+  'metadata.lua' fell from about 1500 lines to 1250. The pending
+  detachment stayed; see "left".

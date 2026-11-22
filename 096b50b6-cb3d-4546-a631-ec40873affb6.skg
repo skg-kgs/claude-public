@@ -1,0 +1,4 @@
+title: An ordinary save's apply step no longer claims to return a search index.
+pid: 096b50b6-cb3d-4546-a631-ec40873affb6
+body: |2-
+  It never rebuilt one; the comments said it could. Commit 2a48c5c48.

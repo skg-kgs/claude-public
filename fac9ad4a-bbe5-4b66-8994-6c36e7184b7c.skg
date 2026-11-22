@@ -1,0 +1,7 @@
+title: An agent finds code by reading headers before grepping
+pid: fac9ad4a-bbe5-4b66-8994-6c36e7184b7c
+body: |2-
+  Every module and client file opens with a header, and an index file
+  lists them, so two or three short reads reach the right file; whoever
+  moves, splits or adds a file keeps those true. In 'to-save-tokens.org',
+  "Read from narrow to broad".

@@ -1,0 +1,7 @@
+title: A behaviour-preserving change keeps what the tests do not check
+pid: 27e2b246-1ebd-4432-a784-bb711c7a539b
+body: |2-
+  Log lines and their targets, error and warning text, exit statuses,
+  and running under 'python3 -I'; copies are diffed before they are
+  merged, since near-duplicates differ in exactly these. A new headline
+  of 'ai-agents.org'.

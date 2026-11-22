@@ -1,0 +1,4 @@
+title: A delete request may still be dropped silently
+pid: e2c2904e-160e-48d3-991a-480f7c70f47e
+body: |2-
+  The code and the "subscribee" it named are gone; not tested.

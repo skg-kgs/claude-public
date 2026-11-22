@@ -1,0 +1,39 @@
+title: covered
+pid: 400f5b19-6771-4014-a867-6165f72861ee
+body: |2-
+  Read closely, all of them, with nothing to report beyond the above:
+  - the Rust server's logic commits, 38 of them, from 43282e4a2 to
+    34e6342c7, among them every "one function where copies were"
+    merge;
+  - d2db709d5 and its repair 564211acb, which restores the dropped
+    warning with the same words and conditions;
+  - the Emacs and Neovim logic commits;
+  - the Python client's logic commits b1eca926c, 3e89f9696, 025551b78
+    and d05947c29;
+  - the bash and team-tool commits;
+  - every test edit, in all six Rust test commits and in the test
+    parts of the server commits.
+  The test reviewer found no assertion lost or weakened.
+  Checked by machine as pure moves, comparing the lines each commit
+  removed with those it added:
+  - 'server/' moves 85ade849d, a9aa46e4b, f8887ec4d, 6f5c4af38,
+    9a86a072f, 1ed144f85, a2f07474b and 1e8578f81;
+  - the Emacs and Neovim moves;
+  - the sixteen commits of the Python split (by syntax tree; the one
+    global, 'RUNNING_DAEMON', is read live).
+  Checked to change comments only: the module-header commits and the
+  Neovim header pass, 60c43a2ae. No comment there feeds a help text:
+  the server uses no 'clap', and the Python client's argparse reads no
+  '__doc__'.
+  The two fixes that were not refactors are sound:
+  - 725612186: the pacer now names its session's own process, reading
+    '$BASHPID' outside '$( )'.
+  - 71ae55542: 'stop-servers.sh' compares field 22 of
+    '/proc/PID/stat', read at the start, with the same field read now.
+    A start from before that commit is refused once, as its message
+    says.
+  Sampled only: 0e95e083c, 2d3bc7047 and 6d4f52d41, which rename or
+  drop an ignored argument. Not reached: nothing. The plans and
+  problems commits were not read,
+  since they are documents. Nothing was built or run but scratch
+  copies of the Python client.

@@ -1,0 +1,8 @@
+title: Read the long client functions not yet read.
+pid: b109ecb2-0130-48a4-928e-05035d534e8f
+body: |2-
+  Sending an import, the fork question's buffer, opening a plain diff
+  and setting up a view's buffer are each 58 to 66 lines and were not
+  read for seams. Finding which note a relRepo gesture applies to was
+  read in the fourth round: a run of checks and one choice, not worth
+  splitting.

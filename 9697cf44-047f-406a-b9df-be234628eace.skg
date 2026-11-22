@@ -1,0 +1,7 @@
+title: Move the view-replacing helpers out of 'save.lua'.
+pid: 9697cf44-047f-406a-b9df-be234628eace
+body: |2-
+  Done: redrawing a whole view while keeping each window's cursor and
+  the folds, which the save and the rerender share, is now the module
+  'redraw_whole_view.lua', beside 'redraw_delta.lua'. 'save.lua' fell
+  from about 890 lines to 520. Commit dce1b4191.

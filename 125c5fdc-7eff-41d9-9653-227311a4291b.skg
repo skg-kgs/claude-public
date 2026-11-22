@@ -1,0 +1,8 @@
+title: Carry the save request's eleven fields as one struct.
+pid: 125c5fdc-7eff-41d9-9653-227311a4291b
+body: |2-
+  The save handler still reads eleven fields into locals and passes
+  them, with six more, to the save pipeline. One struct would shorten
+  every entry point's argument list, which an agent adding a field
+  must otherwise thread through four functions. Safe, but every test
+  that calls those entry points changes with it. Two hours.

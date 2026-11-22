@@ -1,0 +1,14 @@
+title: the clients' tests and the integration tests
+pid: ef59389d-ff30-4f89-86cd-ae97f84452f0
+body: |2-
+  The tests that are not Rust: the forty integration directories under
+  'tests/integration/' (each a 'run-test.sh' that starts a server, and
+  the Emacs and Neovim scripts it runs against it), the Emacs unit tests
+  in 'tests/elisp/' and the Neovim specs. An agent that changes a client
+  or the protocol copies one of these to write a new one, so the work
+  moved the most-copied parts into the harness's shared files. No test
+  checks less or other than before, the runner reports the same 80
+  tests, and the whole suite passed.
+contains:
+- e5a8e44b-f2d5-4488-9fe2-13b39f35b722
+- f23bb1f3-2181-4ce6-91b6-4e386fb00bfa

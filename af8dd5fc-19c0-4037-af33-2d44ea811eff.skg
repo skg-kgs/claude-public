@@ -1,0 +1,8 @@
+title: Every folder of 'server/' says what each of its files is for.
+pid: af8dd5fc-19c0-4037-af33-2d44ea811eff
+body: |2-
+  One commit per folder: 'dbs/' (7f4d272c5), 'types/' (4cc46d941),
+  'serve/', whose handlers' list names every request by what it serves
+  (a89dcf1b9), 'from_text/' and 'nodeMerge/' (a53d87c4c), 'refresh/'
+  (f02bbaa0d), 'git_ops/' (395870658), 'graph_straddle/' (bbe6e5c4c),
+  'telescope/' (dbad9a1b5), the importers (e88103d4d).

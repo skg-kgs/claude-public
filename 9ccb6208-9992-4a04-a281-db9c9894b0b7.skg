@@ -1,0 +1,7 @@
+title: The test report quotes what failed.
+pid: 9ccb6208-9992-4a04-a281-db9c9894b0b7
+body: |2-
+  Under each failed kind of test, and each integration test that
+  failed twice, 'ALL.org' now quotes the failing lines of its log, so
+  an agent need not open a log of thousands of lines. Commits
+  8113d89b0 and 061df73de.

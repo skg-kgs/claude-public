@@ -1,0 +1,6 @@
+title: The import's link resolution reuses two helpers it had copied.
+pid: 7623b32e-07d5-4759-ad12-868dd7547de3
+body: |2-
+  The test of whether two text spans overlap was written out four
+  times, and the search for the section holding an offset once more.
+  Commit cbd61d055.

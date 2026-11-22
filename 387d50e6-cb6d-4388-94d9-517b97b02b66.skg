@@ -1,0 +1,5 @@
+title: '? Delete migrate-attributions-2026-11 once every fork has an attribution.'
+pid: 387d50e6-cb6d-4388-94d9-517b97b02b66
+body: |2-
+  Finished 2026-11-19; 'server/attribution.rs' and 'docs/forks.org'
+  cite it. Its test is not in the suite.

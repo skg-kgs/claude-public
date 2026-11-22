@@ -1,0 +1,6 @@
+title: The relRepo commands' helpers live with 'skg-set-relRepo'.
+pid: f2558111-ba36-4f4b-9997-83f662ad2f72
+body: |2-
+  Choosing a relationship's relRepo, one or a subtree's worth, is now
+  one file, 'skg-request-relRepo-info.el', as in Neovim; some 470 lines
+  left 'skg-metadata.el'. Commit 25e7e05d2.

@@ -1,0 +1,6 @@
+title: Each go-then-close command shares one helper.
+pid: 26ace08e-d670-420d-b19d-fe18e8708b2e
+body: |2-
+  The four commands that visit a node and kill the buffer left behind
+  (C-c G RET, C-c G i, C-c G m, C-c G M) call 'skg--goto-then-close'
+  instead of four identical copies. Commit 393b520c8.

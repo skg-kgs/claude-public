@@ -1,0 +1,5 @@
+title: Make 'identities_in_nodeInstruction' a method of 'NodeInstruction'.
+pid: d6662a47-1e8c-4575-a63e-9b2eec51a3a4
+body: |2-
+  Every ID a save instruction writes or deletes, beside 'gnid'
+  ('server/save.rs'). Safe; small gain.

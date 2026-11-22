@@ -1,0 +1,5 @@
+title: The file opens with a map of its sections.
+pid: 940a050e-ab18-4c21-a1ad-4c3f29d829f9
+body: |2-
+  A comment after the imports lists the sections in order; each is
+  found by grepping its title. Commit 1d56b8129.

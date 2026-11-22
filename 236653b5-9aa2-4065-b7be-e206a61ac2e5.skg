@@ -1,0 +1,8 @@
+title: '? Rank a search hit by its best match, not its first.'
+pid: 236653b5-9aa2-4065-b7be-e206a61ac2e5
+body: |2-
+  The search buffer orders notes by the score of the first index entry
+  found for each, though its comment says the best; a note matched by
+  both title and alias can rank lower than it should. A fix changes the
+  order of search results, so it needs your yes; if you say nothing, it
+  stays. Work: minutes, plus a test.

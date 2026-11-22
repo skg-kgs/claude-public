@@ -1,0 +1,6 @@
+title: The error for a skgrepo missing from the config is written once.
+pid: aca81f60-75f8-48bc-a06a-eacc31238322
+body: |2-
+  A skgrepo is one of the folders of notes the config names. Eight
+  places wrote "Repo '...' not found in config" themselves; one method
+  on the config writes it now. Commit 50eb81911.

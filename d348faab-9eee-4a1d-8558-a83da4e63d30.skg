@@ -1,0 +1,13 @@
+title: No split changes behaviour
+pid: d348faab-9eee-4a1d-8558-a83da4e63d30
+body: |2-
+  A machine comparison, indentation aside, finds every line each split
+  removed among the lines it added, but for block edges, comments that
+  became doc comments, and three lines that differ only in how a value
+  is borrowed; every error, warning and refusal text is word for word.
+  Every refusal a piece can make still returns from the function it
+  left, through a '?' or as a match arm's value. The import's apply
+  still checks the token, then the restriction, then writes under the
+  lock, then answers; startup's two kinds of foreign-section warning
+  come in the old order. What a piece changes is the caller's own
+  value, never a copy.

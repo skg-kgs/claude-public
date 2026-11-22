@@ -1,0 +1,6 @@
+title: Give the commit code one helper for "the committed tree, else an error".
+pid: 47b96b2b-8e1e-4779-af87-0539b1c89b6d
+body: |2-
+  'server/git_ops/stage_and_commit.rs' spells it three times, and
+  opens a skgrepo's git repository with the same error three times.
+  Safe if the messages stay word for word; a small gain; half an hour.

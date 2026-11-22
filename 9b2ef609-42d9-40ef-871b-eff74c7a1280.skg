@@ -1,0 +1,7 @@
+title: The Neovim tests leave the user's Neovim history file alone.
+pid: 9b2ef609-42d9-40ef-871b-eff74c7a1280
+body: |2-
+  Neovim keeps history across sessions in its ShaDa file; test runs
+  at once wrote it together and once truncated it, which broke every
+  Neovim. The tests' Neovims no longer read or write it. Commit
+  9128f7128.

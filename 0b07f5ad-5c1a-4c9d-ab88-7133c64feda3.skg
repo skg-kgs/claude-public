@@ -1,0 +1,10 @@
+title: Each agent takes one part of the code, in a worktree and build folder of its own.
+pid: 0b07f5ad-5c1a-4c9d-ab88-7133c64feda3
+body: |2-
+  Three at once, on Opus. Its rules are one file, the same for all;
+  its brief names only the worktree, the files that are its part, and
+  a handoff file 'TODO/refactor-for-dev/PART.org'. It surveys, ranks
+  candidates by value over risk, does about five, runs every test,
+  and writes in the handoff file what it did and what it left. I
+  merge only a branch whose final commit passed 'bash/all-tests.sh',
+  then copy what the handoff file says into this note.

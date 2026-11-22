@@ -1,0 +1,7 @@
+title: Fold the parse-then-extract opening of 23 save-plan tests.
+pid: 1e84163d-8071-4d26-b4be-990b3e30c762
+body: |2-
+  Two files under 'tests/new/' open 23 tests with the same four lines
+  that parse a buffer and extract its save instructions. A local helper
+  per file would make each one line. Safe; each place must be read,
+  since some keep the parsed tree. An hour.

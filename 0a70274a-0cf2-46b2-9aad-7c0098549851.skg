@@ -1,0 +1,8 @@
+title: The herald table's self-checks have a file of their own.
+pid: 0a70274a-0cf2-46b2-9aad-7c0098549851
+body: |2-
+  The checks of the herald table against the styles file and the
+  server's vocabulary moved unchanged out of 'server/heralds.rs' (1135
+  lines, now 865) into 'server/herald_conformance.rs'. The note behind
+  'docs/heralds.org' that named the old file was edited, and the docs
+  exported again. Commit 1ed144f85.

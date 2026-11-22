@@ -1,0 +1,5 @@
+title: Cut the rest of the check of Jeff's files into its report's sections.
+pid: 8859b1f9-2e55-4eef-8ad0-77d0a534ce13
+body: |2-
+  Its 'check' still writes four sections inline. Worth it only if the
+  check grows; the new test covers it. An hour.

@@ -1,0 +1,7 @@
+title: The problem list's diff-view entries are current.
+pid: e1247c0f-bb4a-46ef-bb46-9c6cc13e8610
+body: |2-
+  Two entries were obsolete and moved to the done list; one on
+  reading cost says what is left; one names today's files, and adds a latent slip in the same
+  code: for a skgrepo in a subfolder of its git repository, the title
+  lookup above misses its new and deleted notes. Commit 379004e66.

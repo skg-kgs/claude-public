@@ -1,0 +1,4 @@
+title: A processed mark may leave other diff buffers stale
+pid: 388d8ea0-ec1a-4062-bbed-20bef7a32f4d
+body: |2-
+  The readiness mark was renamed "processed"; not traced since.

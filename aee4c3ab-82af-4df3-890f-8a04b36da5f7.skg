@@ -1,0 +1,6 @@
+title: Two entries of the problem list were obsolete.
+pid: aee4c3ab-82af-4df3-890f-8a04b36da5f7
+body: |2-
+  An Org export now tells apart two headlines with the same title, and
+  the docs' stale links were fixed; both entries moved to the done
+  list. Commit 0d4100bca.

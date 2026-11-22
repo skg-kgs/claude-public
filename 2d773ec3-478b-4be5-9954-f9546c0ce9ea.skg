@@ -1,0 +1,6 @@
+title: Opening a note's view reads as its three answers.
+pid: 2d773ec3-478b-4be5-9954-f9546c0ce9ea
+body: |2-
+  The request refuses a note the restriction hides, switches to the
+  view already open on it, or draws and registers a new one; the third
+  is a function, and the first two are short. Commit 502a5c589.

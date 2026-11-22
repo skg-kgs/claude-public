@@ -1,0 +1,8 @@
+title: The whole-suite script runs each kind of test the same way.
+pid: 0cb66fc1-aba2-4adc-8126-508f6aec9aa9
+body: |2-
+  'bash/all-tests.sh', which runs every test, wrote out the same
+  run, time and record block seven times, and each again in its
+  summary and in its report file, 'tests/results/ALL.org'. Each kind
+  of test is now one function and one line, so adding one is one line.
+  Commit 7a21540ac.

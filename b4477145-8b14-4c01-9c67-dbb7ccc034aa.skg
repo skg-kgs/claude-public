@@ -1,0 +1,8 @@
+title: Every Emacs file says on its first lines what it is for.
+pid: b4477145-8b14-4c01-9c67-dbb7ccc034aa
+body: |2-
+  Line 1 of each file is a one-line summary; a Commentary says what a
+  user does with it, its commands and keys, and which file does what
+  it does not. 'skg-init.el' lists every file with a phrase, grouped by
+  what a user does, so a newcomer finds the right file in two reads.
+  Only comments changed. Commit d104e528d.

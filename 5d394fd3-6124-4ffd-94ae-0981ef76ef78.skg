@@ -1,0 +1,5 @@
+title: The nodeMerge's names say what they hold.
+pid: 5d394fd3-6124-4ffd-94ae-0981ef76ef78
+body: |2-
+  'three_nodeMerged_graphnodes' is 'acquirer_after_nodeMerge', and
+  '*_from_disk' is '*_before_nodeMerge'. Commit 0e95e083c.

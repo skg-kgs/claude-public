@@ -1,0 +1,6 @@
+title: The commands are listed in one table.
+pid: e52ba633-7e5e-415c-9414-216702c99912
+body: |2-
+  'run_command' dispatches by a table of command functions, in place
+  of fifteen if-blocks; the plain view commands moved into
+  'run_view_command'. Commit 3e89f9696.

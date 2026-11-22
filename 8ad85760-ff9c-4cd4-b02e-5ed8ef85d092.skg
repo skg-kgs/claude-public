@@ -1,0 +1,9 @@
+title: Agents working at once each need their own worktree, build folder and test ports
+pid: 8ad85760-ff9c-4cd4-b02e-5ed8ef85d092
+body: |2-
+  And none may run 'git stash' or 'pkill' by name, and each lands its
+  branch under one lock. A new headline of 'orchestration.org', whose
+  old claim that two suite runs collide on fixed temp paths was false
+  and now says they collide only within one worktree. The AI reader's
+  tests also take the port after their own: today slots B and C were
+  given 1868 and 1869, and B's suite failed twice on it.

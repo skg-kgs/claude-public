@@ -1,0 +1,6 @@
+title: Give the Emacs integration tests a one-call failure.
+pid: 9c8af747-0eb1-4a66-8f18-3147fb9879b1
+body: |2-
+  33 places print a failure line and exit; one helper would do both.
+  The rest also print the buffer, and need a second form. The suite's
+  summary quotes those lines, so their text must not change. An hour.

@@ -1,0 +1,6 @@
+title: Let the macro take the six sub-tests that prepare their fixtures first.
+pid: ad561923-82fe-4a66-8426-8293339f2ec0
+body: |2-
+  Six sub-tests reset with a closure that edits the fixtures, then run;
+  they still write the name twice. The macro accepts them as it is;
+  the gain is small since the closures span lines. Safe, half an hour.

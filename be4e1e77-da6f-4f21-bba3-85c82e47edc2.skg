@@ -1,0 +1,30 @@
+title: 'tools/: which are alive'
+pid: be4e1e77-da6f-4f21-bba3-85c82e47edc2
+body: |2-
+  Every tool of 'tools/' but 'team/' and 'skg-for-ai/', judged from its
+  code, its git history and what names it. "A binary" means the root
+  'Cargo.toml' builds it, so it is compiled with skg. A headline
+  beginning '?' proposes deleting one; if Jeff says nothing, it stays.
+contains:
+- 9983250c-049d-447c-b0f3-cd90d9c2321e
+- b80d52cf-16ac-41b7-b049-4e6e22edbff3
+- 6d37c3ef-f810-4117-b5b9-a2d683e8c775
+- e7eb43fe-8367-42f5-83dc-65d800ada138
+- d73715f5-ad83-4e01-b4bf-7bc91e626fa6
+- a95be4f7-2af0-4e92-b652-23dbaf3274c1
+- 2a2361dc-528b-49b8-89b4-67da0ec3c603
+- a73cc5e3-563b-4f60-899f-d6353fd542fc
+- 606bad88-2a3b-4637-ba6c-c17f0b643e05
+- 3fce7ff1-56b7-4f8b-bb77-7e90f80d0978
+- 4fa8cb07-d655-43b8-af94-7ae5e75cc9e5
+- 387d50e6-cb6d-4388-94d9-517b97b02b66
+- d4747ac7-d30f-4c54-8180-e3d77a4e3244
+- bc4b2fbc-59e8-404b-a291-e1703633c411
+- 7ac5446f-79e9-430b-a697-eb203be641f0
+- 1a8cc42b-1138-450b-abe2-6ace87d4c9a0
+- 232dd773-b927-4256-b926-c69c4852db60
+- 2a48f9ba-9454-4841-8f32-3473e2aa11ab
+- e53db8ad-1db0-45ef-938d-78fe1d90a41e
+- d2ca17cb-1f80-4b0c-8cf8-34d5a9f6c169
+- 6809f52a-f0cc-4ead-a13d-5f2ae9bb8064
+- e7b85f9e-6674-470e-a902-e4cca1ca2b71

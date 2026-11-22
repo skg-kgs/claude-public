@@ -1,0 +1,7 @@
+title: The refactoring candidates left behind are where an agent looks first
+pid: 36bc36d6-4dfa-4328-aa77-0807a345be8f
+body: |2-
+  'TODO/refactor-for-dev/' holds, per part of the code, what earlier
+  agents saw and left, with why and the risk; an agent consults its
+  part and strikes what it does. In 'ai-agents.org', under "Look for
+  prior art".

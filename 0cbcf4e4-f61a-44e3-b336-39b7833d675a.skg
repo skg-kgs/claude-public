@@ -1,0 +1,6 @@
+title: Finish splitting the ordered relations' composition.
+pid: 0cbcf4e4-f61a-44e3-b336-39b7833d675a
+body: |2-
+  'compose_ordered' still holds, inline, the step that drops duplicates
+  and puts each run after its anchor. Extracting it is a pure move,
+  safe; one closure's state becomes an argument. Work: half an hour.

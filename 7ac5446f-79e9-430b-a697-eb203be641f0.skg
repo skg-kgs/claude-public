@@ -1,0 +1,5 @@
+title: '? Delete validate-org-roam-import.'
+pid: 7ac5446f-79e9-430b-a697-eb203be641f0
+body: |2-
+  Checked the org-roam import against the original, in May. Its README
+  runs it from 'tools/compare-org-roam-import/', which does not exist.

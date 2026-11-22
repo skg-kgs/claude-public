@@ -1,0 +1,7 @@
+title: The test report names what failed in its first lines.
+pid: 09a06764-fac6-47ed-bf1a-4c3a6f262dc1
+body: |2-
+  When a run fails, 'tests/results/ALL.org' now begins with a list of
+  each failure and its log, and a failed build writes a report quoting
+  the compiler's errors (before, it wrote none). A passing run's report
+  is byte for byte what it was. Commit f237f5141.

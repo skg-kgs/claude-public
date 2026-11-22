@@ -1,0 +1,6 @@
+title: Share the Neovim specs' fake-server set-up and three-second waits.
+pid: 6d20389b-6cb1-411d-a30f-e8cfc0238b64
+body: |2-
+  28 specs set up and tear down a fake server the same way, and 32
+  waits share a shape. A helper in 'tests/nvim/helpers.lua' could own
+  both; the waits' conditions differ, so each must be read. Two hours.

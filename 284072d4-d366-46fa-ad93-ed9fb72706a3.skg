@@ -1,0 +1,14 @@
+title: what the day taught, now in coding-advice/
+pid: 284072d4-d366-46fa-ad93-ed9fb72706a3
+body: |2-
+  'coding-advice/' is the advice every agent reads on arriving at the
+  skg code; its files are exported from notes in 'skg-system/'. Each
+  lesson below went into the one file where an agent with that need
+  would look. Commit eeb7bd7e9.
+contains:
+- fac9ad4a-bbe5-4b66-8994-6c36e7184b7c
+- 36bc36d6-4dfa-4328-aa77-0807a345be8f
+- 27e2b246-1ebd-4432-a784-bb711c7a539b
+- 8ad85760-ff9c-4cd4-b02e-5ed8ef85d092
+- 1eacd33a-f3a1-4429-9e97-1c7bda326159
+- ae3c646c-8362-473a-b873-cc450bcbac16

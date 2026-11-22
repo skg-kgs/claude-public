@@ -1,0 +1,7 @@
+title: What a "processed" mark names has a file of its own.
+pid: a61e3315-512f-4055-9e0e-c73b46371091
+body: |2-
+  A user marks a change in the diff view "processed". The rules for
+  which changes one mark names, which the save's validation reads too,
+  moved unchanged out of a 736-line file into
+  'server/diff_view/named_leaf_set.rs'. Commit 85ade849d.

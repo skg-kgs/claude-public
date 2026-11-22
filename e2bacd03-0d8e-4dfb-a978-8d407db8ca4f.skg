@@ -1,0 +1,7 @@
+title: Survey 'heralds.lua' and 'processed.lua' for seams.
+pid: e2bacd03-0d8e-4dfb-a978-8d407db8ca4f
+body: |2-
+  Neither was read for a split. 'heralds.lua' (about 840 lines) may
+  split its relationship heralds from the rest; 'processed.lua' (about
+  690) holds both the processed gestures and the twelve diff-view
+  motions. Reading only; then a move like the ones above.

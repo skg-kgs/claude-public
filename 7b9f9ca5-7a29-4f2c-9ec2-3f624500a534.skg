@@ -1,0 +1,5 @@
+title: Five unit-test files build their configs from a list of (name, path, owned).
+pid: 7b9f9ca5-7a29-4f2c-9ec2-3f624500a534
+body: |2-
+  Each had built the same kind of dummy config by hand; they now call
+  'skgrepos_config_in_order'. Commit 36baa08fb.

@@ -1,0 +1,10 @@
+title: The pacer no longer starts a second session under load.
+pid: 2c2a45f3-75d6-42aa-843e-87a82557fb3c
+body: |2-
+  Before, the pacer recorded the start time of a short-lived child
+  process as its session's, so under load a pacer started after one
+  was killed took the orphaned session for ended and started a second
+  beside it. Since, it records the session's own start time, and refuses
+  while that session runs. The pacer's test, which failed when its core
+  was loaded, passes so. A running pacer keeps the old text until it is
+  restarted. Commit 725612186.

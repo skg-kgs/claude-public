@@ -1,0 +1,7 @@
+title: '? Let the save handler build the saved view itself.'
+pid: d993561e-65f9-46f5-96a0-d08de5e5c714
+body: |2-
+  'update_views_after_save' still takes twelve arguments. Its caller,
+  in a file another part owns, could build the 'SavedView' and pass the
+  save's environment as one value. Safe, but outside this part. If you
+  say nothing, it stays left.

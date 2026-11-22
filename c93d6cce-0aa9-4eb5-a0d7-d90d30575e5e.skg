@@ -1,0 +1,5 @@
+title: Whether a diff-view node is new is read with the other change facts.
+pid: c93d6cce-0aa9-4eb5-a0d7-d90d30575e5e
+body: |2-
+  'skg--processed-node-added-p' moved from 'skg-processed.el' to
+  'skg-change-facts.el', where its Neovim twin sits. Commit 456777739.

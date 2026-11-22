@@ -1,0 +1,7 @@
+title: '? Write the pacer''s hold file in one place.'
+pid: e25a37b2-0c6f-4115-af79-c335b89cc2f4
+body: |2-
+  'hold' and 'release' write a hold file with the same two lines; one
+  function beside 'read_hold' would state its format once. Small, but
+  it changes the running pacer, and holds have no test yet: a test
+  first, then Jeff's yes. If he says nothing, it stays.

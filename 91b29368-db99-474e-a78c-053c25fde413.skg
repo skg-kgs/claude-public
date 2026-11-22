@@ -1,0 +1,6 @@
+title: A node merge rebuilds the search index through one function.
+pid: 91b29368-db99-474e-a78c-053c25fde413
+body: |2-
+  When a node merge cannot update the search index, it rebuilds it from
+  disk; three identical error mappings are one function's,
+  'rebuild_tantivy_from_disk'. Commit 17eadf0a3.

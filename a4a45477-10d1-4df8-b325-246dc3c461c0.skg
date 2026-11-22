@@ -1,0 +1,9 @@
+title: Every module says in its first lines what it is for and where else to look.
+pid: a4a45477-10d1-4df8-b325-246dc3c461c0
+body: |2-
+  Each Lua file opens with what it does in a user's words, the
+  functions and keys to start from, and which module holds what it
+  leaves out; 'nvim/README.org' lists every module with a phrase,
+  grouped by what a user does. About thirty false comments were
+  corrected on the way, and the bugs seen went to 'TODO/problems.org'.
+  Comments only. Commit 60c43a2ae.

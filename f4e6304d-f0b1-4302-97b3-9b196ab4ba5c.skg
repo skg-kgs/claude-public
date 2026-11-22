@@ -1,0 +1,6 @@
+title: A save instruction can say which node it saves or deletes.
+pid: f4e6304d-f0b1-4302-97b3-9b196ab4ba5c
+body: |2-
+  A 'NodeInstruction' is one node's save or delete. It has three
+  methods now, 'gnid', 'saved_graphnode' and 'deleted_gnid', in place
+  of the same match written out in a dozen files. Commit d33b79107.

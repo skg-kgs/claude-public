@@ -1,0 +1,6 @@
+title: Inferring hides from removed children names the forks folder's contents.
+pid: 075e8c8b-a73d-49df-9e2d-3f35304102a9
+body: |2-
+  When a user deletes a child that a fork partner also holds, the save
+  hides it; listing each partner with its contents is now a function of
+  its own, and the inference fell from 95 lines to 79. Commit 243d0a7c8.

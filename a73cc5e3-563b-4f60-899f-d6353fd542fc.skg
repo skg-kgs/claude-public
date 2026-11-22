@@ -1,0 +1,6 @@
+title: 'scope-reducer: an occasional aid.'
+pid: a73cc5e3-563b-4f60-899f-d6353fd542fc
+body: |2-
+  Narrows 'pub' wherever the code still compiles. Last changed in July;
+  only 'coding-advice/maybe-obsolete/' describes it. Built with the
+  workspace.

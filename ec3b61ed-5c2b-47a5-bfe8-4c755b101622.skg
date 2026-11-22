@@ -1,0 +1,7 @@
+title: Share the hand-built configs that give skgrepos abbreviations.
+pid: ec3b61ed-5c2b-47a5-bfe8-4c755b101622
+body: |2-
+  Three unit-test files build configs with abbreviations, which the new
+  builder lacks, and two set no privacy order, so giving them the
+  builder is not plainly the same. A second builder would cover the
+  first three. Small value, an hour.

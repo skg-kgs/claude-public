@@ -1,0 +1,7 @@
+title: The save request's fields are read in a file of their own.
+pid: 0f6e65ad-3549-4b4a-8b55-905af81c7ce8
+body: |2-
+  The save handler's file spent 400 of its 1480 lines reading the
+  request's fields; 'server/serve/handlers/save_buffer/request.rs' holds
+  those readers now, moved unchanged, and leaves the handler's file to
+  the save itself. Commit 9a86a072f.

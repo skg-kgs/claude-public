@@ -1,0 +1,5 @@
+title: Write the "go there and close this buffer" helper once.
+pid: e1302f38-3f37-4aac-8cef-90e1584622e3
+body: |2-
+  Done: 'id_search.goto_then_close' is the one copy; 'goto_git.lua'
+  calls it. Commit 393b520c8.

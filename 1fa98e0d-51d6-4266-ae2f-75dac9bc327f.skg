@@ -1,0 +1,7 @@
+title: A test makes an empty views state in one call.
+pid: 1fa98e0d-51d6-4266-ae2f-75dac9bc327f
+body: |2-
+  The views state is what the server keeps per connection about open
+  views. Over a hundred tests spelled out an empty one field by field,
+  and four files had their own copy of a helper for it; all now call
+  'empty_views_state'. Commit 37bb5565f.

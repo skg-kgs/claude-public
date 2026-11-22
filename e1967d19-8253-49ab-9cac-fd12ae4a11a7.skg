@@ -1,0 +1,6 @@
+title: Removing response handlers is one function, in 'skg.state'.
+pid: e1967d19-8253-49ab-9cac-fd12ae4a11a7
+body: |2-
+  'state.unregister_response_handlers' now sits beside the
+  registration it undoes; it was hidden in the rerender module.
+  Commit 13a4f805e.

@@ -1,0 +1,6 @@
+title: Redrawing a whole view, keeping point and folds, has a file of its own.
+pid: 95e1e95b-92c8-4c5a-a66c-e173e39b4583
+body: |2-
+  'skg-redraw-whole-view.el', the twin of Neovim's
+  'redraw_whole_view.lua', serves the save and the rerender alike;
+  'skg-request-save.el' is down to about 540 lines. Commit a5092bebd.

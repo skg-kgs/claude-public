@@ -1,0 +1,15 @@
+title: One log warning's target changed module, which only the JSON log shows
+pid: 04ffd5e9-bf3d-4c1a-adab-777b256e7cb9
+body: |2-
+  The warning is "Failed to compute diff for repo", now at line 37 of
+  'server/git_ops/diff.rs'. Commit 6f5c4af38 moved it there from
+  'server/serve/handlers/save_buffer.rs'. Its tracing target is the
+  module that holds it, so it went from 'skg::serve::handlers::save_buffer'
+  to 'skg::git_ops::diff'. The terminal and 'server-to-user.log' leave
+  targets out, but 'server.jsonl' records them; Jeff's config turns it
+  on with 'timing_log = true'. A 'RUST_LOG' that names the old module
+  no longer reaches the warning. Nothing reads the field
+  ('generate_report.py' does not). No other moved Rust code holds a
+  tracing call. Sure; trivial.
+contains:
+- a0b1c061-859b-413e-949c-e44937485b30

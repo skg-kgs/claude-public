@@ -1,0 +1,8 @@
+title: The check of Jeff's files has a test, and its long function is cut along its sections.
+pid: c97e5413-bbc3-4511-af74-c889494462dc
+body: |2-
+  'tools/team/check_jeffs_files.py' says which writer made each change
+  to a file of Jeff's, and had no test. One now builds a scratch
+  'data/jeff/' and checks each kind of writer and each warning. Its
+  150-line 'check' now calls three functions, one per writer, and only
+  writes the report. Commits 832cf12e0 and d827de7ca.

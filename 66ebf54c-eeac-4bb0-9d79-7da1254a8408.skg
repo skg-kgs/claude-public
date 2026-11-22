@@ -1,0 +1,6 @@
+title: Bring the five odd Emacs prologues onto the helpers.
+pid: 66ebf54c-eeac-4bb0-9d79-7da1254a8408
+body: |2-
+  Five Emacs tests set the port in shapes of their own, and two of them
+  do not load the shared file, whose save hook they would gain. Each
+  needs reading, not a pattern. Small value, an hour.

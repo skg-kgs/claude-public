@@ -1,0 +1,7 @@
+title: Startup's warnings about foreign sections come in two named kinds.
+pid: 71674cd8-b206-48f7-8636-fa23faf84b63
+body: |2-
+  The warnings about a note's parts in another owner's skgrepo, and
+  about two foreign skgrepos ordered differently by their publishers,
+  are a function each, in the same order and words; 78 lines became 17.
+  Commit fa323a303.

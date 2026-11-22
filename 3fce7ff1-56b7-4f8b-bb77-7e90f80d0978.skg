@@ -1,0 +1,5 @@
+title: '? Delete trim-node-bodies once every skgrepo is trimmed.'
+pid: 3fce7ff1-56b7-4f8b-bb77-7e90f80d0978
+body: |2-
+  Its own header calls it a one-time migration, and so does a comment
+  in 'server/types/nodes/complete.rs'.

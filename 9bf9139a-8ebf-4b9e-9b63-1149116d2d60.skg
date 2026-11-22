@@ -1,0 +1,7 @@
+title: Emacs reads a link stack's headline in two functions.
+pid: 9bf9139a-8ebf-4b9e-9b63-1149116d2d60
+body: |2-
+  Saving the editable link stack checks it headline by headline; reading
+  a headline's body and judging it are functions now, and the check fell
+  from 75 lines to 52, its error messages word for word. Neovim's twin
+  is 34 lines and was left. Commit 0c06f6343.

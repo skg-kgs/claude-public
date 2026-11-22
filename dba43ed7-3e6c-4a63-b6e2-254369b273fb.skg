@@ -1,0 +1,8 @@
+title: '? Merge or delete the second integration-test runner.'
+pid: dba43ed7-3e6c-4a63-b6e2-254369b273fb
+body: |2-
+  'bash/integration-tests.sh' runs the integration tests in parallel,
+  under Emacs only, apart from 'bash/all-tests.sh', which runs them in
+  turn under both editors and retries failures: two loops over the
+  same tests. Which one Jeff still uses decides it. If he says
+  nothing, both stay.
