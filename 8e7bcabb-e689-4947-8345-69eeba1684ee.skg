@@ -1,7 +1,11 @@
 title: '! Your server does not hold the docs'' notes'
 pid: 8e7bcabb-e689-4947-8345-69eeba1684ee
 body: |2-
-  'data/jeff/skgconfig.toml' has no 'skg-system' entry, so the notes
-  that 'docs/' and 'coding-advice/' are generated from are invisible
-  to your server. The lines to add, and what to run after, are in
-  [[id:2204e702-6b20-48da-9855-689f467d4701][my note under your answer]]. Checked today: still absent.
+  The notes that 'docs/' and 'coding-advice/' are generated from are
+  in the skgrepo 'skg-system', and your config does not name it.
+  Add to 'data/jeff/skgconfig.toml', before 'public':
+    [[repos]]
+    name = "skg-system"
+    path = "../../skg-system"
+  Then restart your server, or run 'skg-rebuild-session-lifetime-stores'.
+  Checked today: still absent.
