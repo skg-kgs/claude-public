@@ -1,0 +1,21 @@
+title: '? problem reading mali'
+pid: 6a0b1058-fb05-4081-ac6c-323a402cfa25
+body: |2-
+  In my mailbox you order my would-be responses to you.
+  I might miss the second thing on that list,
+  if you had just bumped it up from earlier and I had integrated it,
+  or hidden it in my graph.
+
+  One solution: I read your mail to me from a view rooted at your mailbox,
+  not my fork of it. Anything I filed elsewhere or hid
+  should herald that I did that to it.
+contains:
+- 94714309-f2a3-4030-9789-14e72724cd70
+forks:
+- a2b983bd-784b-4447-b923-8f11be7f3f86
+attribution:
+  original: a2b983bd-784b-4447-b923-8f11be7f3f86
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
