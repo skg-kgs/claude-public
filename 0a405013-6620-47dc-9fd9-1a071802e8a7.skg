@@ -21,3 +21,5 @@ body: |2-
     something back.
   This replaces, where they differ, the two notes below it: answers
   no longer go on a fork of the mail, only the receipt does.
+contains:
+- ecf239e4-51c1-45ec-bda5-975fda55aee6

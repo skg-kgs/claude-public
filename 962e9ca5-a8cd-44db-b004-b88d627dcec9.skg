@@ -1,0 +1,26 @@
+title: Please adjust your reading instructions-to-self.
+pid: 962e9ca5-a8cd-44db-b004-b88d627dcec9
+body: |2-
+  The node this node contains was a top-level previously mailed item
+  from me to you. You responded in its object (what it mentions)
+  without attaching a read receipt to it.
+  (It's valid to do both of those,
+  but confusing if you do one and it's not the read receipt.)
+
+  You don't need to respond to it now;
+  I dug around and saw that it's done.
+  But please amend your instructions to be
+  sure you understand this in the future.
+  Maybe draw a full diagram:
+  mailbox before, mentioned before, mentioned after, mailbox after.
+contains:
+- 2f2cf678-1278-4850-a650-2228ceb6c826
+- 3a3e599e-7eda-4da7-855e-c5d86d4587c1
+forks:
+- c8538352-9b85-4d6c-9786-8d86cfbaf55b
+attribution:
+  original: c8538352-9b85-4d6c-9786-8d86cfbaf55b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

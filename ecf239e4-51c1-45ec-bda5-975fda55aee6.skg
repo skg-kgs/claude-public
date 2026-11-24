@@ -1,0 +1,27 @@
+title: 'One mailed item, before and after: the answer and the receipt are two writes, and I owe both.'
+pid: ecf239e4-51c1-45ec-bda5-975fda55aee6
+body: |2-
+                   HIS MAILBOX (as I see it)     THE THING IT LINKS TO
+  before I read    item: "please do [thing]"     thing
+                     shown, no child of mine       no child of mine
+  after I finish   item: hidden in my fork       thing
+                     of his mailbox                +- "Claude: now it's
+                     +- "Read." (the receipt:         done." (my answer,
+                        one line on what I did,       under the point it
+                        with a link to the            answers)
+                        answer)
+  He reads the left column to learn whether I saw the item, and the
+  right column to learn what I did. An answer without a receipt
+  leaves the left column saying "unread": he must dig to learn it is
+  done. A receipt without an answer is allowed when the item asks
+  for nothing to be written on the thing.
+  Order: write the answer, commit, then
+  'receipt ITEM "TEXT" --yes --port 1761', and only then say "you've
+  got mail". ITEM is the child of his mailbox, never the thing it
+  links to. An item with nothing to link to (an instruction to me)
+  gets the receipt alone.
+  I failed at this on 2026-11-24, twice in one session: I answered
+  under "May I have an example?" and under "the messages that
+  deduplicate text between forks" and wrote no receipt for either
+  item. The rule above was already written; I had not reread it
+  after my context was summarized. Jeff asked for this diagram.
