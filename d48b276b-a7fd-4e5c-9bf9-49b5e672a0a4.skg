@@ -1,0 +1,12 @@
+title: May I have an example?
+pid: d48b276b-a7fd-4e5c-9bf9-49b5e672a0a4
+contains:
+- aa28235c-3fbb-4e59-8f17-4be201372983
+forks:
+- 74735536-4a22-4815-9413-eb642bd792b1
+attribution:
+  original: 74735536-4a22-4815-9413-eb642bd792b1
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

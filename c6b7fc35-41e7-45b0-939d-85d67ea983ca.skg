@@ -3,3 +3,7 @@ pid: c6b7fc35-41e7-45b0-939d-85d67ea983ca
 body: |2-
   Mine, 2026-11-24. For a title or a line that has been overtaken
   and is kept, so that the reader need not open it to learn that.
+  A title: 'The pacer starts with each session ~> The pacer is off'.
+  A line: 'my server is on port 1730 ~> 1761'.
+  Only where the reader may remember or search for the old words;
+  otherwise write the new and delete the old.
