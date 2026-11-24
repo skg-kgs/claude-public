@@ -1,0 +1,11 @@
+title: 'Claude: now it''s fixed. ''M-x skg-reload'' gets it.'
+pid: ffc8fd02-e12f-45ef-b491-7c909481d64f
+body: |2-
+  On main, commit d46ee5d77; the test fails on the old code with
+  your message.
+contains:
+- 5624b093-8e3e-4f9f-8399-12471f1dea1f
+- 20dcd9d5-3d2e-4f19-a82d-43228e8559a5
+- d2f6d8bd-78ee-4ddd-9b45-7065542ea320
+- fd770521-ed2d-4c69-b5e3-2a3805b046b9
+- ebf58b97-b365-45fa-9a63-be2b405926a2

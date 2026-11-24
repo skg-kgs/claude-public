@@ -1,0 +1,8 @@
+title: 'The cause: your fork stood where my note stands, and no edge joins it to the note above.'
+pid: 5624b093-8e3e-4f9f-8399-12471f1dea1f
+body: |2-
+  My "now it's done" contains my note; your fork of my note forks
+  it; nothing joins your fork to "now it's done". Your view draws
+  your fork in my note's place. 'C-c U' asked for one edge per step
+  and found none there. It failed from your fork and from anything
+  under it.

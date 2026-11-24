@@ -1,0 +1,5 @@
+title: N is shown with N' 's title, since N's own title is not in the buffer.
+pid: d2f6d8bd-78ee-4ddd-9b45-7065542ea320
+body: |2-
+  They differ only if you retitled your fork. Fetching N's title
+  needs a request to the server; I left it.

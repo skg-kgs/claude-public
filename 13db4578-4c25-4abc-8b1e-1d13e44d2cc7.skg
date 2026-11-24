@@ -1,0 +1,15 @@
+title: '[[id:8ad4ece5-7cbc-4723-9f70-6da3496d2497][Let''s abbreviate]] something'
+pid: 13db4578-4c25-4abc-8b1e-1d13e44d2cc7
+body: |2-
+  View that from the context of [[id:9c5619e5-81ad-4a67-9705-e4761bdd6839][shareable knowledge gardens (skg)]],
+  I would paste the ancestry but couldn't.
+contains:
+- 3bc54111-2523-434d-89fa-216271c08b64
+forks:
+- a3b45a33-5408-48a8-8000-447ab8c89102
+attribution:
+  original: a3b45a33-5408-48a8-8000-447ab8c89102
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

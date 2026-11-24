@@ -1,0 +1,14 @@
+title: Let's abbreviate that
+pid: a7039919-ba27-4fa1-b7a7-2aa400b34eac
+body: |2-
+  to "<b> with a different body".
+contains:
+- 83bf639a-114b-4d9f-8c48-3905c9d19607
+forks:
+- 8ad4ece5-7cbc-4723-9f70-6da3496d2497
+attribution:
+  original: 8ad4ece5-7cbc-4723-9f70-6da3496d2497
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

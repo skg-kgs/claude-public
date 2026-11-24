@@ -1,0 +1,7 @@
+title: Where the view shows no body, it reads '<b, body not shown>' instead.
+pid: 63db67e3-75a6-4510-b9a0-7d49dc4e4572
+body: |2-
+  A repeat, or any member or note whose body the view leaves out,
+  gives the client nothing to compare. "A different body" might be
+  false there, so it says what it knows. Strike this if you would
+  have the short form everywhere.

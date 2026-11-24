@@ -1,0 +1,20 @@
+title: 'bug : couldn''t copy an ancestry'
+pid: a9371fbb-a533-4c16-b09c-6f54d37e7080
+body: |2-
+  I tried to copy the ancestry from [[id:8ad4ece5-7cbc-4723-9f70-6da3496d2497][Let's abbreviate that]]
+  in a view with [[id:9c5619e5-81ad-4a67-9705-e4761bdd6839][shareable knowledge gardens (skg)]] as the root.
+  I got this error:
+  #+begin_example
+  skg--ancestry-tree-at-point: Cannot push this ancestry: no edge of the graph joins "A member whose body the view leaves out never reads '<b unchanged>'." to "Claude: now it's done. Reload Emacs to get it.", the note above it in this view
+  Mark set
+  #+end_example
+contains:
+- ffc8fd02-e12f-45ef-b491-7c909481d64f
+forks:
+- 18b87dfe-f042-48e6-ade3-3d3582ad87b6
+attribution:
+  original: 18b87dfe-f042-48e6-ade3-3d3582ad87b6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

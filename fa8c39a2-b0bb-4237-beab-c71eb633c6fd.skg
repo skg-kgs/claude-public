@@ -1,0 +1,12 @@
+title: I found [[id:18b87dfe-f042-48e6-ade3-3d3582ad87b6][a bug]].
+pid: fa8c39a2-b0bb-4237-beab-c71eb633c6fd
+contains:
+- 7506eb4a-85e8-426c-943a-2fe3182887d0
+forks:
+- 7058bc69-e7d0-4836-a70d-37b5d1225ff0
+attribution:
+  original: 7058bc69-e7d0-4836-a70d-37b5d1225ff0
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
