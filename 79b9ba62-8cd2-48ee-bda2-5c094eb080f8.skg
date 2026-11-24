@@ -1,0 +1,22 @@
+title: An optional count of recursive content on links would help.
+pid: 79b9ba62-8cd2-48ee-bda2-5c094eb080f8
+body: |2-
+  It takes conscious, deliberate work to merge two nodes.
+  Mechanically you can concatenate their content,
+  but to merge them well is to sort them treewise,
+  which involves lots of judgment calls.
+  My future self is rarely moved by my past self's wishes.
+  But if I could see how much content lies behind each link,
+  that might better motivate me.
+
+  The counts might need to be precomputed to be fast.
+contains:
+- 6291c651-cc28-4a1f-8788-093b0a8738da
+forks:
+- c6dbc179-97a8-41d6-b685-76c70056f093
+attribution:
+  original: c6dbc179-97a8-41d6-b685-76c70056f093
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

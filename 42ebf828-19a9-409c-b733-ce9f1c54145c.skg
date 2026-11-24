@@ -1,0 +1,10 @@
+title: 'settled: stack, topic, no tail'
+pid: 42ebf828-19a9-409c-b733-ce9f1c54145c
+body: |2-
+  [[id:ed3e24da-6e32-4e6d-a9dc-57b026fb5eb7][New content first]] and
+  Jeff's [[id:33bfeb09-7bdd-466e-b454-af4b635138f0][Prepending]]
+  prepend; his [[id:3e202da4-7c6b-4790-9097-54a3cc110502][unsorted]]
+  uses a child; Jeff's
+  [[id:ff468da7-605f-4eeb-9c10-93b73350562b][recent, unmerged]] ends
+  with a tail. Now: prepend in a stack, 'unsorted' in a topic note, no
+  tail.

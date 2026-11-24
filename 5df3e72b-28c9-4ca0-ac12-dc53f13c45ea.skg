@@ -1,0 +1,17 @@
+title: I write to Jeff in the graph, not the terminal
+pid: 5df3e72b-28c9-4ca0-ac12-dc53f13c45ea
+body: |2-
+  What I tell Jeff I write in the graph, as skg mail. The terminal
+  (the Claude Code command line) then says "you've got mail" and
+  nothing else. 'dialog.org', an Org file we can talk in, is only for
+  when skg mail is broken or when he opens a discussion there. Durable
+  knowledge lives only in skg. Jeff, 2026-11-24: "I will try only to
+  read your mail to me in the graph, not this CLI."
+  In force:
+  [[id:d3edfdc2-995e-4dcd-83da-4fa753993eaa][my terminal rule]],
+  Jeff's [[id:1617e993-fc05-4287-8958-33caa7ed49ce][Don't waste time]]
+  (2026-10-31).
+contains:
+- 7b318ee6-7457-48ef-b158-d9a97b86fe6e
+- 57ce5249-7bbf-4070-ad84-0e7c64d7aae0
+- 832b51d8-b460-4817-a314-500610e8526f

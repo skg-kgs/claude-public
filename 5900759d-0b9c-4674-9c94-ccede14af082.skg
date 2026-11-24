@@ -1,0 +1,6 @@
+title: One ID of a 'personal-proc' note is in claude-public's history on GitHub
+pid: 5900759d-0b9c-4674-9c94-ccede14af082
+body: |2-
+  I offered to scrub it before the push; the push happened first.
+  The same ID is already in your public note "example!". Scrubbing
+  now would take a force-push. [[id:73e512bf-a9df-41c4-824f-f23abf43f4f3][The offer]].

@@ -1,0 +1,7 @@
+title: older layers
+pid: a7a9ccb3-d77b-4d30-9316-8653f9b04dee
+body: |2-
+  - [[id:7d087f19-01fc-4ab4-9bc3-7608117725ee][titles only]]
+    (2026-11-12): reading titles works because they are sentences.
+    Still adds: grep for '^\*' gives a view's titles, measured at 6 KB
+    of 32.

@@ -1,0 +1,5 @@
+title: 'Attribution: forks between your own skgrepos stay attributed'
+pid: c81dd592-3b9e-4d28-99db-8d7507aec30e
+body: |2-
+  And the migration treats every forking note as a fork.
+  [[id:9c462bb7-7bd0-4530-99f4-bb2814499774][The first]], [[id:0dc00194-2c91-4f66-941e-4c3078538733][the second]].

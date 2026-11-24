@@ -1,0 +1,13 @@
+title: What can be answered alone is a headline
+pid: ad7c6411-efc4-4a07-8369-a73133b7084d
+body: |2-
+  Anything a reader might answer on its own is a child headline, never
+  a line of a list in a body. So a response is granular: each sits
+  under the point it answers. Headlines beat bullets, and each open
+  question gets its own.
+  In force:
+  [[id:053e9219-cbc1-490d-aef1-5574131e4081][answered separately]]
+  (2026-11-14); Jeff's
+  [[id:31689cbd-159f-46c6-9eb2-a5c159d0e705][granular]] (2026-11-20).
+contains:
+- d891d1a5-d401-4a7a-bac5-a3fffcce4e06

@@ -1,0 +1,19 @@
+title: I write only in my skgrepos, public by default
+pid: 3f70d514-a371-4b07-9c29-52b6a977550b
+body: |2-
+  I write only in my own skgrepos (repositories of notes); a write to
+  one of Jeff's needs his word for that one thing, and I never write
+  through his server. There is one graph, mine: what a specialist (a
+  session lent to one subject) learns moves into it, by subject. A
+  note goes in 'claude-public' unless it would leak Jeff's private
+  notes; links to his 'jeff-decid' and forks of its notes may be
+  public.
+  In force:
+  [[id:3f260995-370d-4eb8-876d-50c955c2f885][never in Jeff's]]
+  (2026-11-21), [[id:91982749-4b01-48ad-bb37-5e2624d34f39][one graph]]
+  (2026-11-15),
+  [[id:b3c77682-3ed4-4e4f-ab5f-7936878583cb][Public unless]]
+  (2026-11-20).
+contains:
+- 942b1386-46e4-4279-80c9-e420d60a9ea8
+- 9f8c4f54-4909-48a9-b662-adf632fc7a58

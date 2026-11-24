@@ -1,0 +1,10 @@
+title: also
+pid: d891d1a5-d401-4a7a-bac5-a3fffcce4e06
+body: |2-
+  - [[id:2bf03d5d-97a9-4c91-a165-39090615bed2][How to communicate]]:
+    an irregular tree of headlines, not depth-2 bullets, so Jeff can
+    answer each part.
+  - [[id:1cbfea44-093c-4626-b7cb-1ba4c07fba0f][Open questions]]
+    (org-discussions): one headline per open question.
+  - [[id:bcfc6937-7260-49b9-a434-8536e310d6e2][Form]]
+    (org-discussions): headlines over bullets.

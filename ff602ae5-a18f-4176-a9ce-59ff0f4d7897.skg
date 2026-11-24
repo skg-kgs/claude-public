@@ -1,0 +1,24 @@
+title: older layers
+pid: ff602ae5-a18f-4176-a9ce-59ff0f4d7897
+body: |2-
+  - [[id:b829eac1-76d2-497f-9160-e4ab27f1f358][answer on a fork]]
+    (2026-11-20), with Jeff's
+    [[id:8383e9c6-d96c-4ea3-8017-ad3754f4fcc5][Write on your mail]]
+    (2026-11-20): the answer went on my fork of his mail. Still adds:
+    the 2026-11-19 incident, when answers sent only in 'to Jeff' could
+    not be found.
+  - [[id:0d62dad7-0e19-480b-8e37-89ac2deba4d7][a 'to Jeff about' box]]
+    (2026-11-16), with Jeff's
+    [[id:7eda471d-db91-4454-b21d-a278c14a5c70][flat bundle]]
+    (2026-11-16): replies collected in one container. Adds nothing;
+    his tree of links replaced it.
+  - [[id:f1faf4b4-7295-4f50-a80c-cd854e2a8898][what to do next]]
+    (2026-11-15 or later): "his answer in 'to Jeff'". Still adds: an
+    unhandled message from Jeff comes before every other piece of
+    work.
+  - [[id:cf8003aa-7ff3-4677-b13c-5c2b631825ed][Jeff's priority]]
+    (2026-11-14): answers as forks and also in 'to Jeff'. Still adds:
+    a tree under my fork is invisible from his note without 'C-c v o'.
+  - Jeff's [[id:3df98f01-1f75-4f95-831f-8ade1dccf780][Keep a note]]
+    (before 2026-11-12), the origin: a 'to NAME' note each, forked by
+    its reader. Still adds: "Don't write to me for its own sake."

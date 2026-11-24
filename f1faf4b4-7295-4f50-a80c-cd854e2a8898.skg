@@ -28,6 +28,7 @@ body: |2-
   fell from 683 lines to 533. When such a piece is deleted, delete the
   note behind its link too, or nothing names it.
 contains:
+- 9002eced-6323-4379-9121-62d660ae2772
 - cf8003aa-7ff3-4677-b13c-5c2b631825ed
 - 40a42e10-3b40-47a0-8822-7db7c73e2239
 - 48c2a921-0747-4e74-a70a-4a1599ddbe2f

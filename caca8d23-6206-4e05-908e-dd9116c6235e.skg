@@ -1,0 +1,18 @@
+title: why did you write these
+pid: caca8d23-6206-4e05-908e-dd9116c6235e
+body: |2-
+  They just say "go read something else'. Why not just put that something else in my inbox instead, even if it was there once before already?
+
+  Ah, maybe because I had processed it and created a hide relationship,
+  so I wouldn't see it? That would suck.
+contains:
+- 02945f27-74e1-4310-9b0c-813daae1ef26
+- 04e6884e-e204-4759-bc00-8dc6cd044f93
+- 3df70199-a125-4bb8-b97f-1bf4c7f9d5e7
+forks:
+- 5cf89df3-e52d-40dd-b0fa-85ea17871344
+attribution:
+  original: 5cf89df3-e52d-40dd-b0fa-85ea17871344
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

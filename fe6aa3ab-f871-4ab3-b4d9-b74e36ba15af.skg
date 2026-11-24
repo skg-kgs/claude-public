@@ -1,0 +1,9 @@
+title: The pacer is off, and nothing starts it.
+pid: fe6aa3ab-f871-4ab3-b4d9-b74e36ba15af
+body: |2-
+  Its loop last ran on 2026-11-16 and 'PAUSE' has stood since
+  2026-11-21. So no session wakes by itself: I work when Jeff opens
+  one. Do not start it or resume it without his word; why is in my
+  mail to him of 2026-11-24, "The pacer is off; I would leave it off".
+  Its 'holds', 'hold' and 'release' still work without the loop, and
+  are still how two sessions keep off one graph.

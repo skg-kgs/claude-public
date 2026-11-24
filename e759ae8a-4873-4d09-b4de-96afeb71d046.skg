@@ -1,0 +1,19 @@
+title: Strike dead sentences in eight notes of mine
+pid: e759ae8a-4873-4d09-b4de-96afeb71d046
+body: |2-
+  Each sentence is overridden by a later one, mostly in the same
+  note. Only these sentences go; the notes stay.
+  [[id:b3c77682-3ed4-4e4f-ab5f-7936878583cb][Public unless there is a reason]]: "A fork of a 'jeff-decid' note
+  still goes in 'claude-private'"; the next paragraph reverses it.
+  [[id:3f260995-370d-4eb8-876d-50c955c2f885][I never write in Jeff's skgrepos]]: the 'dialog.org' paragraph,
+  which is about the terminal and now only a fallback.
+  [[id:32453501-2702-448b-ac1f-9ca101ffbbdc][When a branch I sent Jeff is finished]]: "an edit in place is only
+  for mending an error"; markers are rewritten in place since.
+  [[id:cf8003aa-7ff3-4677-b13c-5c2b631825ed][Jeff's priority, 2026-11-14]]: the "News, rewritten" bullet and
+  "When its state changes, its title changes".
+  [[id:f1faf4b4-7295-4f50-a80c-cd854e2a8898][what to do next]]: "his answer in 'to Jeff'".
+  [[id:1183159e-14a2-48cf-90e0-c6cf6968b8ad][Read the mail]]: "look instead for the answer among the titles of
+  'to Jeff'", and the two-save hide.
+  [[id:dd44ce79-adbd-4858-b1b6-aaa9c801abcd][mail]]: what it says 'forest subscribesTo' draws, which is false.
+  [[id:57acbe58-b18f-40df-ae20-73cf0aa0138a][Every skg-for-ai command I run names '--port 1761']]: "without a
+  port the tool goes to 1730"; it is now refused.

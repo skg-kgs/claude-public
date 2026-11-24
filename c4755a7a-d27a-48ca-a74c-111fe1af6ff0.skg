@@ -1,0 +1,20 @@
+title: I give each processed mail item a receipt
+pid: c4755a7a-d27a-48ca-a74c-111fe1af6ff0
+body: |2-
+  When I process a mail item I write a receipt: a child under my fork
+  of the item saying how I processed it. For long work "I'm on it."
+  comes first and is rewritten in place into the receipt. A progress
+  marker is rewritten in place; if that would break forks or links,
+  its title gets a DONE or OBSOLETE prefix and a child saying why. Any
+  other title I have sent is not reworded; news about it is a new
+  child.
+  In force: [[id:0a405013-6620-47dc-9fd9-1a071802e8a7][my mail rule]],
+  [[id:79381302-ef1c-488e-a936-81396e7b59d6][marker in place]]; Jeff's
+  [[id:a7cf2783-a716-4af5-ad23-06dca82172fe][Make read receipts.]]
+  (2026-11-21) and
+  [[id:c9eedf7f-c060-48ff-a84c-150a22f14b61][Keep markers up to date]]
+  (2026-11-20).
+contains:
+- 35e57257-5114-4fe1-9454-57a05ac090fb
+- 52a75173-e1c0-465a-bdf6-21c31e417b8b
+- bba8fa90-a2b5-4ba7-86b9-248e1861ec38

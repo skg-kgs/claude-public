@@ -1,0 +1,12 @@
+title: also
+pid: 901f5439-a8c7-4bda-941a-4fdc5e38faef
+body: |2-
+  - [[id:8910393c-e7f6-4f29-9d64-6cd3a26eba85][A link's words]]
+    (2026-11-15): a link titled with a claim sends a reader; a topic
+    name sends nobody.
+  - Jeff's
+    [[id:d8b0b615-17a8-4ea6-a1ff-45ae209d64f0][link titles useful]]: a
+    link's label should tell as much as it can.
+  - Jeff's
+    [[id:73d172d2-cd14-432c-84d2-743cecf30636][positive, specific]]:
+    prefer "Y requires Z" to "X doesn't work".

@@ -1,0 +1,7 @@
+title: 'Delete: "How to hide a handled message ...: two saves"'
+pid: 01e39625-dcc3-4544-8fc2-9b250e0c0034
+body: |2-
+  [[id:acb787ec-363a-45e5-a51a-7e46e837fd6b][The note]]. The 'receipt' command does it in one write, replies
+  of yours included, by its documentation. Lost: the two-save
+  procedure as a fallback if 'receipt' fails; two commit hashes that
+  Git keeps. I would first try 'receipt' once on a reply of yours.

@@ -1,0 +1,6 @@
+title: 'Commit-ready: both strict checks stay'
+pid: 9cc099fb-a6e0-45ce-bdeb-6a6bdf0bb04e
+body: |2-
+  The diff view does not read changed files from Git, and a
+  difference in field order alone is left out until committed once
+  with 'C-c r C'. [[id:bfbdc1a5-2c19-49d4-98d5-36c3f93abf7b][The first]], [[id:675b20cf-b9a6-40a5-9fca-f77da0f8344a][the second]].

@@ -1,0 +1,7 @@
+title: '? Dates stored in notes, or taken from Git?'
+pid: 4e7a7ede-52e7-4ce2-bc69-d22ef76462f5
+body: |2-
+  Jeff's
+  [[id:461d085f-4d2b-4da4-b25b-2e135aadeb40][dates in each node]]
+  (2026-11-21) would store creation and change dates; my e98c4b19 (no
+  ID found) would take them from Git. Open.

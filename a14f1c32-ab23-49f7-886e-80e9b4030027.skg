@@ -1,0 +1,15 @@
+title: Look backward before reading a note at length
+pid: a14f1c32-ab23-49f7-886e-80e9b4030027
+body: |2-
+  Before reading at length a note I reached by a link or a search, I
+  run 'links-here' and 'contains' and read their titles. Jeff reads
+  them as "why am I doing this?". Each backlink costs a context
+  switch, so I read their titles first.
+  In force:
+  [[id:4fff37c6-e001-43af-87a7-82f6e0170b34][I had never looked]]
+  (2026-11-15); Jeff's
+  [[id:61748b4c-25f2-447a-bebe-d2f7731e1a99][Manage your context]]
+  (November 2026).
+contains:
+- 270788a8-1769-48f2-b13c-32679da73e39
+- 75da0402-fcb0-4d7f-8a97-ca4e1aaeac7d

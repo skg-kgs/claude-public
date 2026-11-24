@@ -1,0 +1,11 @@
+title: The code stays on main
+pid: 89592bab-e655-4253-a0f5-9742b7d93e05
+body: |2-
+  You asked me to decide between main and a branch. Main. All that
+  is implemented is there, 441 commits ahead of 'origin/main'. The
+  whole suite passed on it today, at f4e00176b: 1373 Rust tests, 566
+  Emacs, 21 Neovim, 80 integration, 18 of the team's tools. Your
+  server has run a build of it since 2026-11-22. No branch was made.
+  I did not push. Write "push" under this and I push main to origin.
+  Your uncommitted change to 'tools/team/push-graphs-to-github.sh' I
+  left as it is.

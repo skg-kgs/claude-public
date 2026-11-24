@@ -1,0 +1,28 @@
+title: older layers
+pid: 248ae689-ecda-4941-8caa-0e417b6bbad2
+body: |2-
+  - [[id:8fbb95a0-6347-47da-8e29-5c0f5e4b1821][Tay's d.]] (about
+    2026-11-14): an 'unsorted' child. Still adds: Jeff tried top and
+    bottom insertion and left both.
+  - [[id:df7fc77c-147b-426a-9e63-3c6e4e0e3133][recent tail]]
+    (mid-November): a recent tail at the end. Adds nothing.
+  - Jeff's
+    [[id:ff468da7-605f-4eeb-9c10-93b73350562b][recent, unmerged]]
+    (undated): the same tail. Adds nothing; its sibling
+    [[id:e1a34a0f-0abf-4956-ad1f-e80089357a47][the unsorted note]]
+    stands.
+  - Jeff's
+    [[id:58481039-3994-4e63-8ac2-7c4c2f125788][Is appending better?]]
+    (before 2026-04): its
+    [[id:8f51760f-d5e8-4408-9fa4-09d8e9143be9][add to the bottom]] is
+    overtaken. Still adds:
+    [[id:49e4d1b4-9583-412b-9976-5e3a65d4abd3][explain at the top]]
+    how to read, and
+    [[id:6056cb31-c550-4980-88cb-612a25856eab][deserves to obscure]].
+  - Jeff's [[id:157ee793-e023-4a00-981c-55ae3f1020b4][Always append]]
+    (undated). Adds nothing.
+  - Jeff's
+    [[id:011b8cb0-89ff-47d2-aa79-ae6b95c94f3d][Insert from the top]]
+    and [[id:5c093eaf-ca46-46c2-83aa-7756fe6e8ba0][bubble up]]
+    (undated) conflict; he filed the bubble insert, a9b2d376 (no ID
+    found), as sidestepped.

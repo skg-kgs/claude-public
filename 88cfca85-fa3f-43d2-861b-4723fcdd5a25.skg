@@ -1,0 +1,18 @@
+title: New content goes first, unless an order is named
+pid: 88cfca85-fa3f-43d2-861b-4723fcdd5a25
+body: |2-
+  In a note read as a stack I prepend, so that what makes an older
+  thing obsolete stands above it. A note whose order means something
+  says so in its body ("serial", "alternatives"). In a topic note a
+  new thought goes into an 'unsorted' child, placed later or never. A
+  "recent, unmerged" tail at the end is overtaken.
+  In force:
+  [[id:ed3e24da-6e32-4e6d-a9dc-57b026fb5eb7][New content first]]
+  (2026-11-20); Jeff's
+  [[id:33bfeb09-7bdd-466e-b454-af4b635138f0][Prepending]] (2026-11-20)
+  and [[id:3e202da4-7c6b-4790-9097-54a3cc110502][unsorted]]
+  (2026-10-31).
+contains:
+- 248ae689-ecda-4941-8caa-0e417b6bbad2
+- d1d353b5-233d-4156-ade2-2687d5042d68
+- 42ebf828-19a9-409c-b733-ce9f1c54145c

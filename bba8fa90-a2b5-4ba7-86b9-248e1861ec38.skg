@@ -1,0 +1,10 @@
+title: 'settled: rewrite markers, not titles'
+pid: bba8fa90-a2b5-4ba7-86b9-248e1861ec38
+body: |2-
+  [[id:32453501-2702-448b-ac1f-9ca101ffbbdc][Now it's done]] said
+  never reword a sent title;
+  [[id:cf8003aa-7ff3-4677-b13c-5c2b631825ed][Jeff's priority]] changed
+  titles with state;
+  [[id:79381302-ef1c-488e-a936-81396e7b59d6][marker in place]]
+  rewrites markers. Now: a marker is rewritten; other sent titles are
+  not; news is a new child.

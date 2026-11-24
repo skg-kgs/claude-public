@@ -1,0 +1,15 @@
+title: A receipt hides handled mail in one write
+pid: 0a3fdd48-3f11-4870-b39a-e95f550a1d06
+body: |2-
+  Each reader hides what they have handled from their own fork of the
+  mailbox. The 'receipt' command writes the receipt and hides the item
+  in one write, even when the item is Jeff's reply, a fork of my own
+  message. To see what Jeff did with my mail, I read the heralds (the
+  counts by each title) on 'to Jeff', not his inbox.
+  In force: [[id:0a405013-6620-47dc-9fd9-1a071802e8a7][my mail rule]],
+  [[id:1e1892ad-7198-425b-9420-98f887c5623f][Read receipts]],
+  [[id:15833341-18b2-44db-b4c6-3677997b2b2e][three of the four]]
+  (2026-11-14).
+contains:
+- 4e042474-113a-445d-bb7f-26aee25bb666
+- c51b2679-87ad-4320-bcdf-95d4e4a42ea6

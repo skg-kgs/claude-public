@@ -1,0 +1,18 @@
+title: older layers
+pid: 7b318ee6-7457-48ef-b158-d9a97b86fe6e
+body: |2-
+  - [[id:3f260995-370d-4eb8-876d-50c955c2f885][my skgrepo rule]], its
+    paragraph of 2026-11-21: talk in 'dialog.org'; the terminal says
+    "goto dialog.org". Still adds: 'dialog.org' as the fallback
+    channel.
+  - [[id:d3edfdc2-995e-4dcd-83da-4fa753993eaa][my terminal rule]], its
+    layer of 2026-11-16: the terminal says at most where in the inbox
+    to look. Adds nothing.
+  - [[id:78519f5a-0bfe-4809-aef9-89aee01f8566][DRY in the CLI]]
+    (undated, skg-system): say "goto <doc>" plus only what the doc
+    lacks. Still adds: that is the form when an Org file is the
+    channel.
+  - [[id:2bf03d5d-97a9-4c91-a165-39090615bed2][How to communicate]]
+    (undated, skg-system): a long answer goes in an Org file. Still
+    adds: an irregular tree of headlines, and single quotes around
+    code.

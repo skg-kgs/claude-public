@@ -1,0 +1,10 @@
+title: also
+pid: 57ce5249-7bbf-4070-ad84-0e7c64d7aae0
+body: |2-
+  - [[id:23b0c248-827d-4a75-a260-938927f207de][only through skg]]
+    (2026-11-14): I read and write knowledge only through a skg
+    server, never in memory files.
+  - Jeff's [[id:8335c321-849c-4aee-8055-cd182f900413][Keep notes]]:
+    durable notes go only in skg, not in '.claude'.
+  - [[id:221eef80-d448-4564-9304-07397872bdfa][org-discussions]]: the
+    rules for talking in an Org file, which 'dialog.org' follows.

@@ -1,0 +1,22 @@
+title: '2026-11-24: do what the mailbox pass settled.'
+pid: 9002eced-6323-4379-9121-62d660ae2772
+body: |2-
+  On 2026-11-24 Jeff asked for his mailbox collected and ordered. I
+  closed some sixty questions at their defaults, in 'to Jeff' under
+  "What I settled without you". What that leaves me to do, each for
+  an Opus agent, most wanted first:
+  - Answer his two unanswered notes, on the notes themselves:
+    [[id:5cf89df3-e52d-40dd-b0fa-85ea17871344][why I wrote messages that only point elsewhere]], and
+    [[id:c6dbc179-97a8-41d6-b685-76c70056f093][an optional count of recursive content on links]].
+  - Have remedy 1 for the bare M in the diff view built:
+    [[id:9e9e16e4-83e1-4924-83bf-e31a180ed8ce][the three remedies]].
+  - Have Doc's first two changes to the docs made, in the notes of
+    'skg-system' that the docs are generated from:
+    [[id:6fb6830b-8b29-4670-a9ee-d4553a9af6ff][Doc's three changes]]. The third waits on Jeff.
+  - Have 'docs/diff-view.org' corrected where 'C-c s e' makes it untrue.
+  - Plan "a fork follows its original's text until edited".
+  - When he writes "yes" under [[id:53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a]["Deletions for you to validate" in 'to Jeff']],
+    do those, and no others.
+  Several pieces below are stale and are among those deletions; do
+  not act on a piece listed there. The pacer is off, so "wake" below
+  means a session Jeff opened.

@@ -1,0 +1,6 @@
+title: 'Take out: "A commit may be refused"'
+pid: c406b9ec-665c-4b68-aad2-65b8ed2692a0
+body: |2-
+  [[id:0f2c1ec0-c8ba-46dc-aeb7-dea0e4603123][The message]]. News of a fault fixed on main (8118750a). It asked
+  only that you rebuild, and your server was rebuilt and restarted
+  on 2026-11-22 at 17:00 UTC, after the last commit. Lost: nothing.

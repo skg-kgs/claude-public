@@ -1,0 +1,5 @@
+title: 'Doc''s first two changes to the docs: I have them made'
+pid: 07ec3acb-3679-4a31-9169-02b02ec99118
+body: |2-
+  Setup names a file that does not exist, 'bash/docker.sh', and does
+  not say to copy 'example-data/'. Both are plain errors.
