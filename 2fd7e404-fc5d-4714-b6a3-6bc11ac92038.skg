@@ -1,0 +1,14 @@
+title: '[[id:9bf96360-796c-441f-a9ca-f5a5573b50c2][Please refactor to make dev easier.]]'
+pid: 2fd7e404-fc5d-4714-b6a3-6bc11ac92038
+body: |2-
+  Let's do that again.
+contains:
+- 029c1b23-75b1-4696-8f1b-85c00846c9f9
+forks:
+- 2da45a75-f1e9-46d9-baf7-56197f7c3e01
+attribution:
+  original: 2da45a75-f1e9-46d9-baf7-56197f7c3e01
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
