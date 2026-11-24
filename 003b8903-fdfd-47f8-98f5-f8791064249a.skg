@@ -1,0 +1,7 @@
+title: '! Rebuild to see which mail you have hidden or filed'
+pid: 003b8903-fdfd-47f8-98f5-f8791064249a
+body: |2-
+  Your [[id:a2b983bd-784b-4447-b923-8f11be7f3f86][problem reading mail]] was clear, and it is built: my answer
+  is under it. In a view rooted at this mailbox itself, '1•H' on a
+  message says a note of yours hides it, and '2a•C' that a note of
+  yours has filed it. Rebuild, restart your server, 'M-x skg-reload'.

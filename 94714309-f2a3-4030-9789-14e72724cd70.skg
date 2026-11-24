@@ -1,13 +1,20 @@
-title: 'Claude: clear; I''m on it.'
+title: 'Claude: now it''s done.'
 pid: 94714309-f2a3-4030-9789-14e72724cd70
 body: |2-
   How I read it: you open a view rooted at my 'to Jeff' itself, and
   each message there says whether a note of yours hides it, and
   whether a note of yours has filed it elsewhere.
-  Today a handle counts who hides a note and who contains it, and
-  does not say which of them are you. An agent is finding out exactly
-  what you see now, and builds the mark on the H and C heralds if it
-  is missing. I chose that it holds in any view, not only in mail.
+  Before, a handle only counted: '1H' whoever hid it, '2aC' whoever
+  else contained it. Now a '•' after the count says a note of yours
+  is among them: '1•H', a note of yours hides it; '2a•C', a note of
+  yours contains it too, not counting the one it is drawn under. It
+  is yellow in Emacs, the same in Neovim, and 'C-c v ?' reads it out.
+  It is on main (48ebf005a to 4117f6099), every suite passing. To
+  get it: rebuild, restart your server, 'M-x skg-reload'.
+  Three things I chose, each yours to reverse. It shows in every
+  view, so in your own notes whatever is filed twice reads '2a•C'.
+  A note with nothing above it, a search hit say, shows '•' if any
+  note of yours contains it. And '•' on H shows even when the hider
+  is drawn just above.
   My reordering of 2026-11-24 bumped nothing: what it put first are
-  new notes that link to the old ones, so your hides did not conceal
-  any of it.
+  new notes that link to the old ones, so your hides concealed none.
