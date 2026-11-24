@@ -1,0 +1,7 @@
+title: '? Is this a bug: a new fork hides a child that the same save moves under a new note of yours?'
+pid: 1a249641-221d-4005-a994-dbfd026d20bc
+body: |2-
+  The save reports "Hides 'N1' from the fork 'N-original'". When no
+  fork is being made, moving a child into another note of yours
+  records no hide. One of the two rules is probably meant for both.
+  It is in 'TODO/problems.org' with a test that pins what happens now.

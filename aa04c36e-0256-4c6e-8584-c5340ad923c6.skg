@@ -1,0 +1,13 @@
+title: 'The second refactoring round is done: one command, and five things only you can settle'
+pid: aa04c36e-0256-4c6e-8584-c5340ad923c6
+body: |2-
+  Record: [[id:4aeea227-2a6e-4425-8a0a-7ff3699d417c][the second round, 2026-11-24]]. 159 commits on main,
+  none pushed. Nothing you see in a client was meant to change.
+contains:
+- aae072e7-3a09-4d3d-839b-5130c8495979
+- f82b25ae-64c6-4fb1-8d6b-c2307e4188ed
+- 501fed36-94ea-4e54-b997-b1d5db65d37e
+- ae32d137-9292-47b2-8535-842e1f317505
+- bad68b2b-e64d-4160-bd4e-843ca75cfcee
+- 1a249641-221d-4005-a994-dbfd026d20bc
+- de81f417-2354-4ce2-9d47-e39da5dbbf8f

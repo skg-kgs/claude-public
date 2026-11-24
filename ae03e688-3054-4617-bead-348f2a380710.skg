@@ -1,0 +1,15 @@
+title: four bugs were found and filed, unfixed, in 'TODO/problems.org'
+pid: ae03e688-3054-4617-bead-348f2a380710
+body: |2-
+  - The graph read from HEAD takes '.skg' files in a skgrepo's
+    subfolders; the live graph does not.
+  - The org-roam importer panics on a property name cut inside a
+    non-ASCII letter.
+  - Search results are ordered by a node's first match, not its
+    best score, though the comment says best.
+  - When a fork's clone is made, it hides a child that the same save
+    puts under an owned new headline; ordinary hide inference would
+    record no hide there.
+  Also filed: the Neovim tests' log sometimes lacks the end of a
+  spec's report; the profiler reads a dozen renamed names; two tools
+  that fail on paths that are gone.

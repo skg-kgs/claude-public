@@ -1,0 +1,5 @@
+title: '? ''docs/setup.org'' and ''docs/usage.org'' send a new user to ''bash/docker.sh'', which is buried'
+pid: ae32d137-9292-47b2-8535-842e1f317505
+body: |2-
+  It is in '_burying/not_using/obsolete/'. Tell me what a new user
+  should run and I will write it.

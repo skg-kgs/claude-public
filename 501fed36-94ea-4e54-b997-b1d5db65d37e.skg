@@ -1,0 +1,7 @@
+title: '? ''.gitignore'' has four bare folder names that hide source wherever they occur'
+pid: 501fed36-94ea-4e54-b997-b1d5db65d37e
+body: |2-
+  'export/' hid 'server/obsidian/export/' today; I added an
+  exception for that one folder. 'temp/', 'temp-*' and 'org-roam/'
+  would do the same. I would anchor each with a leading '/'. The
+  file is yours. Silence: it stays.

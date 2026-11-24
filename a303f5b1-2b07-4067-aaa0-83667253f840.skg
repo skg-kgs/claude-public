@@ -1,0 +1,31 @@
+title: what was done, by part
+pid: a303f5b1-2b07-4067-aaa0-83667253f840
+body: |2-
+  - save path: 'save_buffer.rs' lost 370 lines to 'response.rs';
+    eight copies of one refusal became one; delete propagation and
+    the stale check have files of their own; the confirmations'
+    five answers are one struct.
+  - serve: the metadata parser (1106 lines) is two files, now under
+    'from_text/buffer_to_viewnodes/'; 'from_text' imports nothing
+    from 'serve'.
+  - refresh and heralds: 'visit.rs' is four files; 'viewnodestats.rs'
+    went from 1028 lines to 279, 'goal.rs' from 913 to 579;
+    'resolve_visibility.rs' is a file per step; 'usersGraph' is one
+    constant.
+  - diff view and git: the processed summary, the commit, the paths
+    of a skgrepo in its gitrepo, and "what differs from HEAD" each
+    have a file; an import loop is broken.
+  - import and export: the org exporter and the Obsidian exporter
+    are a file per stage.
+  - types: 'viewnode.rs' went from 1700 lines to 1330; three pairs
+    of values that could disagree are one type each.
+  - telescope: the two policies left the handlers; the header of
+    'telescope/mod.rs' lists every place outside the folder where
+    the privacy rules are applied.
+  - Emacs and Neovim, in step: detach/attach, set-repo, the
+    relationship heralds, the diff-view motions each have a file in
+    both; 'skg-metadata.el' went from 1038 lines to 769.
+  - skg-for-ai: 'save.py' is three files; one sidecar reader.
+  - tests: forty Rust sites and fifty Emacs sites call shared
+    helpers; fixture backup is three functions for 14 scripts.
+  - headers and pointers: about two dozen stale names corrected.

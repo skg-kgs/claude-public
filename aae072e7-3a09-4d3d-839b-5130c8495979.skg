@@ -1,0 +1,6 @@
+title: '! Restart your server and Emacs to run the new code'
+pid: aae072e7-3a09-4d3d-839b-5130c8495979
+body: |2-
+  'bash/stop-servers.sh', 'bash/start-servers.sh', then restart
+  Emacs, not 'M-x skg-reload' alone: five client files are new, and
+  a session that began before them reloads them only once.

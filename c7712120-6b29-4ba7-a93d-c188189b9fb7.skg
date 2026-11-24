@@ -1,0 +1,7 @@
+title: three reviews read the changes line against line
+pid: c7712120-6b29-4ba7-a93d-c188189b9fb7
+body: |2-
+  Server (48 commits): nothing. Clients, tests, tools: test progress
+  lines had changed wording, and one failure message an apostrophe;
+  all restored. Second server pass: one test helper had stopped
+  checking a reply's type; restored.

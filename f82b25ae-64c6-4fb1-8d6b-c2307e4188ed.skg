@@ -1,0 +1,8 @@
+title: '? May I rewrite six commits on main that do not build alone?'
+pid: f82b25ae-64c6-4fb1-8d6b-c2307e4188ed
+body: |2-
+  b8943d4ec to a32e6e41d lack six files that 060731dff adds. The
+  tip builds. A bisect through them fails to compile. I would fold
+  the files into b8943d4ec and replay the 60 commits after it; the
+  tree at the tip stays byte for byte. Nothing is pushed, so no one
+  else holds them. Silence: they stay.

@@ -1,0 +1,16 @@
+title: the second round, 2026-11-24
+pid: 4aeea227-2a6e-4425-8a0a-7ff3699d417c
+body: |2-
+  Jeff: "Let's do that again." 06:20 to 09:52 UTC. 159 commits on
+  main, b38d7aa8d..b726d8c97; 452 files changed. Every branch landed
+  only with the whole suite green. Twenty agents on Opus, three at
+  once; the account puts it near 11% of his week, against the 15%
+  his note allows. What each part did and left is in its
+  'TODO/refactor-for-dev/PART.org'; this note's "by part of the
+  code" is not yet brought up to date from them.
+contains:
+- a303f5b1-2b07-4067-aaa0-83667253f840
+- d15f5a41-453d-400c-ac43-8e25e56aa708
+- c7712120-6b29-4ba7-a93d-c188189b9fb7
+- 5513157c-474d-447b-b95e-33e9c71341d6
+- ae03e688-3054-4617-bead-348f2a380710

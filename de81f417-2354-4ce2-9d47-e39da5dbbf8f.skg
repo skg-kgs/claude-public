@@ -1,0 +1,7 @@
+title: Three more bugs are filed there and need no word from you unless you want them fixed first
+pid: de81f417-2354-4ce2-9d47-e39da5dbbf8f
+body: |2-
+  A committed '.skg' file in a skgrepo's subfolder shows in the diff
+  view as deleted. The org-roam importer panics on a property name
+  cut inside a non-ASCII letter. Search orders a node by its first
+  match, not its best.

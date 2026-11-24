@@ -1,0 +1,8 @@
+title: The landing step builds a fresh clone before the suite.
+pid: cbaa8d8d-4368-468a-a7ec-191b8b92585f
+body: |2-
+  Since 2026-11-24. A suite run in a worktree tests the files on
+  disk, not the files git holds. The agents' rules are now kept in
+  the code repo, 'TODO/refactor-for-dev/rules.org', with this step
+  in them; a brief gives an agent that path, its part, its worktree
+  and a test port ten away from any other's.

@@ -1,0 +1,10 @@
+title: one commit broke main for about forty minutes
+pid: 5513157c-474d-447b-b95e-33e9c71341d6
+body: |2-
+  The Obsidian split (b8943d4ec) declared six modules whose files a
+  '.gitignore' line, 'export/', had hidden from 'git add'. The
+  agent's suite ran on its working tree and was green; it then
+  removed the worktree. Another agent's landing run failed to
+  build, and it held its branch. The files were made again from the
+  old text and proved equal line by line (060731dff). Six commits,
+  b8943d4ec to a32e6e41d, do not build alone.

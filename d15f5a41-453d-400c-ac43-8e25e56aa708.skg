@@ -1,0 +1,9 @@
+title: tests were added for output nothing checked
+pid: d15f5a41-453d-400c-ac43-8e25e56aa708
+body: |2-
+  The hide report, the save's change report in skg-for-ai, the
+  eight save refusals, three responses printed by the 'sexp' crate,
+  three hand-pinned tracing targets, and the clients' refusals for
+  detach/attach, set-repo and the motions. Rust tests: 1377 to 1392.
+  The list, and the gaps left, are in
+  'TODO/refactor-for-dev/review.org'.

@@ -1,0 +1,7 @@
+title: '? May the profiler''s dozen stale names be updated?'
+pid: bad68b2b-e64d-4160-bd4e-843ca75cfcee
+body: |2-
+  'tools/introspect/profile-with-org-report/' reads functions,
+  trace names and log fields that were renamed, some before today.
+  For those it prints zeros and "TODO: Explain". Updating changes
+  what it prints, to the true numbers. An hour. Silence: it stays.
