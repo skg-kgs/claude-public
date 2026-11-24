@@ -1,0 +1,6 @@
+title: A member whose body the view leaves out never reads '<b unchanged>'.
+pid: 9e980a7f-dd7d-4b28-8e94-2f6dcdcbd88e
+body: |2-
+  A repeat or other write-protected member shows no body in the
+  view. Its body may differ from b's, so it is not called equal.
+  If its title matches it reads '<b's title unchanged>'.

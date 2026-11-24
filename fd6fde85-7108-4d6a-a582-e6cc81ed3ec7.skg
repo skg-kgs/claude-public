@@ -1,0 +1,11 @@
+title: 'The bug: only folders at the top or bottom of a view were covered.'
+pid: fd6fde85-7108-4d6a-a582-e6cc81ed3ec7
+body: |2-
+  A redraw of the whole view reaches the client as one edit. The
+  client then redrew the messages only around the first and last
+  lines of that edit. So a forks folder under the view's root, or
+  at its very end, got its messages, and one in the middle did not.
+  'C-c l f' redraws the whole view; so does any save that adds
+  lines. Opening a view draws them all, which is why they sometimes
+  showed. Neovim had the same fault. Both now redraw every forks
+  folder after an edit that spans more than one headline.

@@ -1,0 +1,11 @@
+title: 'Claude: now it''s done. Reload Emacs to get it.'
+pid: b57d915d-d6fe-4e8b-b211-24f17aae4b1e
+body: |2-
+  On main, 7 commits ending b9091ecff; the whole suite passes. Only
+  the clients changed, so 'M-x skg-reload' is enough; no rebuild.
+contains:
+- fd6fde85-7108-4d6a-a582-e6cc81ed3ec7
+- 314c3940-cb47-4666-8fae-7916475aa36e
+- 9e980a7f-dd7d-4b28-8e94-2f6dcdcbd88e
+- eb20a562-aace-4b3e-a645-3644ee370d91
+- 71b4d73b-9501-45f9-bd30-0e21a88fee6b

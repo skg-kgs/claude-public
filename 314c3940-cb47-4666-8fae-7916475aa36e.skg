@@ -1,0 +1,7 @@
+title: The three cases are as you wrote them.
+pid: 314c3940-cb47-4666-8fae-7916475aa36e
+body: |2-
+  Both equal: the title reads '<b unchanged>' and the body is hidden.
+  Only the title equal: '<b's title unchanged>', body shown.
+  Only the body equal: title shown, body reads '<b's body unchanged>'.
+  Two empty bodies count as equal.

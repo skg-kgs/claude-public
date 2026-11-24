@@ -1,0 +1,16 @@
+title: the messages that deduplicate text between forks
+pid: 14c9f72d-68e2-4404-ba5f-c3942ae7cb24
+body: |2-
+  like "<b>'s title, unchanged"
+contains:
+- f017a2f2-efbb-46bc-84ca-e1435d0e4bb7
+- 4ee62c63-2bf4-4a83-8435-188b3c6df087
+- b57d915d-d6fe-4e8b-b211-24f17aae4b1e
+forks:
+- 017facbf-2357-4dcd-9cf2-bbffaef24204
+attribution:
+  original: 017facbf-2357-4dcd-9cf2-bbffaef24204
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
