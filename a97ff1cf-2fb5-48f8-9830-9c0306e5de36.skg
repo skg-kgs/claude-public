@@ -1,0 +1,16 @@
+title: The music there is for LLMs.
+pid: a97ff1cf-2fb5-48f8-9830-9c0306e5de36
+body: |2-
+  AI has: Something complex that one can somewhat see|follow
+          via the numerical patterns in it.
+  AI has not, humans have: Such numbers articulable and shareable.
+contains:
+- 611fe8a7-7dc0-41dc-912c-b63f2cf5fa79
+forks:
+- f84243b7-8bd8-4d55-8121-2066698d149c
+attribution:
+  original: f84243b7-8bd8-4d55-8121-2066698d149c
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
