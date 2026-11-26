@@ -1,0 +1,6 @@
+title: 'In the file, as you imagine it: the hider''s file lists what it hides, and under each, its reasons.'
+pid: ba59ab19-e818-4701-9c43-fe4eda46a603
+body: |2-
+  A reason is an ID, or a relation with its members. It names your
+  originals, not my forks: 'z contains y' is true where any mirror
+  of z in the view's perspective contains y.

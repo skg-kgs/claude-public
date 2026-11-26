@@ -1,0 +1,9 @@
+title: '4. Three gestures on a hidden thing: agree, make the reason true for me, refuse.'
+pid: 2e37fa7b-42e5-48a6-a98a-f9d9d3362270
+body: |2-
+  - Agree: y leaves your x. Refused with a warning while y would be
+    left with no place of yours.
+  - Make it true: y joins your z. Then agreeing is safe. One gesture
+    can do both.
+  - Refuse: "seen, I keep it." The report stops. A line of text may
+    go with it, which I read, so I stop proposing that kind of thing.

@@ -1,0 +1,8 @@
+title: '3. Each reason is checked against your graph and marked: true for both, or only for Claude.'
+pid: a09bd4b1-7197-4912-9f67-166ff4df3be5
+body: |2-
+  'z contains y' is true in my fork of z before it is true in your
+  z. The mark tells you whether deleting y here now would leave it
+  with no place of yours. A reason that stops being true later, for
+  either of us, is marked broken, so a hide never outlives its
+  reason unseen.

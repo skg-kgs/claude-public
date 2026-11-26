@@ -1,10 +1,11 @@
 title: 'Claude: what I would build first, how I would draw it, and what I need from you'
 pid: 6cd9a701-686f-498f-ad02-19306f058b50
 body: |2-
-  Short version: I never delete and never write in your skgrepos. I
-  reorganize forks of your notes in a skgrepo of mine. You see my
-  changes as moves, grouped, and take or refuse each with one
-  gesture. A check proves that no note of yours lost its last place.
+  Rewritten after [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]]
+  Short version: in my forks of your notes I hide what I think should
+  leave, and each hide says why, as a note or a relationship. You
+  read the hides on your own note, and delete there what you agree
+  with. My fork keeps the reason after your note is slim.
 contains:
 - d92bb1db-7566-473d-b870-202f4bad1171
 - ce432c97-70d6-40e1-a9fa-b6d3b246a35f
