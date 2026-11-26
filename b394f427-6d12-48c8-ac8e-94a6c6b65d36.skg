@@ -1,0 +1,6 @@
+title: Each group may carry my reason in one sentence.
+pid: b394f427-6d12-48c8-ac8e-94a6c6b65d36
+body: |2-
+  I would start with plain text, the message of the git commit in
+  which I made the move, and move to Hode when the reasons show a
+  pattern worth a syntax.

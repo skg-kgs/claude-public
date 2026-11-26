@@ -1,0 +1,6 @@
+title: 3. A check that nothing was lost, run before you look and after each thing you take.
+pid: bf794e76-baf5-46d7-9942-b50a80387290
+body: |2-
+  For every note of yours: it, or a mirror of it, still has a place
+  in the reorganized graph. It prints the count and names any note
+  that fails. A reorganization that fails it is not shown to you.

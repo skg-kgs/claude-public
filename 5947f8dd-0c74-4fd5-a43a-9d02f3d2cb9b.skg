@@ -1,0 +1,9 @@
+title: 5. Moves are found, not recorded.
+pid: 5947f8dd-0c74-4fd5-a43a-9d02f3d2cb9b
+body: |2-
+  Today a child I move out of my fork into another note of mine
+  leaves no hide, so your view of your note shows nothing of it. The
+  fact is still in the graph: you contain 'a', my fork does not, and
+  a note of mine does. The view computes the group from that each
+  time it is drawn, which is why it heals: when you take the move,
+  the facts agree and the report is gone.

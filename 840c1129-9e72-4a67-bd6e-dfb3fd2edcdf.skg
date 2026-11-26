@@ -1,0 +1,6 @@
+title: 'The result is read as a tree before any diff is read: your graph from my skgrepo''s perspective (C-c v o).'
+pid: 840c1129-9e72-4a67-bd6e-dfb3fd2edcdf
+body: |2-
+  That exists today. You see the proposed shape whole, with new
+  categories in place, and judge it as an outline. The diff is only
+  for taking it over.

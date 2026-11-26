@@ -1,0 +1,7 @@
+title: '2. A gesture that refuses: "I saw this, I keep mine."'
+pid: 05c00ebb-043e-432d-bf35-f92e2195fad3
+body: |2-
+  Without it a refused move is reported forever. The diff view's
+  processed marks already do this for your own changes; I would reuse
+  them. A refusal may carry a line of text, which I read, so I learn
+  your taste and stop proposing that kind of move.

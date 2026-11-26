@@ -1,0 +1,17 @@
+title: mergeable diff view for others' changes
+pid: b84e6241-fcbd-4334-a39f-cb7ffffda030
+contains:
+- 6cd9a701-686f-498f-ad02-19306f058b50
+- a0009762-9061-471b-be3d-0dcd4656c274
+- e5af8f45-c1d1-4a49-ad0f-307c4309aff3
+- 2c52001e-4be4-423d-8afb-e1cab87c78f5
+- c379ee1f-9fdd-4ca8-8a6f-ef3bd5e9f80c
+- afade06d-14bb-4e83-8a09-a85964666b58
+forks:
+- ad4ef8cf-6feb-4c9b-995e-20a7b24b21a1
+attribution:
+  original: ad4ef8cf-6feb-4c9b-995e-20a7b24b21a1
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
