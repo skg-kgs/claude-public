@@ -1,8 +1,8 @@
-title: 'agreed: one question'
+title: 'SETTLED agreed: one question'
 pid: ec926ea7-12d7-47b4-bd6b-a607915c6999
 body: |2-
   I withdraw the two questions. A reason would be checked once,
-  against the graph we share: '(contains, z, y)' would hold where
+  against the graph we share: 'z / y' would hold where
   some mirror of z contained y, and a recursive reason where a walk
   from y through containers, forkees and forkers reached x. The
   result would be nothing shown, or the red 'false'.

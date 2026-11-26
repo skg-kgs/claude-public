@@ -1,20 +1,14 @@
 title: 'Claude: justified hides'
 pid: 6cd9a701-686f-498f-ad02-19306f058b50
 body: |2-
-  Start at the first child, "the proposal as it stands": one page
+  Start at the first child, "the proposal as it stands": one page,
   with the open questions under it. The rest is the discussion.
-  After [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]]
-  What skg has had up to now stands in the first section, in the
-  past tense. Everything after it is proposal, and says "would".
-  Marks, 2026-11-26. SETTLED: you agreed, or the idea was yours and
-  I agreed. WAITING: I need an answer from you. No mark: mine,
-  standing, and you have not spoken on it.
-  Short version: in my forks of your notes I would hide what I think
-  should leave, and each hide would say why, as a note or a
-  relationship. You would read the hides on your own note, and
-  either delete there what you agreed with, or refuse the hide with
-  reasons of your own. Either way my hide and its reasons would stay
-  in my fork.
+  It began after [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]]
+  Marks, 2026-11-26. SETTLED: you agreed, or you read it and raised
+  nothing. WAITING: I need an answer from you, or I wrote it after
+  you last read here. LATER: put off by your "Not yet!".
+  What skg has had up to now stands in its own section, in the past
+  tense. Everything else is proposal, and says "would".
 contains:
 - 87880429-ed5d-4eb1-be67-77575a0fe8d5
 - 446d81de-c1b3-4118-8ec3-6de68447dabd

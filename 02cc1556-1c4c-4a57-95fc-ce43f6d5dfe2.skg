@@ -1,6 +1,6 @@
-title: a move would record a hide
+title: SETTLED a move would record a hide
 pid: 02cc1556-1c4c-4a57-95fc-ce43f6d5dfe2
 body: |2-
   Up to now it has recorded none (first section). The reason would
   need a hide to hang on, so the hide would be written, with
-  'z contains y' as its reason.
+  'z / y' as its reason.

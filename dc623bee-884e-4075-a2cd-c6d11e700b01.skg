@@ -1,0 +1,15 @@
+title: It wouldn't have to stick to my originals.
+pid: dc623bee-884e-4075-a2cd-c6d11e700b01
+body: |2-
+  It might be that your justification involves a node you created,
+  for which no mirror of mine exists.
+contains:
+- ee3f9164-0504-49a2-8022-fe4237f59fdd
+forks:
+- 46b9b998-ad19-401a-b53b-2f4225ffb649
+attribution:
+  original: 46b9b998-ad19-401a-b53b-2f4225ffb649
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

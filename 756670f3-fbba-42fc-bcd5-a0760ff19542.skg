@@ -1,4 +1,4 @@
-title: the check would walk upward
+title: SETTLED the check would walk upward
 pid: 756670f3-fbba-42fc-bcd5-a0760ff19542
 body: |2-
   What is reachable from m by '(/ fork)..' could be most of a

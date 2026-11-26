@@ -1,15 +1,13 @@
 title: SETTLED 1. hides with reasons
 pid: 965f6f78-3ab6-421f-aab0-9ac23b942e51
 body: |2-
-  A hide would carry its reasons: 'x hides y because J', J a note
-  or a relationship. A relationship would be written as a tuple
-  ([[id:06d51ffe-60a6-40fb-bb46-3792de63a650][the tuple, and the special words]]).
+  A hide would carry its reasons, or none: 'x hides y because J',
+  J a note or a relationship of content.
   The reasons I would expect to write:
-  - (contains, z, y): y would belong in z, and I would have put it
-    there.
+  - 'z / y': y would belong in z, and I would have put it there.
   - 'x /(.. > 1) y': sorted further in, still somewhere under x.
   - a note d: d would say the same, so y would not be needed here.
-  - (forks, m, y): y would have been merged into m.
+  - 'm ~ y': y would have been merged into m.
   - a note of mine whose title would be the reason in words: "stale
     since the save rewrite", say. This would cover what no
     relationship says.

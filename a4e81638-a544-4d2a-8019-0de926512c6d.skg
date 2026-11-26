@@ -2,5 +2,5 @@ title: SETTLED (withdrawn) reading a reason through a perspective
 pid: a4e81638-a544-4d2a-8019-0de926512c6d
 body: |2-
   Withdrawn. A reason would be checked once, against the graph we
-  share: '(contains, z, y)' would hold where some mirror of z
+  share: 'z / y' would hold where some mirror of z
   contained y.

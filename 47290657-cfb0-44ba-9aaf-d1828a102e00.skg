@@ -1,11 +1,11 @@
 title: I like it! Also recursion.
 pid: 47290657-cfb0-44ba-9aaf-d1828a102e00
 body: |2-
-  z (/ ...) y means y is in z's recursive contents,
-  m (~ ...) y similarly (not sure why you'd say that, though)
-  m (/ + fork ...) n says that n is in the content reachable from m
+  z /.. y means y is in z's recursive contents,
+  m ~.. y similarly (not sure why you'd say that, though)
+  m (/ fork).. n says that n is in the content reachable from m
     in the contentward direction + either forkward direction
-  m (/ + forkee ...) would be almost the same but only forkeeward
+  m (/ forkee).. n would be almost the same but only forkeeward
 contains:
 - bb89731f-32eb-4afa-bd03-c70bf39f01b2
 - 756670f3-fbba-42fc-bcd5-a0760ff19542

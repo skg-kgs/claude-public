@@ -3,7 +3,7 @@ pid: d2f52b8e-ac88-4f73-8b64-ee914f32dab0
 body: |2-
   A reason would be checked once, against the graph we share,
   whenever a view drew it.
-  - '(contains, z, y)' would hold where some mirror of z contained
+  - 'z / y' would hold where some mirror of z contained
     y.
   - A recursive reason would hold where a walk from y, through
     containers, forkees and forkers, reached x.

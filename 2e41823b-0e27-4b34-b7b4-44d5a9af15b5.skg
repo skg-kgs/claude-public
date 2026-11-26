@@ -1,4 +1,4 @@
-title: seeing the result first
+title: WAITING seeing the result first
 pid: 2e41823b-0e27-4b34-b7b4-44d5a9af15b5
 body: |2-
   My hides, read one by one, would be like a diff. Before a diff one
@@ -18,4 +18,4 @@ body: |2-
                                b
   You would judge the shape first. If it were wrong, you would tell
   me, and review none of the hides. If it were right, you would then
-  go through the hides to agree or refuse.
+  go through the hides to agree or reject.

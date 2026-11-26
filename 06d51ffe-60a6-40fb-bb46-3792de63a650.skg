@@ -1,15 +1,17 @@
-title: SETTLED the tuple, and the special words
+title: SETTLED the special words
 pid: 06d51ffe-60a6-40fb-bb46-3792de63a650
 body: |2-
-  I would take the tuple as you stated it: the relation first, then
-  its members.
+  For this application a relationship would be written with the
+  relation between its members, 'r /.. t', as you said under my
+  note on your syntax amendment. The tuple would wait for the fully
+  general syntax.
   With the special words a reason would be the same text under
   every hide it justified:
-    it hides gen1 because gen2
+    it hides gen1 because [optional: gen2]
       y1
-        (_ /.. _, it, <a>)
+        it /(.. > 1) <a>
       y2
-        (_ /.. _, it, <a>)
+        it /(.. > 1) <a>
   "Grouped by reason" (my item 2) would then be plain equality of
   text, and one reason could be given once for a whole group.
   Settled by your "yes": "it" would always be the note the file is

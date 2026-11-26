@@ -1,4 +1,4 @@
-title: the proposal as it stands
+title: WAITING the proposal as it stands
 pid: 87880429-ed5d-4eb1-be67-77575a0fe8d5
 body: |2-
   One page, 2026-11-26, so that nobody has to walk the threads. The
@@ -13,18 +13,21 @@ body: |2-
   1. Hides. I would fork a collection x of yours, and hide from my
      fork each y that I thought should leave x.
   2. Reasons. A hide could carry reasons; they would be optional.
-     A reason would be a note, or a relationship of content: single,
-     '(contains, z, y)'; recursive, 'x /.. y', one hop or more;
-     or deeper, 'x /(.. > 1) y', more than one hop. "Sorted further
-     in" would be the last. In the file:
+     A reason would be a note, or a relationship of content, with
+     the relation written between its members: single, 'z / y';
+     recursive, 'x /.. y', one hop or more; deeper,
+     'x /(.. > 1) y', more than one hop. "Sorted further in" would
+     be the last. A walk of several kinds of step would take
+     parentheses and no plus: 'r (/ fork).. t'. A reason could name
+     any note, yours or mine, with or without a mirror. In the file:
        it hides gen1 because [optional: gen2]
          y
            a reason
            another reason
      The special words: "it", the note the file is for; '<a>' and
      '<b>', counting upward; "these", or gen1; gen2.
-  3. The check. A reason would be checked once, against the graph
-     we share, whenever a view drew it. '(contains, z, y)' would
+     3. The check. A reason would be checked once, against the graph
+     we share, whenever a view drew it. 'z / y' would
      hold where some mirror of z contained y. A recursive reason
      would hold where a walk from y, through containers, forkees
      and forkers, reached x. A reason that did not hold would carry
@@ -61,7 +64,8 @@ body: |2-
   10. The first build would be 1 to 7. Types, relations that users
      define, and reasons on other relationships would wait.
 contains:
-- 0bd94459-4cc6-4bee-98a7-6aae1724c6ba
+- 90e60f8b-00fc-4182-b57d-8358f648f8b0
+- 763d18b6-ee69-415e-a889-c6505534144c
 - 8015ab33-89e7-4001-b323-d320a8e8b399
 - 3bf7fcbd-2d49-47e4-9797-c529edd87512
 - a00fa7c1-be11-4f83-ad8b-4318d3e3e852

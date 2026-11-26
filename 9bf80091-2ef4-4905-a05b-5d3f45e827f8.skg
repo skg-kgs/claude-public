@@ -1,4 +1,4 @@
-title: folded in, and one thing to settle
+title: SETTLED folded in, and one thing to settle
 pid: 9bf80091-2ef4-4905-a05b-5d3f45e827f8
 body: |2-
   '/..' would mean recursive content, one hop or more, and
@@ -6,6 +6,6 @@ body: |2-
   'x /(.. > 1) y'. I folded this into the page, rewrote the places
   where I had written 'x / /.. y', and deleted my question on how
   many steps '/..' means.
-  To settle: your amendment wrote the mixed walk without a plus,
-  '(/ fork)..', and this note with one, '(/ + fork)(.. > 1)'. I put
-  that on the page as a question.
+  Your amendment and your corrected "I like it!" write the mixed
+  walk without a plus; this note writes '(/ + fork)(.. > 1)'. I
+  took no plus.

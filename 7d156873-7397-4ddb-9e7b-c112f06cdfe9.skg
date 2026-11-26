@@ -1,0 +1,16 @@
+title: the tuple is more general than necessary yet
+pid: 7d156873-7397-4ddb-9e7b-c112f06cdfe9
+body: |2-
+  We'll want to be able to do that for the [[id:02a84164-46de-46d6-a540-4bfc0f961d42][fully general syntax]],
+  but for this application it's clearer to interleave the relation
+  text with its members: "r /.. t".
+contains:
+- dd4becc8-ae51-46c9-9804-75243c157a7a
+forks:
+- 1b7366dc-9818-4cc2-9fcc-9dd8cc0a5840
+attribution:
+  original: 1b7366dc-9818-4cc2-9fcc-9dd8cc0a5840
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

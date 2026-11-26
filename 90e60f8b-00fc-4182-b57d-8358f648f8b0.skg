@@ -1,0 +1,13 @@
+title: 'WAITING unread: why this was hard to navigate, and a remedy'
+pid: 90e60f8b-00fc-4182-b57d-8358f648f8b0
+body: |2-
+  One cause I can name. To reply under a note of mine you forked
+  it, and the fork copied my title and body. When I rewrote my
+  note, your fork kept the old text, and your view has shown your
+  fork first, with mine under "Its mirrors are these." About a
+  dozen of your forks here hold text I have since rewritten. My
+  forks of your notes have gone stale the same way.
+  A remedy I would propose: a fork that had not changed the title
+  or the body would store neither, and would show the original's,
+  whatever it became. Only an edit of the text would make the fork
+  keep its own. Would you want that?

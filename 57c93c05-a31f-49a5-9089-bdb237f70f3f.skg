@@ -3,4 +3,4 @@ pid: 57c93c05-a31f-49a5-9089-bdb237f70f3f
 body: |2-
   This note of yours has a form from before your
   [[id:4e92adf4-cb97-4ec7-b489-135f284e49d6][syntax amendment]]: '(rec: _ contains _, x, y)'. By the amendment
-  it would read 'x /.. y', or as a tuple, '(_ /.. _, x, y)'.
+  it would read 'x /.. y'.

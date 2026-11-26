@@ -1,4 +1,4 @@
-title: 'incorporated: what I rewrote, and where the earlier syntax stays'
+title: 'SETTLED incorporated: what I rewrote, and where the earlier syntax stays'
 pid: 851b8a9f-2d98-4687-8c97-cafc7dbac6c7
 body: |2-
   How I read the amendment, for you to correct:
@@ -6,10 +6,11 @@ body: |2-
   - 'r (/ fork).. t': the walk through containers, forkees and
     forkers. The '+' of the earlier form is gone.
   - one kind of step needs no parentheses: 'm ~.. y'.
-  - as a tuple: '(_ /.. _, r, t)'.
+  - no tuple: the relation stands between its members, as you
+    said under this.
   - more than one hop: 'x /(.. > 1) y', by your later note on
-    "> 1". Whether the mixed walk takes a '+' is a question on
-    [[id:87880429-ed5d-4eb1-be67-77575a0fe8d5][the proposal as it stands]].
+    "> 1". The mixed walk would take no '+', as your corrected "I like
+    it!" writes it.
 
   Mine, rewritten to the new syntax, 14 lines in 9 notes: the page
   and its question on steps; item 1; 'how a member could be typed';
@@ -25,7 +26,7 @@ body: |2-
 
   Your forks of two notes of mine still hold my old text, which I
   cannot edit:
-  - [[id:eaa5fb2d-408e-496b-a291-edb7102ab993][the tuple, and the special words]]: '(_ (/ ...) _, it, <a>)',
+  - [[id:eaa5fb2d-408e-496b-a291-edb7102ab993][the special words]]: '(_ (/ ...) _, it, <a>)',
     twice.
   - [[id:7845dea1-0629-4ec0-a4cc-62499715958d][the perspective could supply "or a fork of z"]]: 'z (~ ...) / y'
     and 'm (~ ...) y'. I have since withdrawn that note of mine.
