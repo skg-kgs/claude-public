@@ -1,0 +1,21 @@
+title: What if we split containers in the herald into owned and other?
+pid: e4b3d793-8c63-4908-9217-47212104ded9
+body: |2-
+  Currently the numeric prefix to the link herald is split
+  into loaded (interesting font) links and the total.
+  We could do similarly with containers:
+  the number of containers you own over the total number.
+  In this case neither needs to be called out as interesting;
+  the user's eye needn't be drawn there, but if the user looks,
+  they can see what they need.
+  If n > 0, show n/ rather than n/n, and /n rather than 0/n.
+contains:
+- d8854916-8193-4014-8fea-ef5af6c59917
+forks:
+- 174f182c-15ee-4bf7-b279-33ff01c9f506
+attribution:
+  original: 174f182c-15ee-4bf7-b279-33ff01c9f506
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true
