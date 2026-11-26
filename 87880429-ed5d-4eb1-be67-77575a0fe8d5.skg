@@ -82,7 +82,9 @@ body: |2-
      like; then one small collection of yours, named then.
   12. Two things you asked for on the way, both to come before the
      rest. 'fork-empty': a forker that contains nothing and hides
-     nothing. And forks that follow the text: a fork that had not
+     nothing. It has been on main since 2026-11-26: 'C-c m e' in
+     Emacs, '<localleader>me' in Neovim, and 'fork-empty ID --into
+     REPO' in skg-for-ai. And forks that follow the text: a fork that had not
      changed the title or the body would store neither, and would
      show the original's.
   13. The first build would be points 1 to 7 and 9. Types,
