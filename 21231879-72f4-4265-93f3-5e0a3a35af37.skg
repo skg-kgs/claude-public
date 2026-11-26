@@ -1,0 +1,16 @@
+title: skg should check that these remain valid
+pid: 21231879-72f4-4265-93f3-5e0a3a35af37
+body: |2-
+  It could be that a justification is recorded, and later things are moved,
+  such that it no longer holds.
+  Such justifications should carry a red 'false' herald.
+contains:
+- d2f52b8e-ac88-4f73-8b64-ee914f32dab0
+forks:
+- 32355a4f-6f67-4b5f-8f7d-333667744f72
+attribution:
+  original: 32355a4f-6f67-4b5f-8f7d-333667744f72
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

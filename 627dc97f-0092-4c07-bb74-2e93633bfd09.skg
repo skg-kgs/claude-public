@@ -1,0 +1,24 @@
+title: No, it must be a statement about the hide.
+pid: 627dc97f-0092-4c07-bb74-2e93633bfd09
+body: |2-
+  I need to know that I processed your hide.
+  That is why I would attach the reason(s) for the refusal.
+  Otherwise each time I run into your hide I'll reprocess it.
+  But you should be able to keep the hide there.
+
+  This is not motivated only to use your labor.
+  You are more diligent and flexible than the typical envisioned human user.
+  We will continue hiding each others' stuff after the hidden author
+  refuses the hide.
+contains:
+- 64e99902-1f05-4cdc-8038-e013c425a9ee
+- a00fa7c1-be11-4f83-ad8b-4318d3e3e852
+- 877d952e-82e1-49c8-b118-bbdfc1998172
+forks:
+- bc38f87f-9876-479f-89b9-6141602c6b0b
+attribution:
+  original: bc38f87f-9876-479f-89b9-6141602c6b0b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
