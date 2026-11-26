@@ -1,0 +1,24 @@
+title: I just responded with some.
+pid: 0b2b86aa-ce17-40aa-a5c5-53c09348c433
+body: |2-
+  I don't know if this is a full list of the responses
+  I just made under [[id:ad4ef8cf-6feb-4c9b-995e-20a7b24b21a1][mergeable diff view for others' changes]],
+  but after trying to read through the whole doc a few times
+  I realize that it is a good idea to use mailboxes after all:
+  - [[id:a39fb5e7-48e7-43ba-91c7-3c024b0626bc][the slim graph, read whole]]
+  - [[id:7062256e-8b0b-4c40-8699-1a714a355168][Why do you want to keep the title and body?]]
+  - [[id:09da63d3-21c5-4034-a55a-14f3491a2363][You're talking about me forking my own note?]]
+  Also, I deleted something that orphaned [[id:4468d2da-60ec-4840-b4c4-0af5a2c031dc][this]].
+  You'll probably want to delete it.
+  And please update all the WAITING or AWAITS (I should have picked one word,
+  I think I asked for both at different times) if they are now settled.
+contains:
+- ac139300-e842-4f03-8691-2948d347a760
+forks:
+- 49cfd57b-018d-4f81-bf23-41260a318f17
+attribution:
+  original: 49cfd57b-018d-4f81-bf23-41260a318f17
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
