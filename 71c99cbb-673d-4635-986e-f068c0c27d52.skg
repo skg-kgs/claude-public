@@ -1,9 +1,14 @@
 title: WAITING what would a merge keep of a following fork's text?
 pid: 71c99cbb-673d-4635-986e-f068c0c27d52
 body: |2-
-  A merge has put the acquiree's text into a "MERGED:" note. If the
-  acquiree were a following fork, I would put there the text you
-  saw, the original's. It would be the one place where followed
-  text was copied into a file of yours. A merge is a thing you do
-  on purpose, and should keep what you saw. The other way, the
-  "MERGED:" note would hold only the placeholder.
+  A merge has put the acquiree's text into a "MERGED:" note. I
+  first said that for a following fork it would hold the text you
+  saw, the original's. The review changed my mind: I would now
+  copy nothing. A followed field holds no text of the fork's own,
+  so the merge would lose nothing of it, and the merged note would
+  fork the original, which would stay one step away. Copying would
+  have put the original's text into a file of yours unasked, the
+  one leak this change is meant to end.
+  The "MERGED:" note would be made only for a title or body the
+  fork kept. Where the title was followed, it would be titled
+  "MERGED: " with a link to the original.

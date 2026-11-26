@@ -2,9 +2,13 @@ title: 'WAITING the plan for forks that follow the text: three questions'
 pid: 9d6e1408-0b6f-452b-83c7-f11878e0650f
 body: |2-
   The plan is written: 'TODO/forks-follow-text/1_plan.org', eight
-  slices, not committed. A second agent is reviewing it against the
-  code. I would run it after your answers here and that review.
-  The words it uses: a "following fork", its "followed text", and
+  slices, not committed. A second agent reviewed it against the
+  code and found three ways it could have lost or leaked text. Its
+  review is being saved beside the plan as '2_review.org', and the
+  plan is being corrected before anything runs.
+  The review also changed my answer to the second and third
+  questions below, on 2026-11-26, before you had answered.
+  The plan's words: a "following fork", its "followed text", and
   the "unreachable-text placeholder".
 contains:
 - acaa96a1-a846-43f2-a3a3-4a83aad37265
