@@ -1,7 +1,7 @@
 title: the recursive connection would be my commonest reason
 pid: e8fa7c86-2709-4f1d-9f20-5dbcb07f5c1a
 body: |2-
-  "Sorted further in" would be 'x (/ ...) y'. It would stay true when
+  "Sorted further in" would be 'x /.. y'. It would stay true when
   someone later moved y deeper, or put a new category between. A
   plain 'c contains y' would break then. I would write an exact
   'contains' only where the exact place mattered.

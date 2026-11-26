@@ -14,7 +14,7 @@ body: |2-
      fork each y that I thought should leave x.
   2. Reasons. A hide could carry reasons; they would be optional.
      A reason would be a note, or a relationship of content: single,
-     '(contains, z, y)', or recursive, 'x (/ ...) y'. In the file:
+     '(contains, z, y)', or recursive, 'x /.. y'. In the file:
        it hides gen1 because [optional: gen2]
          y
            a reason
@@ -31,7 +31,7 @@ body: |2-
      fork hid, a 'justifications' folder with my reasons, true or
      false. Hides with the same reason would be drawn together. A
      reason would be one line in the chain notation, its members
-     links: 'z / y', 'x (/ ...) y'. The herald would be 'h:Claude'
+     links: 'z / y', 'x /.. y'. The herald would be 'h:Claude'
      where no reason placed y elsewhere, 'i:Claude' where one did.
   5. Your answers to a hide.
      - Agree: you would remove y from x. skg would warn if that

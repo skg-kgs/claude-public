@@ -1,0 +1,21 @@
+title: syntax amendment
+pid: c0a90332-e9c8-42fa-a027-28772c6fe7b4
+body: |2-
+  The recursive ".." symbol should go on the outside of the parens,
+  and the parens are not needed for traversals toward a single kind of member.
+  So:
+
+  "r /.. t" for
+    "r recursively contains t",
+  "r (/ fork).. t" for
+    "t can be reached through a (container + forkee + forker)ward traversal"
+contains:
+- 851b8a9f-2d98-4687-8c97-cafc7dbac6c7
+forks:
+- 4e92adf4-cb97-4ec7-b489-135f284e49d6
+attribution:
+  original: 4e92adf4-cb97-4ec7-b489-135f284e49d6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -3,5 +3,5 @@ pid: f69f7bf3-0083-4673-9787-f65808d497e8
 body: |2-
   A relationship reason would be one line in the notation of the
   ancestry chain, with your recursion: 'z / y', 'm ~ y',
-  'x (/ ...) y'.
+  'x /.. y'.
   Its members would be links, so you could go to z from there.

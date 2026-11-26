@@ -7,9 +7,9 @@ body: |2-
   every hide it justified:
     it hides gen1 because gen2
       y1
-        (_ (/ ...) _, it, <a>)
+        (_ /.. _, it, <a>)
       y2
-        (_ (/ ...) _, it, <a>)
+        (_ /.. _, it, <a>)
   "Grouped by reason" (my item 2) would then be plain equality of
   text, and one reason could be given once for a whole group.
   Settled by your "yes": "it" would always be the note the file is
