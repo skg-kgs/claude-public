@@ -1,0 +1,24 @@
+title: I want to be able to justify hides, too!
+pid: 1540417e-c044-4701-b530-2964033688aa
+body: |2-
+  Where something one hid is shown,
+  one should be able to insert a 'justifications' folder,
+  just like one can insert the aliases folder, empty at first,
+  fillable with nodes, relationships, and even a new thing I'm inventing now,
+  recursive connection: 'x contains some y1 such that y1 contains some y2 such that ... such that yN contains y, for some value of N',
+  abbreviated (rec: _ contains _, x, y).
+contains:
+- 061bb8fa-4f5f-4fb3-9185-6c8b9f3a2fe3
+- 3a8f3bd0-e9e7-4485-b963-c7bddfcbd687
+- e8fa7c86-2709-4f1d-9f20-5dbcb07f5c1a
+- f9fb9031-8e23-4c2b-80d9-62c274260326
+- 5ce53f89-6249-4ddc-aca7-1a060516ef5b
+- 80e475db-a469-4087-b045-39f531a123d2
+forks:
+- f061c114-e0b5-4255-b8db-eb05bcd94c4f
+attribution:
+  original: f061c114-e0b5-4255-b8db-eb05bcd94c4f
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

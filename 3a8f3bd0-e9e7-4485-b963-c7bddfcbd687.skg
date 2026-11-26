@@ -1,0 +1,8 @@
+title: how a member could be typed
+pid: 3a8f3bd0-e9e7-4485-b963-c7bddfcbd687
+body: |2-
+  - A note: the note itself, pasted in as a member.
+  - A relationship: one headline in the chain notation, its members
+    links: '[[z]] / [[y]]', '[[m]] ~ [[y]]'.
+  - A recursive connection: 'x // y'. XPath has used '//' for
+    "somewhere below".

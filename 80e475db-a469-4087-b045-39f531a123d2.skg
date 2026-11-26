@@ -1,0 +1,7 @@
+title: '? a folder under a write-protected member'
+pid: 80e475db-a469-4087-b045-39f531a123d2
+body: |2-
+  What a fork hid has been shown in folders, and by the docs at
+  least one of them has been write-protected. I have not read
+  whether a folder inserted under a member there could be saved. I
+  would read that before any plan.
