@@ -1,0 +1,9 @@
+title: Edit one view, save it, then edit the next
+pid: b6652386-8930-46ba-89d9-03225bd333d5
+body: |2-
+  Two views with unsaved edits that share a node refuse each
+  other's saves: "this save conflicts with unsaved dependencies in
+  content-view:...". It cost me two rounds on 2026-11-26. The way
+  out is to keep a copy of one edited file, view that note again
+  (which drops its edits), save the other, then view, edit and save
+  the first.
