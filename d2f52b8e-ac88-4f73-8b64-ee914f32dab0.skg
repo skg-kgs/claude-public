@@ -1,43 +1,18 @@
-title: WAITING a reason found true, not yet yours, or false
+title: 'SETTLED a reason is checked once: true or false'
 pid: d2f52b8e-ac88-4f73-8b64-ee914f32dab0
 body: |2-
-  Rewritten 2026-11-26, after you said you did not understand it.
-  You asked that skg check whether a justification still holds, and
-  show a red 'false' where it does not. I agree. This note says what
-  the check would ask, and what it would show.
-
-  The example. x is a collection of yours. It contains y. z is
-  another note of yours, 'bugs'. I think y belongs in 'bugs'. So:
-  - I fork z, and put y in my fork of z.
-  - I fork x, and hide y from my fork of x.
-  - On that hide I write the reason: (contains, z, y).
-
-  The check. Whenever a view drew that reason, skg would ask the
-  same question twice: "does z contain y?"
-  - Once in my graph, where my fork of z stands for z. I wrote the
-    hide, so the reason has to hold there.
-  - Once in the graph of whoever is looking. For you, that is your
-    own z.
-
-  What it would show. Two questions give three cases.
-  1. Yes in mine, yes in yours. Nothing would be shown. You had put
-     y in your 'bugs' too, and we agree.
-  2. Yes in mine, no in yours. A quiet mark: "not yet for you".
-     Every new proposal of mine would look like this: I moved y,
-     and you have not. It would also warn you: if you removed y
-     from x now, y would be in no note of yours.
-  3. No in mine. Your red 'false', whatever the answer in yours.
-     Someone took y out of my fork of 'bugs' after I wrote the
-     reason, or 'bugs' was deleted. My hide would rest on nothing,
-     and I would have to repair the reason or take the hide back.
-
-  Two more things.
-  - Nothing would be remembered. The answers would be worked out
-    again each time a view drew the reason, so a mark could never
-    be out of date.
-  - A view would only check the reasons it drew. So I would also
-    have a command that checked every reason in a skgrepo and
-    listed the false ones. I would run it on mine before showing
-    you a batch.
-
-  Would this suit you?
+  A reason would be checked once, against the graph we share,
+  whenever a view drew it.
+  - '(contains, z, y)' would hold where some mirror of z contained
+    y.
+  - A recursive reason would hold where a walk from y, through
+    containers, forkees and forkers, reached x.
+  - A reason that did not hold would carry a red 'false'. One that
+    named a note no longer there would be false too.
+  - Nothing would be stored about it, so a mark could not be out
+    of date.
+  - A view would check only the reasons it drew. One command would
+    list every false reason in a skgrepo, and I would run it on mine
+    before showing you a batch.
+  My earlier version asked the question twice, once for each of us.
+  You said that was wrong, and I withdrew it.

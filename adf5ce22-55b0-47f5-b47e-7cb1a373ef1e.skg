@@ -1,0 +1,41 @@
+title: We need at least both justifications and refusals.
+pid: adf5ce22-55b0-47f5-b47e-7cb1a373ef1e
+body: |2-
+  The section header in the .skg file could be more general,
+  making the justification optional:
+  - it hides gen1 because [opt: gen2]
+
+  The refusals will have to be in the forkee, talking about the forker.
+  If we see this in skg:
+  #+begin_example
+    - R the forker
+    -- it hides
+    --- x
+    ---- y, whose existence makes x silly as content of R
+  #+end_example
+  and the owner of the forkee E has rejected R's hide of x,
+  the .skg file for E might look like:
+  #+begin_example
+    id:
+    title: _
+    ...
+    it rejects gen1 because [optional: gen2]
+      R hides x
+        z, whose existence makes it important that x be in E
+      author hides x
+        a justification
+  #+end_example
+  But note again that the justification for the rejection
+  could itself be a relationship.
+  I guess for now the single and recursive content notation
+  is enough expressivity for those relationships.
+contains:
+- bc768767-fa7b-4bc3-99c3-a16acd7b372f
+forks:
+- d027f16c-85f8-4a00-ac46-a3f08168ab67
+attribution:
+  original: d027f16c-85f8-4a00-ac46-a3f08168ab67
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

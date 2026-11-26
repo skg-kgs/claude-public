@@ -1,5 +1,11 @@
-title: WAITING the empty forker could be built now
+title: WAITING the empty forker
 pid: 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
 body: |2-
-  It would be small, and would depend on nothing else proposed
-  here. I would build it when you said so.
+  You asked for 'fork-unprocessed': a command that would make a
+  forker containing nothing and hiding nothing, so that every child
+  of the forkee stood under it as unintegrated. Two questions.
+  - It would be small, and would need nothing else on this page.
+    Would you want it built now?
+  - Its name. The docs have said "unintegrated" for such content,
+    and "processed" for the diff view's marks. I would call it
+    'fork-empty' or 'fork-unintegrated'. Which?

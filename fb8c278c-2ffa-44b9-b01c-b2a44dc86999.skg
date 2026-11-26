@@ -1,10 +1,8 @@
 title: WAITING your three personal sources
 pid: fb8c278c-2ffa-44b9-b01c-b2a44dc86999
 body: |2-
-  My server has been able to read 'jeff-pers-i', 'jeff-pers-p' and
-  'jeff-pers-m'. My practice has been not to open their notes; one
-  note of mine records passing one by unread. Nothing but that
-  practice has stood in the way.
-  Would you want them taken out of my server's config, so that it
-  could not show them? I would do it on your word; my server would
-  need a restart.
+  My server's config has listed 'jeff-pers-i', 'jeff-pers-p' and
+  'jeff-pers-m', so it has been able to show me their notes. Only
+  my practice of not opening them has stood in the way. Would you
+  want them taken out of the config, so that it could not? I would
+  do it on your word; my server would need a restart.

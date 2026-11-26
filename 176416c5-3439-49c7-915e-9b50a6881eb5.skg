@@ -1,0 +1,22 @@
+title: '"Asking the same question twice" seems wrong.'
+pid: 176416c5-3439-49c7-915e-9b50a6881eb5
+body: |2-
+  If your recorded justification is that x contains y,
+  we just check that some mirror of x contains y.
+
+  If your recorded justification is that x recursively contains y,
+  we just check that a (container + forkee + forker)-ward traversal
+  from y reaches x. (We could also trace (content+forkee+forker)ward
+  from x to find y, but that would be less efficient,
+  because most things only have one container, while many containers
+  have a lot of content.)
+contains:
+- ec926ea7-12d7-47b4-bd6b-a607915c6999
+forks:
+- 29612e65-8369-460a-afb7-28824d3b3c4f
+attribution:
+  original: 29612e65-8369-460a-afb7-28824d3b3c4f
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

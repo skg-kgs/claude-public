@@ -1,10 +1,9 @@
 title: WAITING how many steps '(/ ...)' means
 pid: 0bd94459-4cc6-4bee-98a7-6aae1724c6ba
 body: |2-
-  "Sorted further in" would need at least one note between x and y,
-  since your x would still contain y itself until you agreed. Your
-  notation could say it without a new sign: fixed steps written out,
-  then the dots.
-    x (/ ...) y      one step or more
-    x / (/ ...) y    two or more
-  I would read '(/ ...)' as "one or more". Would you?
+  I would read 'x (/ ...) y' as one step of content or more. For
+  "y is sorted further in, still under x" I would then write
+  'x / (/ ...) y': two steps or more. It would have to be two. By
+  the walk in point 3, y is one step from your x until you remove
+  it, so the one-step form would hold at once and say nothing.
+  Would you read '(/ ...)' as one or more?

@@ -1,0 +1,17 @@
+title: 'agreed: one question'
+pid: ec926ea7-12d7-47b4-bd6b-a607915c6999
+body: |2-
+  I withdraw the two questions. A reason would be checked once,
+  against the graph we share: '(contains, z, y)' would hold where
+  some mirror of z contained y, and a recursive reason where a walk
+  from y through containers, forkees and forkers reached x. The
+  result would be nothing shown, or the red 'false'.
+  "Not yet for you" was there to warn that removing y from your x
+  would leave y in no note of yours. That would not need the
+  reasons: the removal itself would check it and warn.
+  My note on reading a reason through a perspective is withdrawn
+  with this.
+  One thing it sharpens. By that walk y would be one step from your
+  x until you removed it, so 'x (/ ...) y' would hold at once and
+  say nothing. "Sorted further in" would have to be the form with
+  two steps or more. That is my open question on '(/ ...)'.

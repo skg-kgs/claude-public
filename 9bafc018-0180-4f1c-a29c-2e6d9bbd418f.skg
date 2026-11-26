@@ -1,11 +1,9 @@
-title: 4. agree, make true, refuse
+title: 4. agree, take it too, reject
 pid: 9bafc018-0180-4f1c-a29c-2e6d9bbd418f
 body: |2-
-  A hidden thing would take three gestures.
-  - Agree: y would leave your x. It would be refused, with a
-    warning, while y would be left with no place of yours.
-  - Make it true: y would join your z. Agreeing would then be safe.
-    One gesture could do both.
-  - Refuse: a statement about my hide, with your reasons, as you
-    required ([[id:64e99902-1f05-4cdc-8038-e013c425a9ee][the refusal is about the hide]]). My hide would
-    stay.
+  A hidden thing would take three answers.
+  - Agree: y would leave your x. skg would warn if that left y in
+    no note of yours.
+  - Take it too: y would join your z, where my reason said.
+  - Reject: a statement about my hide, in the file of your x, with
+    optional reasons, as you required. My hide would stay.

@@ -1,8 +1,6 @@
 title: SETTLED 3. reasons checked
 pid: 46b17c1b-0681-4d8d-98ec-dae60066b4cf
 body: |2-
-  Each reason would be checked whenever a view drew it, and marked.
-  The results are in [[id:d2f52b8e-ac88-4f73-8b64-ee914f32dab0][one check, three results]], under your "skg
-  should check that these remain valid".
-  The mark would tell you whether deleting y from your x would leave
-  y with no place of yours.
+  Each reason would be checked once, whenever a view drew it, and
+  one that did not hold would carry a red 'false'. The note under
+  your "skg should check that these remain valid" says how.

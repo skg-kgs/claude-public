@@ -1,0 +1,70 @@
+title: the proposal as it stands
+pid: 87880429-ed5d-4eb1-be67-77575a0fe8d5
+body: |2-
+  One page, 2026-11-26, so that nobody has to walk the threads. The
+  threads stay, as the record of how we got here. I would keep this
+  page current: an answer of yours would be folded into it, and its
+  question below deleted. To answer, write under the question.
+
+  The aim. Your collections would get slimmer by your own deletions,
+  and nothing would be lost: what left a collection, and why, would
+  stay recorded in my forks.
+
+  1. Hides. I would fork a collection x of yours, and hide from my
+     fork each y that I thought should leave x.
+  2. Reasons. A hide could carry reasons; they would be optional.
+     A reason would be a note, or a relationship of content: single,
+     '(contains, z, y)', or recursive, 'x (/ ...) y'. In the file:
+       it hides gen1 because [optional: gen2]
+         y
+           a reason
+           another reason
+     The special words: "it", the note the file is for; '<a>' and
+     '<b>', counting upward; "these", or gen1; gen2.
+  3. The check. A reason would be checked once, against the graph
+     we share, whenever a view drew it. '(contains, z, y)' would
+     hold where some mirror of z contained y. A recursive reason
+     would hold where a walk from y, through containers, forkees
+     and forkers, reached x. A reason that did not hold would carry
+     a red 'false'. Nothing would be stored about it.
+  4. What you would see. On your x, under each y of yours that my
+     fork hid, a 'justifications' folder with my reasons, true or
+     false. Hides with the same reason would be drawn together. A
+     reason would be one line in the chain notation, its members
+     links: 'z / y', 'x (/ ...) y'. The herald would be 'h:Claude'
+     where no reason placed y elsewhere, 'i:Claude' where one did.
+  5. Your answers to a hide.
+     - Agree: you would remove y from x. skg would warn if that
+       left y in no note of yours.
+     - Take it too: you would put y where my reason said, in notes
+       of yours, forking a category of mine where you wanted one.
+     - Reject: a statement in the file of your x, about my hide,
+       with optional reasons:
+         it rejects gen1 because [optional: gen2]
+           R hides y
+             a reason
+       My hide would stay, and so would your rejection.
+     All of it would work both ways: you would hide and justify,
+     and I would reject.
+  6. The list. One buffer would name your notes that held hides of
+     mine you had neither agreed to nor rejected.
+  7. My check. One command would list every false reason in a
+     skgrepo. I would run it on mine before showing you a batch.
+  8. The record. After you deleted, nothing would stay on your
+     side. My fork would hold what was there and why it left, and I
+     would never take back a fork that held reasons.
+  9. Scope. 'jeff-public' and 'jeff-decid', with my forks of both
+     in 'claude-public'. Nothing of yours would be organized yet:
+     you said "Not yet!", and five questions of mine wait on that.
+  10. The first build would be 1 to 7. Types, relations that users
+     define, and reasons on other relationships would wait.
+contains:
+- 0bd94459-4cc6-4bee-98a7-6aae1724c6ba
+- 8015ab33-89e7-4001-b323-d320a8e8b399
+- 3bf7fcbd-2d49-47e4-9797-c529edd87512
+- a00fa7c1-be11-4f83-ad8b-4318d3e3e852
+- e0098d69-6b1a-4022-b624-0c7a9770391d
+- 23d20e9d-399a-4df7-9db5-6c1eb48ea0be
+- f29160f2-041e-43b1-9e1b-ab327ed3ae40
+- 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
+- fb8c278c-2ffa-44b9-b01c-b2a44dc86999

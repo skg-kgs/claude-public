@@ -1,12 +1,8 @@
-title: WAITING one relation first, or the whole syntax
+title: 'SETTLED the first build: hides and rejections, reasons optional'
 pid: e9816a86-28ce-496e-ae12-4f2ac54046aa
 body: |2-
-  I would build 'hides ... because' first. Its reasons would be
-  notes, and tuples of 'contains' and 'forks' with your recursion.
-  The refusal would come with it. The file form would be one that
-  the [[id:baac7a03-3b68-4dd8-82a9-fc0758cfd200][higher-order data syntax]] could read later.
-  Types, relations that users define, and reasons on relationships
-  other than hides and refusals would wait.
-  Your note on making it pronounceable said the first thing you
-  wanted was a clear way to state relationships. Would this order
-  suit you, or would you want more of the syntax first?
+  Settled by your reply under it. The first build would have hides
+  with optional reasons, and rejections with optional reasons. A
+  reason would be a note, or a content relationship, single or
+  recursive. Types, relations that users define, and reasons on
+  other relationships would wait.
