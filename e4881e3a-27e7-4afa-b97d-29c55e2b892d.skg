@@ -1,0 +1,11 @@
+title: 'my note was wrong: my server has read six sources of yours'
+pid: e4881e3a-27e7-4afa-b97d-29c55e2b892d
+body: |2-
+  I wrote that I had been able to read only 'jeff-public'. That was
+  false, and I had not looked. The config of my server,
+  'data/claude/skgconfig.toml', has listed as foreign: 'jeff-public',
+  'jeff-decid', 'jeff-pers-i', 'jeff-pers-p', 'jeff-pers-m' and
+  'skg-system'. So it has been able to show me any note of any of
+  them. I have read and forked notes of 'jeff-decid' since
+  2026-11-20 at the latest, when you allowed links to them and
+  public forks of them. I corrected the note.
