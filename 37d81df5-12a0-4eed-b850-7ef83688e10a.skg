@@ -1,0 +1,18 @@
+title: what I would do without asking
+pid: 37d81df5-12a0-4eed-b850-7ef83688e10a
+body: |2-
+  - Each of title and body would be followed or kept by itself.
+  - A text you edited and later made equal to the original again
+    would follow it again.
+  - A fork of several notes would follow the first one it forks.
+  - A reply, a read receipt and 'fork-empty' would all follow both
+    title and body.
+  - The diff view would not report a fork whose shown text changed
+    only because its original did.
+  - Forks that exist now: a one-time tool, run by each owner on
+    their own skgrepos, would convert those whose text equals the
+    original's now, or equals an earlier version of it and was
+    never changed since the fork. It would report the rest and
+    leave them alone.
+  - Seven slices, the save rule the riskiest. I would write the
+    plan once you had answered the two questions.
