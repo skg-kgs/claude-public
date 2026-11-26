@@ -1,0 +1,17 @@
+title: 1. hides with reasons
+pid: 965f6f78-3ab6-421f-aab0-9ac23b942e51
+body: |2-
+  A hide would carry its reasons: 'x hides y because J', J a note
+  or a relationship.
+  I would build this one relation first, in a file form that the
+  [[id:baac7a03-3b68-4dd8-82a9-fc0758cfd200][higher-order data syntax]] could read later. I would not build the
+  whole syntax yet.
+  The reasons I would expect to write:
+  - z contains y: it would belong there, and I would have put it
+    there.
+  - c contains y, c a child of x: sorted further in.
+  - a note d: d would say the same, so y would not be needed here.
+  - m forks y: y would have been merged into m.
+  - a note of mine whose title would be the reason in words: "stale
+    since the save rewrite", say. This would cover what no
+    relationship says.

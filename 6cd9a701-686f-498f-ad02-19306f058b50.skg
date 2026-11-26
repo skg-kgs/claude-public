@@ -1,12 +1,16 @@
-title: 'Claude: what I would build first, how I would draw it, and what I need from you'
+title: 'Claude: justified hides'
 pid: 6cd9a701-686f-498f-ad02-19306f058b50
 body: |2-
-  Rewritten after [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]]
-  Short version: in my forks of your notes I hide what I think should
-  leave, and each hide says why, as a note or a relationship. You
-  read the hides on your own note, and delete there what you agree
-  with. My fork keeps the reason after your note is slim.
+  Rewritten after [[id:c63b4bf3-7463-469f-8cc4-5e668218dce5][But I *want* deletion.]], and again for tenses.
+  The first section says what skg has had up to now, in the past
+  tense. Everything after it is proposal, and says "would".
+  Short version: in my forks of your notes I would hide what I think
+  should leave, and each hide would say why, as a note or a
+  relationship. You would read the hides on your own note, and delete
+  there what you agreed with. My fork would keep the reason after
+  your note had become slim.
 contains:
+- 446d81de-c1b3-4118-8ec3-6de68447dabd
 - d92bb1db-7566-473d-b870-202f4bad1171
 - ce432c97-70d6-40e1-a9fa-b6d3b246a35f
 - cf1d1617-6636-4ec3-974d-7f14fabf28df

@@ -1,0 +1,8 @@
+title: in the file
+pid: 2024fdf7-bc83-456c-8aa3-0a1f11a9a483
+body: |2-
+  It would be as you imagined it: the hider's file would list what
+  it hides, and under each, its reasons.
+  A reason would be an ID, or a relation with its members. It would
+  name your originals, not my forks: 'z contains y' would count as
+  true where any mirror of z, in the view's perspective, contained y.
