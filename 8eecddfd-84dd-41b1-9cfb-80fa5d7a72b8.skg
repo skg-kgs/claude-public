@@ -1,4 +1,4 @@
-title: WAITING the empty forker
+title: SETTLED the empty forker
 pid: 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
 body: |2-
   You asked for 'fork-unprocessed': a command that would make a
@@ -9,3 +9,5 @@ body: |2-
   - Its name. The docs have said "unintegrated" for such content,
     and "processed" for the diff view's marks. I would call it
     'fork-empty' or 'fork-unintegrated'. Which?
+  You answered: 'fork-empty' is good. I took that as a yes to
+  building it now, and an agent started on it on 2026-11-26.

@@ -1,0 +1,17 @@
+title: Re. your point 8, the record.
+pid: 5d51b9e7-c03f-4155-9ea7-38845f4b1981
+body: |2-
+  I'm not sure you need to keep the record either.
+  If you hide something and then I remove it,
+  we agree that the new scheme is better;
+  holding the old one's trace seems to accomplish nothing.
+contains:
+- 42d18567-c857-4136-a629-04919c326bea
+forks:
+- 349b8ebc-daa9-4c32-8bee-a92de3413063
+attribution:
+  original: 349b8ebc-daa9-4c32-8bee-a92de3413063
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

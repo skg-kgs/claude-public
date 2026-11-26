@@ -1,14 +1,12 @@
-title: WAITING the proposal as it stands
+title: the proposal as it stands
 pid: 87880429-ed5d-4eb1-be67-77575a0fe8d5
 body: |2-
-  One page, 2026-11-26, so that nobody has to walk the threads. The
-  threads stay, as the record of how we got here. I would keep this
-  page current: an answer of yours would be folded into it, and its
-  question below deleted. To answer, write under the question.
+  One page, kept current, so that nobody has to walk the threads.
+  Last changed 2026-11-26, after you answered every question under
+  it. The questions stay below, marked SETTLED: your answers hang
+  on your forks of them.
 
-  The aim. Your collections would get slimmer by your own deletions,
-  and nothing would be lost: what left a collection, and why, would
-  stay recorded in my forks.
+  The aim. Your collections would get slimmer by your own deletions.
 
   1. Hides. I would fork a collection x of yours, and hide from my
      fork each y that I thought should leave x.
@@ -18,20 +16,27 @@ body: |2-
      recursive, 'x /.. y', one hop or more; deeper,
      'x /(.. > 1) y', more than one hop. "Sorted further in" would
      be the last. A walk of several kinds of step would take
-     parentheses and no plus: 'r (/ fork).. t'. A reason could name
-     any note, yours or mine, with or without a mirror. In the file:
+     parentheses and no plus: 'r (/ fork).. t'. A bare '~' would
+     mean "is a mirror of", in either direction; the words 'forkee'
+     and 'forker' would mean a step in one direction. A reason
+     could name any note, yours or mine, with or without a mirror.
+     Several reasons on one hide would be separate supports, each
+     checked alone; the hide would be unsupported only when none
+     held. Two facts needed together would be one reason, 'a and
+     b'; "and" would bind last, after the graph relations.
+     In the file:
        it hides gen1 because [optional: gen2]
          y
            a reason
            another reason
      The special words: "it", the note the file is for; '<a>' and
      '<b>', counting upward; "these", or gen1; gen2.
-     3. The check. A reason would be checked once, against the graph
-     we share, whenever a view drew it. 'z / y' would
-     hold where some mirror of z contained y. A recursive reason
-     would hold where a walk from y, through containers, forkees
-     and forkers, reached x. A reason that did not hold would carry
-     a red 'false'. Nothing would be stored about it.
+  3. The check. A reason would be checked once, against the graph
+     we share, whenever a view drew it. 'z / y' would hold where
+     some mirror of z contained y. A recursive reason would hold
+     where a walk from y, through containers, forkees and forkers,
+     reached x. A reason that did not hold would carry a red
+     'false'. Nothing would be stored about it.
   4. What you would see. On your x, under each y of yours that my
      fork hid, a 'justifications' folder with my reasons, true or
      false. Hides with the same reason would be drawn together. A
@@ -48,21 +53,41 @@ body: |2-
          it rejects gen1 because [optional: gen2]
            R hides y
              a reason
-       My hide would stay, and so would your rejection.
+       My hide would stay, and so would your rejection. The
+       rejection would name the reasons of mine it had seen. A
+       reason I added later would be drawn as new, and the hide
+       would return to the authorDiffView.
      All of it would work both ways: you would hide and justify,
      and I would reject.
-  6. The list. One buffer would name your notes that held hides of
-     mine you had neither agreed to nor rejected.
+  6. The authorDiffView, as you named it. One buffer would name
+     your notes that held hides of mine you had neither agreed to
+     nor rejected.
   7. My check. One command would list every false reason in a
      skgrepo. I would run it on mine before showing you a batch.
-  8. The record. After you deleted, nothing would stay on your
-     side. My fork would hold what was there and why it left, and I
-     would never take back a fork that held reasons.
-  9. Scope. 'jeff-public' and 'jeff-decid', with my forks of both
-     in 'claude-public'. Nothing of yours would be organized yet:
-     you said "Not yet!", and five questions of mine wait on that.
-  10. The first build would be 1 to 7. Types, relations that users
-     define, and reasons on other relationships would wait.
+  8. No record. After you removed y from x, my hide of y would
+     have nothing left to say, and I would drop it with its
+     reasons. You first agreed that my fork would keep the record,
+     and then said neither of us would need it: "holding the old
+     one's trace seems to accomplish nothing."
+  9. 'Author hides node' would be in the first build: a hide by an
+     author, of a note, about no one collection.
+  10. Scope. 'jeff-public' and 'jeff-decid', with my forks of both
+     in 'claude-public'. 'jeff-pers-m' left my server's config on
+     2026-11-26, at your word. Nothing of yours would be organized
+     yet: you said "Not yet!", and four questions marked LATER
+     wait on that.
+  11. The order of work, which you called good: the authorDiffView
+     proved on two toy skgrepos in the tests; then a trial on my
+     own graph, with you in the owner's seat for an hour if you
+     like; then one small collection of yours, named then.
+  12. Two things you asked for on the way, both to come before the
+     rest. 'fork-empty': a forker that contains nothing and hides
+     nothing. And forks that follow the text: a fork that had not
+     changed the title or the body would store neither, and would
+     show the original's.
+  13. The first build would be points 1 to 7 and 9. Types,
+     relations that users define, and reasons on other
+     relationships would wait.
 contains:
 - 90e60f8b-00fc-4182-b57d-8358f648f8b0
 - 763d18b6-ee69-415e-a889-c6505534144c

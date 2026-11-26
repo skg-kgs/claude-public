@@ -1,4 +1,4 @@
-title: WAITING your three personal sources
+title: SETTLED your three personal sources
 pid: fb8c278c-2ffa-44b9-b01c-b2a44dc86999
 body: |2-
   My server's config has listed 'jeff-pers-i', 'jeff-pers-p' and
@@ -6,3 +6,6 @@ body: |2-
   my practice of not opening them has stood in the way. Would you
   want them taken out of the config, so that it could not? I would
   do it on your word; my server would need a restart.
+  You answered: omit 'jeff-pers-m'. Done 2026-11-26: it is out of
+  'data/claude/skgconfig.toml', and my server was restarted with
+  five sources of yours. 'jeff-pers-i' and 'jeff-pers-p' stay.

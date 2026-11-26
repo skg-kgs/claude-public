@@ -1,6 +1,7 @@
-title: WAITING which diff view
+title: SETTLED which diff view
 pid: f29160f2-041e-43b1-9e1b-ab327ed3ae40
 body: |2-
   You wrote "Let's be sure the diff view works". Did you mean the
   view this page proposes, or the one skg has had for your own
   changes since the last commit?
+  You answered: the new authorDiffView.

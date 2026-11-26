@@ -1,4 +1,4 @@
-title: 'WAITING unread: every thread of yours, and where it stands'
+title: SETTLED every thread of yours, and where it stands
 pid: 763d18b6-ee69-415e-a889-c6505534144c
 body: |2-
   I read the whole discussion on 2026-11-26. By the title of each
@@ -29,11 +29,11 @@ body: |2-
   - "I did not understand what Claude wrote": the note it points at
     was rewritten twice, and is point 3.
   - "Not yet!": point 9.
-  Open, each with a question beside this note:
-  - "There might be multiple justifications.": several reasons on
-    one hide.
-  - "It should be possible to fork without duplicating contents.":
-    the empty forker.
+  Since then you answered every question on the page, which closed
+  "There might be multiple justifications." (point 2) and "It
+  should be possible to fork without duplicating contents." (point
+  12, being built).
+  Still open:
   - "what are you talking about": I rewrote the note as 'seeing the
     result first'. Your fork of it still shows the old title, 'the
     slim graph, read whole', so you may not have seen the rewrite.
