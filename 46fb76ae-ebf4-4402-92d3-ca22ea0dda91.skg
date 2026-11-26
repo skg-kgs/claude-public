@@ -1,0 +1,12 @@
+title: You're talking about me forking my own note?
+pid: 46fb76ae-ebf4-4402-92d3-ca22ea0dda91
+contains:
+- 75844220-5f10-4359-9c46-465ede4b6d44
+forks:
+- 09da63d3-21c5-4034-a55a-14f3491a2363
+attribution:
+  original: 09da63d3-21c5-4034-a55a-14f3491a2363
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

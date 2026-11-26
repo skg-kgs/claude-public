@@ -1,0 +1,12 @@
+title: Why do you want to keep the title and body?
+pid: 46b4abaa-83f7-430a-a330-8995199d099e
+contains:
+- 6136aa03-8d9a-4413-994f-d582ecab32c2
+forks:
+- 7062256e-8b0b-4c40-8699-1a714a355168
+attribution:
+  original: 7062256e-8b0b-4c40-8699-1a714a355168
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

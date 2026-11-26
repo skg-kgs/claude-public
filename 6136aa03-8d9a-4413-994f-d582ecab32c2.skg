@@ -1,0 +1,29 @@
+title: three reasons, and one against that I had missed
+pid: 6136aa03-8d9a-4413-994f-d582ecab32c2
+body: |2-
+  I did not want the copy for itself. It was for the times when the
+  original cannot be read:
+  - Someone loads my skgrepo and not yours. Every reply of mine
+    that forks a note of yours would have no title for them.
+  - You delete the original, as you just did with "what are you
+    talking about". My fork of it would lose its text for good.
+  - The skgrepo restriction hides the original.
+  The copy would also have saved work: the server has refused to
+  load a note without a title, and a handful of tools read titles
+  straight from the files.
+  Your question made me weigh the other side, and there is a
+  reason against the copy that I had missed. A fork that stores
+  nothing publishes nothing. My public forks of your 'jeff-decid'
+  notes each carry a copy of your title and body today. With
+  nothing stored they would carry none, and a reader with no right
+  to your note would rightly see no text.
+  So I would now do it your way: store nothing. The price would be:
+  - A fork whose original could not be read would show a line
+    saying so in place of a title, and no body.
+  - A fork of a note that was later deleted would keep its children
+    and lose its text.
+  - More work in the server, since a note without a title would
+    have to load, and those tools would have to cope. I think that
+    is a fair price.
+  Would you want that: nothing stored, and a placeholder where the
+  original cannot be read?

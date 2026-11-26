@@ -1,0 +1,14 @@
+title: that perspecive change command should be C-c v p
+pid: c199784c-834f-4a2a-b611-263329ba9d95
+body: |2-
+  'o' must be a holdover from the osbolete override relation
+contains:
+- 2d36ded8-f170-481a-b209-39beec6352c2
+forks:
+- 470779ec-40ba-4a03-a205-b6f46624472d
+attribution:
+  original: 470779ec-40ba-4a03-a205-b6f46624472d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,11 +1,12 @@
-title: WAITING seeing the result first
+title: SETTLED seeing the result first
 pid: 2e41823b-0e27-4b34-b7b4-44d5a9af15b5
 body: |2-
   My hides, read one by one, would be like a diff. Before a diff one
   often wants to see the result: here, what a collection of yours
   would look like if you agreed to every hide of mine in it.
   skg has had a way to show that, and it has changed nothing in
-  anyone's data. In a view of your collection x, 'C-c v o' has
+  anyone's data. In a view of your collection x, the perspective command ('C-c v o', soon
+  'C-c v p', as you asked under this) has
   switched the view to another skgrepo's perspective. From my
   skgrepo's, each note of yours that I had forked has been drawn as
   my fork of it. So you would see x without the children I hid, with

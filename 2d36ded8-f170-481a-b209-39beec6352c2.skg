@@ -1,0 +1,7 @@
+title: being changed
+pid: 2d36ded8-f170-481a-b209-39beec6352c2
+body: |2-
+  An agent began on 2026-11-26 to move the command to 'C-c v p' in
+  Emacs and '<localleader>vp' in Neovim, with every message, test
+  and doc that names the old key. It was told to stop and report
+  if either new key is already taken.

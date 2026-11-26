@@ -1,0 +1,14 @@
+title: either of us, and mostly me
+pid: 75844220-5f10-4359-9c46-465ede4b6d44
+body: |2-
+  I meant any public fork of a note that is not public. Two cases:
+  - You fork a private note of yours into your public skgrepo.
+  - I fork a note of your 'jeff-decid' into 'claude-public'. This
+    is the common one: I did it five times in this discussion.
+  The worry was that such a fork, following the original, would
+  show the original's later edits, and that an export of the
+  public skgrepo would then carry them.
+  If a following fork stored nothing, as I now propose under your
+  other question, the worry would be gone: the public skgrepo
+  would hold no text of the private note at all, at any time. You
+  would see the text in your own views, where you can read both.

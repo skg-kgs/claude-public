@@ -1,16 +1,9 @@
-title: WAITING keep a copy in the fork, or store nothing?
+title: WAITING store nothing in a following fork, after all?
 pid: 4347367b-d1c3-412b-a16e-bff2afc2fd6e
 body: |2-
-  You agreed to: a fork that had not changed the text would store
-  none. I would instead keep the copied title and body in the
-  fork's file, and add one line to it, 'inherits: [title, body]'.
-  A view would show the original's text as it is now, with a
-  herald saying the text is followed. You would see no difference
-  from "store nothing" while the original could be read.
-  The copy would be what is shown when the original could not be
-  read: deleted, in a skgrepo not loaded, hidden by the skgrepo
-  restriction, or in a circle of forks. With nothing stored, such a
-  fork would have no title at all. The server has refused to load a
-  note without a title, so one such fork would have stopped it
-  from starting; an older skg would refuse the file too.
-  Would the copy with 'inherits' suit you?
+  My first answer was to keep a copy of the title and body in the
+  fork, with a line 'inherits: [title, body]'. You asked why. My
+  answer is under your question, and it ends the other way: I
+  would now store nothing, as you first agreed, and show a
+  placeholder where the original could not be read. One yes from
+  you would settle it.
