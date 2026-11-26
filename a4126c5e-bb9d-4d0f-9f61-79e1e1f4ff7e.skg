@@ -1,0 +1,23 @@
+title: bug ? black centered dot in herald
+pid: a4126c5e-bb9d-4d0f-9f61-79e1e1f4ff7e
+body: |2-
+  When I open a view of a non-root like [[id:ad4ef8cf-6feb-4c9b-995e-20a7b24b21a1][this]],
+  its herald should show "1C" for "1 thing contains it".
+  As of <2026-11-26 Thu>,
+  it's showing a yellow space with a centered black dot
+  in the foreground between those two characters.
+  I don't know what it means or why it was put there.
+contains:
+- cdc445cb-0a2a-4e41-b0d0-63b4018ec1fb
+- 75ad76fd-49fe-412d-8215-53766c83d218
+- 50ce165c-c477-4d68-ba5e-c309bc8613bb
+- b6aa7d5c-da86-4e62-8a72-e0262de14a62
+- 873756d9-853b-4ade-a3df-57f264f09f94
+forks:
+- 12d3e0c4-ddf7-45a5-8937-9e576a0346c5
+attribution:
+  original: 12d3e0c4-ddf7-45a5-8937-9e576a0346c5
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

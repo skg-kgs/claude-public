@@ -1,0 +1,13 @@
+title: 'what the dot has meant: a note of yours contains it elsewhere'
+pid: cdc445cb-0a2a-4e41-b0d0-63b4018ec1fb
+body: |2-
+  The glyph has been '•', black on yellow, since 2026-11-24 (commit
+  48ebf005a and five after it). It has ended the count before 'C'
+  when a note in a skgrepo you own, other than the note the headline
+  stands under, contained the note. Before 'H' it has said that a
+  note of yours hid it. So '1•C' has read: one note contains this,
+  and it is yours.
+  'C-c v ?' on the headline would have said so, in these words: "a
+  note of yours, not the one it stands under, is among them: you
+  keep it elsewhere". The legend has it in docs/heralds.org, under
+  "Your notes".

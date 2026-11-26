@@ -1,0 +1,16 @@
+title: WAITING the rule I would give it
+pid: 873756d9-853b-4ade-a3df-57f264f09f94
+body: |2-
+  The dot would show only where you read in someone else's ground:
+  - under a note you do not own, as in a teammate's mailbox;
+  - at a view's root or a search hit, on a note you do not own.
+  It would no longer show on a note of yours at a root (your report),
+  nor on a note of yours under a note of yours ('2a•C').
+  Only the server's rule would change, by some ten lines. The clients
+  would not change. The docs, the 'C-c v ?' sentence and about 120
+  lines of expected output in the tests would follow.
+  Two other ways:
+  - Take the dot out altogether. The mailbox would lose its sign of
+    what you had filed.
+  - Leave it, and mend only the false sentence at a root.
+  Would you want it built as I propose? An agent would do it.

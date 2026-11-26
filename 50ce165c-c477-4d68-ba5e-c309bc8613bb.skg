@@ -1,0 +1,15 @@
+title: 'why you saw it: a root stands under nothing'
+pid: 50ce165c-c477-4d68-ba5e-c309bc8613bb
+body: |2-
+  The rule left out only the note above the headline. A view's root
+  has had none above it, so every container of yours counted as
+  "elsewhere". You own nearly every container of your notes, so
+  nearly every view you opened on a non-root note of yours has shown
+  '1•C'. For the same reason a note of yours in two of your lists
+  has shown '2a•C'.
+  In both cases the dot has told you only that the other container
+  was yours. It has carried news only where the note, or the note
+  above it, was someone else's.
+  No test has pinned the root case on purpose. The root lines of the
+  fixtures gained the dot in one sweep. At a root the sentence from
+  'C-c v ?' has also been false, since a root stands under no note.
