@@ -1,0 +1,21 @@
+title: Let's make 'z or a fork of z contains y' pronounceable.
+pid: 5d138832-cd43-4865-b327-7ba20fabbd8b
+body: |2-
+  I think the first thing I want is a clear way to state relationships.
+  And I think I have it: A relationship is a tuple whose first member
+  is the relation (a template like "_ has _" or "[type] is [type]" or
+  "[author] disbelieves [statement] because [reason]" etc.)
+  and whose other members are the members implied by the relation,
+  where a member might also be a special word like "it", <a> (parent),
+  <b> (the grandparent), gen1 (children), gen2 (grandchildren), etc.
+contains:
+- a4e81638-a544-4d2a-8019-0de926512c6d
+- 06d51ffe-60a6-40fb-bb46-3792de63a650
+forks:
+- 30ebf89c-2b1c-4901-a071-fd8429d9a02b
+attribution:
+  original: 30ebf89c-2b1c-4901-a071-fd8429d9a02b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

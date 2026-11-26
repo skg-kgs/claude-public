@@ -1,0 +1,7 @@
+title: '? which way ''~'' points'
+pid: 8015ab33-89e7-4001-b323-d320a8e8b399
+body: |2-
+  You wrote 'fork' for either direction and 'forkee' for one. I
+  would let the bare '~' mean either direction, "is a mirror of",
+  since that is what a view has used, and keep the words 'forkee'
+  and 'forker' for the directed steps.

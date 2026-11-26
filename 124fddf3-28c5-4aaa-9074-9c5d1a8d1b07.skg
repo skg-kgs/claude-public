@@ -1,0 +1,15 @@
+title: what are you talking about
+pid: 124fddf3-28c5-4aaa-9074-9c5d1a8d1b07
+body: |2-
+  Please make it clear and then leave a read receipt here.
+  I will delete this once I get it.
+contains:
+- 4468d2da-60ec-4840-b4c4-0af5a2c031dc
+forks:
+- 8650ff60-cbd6-4817-820e-8f9bcc4e98a5
+attribution:
+  original: 8650ff60-cbd6-4817-820e-8f9bcc4e98a5
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

@@ -1,7 +1,21 @@
-title: the slim graph, read whole
+title: seeing the result first
 pid: 2e41823b-0e27-4b34-b7b4-44d5a9af15b5
 body: |2-
-  It could be read before any hide was read, from my skgrepo's
-  perspective.
-  That view has existed (first section). You would judge the shape
-  as an outline first.
+  My hides, read one by one, would be like a diff. Before a diff one
+  often wants to see the result: here, what a collection of yours
+  would look like if you agreed to every hide of mine in it.
+  skg has had a way to show that, and it has changed nothing in
+  anyone's data. In a view of your collection x, 'C-c v o' has
+  switched the view to another skgrepo's perspective. From my
+  skgrepo's, each note of yours that I had forked has been drawn as
+  my fork of it. So you would see x without the children I hid, with
+  the categories I added, and the moved notes under them.
+    x, from your skgrepo      x, from mine
+     a                         a
+     y1                        c (a category I made)
+     y2                         y1
+     b                          y2
+                               b
+  You would judge the shape first. If it were wrong, you would tell
+  me, and review none of the hides. If it were right, you would then
+  go through the hides to agree or refuse.

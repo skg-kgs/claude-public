@@ -4,5 +4,5 @@ body: |2-
   - A note: the note itself, pasted in as a member.
   - A relationship: one headline in the chain notation, its members
     links: '[[z]] / [[y]]', '[[m]] ~ [[y]]'.
-  - A recursive connection: 'x // y'. XPath has used '//' for
-    "somewhere below".
+  - A recursive connection: your 'x (/ ...) y'. I first wrote
+    'x (/ ...) y' here, and withdrew it for yours.

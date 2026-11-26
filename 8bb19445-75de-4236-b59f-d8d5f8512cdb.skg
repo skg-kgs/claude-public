@@ -1,0 +1,22 @@
+title: There might be multiple justifications.
+pid: 8bb19445-75de-4236-b59f-d8d5f8512cdb
+body: |2-
+  The same syntax works:
+  #+begin_example
+    it hides gen1 because gen2
+      x which it hides
+        a which justifies that it hides x
+        b which justifies that it hides x
+      y which it hides
+      ...
+  #+end_example
+contains:
+- 3bf7fcbd-2d49-47e4-9797-c529edd87512
+forks:
+- d89b39ca-6a2d-4a57-9a68-6a9bc9d37600
+attribution:
+  original: d89b39ca-6a2d-4a57-9a68-6a9bc9d37600
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

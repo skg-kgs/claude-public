@@ -1,0 +1,17 @@
+title: the tuple, and the special words
+pid: 06d51ffe-60a6-40fb-bb46-3792de63a650
+body: |2-
+  I would take the tuple as you state it: the relation first, then
+  its members.
+  The special words would do one thing I had not seen. With them a
+  reason would be the same text under every hide it justified:
+    it hides gen1 because gen2
+      y1
+        (_ (/ ...) _, it, <a>)
+      y2
+        (_ (/ ...) _, it, <a>)
+  "Grouped by reason" (my item 2) would then be plain equality of
+  text, and one reason could be given once for a whole group.
+  My reading, for you to correct: "it" would always be the note the
+  file is for; '<a>' and '<b>' would count upward from where the
+  word stood, so '<a>' under y1 would be y1.

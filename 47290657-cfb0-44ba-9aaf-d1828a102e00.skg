@@ -1,0 +1,21 @@
+title: I like it! Also recursion.
+pid: 47290657-cfb0-44ba-9aaf-d1828a102e00
+body: |2-
+  z (/ ...) y means y is in z's recursive contents,
+  m (~ ...) y similarly (not sure why you'd say that, though)
+  m (/ + fork ...) n says that n is in the content reachable from m
+    in the contentward direction + either forkward direction
+  m (/ + forkee ...) would be almost the same but only forkeeward
+contains:
+- e185a208-a423-43c7-ba38-d15b4adfcd8a
+- 0bd94459-4cc6-4bee-98a7-6aae1724c6ba
+- 8015ab33-89e7-4001-b323-d320a8e8b399
+- 756670f3-fbba-42fc-bcd5-a0760ff19542
+forks:
+- 901c0c05-c71e-4133-878a-9c99069ad8c7
+attribution:
+  original: 901c0c05-c71e-4133-878a-9c99069ad8c7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
