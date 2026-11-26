@@ -1,0 +1,12 @@
+title: '[[id:4347367b-d1c3-412b-a16e-bff2afc2fd6e][WAITING store nothing in a following fork, after all?]] ~ [[id:edb8ff70-b781-4006-8195-ed4eddc01f73][WAITING keep a copy in the fork, or store nothing?]] / [[id:7062256e-8b0b-4c40-8699-1a714a355168][Why do you want to keep the title and body?]] ~ [[id:46b4abaa-83f7-430a-a330-8995199d099e][Why do you want to keep the title and body?]] / [[id:6136aa03-8d9a-4413-994f-d582ecab32c2][three reasons, and one against that I had missed]] ~ [[id:9aa91b8c-b784-4972-aa5c-cb0063857b64][three reasons, and one against that I had missed]] / [[id:27644401-35e1-4867-aa7a-68b328091145][yes, and make a ''dredge from git'' function]]'
+pid: 7615c8fc-8211-40ab-9f10-e07c94c438c6
+contains:
+- 9e6c0379-1719-4944-8f37-193d8d4da82a
+forks:
+- 42261f6a-1594-4b45-992d-035ed232838b
+attribution:
+  original: 42261f6a-1594-4b45-992d-035ed232838b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
