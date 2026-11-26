@@ -1,0 +1,10 @@
+title: WAITING should a search for the original's words find the following fork?
+pid: acaa96a1-a846-43f2-a3a3-4a83aad37265
+body: |2-
+  I would say no. The search index would hold what the files hold,
+  and a following fork's file would hold no text. A search for the
+  original's words would find the original, and your fork would
+  stand in that hit's mirrors folder. Up to now your fork has been
+  a hit itself, because it held a copy of the words.
+  The other way, every save or pull of an original would have to
+  index each of its followers again.

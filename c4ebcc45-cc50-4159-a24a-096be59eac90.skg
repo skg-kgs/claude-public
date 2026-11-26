@@ -1,0 +1,7 @@
+title: WAITING may 'dredge from git' show a file the skgrepo restriction hides?
+pid: c4ebcc45-cc50-4159-a24a-096be59eac90
+body: |2-
+  I would say yes, after you approve it in the challenge skg has
+  already asked before releasing hidden text. Without that, dredge
+  could not help with a placeholder that the restriction itself
+  caused, which is one of its two uses.

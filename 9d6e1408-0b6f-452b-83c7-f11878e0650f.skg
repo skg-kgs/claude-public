@@ -1,0 +1,13 @@
+title: 'WAITING the plan for forks that follow the text: three questions'
+pid: 9d6e1408-0b6f-452b-83c7-f11878e0650f
+body: |2-
+  The plan is written: 'TODO/forks-follow-text/1_plan.org', eight
+  slices, not committed. A second agent is reviewing it against the
+  code. I would run it after your answers here and that review.
+  The words it uses: a "following fork", its "followed text", and
+  the "unreachable-text placeholder".
+contains:
+- acaa96a1-a846-43f2-a3a3-4a83aad37265
+- c4ebcc45-cc50-4159-a24a-096be59eac90
+- 71c99cbb-673d-4635-986e-f068c0c27d52
+- f60fc5db-9d66-46fb-ac1a-e3d36de60f84

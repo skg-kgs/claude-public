@@ -1,0 +1,9 @@
+title: WAITING what would a merge keep of a following fork's text?
+pid: 71c99cbb-673d-4635-986e-f068c0c27d52
+body: |2-
+  A merge has put the acquiree's text into a "MERGED:" note. If the
+  acquiree were a following fork, I would put there the text you
+  saw, the original's. It would be the one place where followed
+  text was copied into a file of yours. A merge is a thing you do
+  on purpose, and should keep what you saw. The other way, the
+  "MERGED:" note would hold only the placeholder.

@@ -1,0 +1,7 @@
+title: one thing to know, not a question
+pid: f60fc5db-9d66-46fb-ac1a-e3d36de60f84
+body: |2-
+  A fork of several notes would follow the first note it forks. You
+  can reorder the mirrors in the forks folder, so a reorder would
+  change whose text the fork showed. A save that did so would say
+  so in a warning.
