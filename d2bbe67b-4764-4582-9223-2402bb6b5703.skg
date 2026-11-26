@@ -1,6 +1,7 @@
 title: 6. my own tools
 pid: d2bbe67b-4764-4582-9223-2402bb6b5703
 body: |2-
-  skg-for-ai would gain 'hide HANDLE --because ...', and a check
-  that no hide of mine lacked a reason or had a broken one.
-  I would run the check before telling you anything was ready.
+  One check: that no hide of mine lacked a reason or had a false
+  one. I would run it before telling you anything was ready.
+  I dropped 'hide HANDLE --because'. I would write my reasons in the
+  justifications folder, as you would.

@@ -1,13 +1,26 @@
-title: the perspective could supply "or a fork of z"
+title: WAITING reading a reason through a perspective
 pid: a4e81638-a544-4d2a-8019-0de926512c6d
 body: |2-
-  A view has read every note through a perspective: from a skgrepo,
-  a note has stood as its mirror in that skgrepo. Reasons could be
-  read the same way. The statement would then be plain, 'z contains
-  y', and pronounced so. Read from my skgrepo it would speak of my
-  fork of z; read from yours, of your z. "True for Claude, not yet
-  for you" (my item 3) would be one statement read from two
-  perspectives.
-  Where someone wanted "in anybody's version", your recursion would
-  say it: 'z (~ ...) / y'. That would also answer your "not sure why
-  you'd say that" about 'm (~ ...) y': it would say "a mirror of m".
+  Rewritten after your "I don't understand."
+  The question was how to say 'z or a fork of z contains y'. My
+  answer: nobody would say it. The reason would be written plainly,
+  (contains, z, y), z being your note. The "or a fork of" would be
+  supplied when the reason was checked, as a view has supplied it
+  when drawing a note.
+  What a view has done: drawn from a skgrepo, a note of another
+  skgrepo has been replaced by its fork in that skgrepo, where one
+  existed. Your z, in a view drawn from 'claude-public', has been
+  shown as my fork of z.
+  A reason would be checked the same way. An example: z is your
+  note 'bugs'. I fork it, and put y in my fork. I hide y from my
+  fork of x, with the reason (contains, z, y).
+  - Checked from my skgrepo: z stands for my fork of it. My fork
+    contains y. The reason holds.
+  - Checked from yours: z is z. It does not contain y. The reason
+    does not hold yet: "not yet for you".
+  - You put y in z. Now it holds from both.
+  One statement, checked from two places. "True for Claude, not yet
+  for you" would mean no more than that.
+  Where someone wanted "in anybody's version" inside the statement
+  itself, your recursion could say it: 'z (~ ...) / y'.
+  Would this reading suit you?

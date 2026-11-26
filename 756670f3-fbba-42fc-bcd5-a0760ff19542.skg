@@ -5,3 +5,5 @@ body: |2-
   graph. The check would start at n and climb through its
   containers and mirrors until it met m, which would usually be a
   short walk.
+  Content can run in a circle, so the walk would remember where it
+  had been.

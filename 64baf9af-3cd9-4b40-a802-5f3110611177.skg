@@ -1,20 +1,5 @@
-title: a refusal as a kept child, with reasons
+title: SETTLED (withdrawn) a refusal as a kept child
 pid: 64baf9af-3cd9-4b40-a802-5f3110611177
 body: |2-
-  Withdrawn, 2026-11-26: your reply under this stands instead.
-  I would not make the refusal a statement about my hide. I would
-  make it a statement about your own note: 'x contains y because K',
-  to stand beside my 'x hides y because J'.
-  - The view would pair the two, since both would be about x and y
-    (your x and my fork of it being mirrors).
-  - It would need no higher order than the hide's: reasons on one
-    more relation, 'contains'.
-  - It would answer any author's hide of y there, not only mine.
-  - The "seen, I keep it" mark of my item 4 would not be needed. A
-    refusal would be a fact in the graph. A refusal without a reason
-    would be the same fact with an empty list of reasons.
-  - The list of my item 5 would then be computed: hides of mine where
-    you had neither removed y nor kept it so.
-  The higher order would enter only when K spoke of J itself, as in
-  "not (z contains y)". That would be a reason with a relationship
-  as a member, which the reasons would allow anyway.
+  Withdrawn. Your reply under it stands: a refusal would be a
+  statement about the hide.

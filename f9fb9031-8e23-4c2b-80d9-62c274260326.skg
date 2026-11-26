@@ -1,9 +1,0 @@
-title: it would need at least one note between
-pid: f9fb9031-8e23-4c2b-80d9-62c274260326
-body: |2-
-  Your x would still contain y itself until you agreed. If N = 0
-  counted, 'x (/ ...) y' would be true for you from the start, and the
-  mark of my item 3 would say "true for both" too early. So the
-  check would ask for some y1 between x and y.
-  Content can run in a circle, so the check would be a walk that
-  remembered where it had been.

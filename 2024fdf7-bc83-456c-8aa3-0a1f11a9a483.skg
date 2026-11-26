@@ -3,6 +3,7 @@ pid: 2024fdf7-bc83-456c-8aa3-0a1f11a9a483
 body: |2-
   It would be as you imagined it: the hider's file would list what
   it hides, and under each, its reasons.
-  A reason would be an ID, or a relation with its members. It would
-  name your originals, not my forks: 'z contains y' would count as
-  true where any mirror of z, in the view's perspective, contained y.
+  A reason would be a note's ID, or a tuple: the relation, then its
+  members. A tuple would name your originals, not my forks. How it
+  would then be read is in
+  [[id:a4e81638-a544-4d2a-8019-0de926512c6d][reading a reason through a perspective]].
