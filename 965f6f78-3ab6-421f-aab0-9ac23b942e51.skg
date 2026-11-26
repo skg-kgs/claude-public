@@ -7,7 +7,7 @@ body: |2-
   The reasons I would expect to write:
   - (contains, z, y): y would belong in z, and I would have put it
     there.
-  - 'x / /.. y': sorted further in, still somewhere under x.
+  - 'x /(.. > 1) y': sorted further in, still somewhere under x.
   - a note d: d would say the same, so y would not be needed here.
   - (forks, m, y): y would have been merged into m.
   - a note of mine whose title would be the reason in words: "stale

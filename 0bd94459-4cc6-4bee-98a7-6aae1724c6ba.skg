@@ -1,9 +1,7 @@
-title: WAITING how many steps '/..' means
+title: WAITING a plus in a mixed walk, or none
 pid: 0bd94459-4cc6-4bee-98a7-6aae1724c6ba
 body: |2-
-  I would read 'x /.. y' as one step of content or more. For
-  "y is sorted further in, still under x" I would then write
-  'x / /.. y': two steps or more. It would have to be two. By
-  the walk in point 3, y is one step from your x until you remove
-  it, so the one-step form would hold at once and say nothing.
-  Would you read '/..' as one or more?
+  Your syntax amendment wrote the walk through containers, forkees
+  and forkers without a plus: 'r (/ fork).. t'. Your later note on
+  "> 1" wrote it with one: '(/ + fork)(.. > 1)'. Which would it be?
+  I have written it without, as in the amendment.

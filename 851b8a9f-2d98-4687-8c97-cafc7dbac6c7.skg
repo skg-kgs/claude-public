@@ -7,8 +7,8 @@ body: |2-
     forkers. The '+' of the earlier form is gone.
   - one kind of step needs no parentheses: 'm ~.. y'.
   - as a tuple: '(_ /.. _, r, t)'.
-  - "two steps or more" I would write 'x / /.. y'. Whether '/..'
-    would mean one step or more is still my open question on
+  - more than one hop: 'x /(.. > 1) y', by your later note on
+    "> 1". Whether the mixed walk takes a '+' is a question on
     [[id:87880429-ed5d-4eb1-be67-77575a0fe8d5][the proposal as it stands]].
 
   Mine, rewritten to the new syntax, 14 lines in 9 notes: the page

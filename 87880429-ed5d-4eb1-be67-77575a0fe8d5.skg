@@ -14,7 +14,9 @@ body: |2-
      fork each y that I thought should leave x.
   2. Reasons. A hide could carry reasons; they would be optional.
      A reason would be a note, or a relationship of content: single,
-     '(contains, z, y)', or recursive, 'x /.. y'. In the file:
+     '(contains, z, y)'; recursive, 'x /.. y', one hop or more;
+     or deeper, 'x /(.. > 1) y', more than one hop. "Sorted further
+     in" would be the last. In the file:
        it hides gen1 because [optional: gen2]
          y
            a reason

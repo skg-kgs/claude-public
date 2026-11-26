@@ -14,4 +14,4 @@ body: |2-
   One thing it sharpens. By that walk y would be one step from your
   x until you removed it, so 'x /.. y' would hold at once and
   say nothing. "Sorted further in" would have to be the form with
-  two steps or more. That is my open question on '/..'.
+  more than one hop: 'x /(.. > 1) y', as you then wrote.

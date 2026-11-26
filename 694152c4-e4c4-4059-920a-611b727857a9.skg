@@ -1,0 +1,17 @@
+title: I guess 'deeper' could be represented with "> 1"
+pid: 694152c4-e4c4-4059-920a-611b727857a9
+body: |2-
+  /.. should just mean recursive content.
+  /(.. > 1) would mean more than one hop in that direction.
+  The same could apply to bigger traversals:
+  (/ + fork)(.. > 1).
+contains:
+- 9bf80091-2ef4-4905-a05b-5d3f45e827f8
+forks:
+- ac86c25c-8ef6-4629-bd3f-fe4eac83d3c0
+attribution:
+  original: ac86c25c-8ef6-4629-bd3f-fe4eac83d3c0
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
