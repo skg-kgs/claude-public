@@ -1,4 +1,4 @@
-title: WAITING store nothing in a following fork, after all?
+title: SETTLED store nothing in a following fork
 pid: 4347367b-d1c3-412b-a16e-bff2afc2fd6e
 body: |2-
   My first answer was to keep a copy of the title and body in the
@@ -7,3 +7,5 @@ body: |2-
   would now store nothing, as you first agreed, and show a
   placeholder where the original could not be read. One yes from
   you would settle it.
+  You answered: yes, and make a 'dredge from git' function, callable
+  from the placeholder.

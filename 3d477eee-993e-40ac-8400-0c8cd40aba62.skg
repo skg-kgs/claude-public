@@ -1,0 +1,16 @@
+title: 'agreed: ''dredge from git'', and where it would look'
+pid: 3d477eee-993e-40ac-8400-0c8cd40aba62
+body: |2-
+  Called on the placeholder, it would bring you to the last
+  version of the raw '.skg' file in git that held a title and body.
+  It would look in two places, since either may be the one that
+  has the text:
+  - the original's file, in the history of the original's gitrepo,
+    where that gitrepo is on your disk; this covers an original
+    that was deleted, or that the restriction hides;
+  - the fork's own file, in the history of its gitrepo; this covers
+    a fork that stored its own copy before this change.
+  It could find nothing for an original whose gitrepo you do not
+  have, or whose text was never committed. The placeholder would
+  then say so.
+  An agent is writing the plan now.

@@ -86,7 +86,10 @@ body: |2-
      Emacs, '<localleader>me' in Neovim, and 'fork-empty ID --into
      REPO' in skg-for-ai. And forks that follow the text: a fork that had not
      changed the title or the body would store neither, and would
-     show the original's.
+     show the original's. Where the original could not be read, a
+     placeholder would stand for the title, and 'dredge from git',
+     called on it, would bring you to the last version of the raw
+     file in git that held the text.
   13. The first build would be points 1 to 7 and 9. Types,
      relations that users define, and reasons on other
      relationships would wait.

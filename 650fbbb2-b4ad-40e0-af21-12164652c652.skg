@@ -1,0 +1,16 @@
+title: yes, and make a 'dredge from git' function
+pid: 650fbbb2-b4ad-40e0-af21-12164652c652
+body: |2-
+  callable from such a placeholder,
+  that brings the user to the last state of the raw .skg file
+  in the git history that contained the title and body.
+contains:
+- 3d477eee-993e-40ac-8400-0c8cd40aba62
+forks:
+- 27644401-35e1-4867-aa7a-68b328091145
+attribution:
+  original: 27644401-35e1-4867-aa7a-68b328091145
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -10,8 +10,8 @@ body: |2-
   - The diff view would not report a fork whose shown text changed
     only because its original did.
   - Forks that exist now: a one-time tool, run by each owner on
-    their own skgrepos, would convert those whose text equals the
+    their own skgrepos, would empty those whose text equals the
     original's now, or equals an earlier version of it and was
     never changed since the fork. It would report the rest and
     leave them alone.
-  - I would write the plan once you had answered the one question.
+  - The plan is being written, 2026-11-26.
