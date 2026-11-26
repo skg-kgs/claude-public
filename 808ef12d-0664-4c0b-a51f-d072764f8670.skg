@@ -1,0 +1,11 @@
+title: what it would do
+pid: 808ef12d-0664-4c0b-a51f-d072764f8670
+body: |2-
+  It would make a note in a skgrepo you chose, with the forkee's
+  title and body, that forked the forkee, contained nothing and hid
+  nothing. Every child of the forkee would then stand under the
+  forkee as unintegrated, and you would take them one at a time.
+  It would be how you took a category of mine without yet taking
+  its members: each "make it true" would then add one.
+  By the docs, the way so far has been: make a new note, open its
+  forks folder, and type the forkee into it.

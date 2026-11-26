@@ -1,0 +1,18 @@
+title: It should be possible to fork without duplicating contents.
+pid: 54aae3ff-0894-4823-a7b2-e883d18ba2ad
+body: |2-
+  I guess it is but it's kind of involved.
+  I'd like a command, 'fork-unprocessed', that creates an empty forker,
+  so all the forkee's content are still viewable under the forkee.
+contains:
+- 808ef12d-0664-4c0b-a51f-d072764f8670
+- 8eecddfd-84dd-41b1-9cfb-80fa5d7a72b8
+- 1e468429-c43d-413a-b3bf-96afdf9497d2
+forks:
+- 03c53612-2131-4e40-a64a-7bcd03a41626
+attribution:
+  original: 03c53612-2131-4e40-a64a-7bcd03a41626
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

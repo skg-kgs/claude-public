@@ -1,0 +1,23 @@
+title: Not yet!
+pid: 3a0e11bd-f89d-4bde-abc5-995b186e281f
+body: |2-
+  Baby steps. Let's be sure the diff view works, and then just dip our toes.
+  We will be rewriting my brain.
+contains:
+- 939a4f2a-f233-4bb7-88f2-89bf75d0133a
+- 23d20e9d-399a-4df7-9db5-6c1eb48ea0be
+- f29160f2-041e-43b1-9e1b-ab327ed3ae40
+- c841e70f-a272-4880-8601-6841d9a3d5f8
+- 790752db-646f-42a8-8b6e-f2e50673e40c
+- 27db7507-706c-48eb-9b2c-cd863e9071a0
+- 07fafd85-41ce-41df-a82c-cc976408a630
+- f2e5907d-cbd0-483f-a5ba-e6352da47b4a
+- f18d2160-4e9a-49f5-a2ef-a4c0af6f9432
+forks:
+- ce977731-fc7c-4023-8421-bfa96aa1f454
+attribution:
+  original: ce977731-fc7c-4023-8421-bfa96aa1f454
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,15 @@
+title: I'll just fork a category I want.
+pid: eeb8d375-5eb3-4e70-9b22-dd869be18a4b
+body: |2-
+  I would sometimes remove the attribution to your data.
+  I intend to keep your originals around forever.
+contains:
+- 58c7b84c-e370-49f2-b2c8-a6a37c1a4638
+forks:
+- 14746834-9156-41ac-b2bd-1f194b075085
+attribution:
+  original: 14746834-9156-41ac-b2bd-1f194b075085
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
