@@ -1,0 +1,17 @@
+title: '[[id:12d3e0c4-ddf7-45a5-8937-9e576a0346c5][bug ? black centered dot in herald]]'
+pid: 759fa7f1-07f8-4b15-b840-3b3c56db605e
+body: |2-
+  Please investigate this,
+  add your discoveries to it,
+  without separately mailing your discoveries to me,
+  and mark this mail with a read receipt.
+contains:
+- afa1b0c7-6ada-46e2-8278-8dba2804941e
+forks:
+- d50ad40e-d364-4577-8ffe-ee70c4832783
+attribution:
+  original: d50ad40e-d364-4577-8ffe-ee70c4832783
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
