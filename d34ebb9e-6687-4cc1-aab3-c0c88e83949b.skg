@@ -1,0 +1,13 @@
+title: narrowing across a save
+pid: d34ebb9e-6687-4cc1-aab3-c0c88e83949b
+body: |2-
+  A narrowed Emacs view is saved whole and redrawn whole, then narrowed again to the same
+  headlines, found by viewnode ID ('skg--call-with-view-widened' in 'elisp/skg-redraw-delta.el').
+  'skg--send-save-buffer' widens before it reads the buffer, so a save never sends part of a
+  view. Every redraw of a view runs inside 'skg--call-with-view-widened': it records the
+  narrowing as the viewnode IDs of the headline at or above its start and of the first at or
+  after its end, widens, redraws, and narrows to those again. When either has no viewnode ID
+  (typed since the last draw), or is gone after the redraw, or the end now comes before the
+  start, the view stays widened and the echo area says so: narrowing to other headlines would
+  show text the narrowing did not hold. The linkstack buffer's save reads it widened too.
+  Neovim has no narrowing. The test: 'tests/integration/narrowed-save/', Emacs only.

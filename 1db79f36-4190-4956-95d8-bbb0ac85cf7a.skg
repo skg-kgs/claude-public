@@ -1,0 +1,9 @@
+title: the linkstack, in a file
+pid: 1db79f36-4190-4956-95d8-bbb0ac85cf7a
+body: |2-
+  'linkstack' keeps the stack in 'skg-for-ai.linkstack.org' in '--out-dir', a headline per
+  entry: '* (skg node (gnid ID) writeProtected) LABEL' ('headline_commands.py').
+  It holds single notes, as Neovim's does: a nested headline, or text under one, is refused.
+  'chain VIEW HANDLE' prints the chain Emacs's 'C-c U' would push, as links joined by edges,
+  and pushes nothing. 'push ID' takes the title from the server's link statuses; 'push' of a
+  link keeps its label, which may not hold a newline (since 17c87ee4).

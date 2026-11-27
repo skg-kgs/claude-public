@@ -1,0 +1,8 @@
+title: receipts and empty forks
+pid: a0be667f-454e-47ee-8a84-c1723767047c
+body: |2-
+  'receipt' and 'fork-empty' each send one request of that name; without '--yes' the request
+  carries '(preview . "true")' and the tool prints what would happen ('receipts.py',
+  'fork_empty.py'). With '--yes' each refuses while a view the daemon holds has unsaved edits
+  ('refuse_while_held_views_have_edits' in 'save.py'), which the server's rerender would
+  replace.

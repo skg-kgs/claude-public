@@ -6,5 +6,6 @@ body: |2-
   Its log is 'tests/results/ai-reader.log'; its checks are in 'tools/skg-for-ai/tests/',
   a module per group, since 2026-11-22. It takes port 'SKG_FOR_AI_TEST_PORT', by default
   1793, inside the range the specialists' servers used, or in a linked worktree a port
-  derived from its path ('skg_port_for_this_checkout' in 'bash/all-tests.sh'); moving
-  1793 was a piece under "changes to the skg code" in "what to do next".
+  derived from its path ('skg_port_for_this_checkout' in 'bash/test-runner-lib.sh'); moving
+  1793 was a piece under "changes to the skg code" in "what to do next". How to run
+  it, and what it isolates: "the AI tool's tests", under the clients.

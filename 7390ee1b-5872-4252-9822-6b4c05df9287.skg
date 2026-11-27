@@ -1,18 +1,18 @@
 title: the clients
 pid: 7390ee1b-5872-4252-9822-6b4c05df9287
 body: |2-
-  Emacs first, then Neovim and the AI reader: each shows the buffers the server draws and
+  Emacs first, then Neovim and the AI tool: each shows the buffers the server draws and
   sends one back on a save.
   The Emacs client: everything in 'elisp/'. It receives whole buffers of Org text
   from the server, shows them, and sends a buffer back on save. The Neovim client
-  ('nvim/', about as large) mirrors it file for file, and the AI reader
-  ('tools/skg-for-ai/') is a third client. One mind was given all three and has
-  built in each, and no map of the Neovim files or the reader's is written here yet: thin
-  there. The reader, one file until 2026-11-22, is now a module per concern in
-  'tools/skg-for-ai/' ('views.py', 'save.py', 'daemon.py', ...); grep it for a name.
+  ('nvim/', about as large) mirrors it file for file, and the AI tool
+  ('tools/skg-for-ai/') is a third client; each has a note below. One mind was
+  given all three and has built in each.
   Written up to commit b534230e (2026-11-15); its names were checked against 88e13832 on
   2026-11-27 and corrected where they had moved, the perspective's above all (renamed
-  when it became a skgrepo, 2026-11-16, and moved to 'C-c v p', 2026-11-26).
+  when it became a skgrepo, 2026-11-16, and moved to 'C-c v p', 2026-11-26). The Neovim
+  and AI tool notes, the iterate prefix, the linkstack and narrowing were added at
+  bf8226e4 (2026-11-27).
   'git log 88e13832..HEAD -- elisp nvim tools/skg-for-ai shared' shows what may have
   changed since.
 contains:
@@ -20,10 +20,13 @@ contains:
 - f8a43e82-3802-4b35-92a6-34957caee2e1
 - 6d9daf37-cb51-438d-807b-d34e104cc337
 - 9b4844ee-30bf-45f3-8cd9-f7a0cac3caa2
+- 0983ea56-0ef1-4236-b920-64004170f661
+- c02f6dcf-d4f1-4bbf-860f-8899d74cd1a3
+- 53679cde-1bf0-483a-9871-58847aae0b5f
+- f32c6aa3-5adf-4da5-9b66-d299d86fa65b
 - 15b6d9e7-a178-4074-8be1-fe6345c1b802
 - 92b775e6-749c-411a-94d7-e885bebcea8c
 - 98fd7bf5-9d9b-4c14-9002-9b6625876aba
-- e841a7b3-64b9-4802-a6f0-c10d6beb9b72
 - 1a33abc6-c78d-43b5-9c1d-825c96c7e69e
 - 907adb7e-316a-4a7b-bb61-de0654adcb71
 - 2e324332-d603-4202-965c-7a70458ac4af
@@ -34,4 +37,3 @@ contains:
 - 077ec76d-b0a0-4ff0-95a5-03cedd9d2509
 - 3872093a-8ffe-4521-88ee-a5f3e088d86b
 - ceadbb6a-5936-495a-8ed5-096f76a8e910
-- 22f86fb9-7434-46c4-99ff-8274f62dc763

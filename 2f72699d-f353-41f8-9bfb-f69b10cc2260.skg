@@ -1,0 +1,9 @@
+title: one connection, on the main loop
+pid: 2f72699d-f353-41f8-9bfb-f69b10cc2260
+body: |2-
+  'client.lua' holds one 'vim.uv' TCP connection, and its read callback passes each chunk on
+  through 'vim.schedule'.
+  So the length-prefix machine ('length_prefix.lua'), the handlers and every buffer change run
+  on Neovim's main loop, in the order the bytes came, as Emacs's process filter runs them.
+  Handlers are registered by response type in 'state.lua' ('register_response_handler'), as in
+  Emacs: see "response handlers", below.

@@ -1,0 +1,13 @@
+title: a regex hit ranks by coverage and prominence
+pid: 57721590-110f-4786-ae38-498a08b4242c
+body: |2-
+  Tantivy scores every RegexQuery match alike, so a regex search is ordered by the coverage
+  factor and the prominence multiplier alone.
+  The adjusted score is Tantivy's score, times coverage, times the multiplier
+  ('group_matches_by_gnid' in 'text_search.rs'). Coverage is the share of the query's terms
+  the title holds, squared ('coverage.rs', 'SEARCH_COVERAGE_EXPONENT'); it is 1 for a search
+  with operators that Tantivy's parser reads (option t without r). The multiplier comes from
+  the document's 'prominence_source': a root 100, a cycle member 32, a node linked to 10, one
+  that had an ID before import 10, one contained more than once 3.2 ('server/consts.rs').
+  Tantivy returns up to 100,000 hits ('TANTIVY_SEARCH_LIMIT'); after ranking the server draws
+  1000 ('SEARCH_DISPLAY_LIMIT').

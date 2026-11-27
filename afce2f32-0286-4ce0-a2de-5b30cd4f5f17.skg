@@ -1,0 +1,12 @@
+title: the Neovim client's map
+pid: afce2f32-0286-4ce0-a2de-5b30cd4f5f17
+body: |2-
+  'nvim/README.org', "Where things live", lists every module of 'nvim/lua/skg/' by what a user
+  does, with its keys; each module opens with a '-- PURPOSE:' header.
+  The code behind a key: 'keymaps.lua' maps the key to a command name
+  ('M.content_view_bindings'), and the name to its module and function ('M.commands').
+  'plugin/skg.lua' makes the ':Skg*' commands and the autocmds; 'init.lua' is ':SkgInit'.
+  A module has its Emacs file's name, without 'skg-' or 'skg-request-' and with '_' for '-';
+  a function has its Emacs twin's name without the prefixes, '_at_line' where Emacs says
+  '-at-point' ('docs/nvim-client-deviations.org', "The two clients' names match"). So a
+  change to a function in one client is found in the other by its name.

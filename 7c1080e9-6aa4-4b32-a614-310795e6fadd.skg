@@ -1,0 +1,12 @@
+title: fork prediction
+pid: 7c1080e9-6aa4-4b32-a614-310795e6fadd
+body: |2-
+  '--yes' approves only the forks the save's report predicted; a fork confirmation naming any
+  other original refuses the save ('approved_fork_skgrepos_of_confirmation' in
+  'save_dialogue.py').
+  'predicted_forks' ('fork_prediction.py') copies the server's rule ('apply_foreign_policy' in
+  'server/from_text/validate.rs'): an editable occurrence of a foreign node, in content
+  position, whose title, body or content changed; or a handle holding 'fork'. So a change to
+  when the server forks is made in 'fork_prediction.py' too, or the tool's saves that fork are
+  refused. An edit of a write-protected foreign occurrence is reported as an error. The clone
+  goes to '--fork-into REPO', or to the one owned skgrepo when there is only one.

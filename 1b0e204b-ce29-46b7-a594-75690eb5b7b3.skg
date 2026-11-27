@@ -1,0 +1,11 @@
+title: one view per terms
+pid: 1b0e204b-ce29-46b7-a594-75690eb5b7b3
+body: |2-
+  A search's view ID is 'search:TERMS', whatever its options, so a second search of the same
+  terms replaces the first.
+  'register_search_view' ('text_search.rs') unregisters the earlier search. Emacs reuses the
+  buffer '*?TERMS*' ('skg-search-buffer-name') and clears its perspective there
+  ('skg--display-search-results'), since the server draws a search from the root homes;
+  Neovim reuses 'skg://?TERMS'. The AI tool names a search's files by its terms alone
+  ('default_base_name' in 'view_commands.py'), so a literal and a pattern search of the same
+  words write the same files unless '--name' differs.

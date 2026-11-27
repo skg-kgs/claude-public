@@ -1,0 +1,12 @@
+title: where Neovim differs
+pid: 9f415289-e016-4553-8bfe-ea450226198d
+body: |2-
+  Every intended difference from Emacs is in 'docs/nvim-client-deviations.org'; any other
+  difference is a bug.
+  Those a maintainer meets most: no prefix argument, so each C-u form is a command of its own,
+  with a capital last letter ('<localleader>dR', '<localleader>mnP'); ':w' saves, the buffer
+  being 'acwrite'; a buffer locked for a save has 'modifiable' off and refuses with E21; folds
+  live on windows, so a buffer shown in no window keeps none; there is no narrowing; the
+  linkstack holds single notes, and nothing pushes an ancestry; a refusal is a Lua 'error()',
+  shown as one line by 'call_showing_refusal' ('keymaps.lua'). The server's messages name
+  Emacs chords, which 'messages.lua' rewrites: "rebinding a key the server names", below.

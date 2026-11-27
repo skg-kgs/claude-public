@@ -1,0 +1,12 @@
+title: long titles left out
+pid: 9894349f-d4c8-4590-8e9b-1b1a0c353afa
+body: |2-
+  A search leaves out each title or alias holding at least as many words as the search plus
+  the threshold, 8 unless the request says otherwise ('long_titles.rs').
+  'query_words.rs' counts the words: in a title, the whitespace-separated runs holding a
+  letter or digit; in the query, the words as the query's own mode parses it, so no operator
+  counts. The default search counts as the reading that counts more does
+  ('visible_match_groups_else_response'), which leaves out fewer. A node is left out only
+  when every matching document of it is long. The notice says how many, and how option n
+  reruns the search; when every hit was long it is the whole answer, after "No hit has a
+  short enough title.". A threshold too big for 64 bits leaves nothing out.

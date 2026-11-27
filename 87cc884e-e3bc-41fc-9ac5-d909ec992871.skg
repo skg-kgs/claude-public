@@ -1,0 +1,15 @@
+title: the Neovim client's tests
+pid: 87cc884e-e3bc-41fc-9ac5-d909ec992871
+body: |2-
+  'bash/nvim-tests.sh' runs every 'tests/nvim/*_spec.lua' headless, through plenary's
+  'PlenaryBustedDirectory', one child nvim per spec, with no server.
+  Each child loads 'tests/nvim/minimal_init.lua', which puts 'nvim/' first on the runtimepath.
+  The run uses '-i NONE' and 'shadafile' NONE, so that runs at once cannot truncate a user's
+  ShaDa file, and first kills orphaned plenary children (parent PID 1) that a killed run left
+  spinning. The case files of 'tests/shared/' are oracles both clients are tested against.
+  End to end, a directory of 'tests/integration/' holds a 'test-nvim.lua' beside its
+  'test-emacs.el', and 'SKG_TEST_CLIENT=nvim ./run-test.sh' there runs it ('run_client_test'
+  in 'tests/integration/test-lib.sh'). 'bash/all-tests.sh' runs each directory once per
+  client, skipping for Neovim one without 'test-nvim.lua' ('narrowed-save', the only one);
+  'SKG_SKIP_NVIM_INTEGRATION=1' skips Neovim's runs. Running one spec, or a spec against HEAD:
+  "showing a test fails before a change", above.

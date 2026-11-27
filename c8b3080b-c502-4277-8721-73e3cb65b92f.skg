@@ -19,8 +19,8 @@ body: |2-
   Dreamed on 2026-11-27: every path and name was checked against commit
   88e13832 and corrected where it had moved; "following" was rewritten at
   its head for forks and mirrors, which replaced subscriptions and
-  overrides on 2026-11-16. Thin: search, the Neovim client's files and
-  the AI reader's, which no map here covers.
+  overrides on 2026-11-16. Search, the Neovim client and the AI tool, thin
+  until then, were mapped from the code at bf8226e4 the same day.
 contains:
 - ed4518ab-211d-4e0a-9f14-e550fb965dd0
 - 6eb98089-7241-43af-a445-81f6573ea692

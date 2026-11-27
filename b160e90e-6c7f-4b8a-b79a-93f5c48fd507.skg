@@ -1,10 +1,17 @@
-title: the AI reader's tests
+title: the AI tool's tests
 pid: b160e90e-6c7f-4b8a-b79a-93f5c48fd507
 body: |2-
-  Run 'python3 tools/skg-for-ai/test_skg_for_ai.py' after any change the reader sees.
-  'bash/all-tests.sh' runs it too since dfad400d (see the tests part); before that nothing
-  did. It needs 'target/debug/skg' and takes about a minute. On 2026-11-14 it was already failing at
-  4b340125, on a count the server's change had made stale, though that change's report said
-  every suite passed. To tell a failure of yours from one already there, extract HEAD
-  ('git archive HEAD tools/skg-for-ai shared tests | tar -x -C SCRATCH') and run that copy
-  with 'SKG_BINARY' set to the built server.
+  'python3 tools/skg-for-ai/test_skg_for_ai.py' runs the checks of 'tools/skg-for-ai/tests/',
+  a module per group; run it after any change the tool sees. Naming groups runs only those;
+  '--update-expected' rewrites 'test-expected/'.
+  'no_server_checks' runs first; then each other group on a scratch server of its own, a copy
+  of 'test-fixture/', one after another on one port: 'SKG_FOR_AI_TEST_PORT', else 1793, or
+  in a linked worktree a port derived from its path ('skg_port_for_this_checkout' in
+  'bash/test-runner-lib.sh'; 'tests/harness.py'). A port already taken fails the group at
+  once. It runs 'target/debug/skg', or the binary 'SKG_BINARY' names, so build first. It points
+  'XDG_RUNTIME_DIR' at a fresh folder and drops 'SKG_PORT', so its daemons never meet another.
+  'bash/all-tests.sh' runs it as a suite of its own, into 'tests/results/ai-reader.log'.
+  To tell a failure of yours from one already there, extract HEAD ('git archive HEAD
+  tools/skg-for-ai shared tests | tar -x -C SCRATCH') and run that copy with 'SKG_BINARY' set
+  to the built server. On 2026-11-14 the suite was failing at 4b340125, on a count the server's
+  change had made stale, though that change's report said every suite passed.

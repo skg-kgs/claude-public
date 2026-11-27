@@ -1,0 +1,9 @@
+title: search's tests
+pid: 50bd3005-3459-4afd-b88a-23dd4e700989
+body: |2-
+  How a test is declared and run is the tests part's. In 'grouped_unit': 'tests/tantivy.rs',
+  'serve_text_search_test.rs'; in 'grouped_repos': 'search_buffer.rs'; in 'grouped_forks':
+  'forks_under_search_hits.rs'. Compiled into the server ('bash/nextest.sh --lib'):
+  'tests/unit/default_search.rs', 'long_titles.rs', 'query_words.rs', 'regex_case.rs'.
+  The clients: 'tests/elisp/test-skg-search-results.el', 'test-skg-search-make-link.el',
+  'tests/nvim/text_search_spec.lua'. End to end: 'tests/integration/search-*/'.

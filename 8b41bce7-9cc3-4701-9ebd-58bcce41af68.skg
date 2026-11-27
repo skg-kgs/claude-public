@@ -1,0 +1,19 @@
+title: the daemon
+pid: 8b41bce7-9cc3-4701-9ebd-58bcce41af68
+body: |2-
+  The daemon keeps one connection, as an editor session does, holds every view its commands
+  write, and rewrites a view's files when the server rerenders it ('SkgForAiDaemon' in
+  'daemon.py').
+  It listens on 'DIR/skg-for-ai.sock' and, for its port, on 'skg-for-ai-PORT.sock' in
+  'XDG_RUNTIME_DIR', else '/tmp' ('daemon_client.py'). A command goes to the daemon of the port
+  it names ('--port', 'SKG_PORT', or its sidecar's), else to the one in its '--out-dir', and
+  runs inside the daemon's process; so a daemon runs the tool's code as it was when the daemon
+  started, and must be restarted to test a change. 'raw', 'import', 'linkstack', 'chain' and
+  'describe' never go to a daemon, nor 'commit --all' without '--yes', which may ask for a
+  typed yes ('COMMANDS_NEVER_SENT_TO_A_DAEMON').
+  On 'repo-files-reloaded' it asks "rerender all views", excluding every held view the message
+  does not name; it leaves the files of a view whose compact file has unsaved edits, and logs
+  each event to 'DIR/skg-for-ai.log'. It never approves an overPrivateText release; it logs a
+  rerender withheld for one as an error. A view ID shows one set of files: writing the same
+  view into a second folder releases the first files and marks their sidecar closed
+  ('note_view_written').

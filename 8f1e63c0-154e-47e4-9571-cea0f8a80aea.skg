@@ -1,0 +1,15 @@
+title: search's code, and where its neighbours begin
+pid: 8f1e63c0-154e-47e4-9571-cea0f8a80aea
+body: |2-
+  Search's own: 'server/serve/handlers/text_search.rs' (the request, grouping, ranking, the
+  search buffer) and its folder 'text_search/' ('default_search.rs', 'long_titles.rs',
+  'coverage.rs'); 'server/dbs/tantivy/search.rs' (building and running a query), 'escape.rs',
+  'query_words.rs'; the constants in 'server/consts.rs' ('SEARCH_TITLE_LENGTH_THRESHOLD',
+  'SEARCH_DISPLAY_LIMIT', 'TANTIVY_SEARCH_LIMIT', the 'MULTIPLIER_*', 'SEARCH_COVERAGE_EXPONENT').
+  The clients' side: 'elisp/skg-request-text-search.el' and 'skg-search-make-link.el',
+  'nvim/lua/skg/text_search.lua' and 'search_make_link.lua', and the AI tool's
+  'fetch_search_view' ('tools/skg-for-ai/views.py').
+  The index's schema and its writes ('server/dbs/tantivy.rs', 'tantivy/write.rs',
+  'background_writer.rs') are saving's. The search buffer is drawn by drawing's refresh
+  ('refresh_content_viewforest'). The overPrivateText challenge is privacy's
+  ('server/telescope/text_release.rs').

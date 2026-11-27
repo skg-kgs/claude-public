@@ -1,0 +1,7 @@
+title: '? hits ranked by their first document'
+pid: 3d24e6a4-ade7-4652-b034-227cf12b06d0
+body: |2-
+  'build_search_viewforest' ('text_search.rs') orders each search's hits by the adjusted score
+  of 'matches.first()', the node's first document in Tantivy's order, not its best adjusted
+  one. A node whose alias outranks its title after coverage may then sit lower than its score.
+  Read in the code on 2026-11-27; not tested.

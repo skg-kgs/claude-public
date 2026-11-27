@@ -1,0 +1,11 @@
+title: three files per view
+pid: aeb865cb-ff88-4761-96c2-e2c40de4a079
+body: |2-
+  A view is written as 'NAME.full.org' (the server's text, untouched), 'NAME.compact.org' (each
+  headline's metadata replaced by a handle '⟨ID HERALDS⟩', ID its viewnode ID) and the sidecar
+  'NAME.view.json' ('write_view_files' in 'views.py').
+  The sidecar records the view ID, the command and its request, the perspective's two fields,
+  the port, the server's errors and warnings, and whether the view is closed. Each write also
+  asks the server for the links' statuses, which skgrepos are owned, and the herald tables.
+  Without a daemon a command closes the view on the server once its files are written
+  ('release_view'); a daemon holds it.

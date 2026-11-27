@@ -1,0 +1,11 @@
+title: the Neovim client
+pid: 0983ea56-0ef1-4236-b920-64004170f661
+body: |2-
+  The Neovim client ('nvim/') is a second full editor client, ported from 'elisp/' module by
+  module, on the same protocol, with no server changes of its own.
+  Mapped from the code on 2026-11-27, at commit bf8226e4.
+contains:
+- afce2f32-0286-4ce0-a2de-5b30cd4f5f17
+- 2f72699d-f353-41f8-9bfb-f69b10cc2260
+- 9f415289-e016-4553-8bfe-ea450226198d
+- 87cc884e-e3bc-41fc-9ac5-d909ec992871

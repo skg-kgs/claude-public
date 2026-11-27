@@ -1,0 +1,8 @@
+title: search's docs
+pid: 127e1e8b-0140-4e99-adde-e8ed989b931a
+body: |2-
+  'docs/api-and-formats.org', "Text search": every field of the request and the answer, the
+  enrichment under each hit, which mirror stands among hits, the overPrivateText challenge.
+  'docs/COMMANDS.org', "how search works" (with "what a search leaves out: long titles"),
+  "C-c f RET" and "C-c f i". 'docs/glossary.org', "prominent" and "Terms of Tantivy, the
+  search index".

@@ -1,0 +1,17 @@
+title: the AI tool's code
+pid: 44e2d75e-4689-414b-a7d3-becc443351d9
+body: |2-
+  'skg_for_ai.py' is the entry: 'command_line.py' declares every command
+  ('parse_command_line') and runs one ('run_command'). Each module opens with a docstring
+  saying what it holds.
+  'server_connection.py': the connection, the tool's errors, request helpers. 'views.py':
+  fetching a view, and writing and reading its three files. 'full_view.py': a full view's
+  metadata parsed. 'compact_view.py' and 'heralds.py': the compact file and its handles.
+  'edited_compact_view.py' and 'outline_words.py': an edited compact file and its handles'
+  words, read. A save: 'save.py', with 'save_dialogue.py', 'fork_prediction.py',
+  'retyped_headlines.py' and 'placed_nodes.py'. 'daemon.py' and 'daemon_client.py'.
+  Commands: 'view_commands.py', 'diff_and_commit.py', 'headline_commands.py' ('chain',
+  'describe', 'linkstack'), 'request_commands.py' ('raw', 'import', 'delete-references',
+  'restrict'), 'receipts.py', 'fork_empty.py'. 'sexp.py' reads and writes s-expressions.
+  It reads 'shared/metadata-fields.json' as the editors do, and fetches the herald rules from
+  the server.

@@ -1,0 +1,11 @@
+title: the diff view and the commit
+pid: 80230d2c-40d5-4d06-9585-6f26b3320fac
+body: |2-
+  'diff' writes each nonempty buffer of the diff view as a view. 'extend' and 'perspective'
+  first save the view back unchanged, so that the server holds it
+  ('register_view_by_saving_it_unchanged' in 'save.py').
+  'commit' commits only the processed nodes unless given '--all' or '--yes'
+  ('commit_commits_everything' in 'diff_and_commit.py'); when the server asks for
+  confirmation, it takes a typed "yes" or '--yes'. The server rerenders only the committing
+  connection's views, so a commit made on a command's own connection asks the port's daemon
+  to rerender the buffers of the diff view it holds.

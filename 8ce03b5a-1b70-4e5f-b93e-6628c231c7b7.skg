@@ -1,0 +1,8 @@
+title: 'search: read these first'
+pid: 8ce03b5a-1b70-4e5f-b93e-6628c231c7b7
+body: |2-
+  'server/serve/handlers/text_search.rs:text_search_response' (the whole request, in order)
+  'server/serve/handlers/text_search.rs:visible_match_groups_else_response'
+  'server/serve/handlers/text_search/default_search.rs:default_searches'
+  'server/dbs/tantivy/search.rs:text_query' and 'case_insensitive_regex_query'
+  'server/serve/handlers/text_search.rs:build_search_viewforest' and 'draw_search_buffer'

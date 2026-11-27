@@ -1,0 +1,14 @@
+title: a save rebuilds the full buffer
+pid: 2163ec1a-c3d5-4a32-9bdf-9a0cf67df92e
+body: |2-
+  'save' matches the edited compact file to the full one by handle, rebuilds the full buffer,
+  and sends that, with the full view as its baseline ('command_save', 'rebuilt_full_buffer' in
+  'save.py').
+  A handled headline gets the metadata its handle names in the full view, plus the requests its
+  handle's words ask for; a headline without a handle goes bare, which the server reads as a
+  new node; '⟨node:ID⟩' places an existing node ('placed_nodes.py'). The baseline being the
+  view as drawn, the server refuses a save that would write a node changed since. Without
+  '--yes' the save is sent as a preview, which writes nothing, but only when the server's
+  "verify connection" names "save preview" ('server_supports' in 'save_dialogue.py'): an older
+  server ignores the field and would save for real. A new headline titled as a removed one was
+  stops the save; one whose title resembles it asks first ('retyped_headlines.py').

@@ -1,0 +1,14 @@
+title: the default search's two passes
+pid: 0678aed9-5f7e-4a03-97af-ea02148adc07
+body: |2-
+  The default search runs the literal search, then the pattern search only when the terms
+  could read differently as a pattern; the literal hits come first.
+  'pattern_reading_differs' ('default_search.rs'): a character that is neither letter, digit
+  nor whitespace, or a word AND, OR or NOT. Otherwise both readings find the same tokens, so
+  the second pass is skipped. When the pattern cannot be built (a bad regex, a lone
+  unbalanced paren), the literal hits stand alone and a notice says why ('literal_only_notice',
+  shortened by 'brief_reason'). 'union_of_searches' keeps each node in the first search that
+  found it. Both passes search titles and aliases only, never bodies. Nothing in the buffer
+  marks where the literal hits end.
+  Built in fea86b30 (server) and 180a613f (clients) on 2026-11-27. Before that the clients
+  sent 'regex' and 'operators' "true" themselves.

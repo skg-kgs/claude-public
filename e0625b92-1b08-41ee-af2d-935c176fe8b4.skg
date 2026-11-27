@@ -3,7 +3,8 @@ pid: e0625b92-1b08-41ee-af2d-935c176fe8b4
 body: |2-
   The clients' own: 'elisp/' (but 'elisp/abandoned/' and 'elisp/experim/', which are dead),
   'shared/' (JSON the server and both clients read: herald styles, relations, metadata
-  fields), 'tests/elisp/', and each 'tests/integration/*/test-emacs.el'.
+  fields), 'tests/elisp/', and each 'tests/integration/*/test-emacs.el'. Neovim's code and
+  the AI tool's are in their own notes below.
   [[id:995c2277-685b-4399-bfb5-fa7fa81dda75][Drew]] (drawing) decides the text and the redraw delta; the client patches the buffer with
   them. [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]] (validation), [[id:31fe3375-7d0d-4f8a-9d75-3a0165eb48a9][Terry]] (interpretation) and [[id:d2541653-2df0-4b97-ba7b-3297558f12bc][Jesus]] (saving)
   run the save on the server; the client builds the save request and its confirmation round

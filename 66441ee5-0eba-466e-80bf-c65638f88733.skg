@@ -1,0 +1,13 @@
+title: the pattern reading is skg's grammar
+pid: 66441ee5-0eba-466e-80bf-c65638f88733
+body: |2-
+  A regex search never reaches Tantivy's query parser: skg builds a RegexQuery per
+  whitespace-separated piece, and parses the operators itself.
+  'build_regex_query' ('server/dbs/tantivy/search.rs'); with operators,
+  'parse_regex_operator_query' reads AND, OR, NOT, '+x', '-x' and parens that stand alone
+  between spaces. Phrase quotes and 'field:' do not apply there; a paren attached to a pattern
+  is regex syntax. Each piece is given the prefix '(?i)' ('case_insensitive_regex_query'), so
+  case is ignored; a pattern can opt out with '(?-i)'.
+  A RegexQuery matches a whole token of the index, and the tokenizer splits at every
+  character that is not a letter or digit, and lowercases. So a piece matches one word: 'fre'
+  does not find "freedom" and 'fre.*' does, and no piece matches across a space or a hyphen.

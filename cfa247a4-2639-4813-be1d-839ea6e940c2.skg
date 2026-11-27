@@ -1,0 +1,11 @@
+title: escaping before the parser
+pid: cfa247a4-2639-4813-be1d-839ea6e940c2
+body: |2-
+  Where Tantivy's parser reads the query ('regex' false), the query is escaped first
+  ('server/dbs/tantivy/escape.rs').
+  Literal mode wraps each word that holds an operator character, or is AND, OR or NOT, as a
+  phrase ('escape_tantivy_literal'), keeping OR between words; operators mode backslash-escapes
+  only an operator character inside a word ('escape_tantivy_intra_word'), so 'C++' stays
+  findable. Until b9f25c00 (2026-11-15) the apostrophe and the backtick were not escaped, and
+  'search "Jeff's taste"' ended in "Syntax Error". The test is
+  'test_search_finds_titles_with_apostrophes' in 'tests/tantivy.rs'.

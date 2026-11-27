@@ -1,0 +1,21 @@
+title: the AI tool (skg-for-ai)
+pid: c02f6dcf-d4f1-4bbf-860f-8899d74cd1a3
+body: |2-
+  The AI tool ('tools/skg-for-ai/', called the AI reader in older notes) is a third client,
+  in Python's standard library alone, that writes each view as plain files and saves an edited
+  compact file back.
+  Its user's account is 'tools/skg-for-ai/README.org', whose first page is the working loop;
+  the protocol is the server's, 'docs/api-and-formats.org'.
+  Mapped from the code on 2026-11-27, at commit bf8226e4.
+contains:
+- 44e2d75e-4689-414b-a7d3-becc443351d9
+- aeb865cb-ff88-4761-96c2-e2c40de4a079
+- 2163ec1a-c3d5-4a32-9bdf-9a0cf67df92e
+- 7c1080e9-6aa4-4b32-a614-310795e6fadd
+- 8b41bce7-9cc3-4701-9ebd-58bcce41af68
+- 1db79f36-4190-4956-95d8-bbb0ac85cf7a
+- a0be667f-454e-47ee-8a84-c1723767047c
+- 80230d2c-40d5-4d06-9585-6f26b3320fac
+- b160e90e-6c7f-4b8a-b79a-93f5c48fd507
+- e841a7b3-64b9-4802-a6f0-c10d6beb9b72
+- 22f86fb9-7434-46c4-99ff-8274f62dc763

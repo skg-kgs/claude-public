@@ -1,17 +1,25 @@
 title: search
 pid: 659a8110-b133-4430-bf3e-aef55c482a0c
 body: |2-
-  Thin: no mind has surveyed this part, so this note is pointers and one build's finding.
-  Start with 'docs/api-and-formats.org', "Text search" (the request, its modes, the
-  title-length threshold, the overPrivateText question) and 'docs/COMMANDS.org', "how
-  search works". The code: 'server/serve/handlers/text_search.rs' and its folder
-  'text_search/' ('long_titles.rs', 'coverage.rs'); 'server/dbs/tantivy/' ('search.rs',
-  'escape.rs', 'query_words.rs'). The clients' default search sends regex and operators
-  "true" (regex plus Tantivy's operator syntax), ignores case, and leaves out hits whose
-  titles are long, all since 2026-11-27; a regex query bypasses Tantivy's query parser.
-  'TODO/problems.org' holds what is left (what a punctuation-only pattern says).
-  A query's reserved characters are escaped before Tantivy parses it, where it does ('regex'
-  false): 'server/dbs/tantivy/escape.rs' escapes each character the query parser reserves.
-  Until b9f25c00 (2026-11-15) the apostrophe and the backtick were not among them, and
-  'search "Jeff's taste"' ended in "Syntax Error". The test is
-  'test_search_finds_titles_with_apostrophes' in 'tests/tantivy.rs'.
+  Search finds notes by the words of their titles and aliases, and answers with the hits drawn as a view.
+  The server answers a "text search" request with one 'search-results' message, whose content
+  is the search buffer. Tantivy holds the index; the request's handler groups, ranks, filters
+  and draws the hits.
+  Written on 2026-11-27 at commit bf8226e4, from the code. 'git log bf8226e4..HEAD --
+  server/serve/handlers/text_search.rs server/serve/handlers/text_search server/dbs/tantivy
+  elisp/skg-request-text-search.el nvim/lua/skg/text_search.lua' shows what may have changed since.
+contains:
+- 8f1e63c0-154e-47e4-9571-cea0f8a80aea
+- 8ce03b5a-1b70-4e5f-b93e-6628c231c7b7
+- 50bd3005-3459-4afd-b88a-23dd4e700989
+- 127e1e8b-0140-4e99-adde-e8ed989b931a
+- 2b5f88bf-c76c-40ed-a20d-522e4d17a815
+- 0678aed9-5f7e-4a03-97af-ea02148adc07
+- 66441ee5-0eba-466e-80bf-c65638f88733
+- 57721590-110f-4786-ae38-498a08b4242c
+- 9894349f-d4c8-4590-8e9b-1b1a0c353afa
+- 1b0e204b-ce29-46b7-a594-75690eb5b7b3
+- 485cd5e7-b142-4feb-9743-eda3bdecb1b6
+- cfa247a4-2639-4813-be1d-839ea6e940c2
+- 08535cf7-dd32-42be-b777-cee223c346dc
+- 3d24e6a4-ade7-4652-b034-227cf12b06d0

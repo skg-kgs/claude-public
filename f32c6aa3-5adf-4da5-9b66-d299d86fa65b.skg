@@ -1,0 +1,20 @@
+title: the linkstack
+pid: f32c6aa3-5adf-4da5-9b66-d299d86fa65b
+body: |2-
+  The Emacs linkstack holds trees of notes joined by graph edges, so that 'C-c U' can push an
+  ancestry; Neovim's and the AI tool's hold single notes.
+  'skg-linkstack' ('elisp/skg-state.el') is a list of trees '(ID LABEL EDGE CHILDREN)', trailing
+  nils dropped ('skg--linkstack-tree' in 'elisp/skg-linkstack.el'), so a note pushed by 'C-c u'
+  is '(ID LABEL)'. The variable's own docstring there still says "(id title) pairs".
+  'skg-push-ancestry' ('elisp/skg-push-ancestry.el', 'C-c U') pushes the view-ancestry of the
+  headline at point, each edge read from its '(view (birth ...) (rels ...))' metadata, folders
+  skipped, a mirror shown in place of a note joined through that note. It refuses a note with
+  no edge to the one above, and a chain that reaches a note twice. A pushed tree records the
+  graph as it was, and is not kept current.
+  Pasting an ID or a node takes the top tree's leaf; pasting a link writes the chain, joined by
+  '/', '\', '~', '->', '<-' or 'hides' ('skg--linkstack-edge-text').
+  'C-c v s' opens the editable buffer '*skg-linkstack*', each note a headline of ordinary
+  metadata with its edge as the one relation in '(view (rels ...))', so that heralds draw it:
+  '(contains (in 1 (ancestors 1)))' for a note its parent contains
+  ('skg--linkstack-element-metadata'). Its C-x C-s replaces the stack, reading the buffer
+  widened; opening it again asks before discarding unsaved edits.

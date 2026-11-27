@@ -1,0 +1,14 @@
+title: the request and its answer
+pid: 2b5f88bf-c76c-40ed-a20d-522e4d17a815
+body: |2-
+  A request names either the default search or the three axes; the answer is a view, or a
+  message in the same response type.
+  Request: '(request . "text search")', '(terms . "...")', then '(default . "true")' or the
+  axes 'regex', 'body' and 'operators'; optionally 'title-length-threshold' (digits) and
+  'overPrivateText-telescopes' ("include" or "exclude"). An axis counts only if its value is
+  the string "true" ('bool_key'). A default request that names an axis is refused
+  ('text_search_kind_of_request').
+  Answer: '((response-type search-results) (content ORG) (warnings ...) (notices ...))'. No
+  match, or an error, is a 'search-results' holding only 'content', a message; so a client
+  tells a view from a message by the 'warnings' field, as the AI tool's 'fetch_search_view'
+  does.

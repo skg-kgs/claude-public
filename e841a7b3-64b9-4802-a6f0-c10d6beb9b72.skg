@@ -13,5 +13,4 @@ body: |2-
   ('perspective_of_sidecar'). A new per-view field needs the same. A command that needs the
   server to hold the view first calls 'register_view_by_saving_it_unchanged', as 'extend'
   and 'perspective' do; a new command taking a sidecar goes in 'SIDECAR_COMMANDS'
-  ('daemon_client.py'). A running daemon keeps the code it started with, so restart it to
-  test a change to the tool. Learned by the mind lent to Sue, 2026-11-14.
+  ('daemon_client.py'). Learned by the mind lent to Sue, 2026-11-14.

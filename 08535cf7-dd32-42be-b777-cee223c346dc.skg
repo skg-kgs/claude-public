@@ -1,0 +1,10 @@
+title: three clients, two defaults
+pid: 08535cf7-dd32-42be-b777-cee223c346dc
+body: |2-
+  The AI tool's bare 'search' is the literal search; its 'search --default' is what the
+  editors' default key sends.
+  The editors' default ('C-c f RET'; Neovim '<localleader>ff', ':SkgSearch') sends
+  '(default . "true")'; their interactive search ('C-c f i', '<localleader>fi') sends the
+  three axes, and a threshold only for option n. Notices: Emacs's echo area, after what the
+  search's setup hook returns (the link search's instruction); a Neovim notification; the AI
+  tool's standard error, after 'skg server: '.

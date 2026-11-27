@@ -1,0 +1,17 @@
+title: the iterate prefix
+pid: 53679cde-1bf0-483a-9871-58847aae0b5f
+body: |2-
+  'C-c i c' and 'C-c i s' (Neovim '<localleader>ic', 'is') run one other command at each child
+  or sibling of the headline at point; only commands listed for it may run.
+  Emacs lists them in 'skg-iterate--command-kinds' ('elisp/skg-iterate.el'), Neovim by the
+  'iterate' field of 'M.commands' ('nvim/lua/skg/keymaps.lua', run by 'iterate.lua'): each is
+  'edit' (it only edits the buffer) or 'save' (it edits, then saves the view). A new command
+  acting on one headline goes in both lists, or the prefix refuses it.
+  A command that would refuse by hand must refuse through 'skg--refuse-at-this-headline'
+  (Neovim 'metadata.refuse_at_this_headline'), before editing anything: under the prefix that
+  refusal skips the target and is counted, and any other error stops the iteration.
+  The targets are found by viewnode ID before each run, since a save's redraw moves them; one
+  with no viewnode ID refuses the whole iteration. After a 'save' command it waits for the save
+  ('skg-iterate--wait-for-the-run') and stops unless the view ended saved. In a buffer that is
+  no view (the fork confirmation) a saving command is refused. The user's rules:
+  'docs/COMMANDS.org', "C-c i c, C-c i s".

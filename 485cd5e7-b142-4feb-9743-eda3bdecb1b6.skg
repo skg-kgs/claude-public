@@ -1,0 +1,11 @@
+title: an alias carries its own skgrepo
+pid: 485cd5e7-b142-4feb-9743-eda3bdecb1b6
+body: |2-
+  The index holds one document per title and one per alias, and an alias's document carries
+  the alias's relRepo as its skgrepo.
+  So a restricted search drops a private alias of a public note before grouping and ranking
+  ('search_match_of_document'). Only the title's document carries the body
+  ('create_documents_from_node' in 'server/dbs/tantivy/write.rs'). Links in titles and bodies
+  are indexed by their labels ('replace_each_link_with_its_label'); a hit shows the raw
+  title, link and all ('raw_title'). A note flagged 'noSearchMatching' is excluded inside the
+  query ('search_index_with_query').
