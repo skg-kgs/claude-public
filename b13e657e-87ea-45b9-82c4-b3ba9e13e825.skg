@@ -1,0 +1,14 @@
+title: Now it's built.
+pid: b13e657e-87ea-45b9-82c4-b3ba9e13e825
+body: |2-
+  All four slices landed on main on 2026-11-27: 720ec3c55, 26b7d45dd,
+  77fb769c1 and 6c34777aa. A repair followed, 410b865d3. None of it
+  has been pushed.
+  To use it, rebuild and restart your server, then reload Emacs (or
+  restart it) and Neovim.
+  Your three questions on the folder still wait, as they were, under
+  [[id:df8ec0fb-512a-4adb-9fe8-66dd9f2ac1be][WAITING three questions on the folder]].
+contains:
+- 8e9afa48-fa8a-4a34-93ca-ed76d9ad45aa
+- 74e19c28-e328-48b1-9041-faaf2e0a37a7
+- b1b07512-234a-4a7f-8245-cdbe06a4baf1

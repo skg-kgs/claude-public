@@ -1,0 +1,9 @@
+title: two rough edges
+pid: b1b07512-234a-4a7f-8245-cdbe06a4baf1
+body: |2-
+  In Emacs, a member deleted with a single 'C-k' leaves a blank line.
+  The folder takes that line as its body, so the refusal names the
+  folder ("has a body") and not the member. 'C-k C-k' deletes the
+  whole line. Nothing is written either way.
+  A move and an edit of the moved member cannot go in one save. The
+  move is saved first, then the edit.

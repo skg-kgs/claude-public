@@ -1,0 +1,12 @@
+title: two faults found, and mended
+pid: 74e19c28-e328-48b1-9041-faaf2e0a37a7
+body: |2-
+  A review of the save as built found two faults that wrote what
+  nobody asked for. It is 'TODO/flat-fork-view/5_review_of_slice_2.org'.
+  In the first, a 'writeProtected' mark was removed by hand from a
+  mirror beside the folder. The save made the note hide that mirror's
+  content, and fork it.
+  In the second, a member was moved under the note with its mark
+  removed. It lost its body and its contents.
+  Both were mended in 410b865d3, with tests. A final review with real
+  clients was running when this was written.

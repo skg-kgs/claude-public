@@ -1,0 +1,7 @@
+title: the metadata editor would ask for an editable view
+pid: 99928f45-7987-4688-8b5f-5a7c1456bb79
+body: |2-
+  'TODO/problems.org' suggested this way. The metadata editor's
+  cycle would write an editable-view request instead of removing the
+  mark, so the note's content would be drawn before the save read any
+  of it. That would leave only a mark deleted by typing.

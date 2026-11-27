@@ -1,0 +1,16 @@
+title: the fault, as it has stood
+pid: 057e2b6d-818a-43d1-9f64-cac8554915c2
+body: |2-
+  An occurrence drawn write-protected has shown none of its note's
+  content. Its 'writeProtected' mark could be removed two ways: the
+  metadata editor 'C-c v m' cycled it off, or it was deleted by typing.
+  If it was removed and the view saved, the save read the occurrence as
+  holding the note's whole body and content, which was none. For a
+  note of yours, its body and contents were deleted. For a foreign
+  one, an empty fork was made.
+  It has been in 'TODO/problems.org' since 2026-11-17: "A headline
+  whose 'writeProtected' mark is gone is read as the node's whole
+  content".
+  Since 410b865d3 the save has refused this wherever the
+  mirrored-content folder has stood. Everywhere else it has been left
+  as it was.

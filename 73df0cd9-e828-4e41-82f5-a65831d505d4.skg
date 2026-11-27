@@ -1,0 +1,11 @@
+title: the save would refuse it everywhere
+pid: 73df0cd9-e828-4e41-82f5-a65831d505d4
+body: |2-
+  The save would refuse such an occurrence in any view. Its message
+  would name 'C-c s e' as the way to make an occurrence editable. It
+  would only refuse, and never write.
+  The cost was found by reading the code, not by running it. The
+  integration tests 'fork', 'fork-repo' and 'fork-chain' have made a
+  foreign note editable by deleting its mark, in order to fork it.
+  They would have to use 'C-c s e' instead. No doc has told a user to
+  remove the mark by hand.

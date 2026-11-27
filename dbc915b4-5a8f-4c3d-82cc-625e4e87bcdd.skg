@@ -1,0 +1,16 @@
+title: SETTLED refuse a mark removed by hand
+pid: dbc915b4-5a8f-4c3d-82cc-625e4e87bcdd
+body: |2-
+  The question was whether a save should refuse, in any view, an
+  occurrence whose 'writeProtected' mark was removed by hand. The
+  fault predated the fork view. The children below have given the
+  fault and two ways to close it.
+  Jeff, 2026-11-27: "I think we should do both: Refuse it everywhere
+  (because the user can edit the raw metadata outside the editor)
+  *and* if a node is WP, the metadata editor displaying it cycles
+  between WP and 'request editable'."
+  So both would be built. A builder was started on both the same day.
+contains:
+- 057e2b6d-818a-43d1-9f64-cac8554915c2
+- 73df0cd9-e828-4e41-82f5-a65831d505d4
+- 99928f45-7987-4688-8b5f-5a7c1456bb79

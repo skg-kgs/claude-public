@@ -1,0 +1,12 @@
+title: what you can do with it
+pid: 8e9afa48-fa8a-4a34-93ca-ed76d9ad45aa
+body: |2-
+  'C-c l u' on a note draws its "mirrored content" folder beside "its
+  mirrors". In Neovim it is '<localleader>lu'; in the AI tool,
+  'forest mirroredContent ID'.
+  'C-c i c C-c s e' on the folder's headline, then one save, makes
+  every member editable. It passes over the subfolder of what the note
+  hides.
+  A member moved directly under the note is integrated at the save.
+  Every other change in the folder is refused with a message, and
+  nothing is written.

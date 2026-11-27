@@ -18,3 +18,5 @@ body: |2-
   [[id:12042d2b-88cc-422b-af1d-8bebceef02cf][modifier command]]:
   'C-c i c C-c s e' on the folder's headline, then a save, would make
   every member editable.
+contains:
+- b13e657e-87ea-45b9-82c4-b3ba9e13e825
