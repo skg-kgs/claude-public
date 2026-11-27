@@ -1,6 +1,8 @@
-title: Missions that do not depend on each other may run at once; tending and dreaming run one at a time.
+title: what two minds at once can share
 pid: 80ceaaab-a6c1-4664-ada5-23bea22ecfca
 body: |2-
+  Missions that do not depend on each other may run at once; tending
+  and dreaming run one at a time.
   Jeff, 2026-11-14: "I'm not sure there's any reason for the
   in-serial constraint. It seems right to dream in serial, so that
   each dreamer gets a full view of who speaks what at them, but where
@@ -12,13 +14,17 @@ body: |2-
     committing on main at once, collide. Two builders in different
     files do not, but both run the test suites, and
     'cargo build --release' replaces the binary every server starts
-    from.
+    from. Since 2026-11-22 each code agent's own worktree, 'target/'
+    and test port keep builders apart, and only the landing, under the
+    one lock, touches main.
   - A graph. Two minds saving overlapping views of one graph refuse
     each other; one specialist's graph takes one writer at a time.
     Mine is written by every session that coordinates, so two
     coordinating sessions at once (the pacer's and one talking with
-    Jeff) do collide, in "what to do next" and in the mail.
-  - A specialist's server, which is one process per graph.
+    Jeff) do collide, in "what to do next" and in the mail. The
+    pacer's hold on 'graph' keeps them apart (my root, "waking up").
+  - A specialist's server, which is one process per graph (the older
+    way, under "what stopped, and when").
   - The AI reader, 'tools/skg-for-ai/skg_for_ai.py'. Every command of
     every lent mind runs that file afresh, so a build that edits it
     waits until no mind is lent, or a half-made edit breaks their

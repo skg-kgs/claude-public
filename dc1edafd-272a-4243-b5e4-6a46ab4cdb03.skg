@@ -1,4 +1,4 @@
-title: A request that might deserve a plan is handled by [[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen's procedure for a request, from the moment it arrives]].
+title: '[[id:6b88547d-78a8-4a64-a7e7-b754b201d97a][Gen''s procedure for a request that might deserve a plan]]'
 pid: dc1edafd-272a-4243-b5e4-6a46ab4cdb03
 body: |2-
   Nine steps: whether to plan at all, who writes the plan, what it
@@ -8,8 +8,10 @@ body: |2-
   lives. Step 2 links her rule for when a second specialist joins a
   plan: to answer one question, to build its own part, or to propose
   apart; never as a second author.
-  One step is a chore of mine: a builder that cannot write the plan,
-  because it lives in another's graph, ends its report with "For the
-  plan", and I copy those lines into the plan when I read the report.
-  Jeff asked for it on 2026-11-13. Its first use is his request
+  While plans lived in a specialist's graph, a builder that could not
+  write the plan ended its report "For the plan", for me to copy in
+  ("running a mission: the commands"). Jeff asked for it on
+  2026-11-13. Its first use was his request
   [[id:e4318db1-4216-4c5b-a889-21d767d155a6][to do , definitely]], planned by Vic.
+  A plan in a file of 'TODO/' is run slice by slice as
+  'coding-advice/orchestration.org' says.

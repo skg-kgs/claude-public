@@ -1,16 +1,34 @@
-title: how a mission runs
+title: how work is handed out now
 pid: fe4c5cb5-62b4-483d-be70-46b813af7505
 body: |2-
-  serial
+  Since about 2026-11-22, and on 2026-11-27: I decide and brief, and
+  throwaway Opus agents, at high effort, do everything else. Why, in
+  Jeff's words of 2026-11-22 and 2026-11-27, is in my root, under
+  "spending". Each agent works from a brief that carries Jeff's words,
+  the files, the tests to run and the hard limits, and ends with a
+  short report; I read the report, not its sources.
+  - A code agent works in a git worktree outside the repo, made by
+    hand from local main, with its own 'target/' and test port, and
+    lands its own branch under 'flock /home/ubuntu/rfd-land.lock' by a
+    fast-forward merge: 'TODO/refactor-for-dev/rules.org', and in
+    short my root's "Each code agent works in its own worktree."
+  - A larger feature gets a plan in 'TODO/NAME/', a review of the plan
+    by a fresh agent, then one agent per slice, each writing its
+    record into the plan's 'progress.org':
+    'coding-advice/orchestration.org'. So ran 'TODO/forks-follow-text/'
+    on 2026-11-26; 'TODO/flat-fork-view/' had its plan written, awaiting
+    review, on 2026-11-27.
+  - A mind is lent under a specialist's name where that name's note
+    holds the knowledge the work needs: below, "lending a mind under a
+    name".
+  Whether the older machinery in 'tools/team/' is retired is Jeff's
+  to say, asked on 2026-11-27: under "what stopped, and when".
 contains:
-- e0d596ae-9abe-4834-b62d-24c6faf41ea2
-- 80ceaaab-a6c1-4664-ada5-23bea22ecfca
-- a2d36df9-ec7d-4494-afbf-4006a9488082
-- a9d02e02-0980-4dc1-801c-8788250dd959
-- dc1edafd-272a-4243-b5e4-6a46ab4cdb03
 - 9d6f4eb4-b9e3-4225-b0be-6b238889e6f7
 - fc080ef9-a6f1-4708-9f0a-379b5dfd08a0
 - 290753da-f19b-4235-bb1f-a4ed33c301de
-- 97fe9d3b-2dd4-4deb-a0c1-fac13fa68f00
-- bd33280f-d230-4e9e-a32e-246a2babfdd8
-- 2fecd289-923f-499c-b18a-b082ffeb48f4
+- a9d02e02-0980-4dc1-801c-8788250dd959
+- 80ceaaab-a6c1-4664-ada5-23bea22ecfca
+- dc1edafd-272a-4243-b5e4-6a46ab4cdb03
+- e0d596ae-9abe-4834-b62d-24c6faf41ea2
+- a2d36df9-ec7d-4494-afbf-4006a9488082

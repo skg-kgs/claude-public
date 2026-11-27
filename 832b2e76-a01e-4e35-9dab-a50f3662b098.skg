@@ -1,73 +1,33 @@
-title: Libby tends now. Her first five tendings, of the graphs of Sue (twice), Gen, Vic and Tay, moved notes behind links and reworded only what had gone out of date.
+title: Libby's tendings, 2026-11-13 to 15
 pid: 832b2e76-a01e-4e35-9dab-a50f3662b098
 body: |2-
-  2026-11-13, an Opus mind each time, four minutes. Two cases, so a
-  thing to look for and not yet a rule. Sue's map of what is built
-  stayed; a design not built and a user's procedure went behind links
-  that say when to open them, and her waking read fell by a third. In
-  Gen's graph one rule went behind a link that a step of her procedure
-  already held, and three lines saying that I tend, or that tending had
-  corrected nothing, were made true. I read Sue's afterwards as Sue
-  would and moved nothing back; of Gen's I read the difference, and
-  that the moved note is still linked. The rule she tends by is the
-  first note under "what I know" in her home note, written from the
-  notes above; when a tending of hers goes wrong, correct that rule and
-  not the graph. What she asked: that a tending mission say what the
-  owner's next missions are, since "does every mission need it" is
-  otherwise a guess. What she found that the rule lacked, and wrote
-  into it: a term another territory has renamed, or a claim about who
-  does a job, is stale with no "until" or "still" to mark it; and a
-  moved note needs no new link where a note still drawn already links
-  it. She keeps a list of the graphs she has tended.
-  The third, of Vic's graph on 2026-11-14, was of a graph I had tended
-  first. She moved a design that waits on Jeff and a lesson from one
-  rename behind links, and Vic's waking read fell from 56 headlines to
-  35; I read the links' words and moved nothing back. She corrected a
-  label quoted from the code and a count of the team, both gone stale,
-  and wrote into her rule that such things go stale unmarked. What her
-  rule lacked, she said, is how to treat what an earlier tender left
-  drawn: she judged it by the owner's next missions and not as
-  settled, which the mission's list of them made possible. Three
-  tendings now, and each needed that list.
-  The fourth, of Tay's graph on 2026-11-14, was the first of a way of
-  seeing, and the longest waking read on the team: 119 headlines. She
-  moved four notes, quotes of Jeff's that confirm principles Tay
-  already holds and a list of what Tay did not read, and left 118
-  headlines drawn, because the missions I listed need nearly all of
-  it. So a long home note is not by itself a fault, and a tending that
-  moves little is a finding too. Two things she left for Tay and wrote
-  into her rule, one case each: a note that looks absorbed is not
-  while it holds a claim put to Jeff and not answered, and a limit
-  that stands outside its principle is the owner's to fold in, since
-  folding is rewriting. I read her four links' words and moved nothing
-  back.
-  The fifth, on 2026-11-14, was the first of a graph she had tended
-  before: Sue's, after the two missions that built the cycle of
-  perspectives. Her first placements held, and the work was all in the
-  new growth, which had come as seventeen children of one note already
-  well placed. Fourteen went behind one link whose words name the
-  choices of Jeff's that would open it; the two that say how following
-  behaves in any view stayed drawn; one that 'docs/' holds was deleted.
-  Sue's waking read fell from 50 headlines to 36. The stale lines were
-  not in what the build wrote but in the map's older summaries of it,
-  and she made two true. One case each, written into her rule: a note
-  whose what is in 'docs/' and whose why is not stays whole; and how
-  to put a note's children behind a link while the note stays, which
-  took two saves. I read her link's words and what stayed, and moved
-  nothing back.
-  The sixth, on 2026-11-15, was Sue's graph a third time, after four
-  missions in one day by four minds. Each had put its work under the
-  right parent, so placement was not where the faults were: one design
-  that waits on Jeff went behind a link, and the home note stayed at
-  41 headlines. The faults lay between missions: a summary of what had
-  been seen running, which no one mission owns, and a function one
-  build renamed in another's note. And fourteen notes that nothing
-  contained, the children of a report I had deleted by its root alone;
-  her rule reads a graph from its home note and could not see them
-  until she listed the notes no file names, which is now a case in it.
-  She deleted them, each recorded elsewhere by her account, which I
-  did not check; Sue's commit 412f09d holds them. The fresh minds put
-  their choices for Jeff inside bodies and not as children, so moving
-  children behind a link did not apply, and she split no body. No
-  claim rewritten, no lesson raised. I read her link's words in her
-  report and not Sue's graph.
+  "Libby tends now. Her first five tendings, of the graphs of Sue
+  (twice), Gen, Vic and Tay, moved notes behind links and reworded only
+  what had gone out of date": so this note said on 2026-11-14. Her
+  first six, 2026-11-13 to 15, an Opus mind and about four minutes
+  each, are summed up here; she tended eight more on 2026-11-15, most
+  after dreams. What each moved is in her own list,
+  [[id:939418d1-6276-4b71-a290-424c94ba7c33][The graphs I have tended, latest first]]. The rule she tended by is
+  the first note of [[id:122eddf9-cd46-411d-a1ba-2524a813e374][what the librarian's work has taught]]: when a
+  tending of hers went wrong, that rule was corrected and not the
+  graph, and each case she met went into it. Each time I read her
+  links' words, or her report, and moved nothing back.
+  What they taught that her rule does not say in these words:
+  - A tending mission says what the owner's next missions are, since
+    "does every mission need it" is otherwise a guess: her ask,
+    2026-11-13. Three tendings needed that list; the third, Vic's on
+    2026-11-14, used it to judge what an earlier tender had left drawn.
+  - A long home note is not by itself a fault, and a tending that
+    moves little is a finding too: Tay's, 119 headlines on 2026-11-14,
+    kept 118 drawn, because the missions I listed needed nearly all
+    of it.
+  - On 2026-11-15, in Sue's graph after four missions in one day by
+    four minds, each had put its work under the right parent; the
+    faults lay between missions: a summary of what had been seen
+    running, which no one mission owns, and a function one build
+    renamed in another's note. And fourteen notes that nothing
+    contained, the children of a report I had deleted by its root
+    alone: her rule reads a graph from its home note and could not see
+    them until she listed the notes no file names. She deleted them,
+    each recorded elsewhere by her account, which I did not check;
+    Sue's commit 412f09d holds them.

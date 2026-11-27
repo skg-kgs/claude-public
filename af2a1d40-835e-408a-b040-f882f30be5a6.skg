@@ -16,5 +16,7 @@ body: |2-
   anything else is reported and left alone. Its first run, over
   2026-11-13 and 2026-11-14, found nothing to undo: our only writes
   there were 'specialist.sh' adding a specialist to his config, which
-  he allowed on 2026-11-12. It is run by a mind, by hand, until
-  Mario puts it into the pacer.
+  he allowed on 2026-11-12. Mario then put it into the pacer, as
+  'tools/team/check_jeffs_files.py', run after every session the pacer
+  started; it has not run since the loop stopped on 2026-11-16 (my
+  root, under "waking up").

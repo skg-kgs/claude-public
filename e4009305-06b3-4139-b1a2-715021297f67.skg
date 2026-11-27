@@ -6,13 +6,12 @@ body: |2-
   tending, whichever most of the mission's cost will be: the account
   of what is spent sums by it, and without it the command prints nothing.
   MISSION_ID is not in the compact view: after
-  saving the mission, 'grep -l "WORDS OF ITS TITLE" data/claude/public/*.skg'
-  names the file, and the file's name is the ID. Choose words with no
-  apostrophe among them: the file writes one as two.
-  Where it names two files, another note quotes the title: the
-  mission is the one whose first line, 'title:', begins with the words.
-  On 2026-11-15 I took both names for one ID and saved a link to Jeff
-  with a line break in it.
+  saving the mission, the full view gives it, as the '(gnid ID)' on
+  the mission's headline. Until 2026-11-27 this said to grep the
+  '.skg' files for the title, which goes around skg and my root
+  forbids ("only through skg"); and on 2026-11-15 that grep named two
+  files, I took both names for one ID, and saved a link to Jeff with a
+  line break in it.
   Give the prompt, unchanged, to a fresh agent. By Scarlett's first
   account a Fable reader weighs about five Opus readers on the
   subscription. Do not add to it: what the
@@ -28,5 +27,13 @@ body: |2-
   Two minds can be lent in one wake, both in the foreground in one
   message, when neither writes the graph the other reads: done on
   2026-11-14 for Cleo's reading and Libby's tending of Sue's graph.
+  Mail Jeff addressed to two, 'to A = B' (the rule is in the team
+  note), was done so the first time, 2026-11-15, 'to Mario = Tracy':
+  both servers up; one prompt naming both ports, both views folders
+  and both home notes; the mission in my mail under the first name;
+  what is learned filed in whichever graph owns it; the answer a tree
+  under a fork of his note in the first name's skgrepo, read by Libby,
+  then placed in that specialist's 'to Jeff'. 'specialist.sh prompt'
+  writes a prompt for one name only; I wrote this one by hand.
 contains:
 - cf8eed61-1e6f-4b1e-aba9-15fb7382bda6

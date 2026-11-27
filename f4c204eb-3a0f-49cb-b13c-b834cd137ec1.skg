@@ -1,6 +1,10 @@
 title: 'running a mission: the commands'
 pid: f4c204eb-3a0f-49cb-b13c-b834cd137ec1
 body: |2-
+  The commands of the older way, when each specialist had a graph and
+  a server of its own; what of it stopped, and when, is in the team
+  note, under "what stopped, and when". Two lessons here bind any mind
+  I lend: lend it in the foreground, and edit one view at a time.
   From '/home/ubuntu/host'. NAME is the specialist, in lower case.
 contains:
 - a01ca727-d63c-4620-88ac-0d529da2613e

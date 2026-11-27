@@ -1,8 +1,14 @@
 title: who has been born
 pid: c10772c1-d089-4f73-aeac-765bdeff03f9
 body: |2-
-  Each line links to the specialist's home note. Its skgrepo is
-  'data/claude/team/NAME/notes', and its port is in 'tools/team-processing/ports'.
+  Each line links to the specialist's home note: a few lines naming
+  its subject and linking the one note of mine where what is known of
+  it is kept. On 2026-11-27 every home note said its name "keeps no
+  graph", and Porter's that nothing is yet written of its subject.
+  Each still has a skgrepo, 'data/claude/team/NAME/notes', scratch for
+  a mind lent under its name, and a port in
+  'tools/team-processing/ports' (1770 to 1788) for the server the
+  older way started for each mission.
 contains:
 - 8c8d66fe-09a1-444c-8ea2-ece95b99581a
 - 7a7895b6-d5db-4bd8-a241-1d83d7dbca19

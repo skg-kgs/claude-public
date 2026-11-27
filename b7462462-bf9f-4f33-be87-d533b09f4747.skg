@@ -2,7 +2,9 @@ title: which part of the code is whose
 pid: b7462462-bf9f-4f33-be87-d533b09f4747
 body: |2-
   From a survey of the code at commit 4c475f48, on the day most were
-  born. Each expert's own note of its territory says more.
+  born. Each expert's own note of its territory says more. The
+  refactoring round of 2026-11-24 moved code between files, so a path
+  below is checked before a brief names it.
   - 'server/from_text/', 'server/nodeMerge/': Terry. Within them the
     parse and the validating files are Val's, and 'fork.rs' is Sue's.
   - 'server/save.rs', 'dbs/', 'repo_watch/', 'prominence.rs', search: Jesus.
