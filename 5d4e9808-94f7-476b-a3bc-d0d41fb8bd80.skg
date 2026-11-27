@@ -4,10 +4,10 @@ body: |2-
   I understood: an 'integrated content' subfolder beside the one of
   what you hid, and the folder in reverse priority order, most urgent
   last, just above your own content. Two of the plan's questions come
-  from this note: where "author priority" would come from, and what
-  "the first time" and "deleted" would mean across views.
+  from this note: where "author priority" would come from; and what
+  "the first time" and "deleted" would mean across views, which is now
+  part of the first question, whether to draw the folder by default.
   The second plan was written on 2026-11-27,
-  'TODO/flat-fork-view/7_plan_2.org'. A review of it was started the
-  same day, and none of it would be built before that review, as with
-  the first. Its questions wait for you under
-  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING six questions on the second plan]], beside the three settled ones.
+  'TODO/flat-fork-view/7_plan_2.org', reviewed once that day and
+  repaired (e72bc0752). Its questions wait for you under
+  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING seven questions on the second plan]], beside the three settled ones.

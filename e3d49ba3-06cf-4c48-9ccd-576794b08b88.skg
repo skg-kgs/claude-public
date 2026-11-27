@@ -1,0 +1,15 @@
+title: receipts to recursively delete
+pid: e3d49ba3-06cf-4c48-9ccd-576794b08b88
+body: |2-
+  - [[id:98912bd3-b268-4577-9d00-a29f1c81d451][flatter fork view]]
+  - [[id:b524fb1e-ed73-4e15-841a-743b037457a3][about [[id:174f182c-15ee-4bf7-b279-33ff01c9f506][splitting herald containers into owned and other]]]]
+contains:
+- e0656ae3-1a70-467a-bd24-57970f7a7c4b
+forks:
+- 50010fee-9e25-4cc5-8bf4-a3ba815ae699
+attribution:
+  original: 50010fee-9e25-4cc5-8bf4-a3ba815ae699
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

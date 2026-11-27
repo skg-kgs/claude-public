@@ -1,0 +1,20 @@
+title: 2. the node budget would not limit it
+pid: 9b1bb58c-e889-4178-bab2-da4fcdb0296e
+body: |2-
+  A fresh view has stopped drawing notes editable after
+  'initial_node_limit' (1000) nodes. The folder's items would be
+  write-protected and count for nothing, so a folder would list every
+  new item of every mirror, however many. A fresh view of a hub note
+  would draw such a folder under each forked child it opened, and
+  since the bare mirrors would count for nothing too, the budget would
+  reach deeper and more children would get one. The first plan kept
+  the folder on request for this reason.
+  Repair: draw it by default only at the view's root notes and at the
+  note you pressed 'C-c s e' on, never at the notes a fresh view
+  opened below them; and time one hub view (30 children, each with 5
+  mirrors of 20 items). Cost: two layouts in one view (the root's
+  mirrors bare beside the folder, each child's mirrors with their
+  content, as until now).
+  Other repair: count each listed item against the budget. Cost: a
+  folder the budget cut short would need a way to show the rest, which
+  nothing has.

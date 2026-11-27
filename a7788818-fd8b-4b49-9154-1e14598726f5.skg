@@ -1,0 +1,23 @@
+title: 3. mail
+pid: a7788818-fd8b-4b49-9154-1e14598726f5
+body: |2-
+  Until now, under your fork of a mailbox, each unread item has shown
+  with its body, and typing a reply under it and saving has filed it:
+  one save. Under slice 7 unread items would stand in the folder,
+  titles only. Reading one would take 'C-c s e' and a save ('C-c i c
+  C-c s e' on the folder would open them all, and each item that had
+  mirrors of its own would then draw its own folders). A reply would
+  take 'C-c s e', a save, the typing and a save. The order would be
+  reversed, so in a mailbox that lists newest last, the newest unread
+  item would stand farthest from your own content.
+  Whether a mailbox fork showed the old layout or the new would depend
+  on whether anything was unread when you opened the view: with
+  nothing unread the mirrors would be drawn with their content, and
+  mail that arrived later would land there, the old way. The overlays
+  that say what a fork restates would change in every such view: each
+  mirror would read "<b, body not shown>", never "<b unchanged>".
+  Repair: none inside slice 7 would restore the bodies or the one-save
+  reply. That would need items drawn with their bodies, or a reply
+  under a write-protected item read, and the first plan's own review
+  ruled out both. The overlays could be taught to say nothing of a
+  bare mirror: a small change in both clients.

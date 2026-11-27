@@ -1,0 +1,15 @@
+title: 5. the first plan's one false refusal would reach everyone
+pid: 20666bfb-d310-4350-a123-e817b34c315d
+body: |2-
+  Where your note's own content also shows an item the folder lists
+  (x contains a reply c, c contains m, and a mirror of x contains m
+  too), moving m within x's content has been refused. The first plan
+  accepted that because you had asked for the folder.
+  Repair: count a standing outside the folder as a move out of it only
+  where the folder's own copy of the item was gone. Cost: a copy of an
+  item out of the folder (the folder untouched) would become an
+  ordinary edit wherever it landed, past the limits of slice 5's move
+  under another note of yours: pasted under someone else's note, it
+  would fork that note (after the fork confirmation); pasted into x's
+  "its mirrors", it would make x fork it. Both have been refused until
+  now; both would take a deliberate paste.

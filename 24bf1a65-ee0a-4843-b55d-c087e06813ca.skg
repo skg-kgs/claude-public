@@ -1,0 +1,11 @@
+title: 6. the tests
+pid: 24bf1a65-ee0a-4843-b55d-c087e06813ca
+body: |2-
+  Every test that opens a forked note with new mirrored content and
+  saves it without a baseline (the text the server last drew; four
+  test helpers do this) would be refused, not merely redrawn. Your
+  use would be unaffected: every client sends a baseline.
+  Repair: the slice's one-time sweep would also save each changed view
+  with an empty baseline and count the refusals, so the slice's size
+  would be known before it launched. Cost: that step, and giving each
+  such test a baseline.

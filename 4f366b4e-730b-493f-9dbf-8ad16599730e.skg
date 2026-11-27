@@ -1,13 +1,52 @@
-title: WAITING does deletion wait on the undo question?
+title: WAITING should deletion wait on the undo question?
 pid: 4f366b4e-730b-493f-9dbf-8ad16599730e
 body: |2-
-  An undo past a redraw that had added a member (a mirror gained an
-  item, and the view was redrawn) would bring back text without it.
-  The save could not tell that from a deletion, and would hide the
-  item; "its mirrors" has done the same.
-  Default: no wait. The hide would be reported, and could be undone
-  from the subfolder of what you hid (slice 4).
-  Other answer: hold slice 3 until the clients could cut or watch the
-  undo history at a redraw, which is your open question
-  [[id:95881765-daf8-4a28-8407-54399f48078d][WAITING after an undo past a redraw, saves are refused]].
-  It would change when slice 3 ran, and nothing in it.
+  And a member cut here and pasted into another view? Once the save
+  read deletions (slice 3) and edits in the part listing what you hid
+  (slice 4), a save could not tell these from what you meant:
+  1. A mirror gained an item, the view was redrawn, and you pressed
+     undo meaning to undo your own last edit: the redraw would be
+     undone instead, the item gone from the text, and your next save
+     of anything would hide it.
+  2. Another view, the AI tool, or a read receipt hid an item, and
+     this view was redrawn, the item moving into the part listing
+     what x hides. Undo past that redraw would put it back among the
+     novel items, and your next save would unhide it: the receipt's
+     hide reverted.
+  3. Another view unhid an item; undo past that redraw would put it
+     back in the hidden part, and your next save would hide it again.
+  4. You deleted an item and saved (x hid it); one undo would bring
+     back the text you saved, which showed the item in neither place,
+     and the next save would unhide it (or, where it was the only
+     hidden item, be refused, nothing written).
+  5. You dismissed the whole folder and saved; two undos would bring
+     it back, and every save would then be refused until you deleted
+     it again (nothing written).
+  6. You cut an item here to paste it under a note in another view.
+     This save would see the item gone and hide it in x; if the other
+     view was saved first, nothing would be hidden. The server never
+     sees another buffer's unsaved text, so this save could not be
+     refused without refusing every deletion.
+  Default: build slices 3 and 4 now. Every write in cases 1 to 4 and 6
+  would be named in the save's report ("Hides ..." or "Stops hiding
+  ..."), and reversed by one edit in the same folder. For case 6 the
+  report would also say "If you moved 'y' into another view rather
+  than deleting it, unhide it there: move it out of the folder of what
+  'x' hides." Case 5 would write nothing. Each case would be pinned by
+  a test, so a later fix would change a known behaviour. The cure for
+  cases 1 to 5 would be in the clients (your open question
+  [[id:95881765-daf8-4a28-8407-54399f48078d][WAITING after an undo past a redraw, saves are refused]]), and it
+  would also cure "its mirrors", which has had case 1 until now (an
+  undo past a redraw that only added content has read as a cut there);
+  whether "its mirrors" has cases 2 to 4 too was not traced.
+  Other answers:
+  - hold slices 3 and 4 until both clients cut (or watched) the undo
+    history at a redraw, a slice of its own in the clients only: your
+    open question;
+  - for case 6 only, make a deletion here ask first, as a fork does
+    ("Hide 'y' from 'x'? Save again to approve"), at the cost of a
+    second save for every deletion;
+  - or leave deletion refused (slice 3 not built), as the first plan
+    had it.
+  Any of these would change when slices 3 and 4 ran, or slice 3's
+  text; nothing else.

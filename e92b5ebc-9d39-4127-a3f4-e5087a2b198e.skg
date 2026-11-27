@@ -1,0 +1,22 @@
+title: 4. "the first time" and "don't resurrect it"
+pid: e92b5ebc-9d39-4127-a3f4-e5087a2b198e
+body: |2-
+  Read plainly, your words mean: once you delete the folder of a note,
+  it is not drawn by default again for that note, in any view. The
+  plan's default departed from that: it would remember the deletion in
+  that view only, so a new view of the note (the next day, from a
+  link, from search) would draw the folder again. Even within the
+  view, 'C-c s e' on a second appearance of the note lower down would
+  draw both folders there. Choices, with their costs:
+  - in the view only (the plan's default), with the repair that the
+    folder would be added only where no appearance of the note in the
+    view held a forks folder: no new state; a deletion would last as
+    long as the buffer;
+  - remembered per view by the server: the same lifetime, and no way
+    back short of 'C-c l u'; it would cost a field that every redraw
+    carried;
+  - remembered for the note, until 'C-c l u' (the plain reading): a
+    new store beside the processed marks, written at a save that
+    otherwise writes nothing; a question of which machine's store a
+    teammate's server would read; and a note whose folder never
+    appeared again unless you remembered you had deleted it.

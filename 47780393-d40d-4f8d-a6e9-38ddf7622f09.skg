@@ -1,0 +1,21 @@
+title: WAITING draw the folder by default at all?
+pid: 47780393-d40d-4f8d-a6e9-38ddf7622f09
+body: |2-
+  You decided: "Draw it by default the first time. If the user deletes
+  the folder, though, don't resurrect it." Slice 7 would build that,
+  last. The review found costs the plan had not stated. Each is a
+  child below, in plain words, with whether a repair exists inside
+  slice 7 and what the repair would cost.
+  Default: held. Slice 7 would not be built until you answered one of:
+  - "build it with these repairs" (name any you do not want);
+  - "build it differently" (say how);
+  - "leave it on request": 'C-c l u' would stay the only way to draw
+    it, as it has been. Slices 1 to 6 would not depend on slice 7.
+contains:
+- 7b7ef8f5-7ebe-4a72-a93d-83df42d84e1d
+- 9b1bb58c-e889-4178-bab2-da4fcdb0296e
+- a7788818-fd8b-4b49-9154-1e14598726f5
+- e92b5ebc-9d39-4127-a3f4-e5087a2b198e
+- 20666bfb-d310-4350-a123-e817b34c315d
+- 24bf1a65-ee0a-4843-b55d-c087e06813ca
+- 11e0235f-766c-4e15-ab8f-9da8b0ad906f

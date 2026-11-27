@@ -1,0 +1,20 @@
+title: re. [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][a flatter fork view]]
+pid: 4014b68a-a45c-4f3a-8a38-aabeaaad91b1
+body: |2-
+  - [[id:2eb81055-8c05-40b2-a916-efa518680a06][Please draw a diagram.]]
+  - [[id:4e9bdba5-bd1d-45df-a6ca-af320f34ed4c][Please draw a (different) diagram.]]
+  - [[id:0d65137e-c5b1-4557-8e11-0e7b7c05fc59][yes to all]], which probably obsoletes everything I wrote in
+    [[id:0a98f5e4-3521-4ba8-9a0b-ce4c755473e0][I'm not sure about this refusal.]]
+  - I [[id:92716dcc-b012-4314-bb27-bab532c53709][tweaked the spec]].
+  - I responded to [[id:df8ec0fb-512a-4adb-9fe8-66dd9f2ac1be][these]].
+  - This [[id:98912bd3-b268-4577-9d00-a29f1c81d451][receipt]] is recursive garbage now.
+contains:
+- f89eba6a-c993-42c5-9791-8826c44ff2f4
+forks:
+- 9d950107-5665-48c4-82bf-8fceac5689f5
+attribution:
+  original: 9d950107-5665-48c4-82bf-8fceac5689f5
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

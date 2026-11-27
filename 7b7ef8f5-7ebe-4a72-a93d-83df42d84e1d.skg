@@ -1,0 +1,19 @@
+title: 1. moving a forked note could be refused
+pid: 7b7ef8f5-7ebe-4a72-a93d-83df42d84e1d
+body: |2-
+  You move a note the outliner way: kill its subtree, save, yank it
+  elsewhere, save; or kill it in one view and yank it in another.
+  Under slice 7 the subtree would carry the folder the view had drawn
+  under that note without your asking, and the view you yanked into
+  would never have drawn that folder there, so the save would be
+  refused, with a message about a folder you did not know you had
+  copied. Until now the same move has saved.
+  Repair: such a pasted folder, holding nothing the view showed
+  anywhere, would be read as nothing: left out of the save, with a
+  warning ("The mirrored-content folder pasted under 'c' was not
+  read"), and the note's mirrors drawn with their content afterwards.
+  Cost: an edit you made inside a pasted folder (deleting an item to
+  hide it) would be lost with only that warning; and a pasted folder
+  whose items the view also showed elsewhere would still be refused.
+  Lesser repair: keep the refusal, and make its text say "Delete the
+  pasted folder's lines and save; C-c l u draws it again."

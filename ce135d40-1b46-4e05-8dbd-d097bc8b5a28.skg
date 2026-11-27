@@ -4,14 +4,14 @@ body: |2-
   I understood: all four refused edits would come back. They were the
   full design, which three reviews of the first plan each found unsafe
   as it was then written. So they would come back one at a time, a
-  slice each, deleting a member (to hide it) first; and once built,
-  the four would be reviewed adversarially, as the first plan's save
-  was.
+  slice each, deleting a member (to hide it) first. The plan's review
+  narrowed the fourth, writing in a member, to a reply typed directly
+  under an opened member, which would get one more narrow review
+  before it was built.
   The question put off with deletion, whether deleting a member would
   make your note fork the mirror that showed it, is one of the plan's
   questions.
   The second plan was written on 2026-11-27,
-  'TODO/flat-fork-view/7_plan_2.org'. A review of it was started the
-  same day, and none of it would be built before that review, as with
-  the first. Its questions wait for you under
-  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING six questions on the second plan]], beside the three settled ones.
+  'TODO/flat-fork-view/7_plan_2.org', reviewed once that day and
+  repaired (e72bc0752). Its questions wait for you under
+  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING seven questions on the second plan]], beside the three settled ones.

@@ -16,9 +16,12 @@ body: |2-
   leaves the left column saying "unread": he must dig to learn it is
   done. A receipt without an answer is allowed when the item asks
   for nothing to be written on the thing.
-  Order: write the answer, commit, then
-  'receipt ITEM "TEXT" --yes --port 1761', and only then say "you've
-  got mail". ITEM is the child of his mailbox, never the thing it
+  Order, since 2026-11-27: on reading the item,
+  'receipt ITEM "Read; working on it: ..." --yes --port 1761'; then
+  write the answer and commit; then edit that status note in place
+  (title "Done.", or "Done, with questions for you." where a WAITING
+  note stands; one or two sentences, linking the answer); only then
+  say "you've got mail". ITEM is the child of his mailbox, never the thing it
   links to. An item with nothing to link to (an instruction to me)
   gets the receipt alone.
   I failed at this on 2026-11-24, twice in one session: I answered

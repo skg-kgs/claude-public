@@ -16,10 +16,12 @@ body: |2-
   - A mail item is a link to the thing, under links to what contains
     it, so that the reader has the context.
   - I answer on the thing itself, a child under the point answered.
-  - Every item of his I process gets a receipt: a child of my fork of
-    the item, saying what I did, with links. Then I hide the item in
-    my fork of his mailbox. For long work, "I'm on it." first,
-    rewritten into the receipt at the end.
+  - Every item of his I process gets a status note: a child of my
+    fork of the item, written as soon as I have read it and begun
+    ("Read; working on it: ..."), and edited in place when the work is
+    done, to say what I did, with links (the trial below, since
+    2026-11-27). The same write hides the item in my fork of his
+    mailbox.
     One command does both: 'receipt ITEM "TEXT" --port 1761', with
     '--fork-into claude-public' for an item of his 'jeff-decid';
     without '--yes' it only says what it would do.
@@ -35,5 +37,6 @@ body: |2-
   2026-11-19 I answered a day of his mail only in 'to Jeff', and he
   could not find the answers from his own messages.
 contains:
+- 49b5a178-3466-4451-93f7-d7c78dd7e95f
 - ecf239e4-51c1-45ec-bda5-975fda55aee6
 - 79381302-ef1c-488e-a936-81396e7b59d6

@@ -1,8 +1,9 @@
-title: Unspent allowance is lost; allowance spent early leaves days without me.
+title: the two usage windows
 pid: e9fa4ca4-6537-4fcc-8da6-1ab72360c2fa
 body: |2-
   There are two windows, one of five hours and one of a week.
   Each resets on its own clock, and what is left in it then is gone.
-  So the aim at any moment is to be on pace for the week:
-  the fraction of the week's allowance used should track
-  the fraction of the week elapsed.
+  Until 2026-11-27 the aim was to be on pace for the week, the
+  fraction of the allowance used tracking the fraction of the week
+  gone. Jeff set that aside that day ("Work Jeff asks for starts at
+  once.", above); 'bash/claude-usage.sh' still says how much is used.
