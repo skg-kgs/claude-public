@@ -1,0 +1,22 @@
+title: '! A privacy leak in hiding from a mirror: found, being mended'
+pid: 626d969d-23e4-4c9f-b0cc-39abc54338c4
+body: |2-
+  Found on 2026-11-27, 23:05 UTC, by a review of the newest fork-view slice.
+  It is also in the older gesture that your running build has: cutting a
+  line under a mirror in 'its mirrors'.
+  The case: your note x forks K by a record kept only in a private skgrepo.
+  A teammate's note J forks K and contains q. Hiding q from x wrote
+  'x hides q' into x's file in the public skgrepo. The older gesture also
+  wrote 'x forks J' there. So a public file could name a node that x was
+  tied to only by a private record.
+  The privacy floor counted the homes of the notes, and not the skgrepos of
+  the fork records that joined them to x.
+  A fixer was started the same hour, for both gestures. It was likely to be
+  cut off by the usage limit and resumed at about 02:40 UTC on 2026-11-28.
+  Its report will say since when the older gesture leaked, and how you
+  could search your own skgrepos for such records. I have not read them.
+  The review stands in TODO/flat-fork-view/9_review_of_plan_2_slice_3.org
+  (commit cae8a55c3), finding H1. It found five lesser faults too; none
+  wrote more than the hide.
+  Until the fix lands: hide from a mirror only where your fork of that
+  note stands in the skgrepo you would hide in.
