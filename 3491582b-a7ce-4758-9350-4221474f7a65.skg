@@ -1,0 +1,7 @@
+title: '! Your Emacs changed: what you would notice'
+pid: 3491582b-a7ce-4758-9350-4221474f7a65
+body: |2-
+  The Emacs side of the Neovim parity work of 2026-11-27, one child
+  a change, each with its commit. They reach you after the rebuild
+  and reload in '! Built since 2026-11-26', two items down:
+  [[id:97c44556-425e-4142-919f-e08c473616a9][what you would notice in your Emacs]].

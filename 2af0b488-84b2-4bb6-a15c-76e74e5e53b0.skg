@@ -3,5 +3,7 @@ pid: 2af0b488-84b2-4bb6-a15c-76e74e5e53b0
 body: |2-
   The new clients need the new server. Then, in Emacs, 'M-x
   load-file' on 'elisp/skg-reload.el' and 'M-x skg-reload', or
-  restart Emacs; and restart Neovim, or ':SkgReload'. Views open
-  before then keep their old heralds until they are drawn again.
+  restart Emacs. In Neovim, ':SkgReload' now reloads everything,
+  new commands and keys included, and keeps the session (e9c901774);
+  or restart Neovim. Views open before then keep their old heralds
+  until they are drawn again.

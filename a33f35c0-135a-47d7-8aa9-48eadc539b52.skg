@@ -1,0 +1,17 @@
+title: the warning, sketched for Neovim
+pid: a33f35c0-135a-47d7-8aa9-48eadc539b52
+body: |2-
+  Batch 3's builder, mending Neovim's save on 2026-11-27, prototyped
+  the third way headless; nothing of it was built. It would be about
+  30 lines and a spec, in save.lua and redraw_whole_view.lua:
+  - After each redraw, whole or patched, the client would note the
+    buffer's undo position ('undotree().seq_cur').
+  - Before a save, it would ask whether that redraw's undo step is
+    still applied. The undo tree tells the cases apart: undone; undone
+    and then replaced by a new edit on another branch; or older than
+    'undolevels' keeps, where the redraw counts as applied.
+  - If not, it would warn, or ask: "This view was undone past its last
+    redraw; the server will refuse the save. Redo (<C-r>) or reopen
+    it. Save anyway?" Which of the two would also be yours.
+  Emacs would need the same, with a marker in 'buffer-undo-list'. The
+  code is in 'TODO/nvim-parity/batch-3-report.md', at its end.

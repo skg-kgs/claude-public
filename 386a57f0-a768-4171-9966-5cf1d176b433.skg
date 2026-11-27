@@ -1,0 +1,6 @@
+title: two you will probably never meet (7fbc70dae, 2732b9142)
+pid: 386a57f0-a768-4171-9966-5cf1d176b433
+body: |2-
+  With no owned skgrepo, the owned-repo prompt refuses: "No owned skg
+  repos found". A skgrepo path beginning '~' is listed where the
+  server keeps it, beside the config, not under your home folder.

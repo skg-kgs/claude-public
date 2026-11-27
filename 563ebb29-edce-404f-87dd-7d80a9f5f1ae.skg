@@ -1,0 +1,6 @@
+title: a request before skg-client-init says how to start (4787cd307)
+pid: 563ebb29-edce-404f-87dd-7d80a9f5f1ae
+body: |2-
+  "skg: not initialized; run (skg-client-init "<skgconfig.toml>")".
+  Before, a connection error ending "Wrong type argument: stringp,
+  nil".

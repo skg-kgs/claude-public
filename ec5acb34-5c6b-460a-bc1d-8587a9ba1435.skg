@@ -1,0 +1,7 @@
+title: no key moved (3c09989c2)
+pid: ec5acb34-5c6b-460a-bc1d-8587a9ba1435
+body: |2-
+  That commit only moves where a progn closes in the keymap; the
+  bindings were checked before and after. Two more only tidied: a
+  function only tests called is gone (42e713cdd), and a typo
+  (526d95296).

@@ -1,0 +1,15 @@
+title: slices 1 to 3 built on these defaults; 4 to 6 wait
+pid: 87c7ce81-eccb-4057-8824-120d374fa11e
+body: |2-
+  Slices 1 (d1ccc46a3), 2 (7d3f7209c) and 3 (1e457fe71) landed on
+  2026-11-27. Slice 3, on the defaults of 'does deleting a member fork
+  its mirror?' and 'should deletion wait on the undo question?': under
+  an editable occurrence of a note of yours, in a view that holds the
+  folder, deleting a member with everything under it (C-k C-k; 'dd'
+  in Neovim) hides it in the note, and the note forks no mirror. The
+  save says so ("Hides 'z' from 'x', as content of 'T' and 'U'.
+  ..."), and the redraw shows it in the subfolder of what the note
+  hides; nothing else in the folder is read. A review of it was
+  running that night. Slices 4 to 6 were not launched, to spare the
+  week's allowance; they wait for your word, in 'to Jeff' under "? The
+  week's allowance is at 82%".

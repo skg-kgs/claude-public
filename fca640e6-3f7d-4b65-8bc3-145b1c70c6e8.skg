@@ -1,0 +1,10 @@
+title: also changed the same day, told elsewhere
+pid: fca640e6-3f7d-4b65-8bc3-145b1c70c6e8
+body: |2-
+  - The metadata editor cycles a write-protected node's mark to an
+    editable-view request, never off (83dccafa6), and every save
+    refuses a mark removed by hand (3118dde94):
+    [[id:dbc915b4-5a8f-4c3d-82cc-625e4e87bcdd][SETTLED refuse a mark removed by hand]].
+  - The herald's count before C reads foreign containers over all
+    (b591440ea):
+    [[id:d8854916-8193-4014-8fea-ef5af6c59917][SETTLED the number on top counts foreign containers]].

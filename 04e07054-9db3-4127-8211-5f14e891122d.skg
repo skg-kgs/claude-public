@@ -1,0 +1,5 @@
+title: C-c m f on a folder refuses (0d6fc16bb)
+pid: 04e07054-9db3-4127-8211-5f14e891122d
+body: |2-
+  "Only a node's occurrence can be forked; this headline's kind is
+  folder". Before, it wrote a fork request and saved.

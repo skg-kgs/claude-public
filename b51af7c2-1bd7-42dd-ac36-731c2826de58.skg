@@ -4,3 +4,6 @@ body: |2-
   Built on your mail. What was built, and the one loss
   asked about, stand under your note
   [[id:455c537c-8be9-4d3a-b667-341867ac8f28][org ancestries in skg]].
+  Neovim's linkstack holds the same trees since 7c9a8aeeb:
+  '<localleader>U' pushes an ancestry, and the stack buffer edits
+  trees as Emacs's does.

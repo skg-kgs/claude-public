@@ -20,3 +20,5 @@ body: |2-
   asks for the second, and your advice "Don't reload a buffer without
   checking." uses undo across a redraw to recover. Which would you
   want?
+contains:
+- a33f35c0-135a-47d7-8aa9-48eadc539b52

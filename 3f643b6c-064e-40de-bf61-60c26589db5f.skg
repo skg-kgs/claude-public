@@ -1,0 +1,10 @@
+title: views open folded where the server says (d31587110)
+pid: 3f643b6c-064e-40de-bf61-60c26589db5f
+body: |2-
+  New views, searches and diff views fold where the server's atoms
+  say as they open, and point starts on the focused headline. Before,
+  the atoms waited for the first save. A search hit opens collapsed,
+  its containers and forks folders hidden. With 'org-startup-folded'
+  as your config sets it, org already folded much of this, so you may
+  see little change. Your first save of a fresh view should be
+  quicker, patched rather than redrawn whole; not measured.

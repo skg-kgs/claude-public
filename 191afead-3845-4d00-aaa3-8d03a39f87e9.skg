@@ -1,0 +1,6 @@
+title: the metadata editor keeps edits whose source closed (b0cc273e8)
+pid: 191afead-3845-4d00-aaa3-8d03a39f87e9
+body: |2-
+  C-c C-c there, after its source view was closed, refuses: "The
+  buffer this metadata came from is no longer open". The edit buffer
+  and its edits stay. Before, both were lost.

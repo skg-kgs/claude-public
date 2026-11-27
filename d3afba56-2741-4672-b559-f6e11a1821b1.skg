@@ -1,0 +1,4 @@
+title: broken links in a search buffer are underlined (881eccca0)
+pid: d3afba56-2741-4672-b559-f6e11a1821b1
+body: |2-
+  As in every other view, without C-c v L first.

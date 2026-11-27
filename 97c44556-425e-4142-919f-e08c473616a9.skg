@@ -1,0 +1,17 @@
+title: what you would notice in your Emacs
+pid: 97c44556-425e-4142-919f-e08c473616a9
+body: |2-
+  The Emacs side of the Neovim parity work (batch 10) mended the
+  places where Emacs, not Neovim, was in the wrong. One child a
+  change, each with its commit; they reach your Emacs at the reload
+  above.
+contains:
+- 3f643b6c-064e-40de-bf61-60c26589db5f
+- d3afba56-2741-4672-b559-f6e11a1821b1
+- 431d361d-63e1-4aca-966d-7baa448458e8
+- 191afead-3845-4d00-aaa3-8d03a39f87e9
+- 04e07054-9db3-4127-8211-5f14e891122d
+- 563ebb29-edce-404f-87dd-7d80a9f5f1ae
+- 386a57f0-a768-4171-9966-5cf1d176b433
+- ec5acb34-5c6b-460a-bc1d-8587a9ba1435
+- fca640e6-3f7d-4b65-8bc3-145b1c70c6e8

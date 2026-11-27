@@ -2,5 +2,19 @@ title: 'the flatter fork view: C-c l u'
 pid: b7281094-56a0-4f41-b7dd-c5e20a880900
 body: |2-
   Built on your mail, with a final review. Told under your note
-  [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][a flatter fork view]];
-  its three questions are in 'to Jeff'.
+  [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][a flatter fork view]].
+  Its second plan is being built slice by slice. Slice 1, the
+  mirrored-content folder in reverse priority order (d1ccc46a3), and
+  slice 2, a folder of the mirrored content you keep elsewhere
+  (7d3f7209c), landed on 2026-11-27, and so did slice 3 (1e457fe71):
+  under an editable occurrence of a note of yours, in a view that
+  holds the folder, deleting a member with everything under it
+  (C-k C-k; 'dd' in Neovim) hides it in the note. The save says so
+  ("Hides 'z' from 'x', as content of 'T' and 'U'. ..."), and the
+  redraw shows it in the subfolder of what the note hides; nothing
+  else in the folder is read. Slice 3 was built on the defaults of
+  your unanswered questions: a deletion only hides, and the note
+  forks no mirror. A review of it was running that night. Slices 4
+  to 6 wait for your word, under "WAITING go on, or hold?" here.
+  The plan's questions are in 'to Jeff':
+  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING seven questions on the second plan]].

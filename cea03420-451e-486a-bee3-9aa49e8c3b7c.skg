@@ -1,0 +1,9 @@
+title: '! Neovim was brought toward Emacs: nine batches landed'
+pid: cea03420-451e-486a-bee3-9aa49e8c3b7c
+body: |2-
+  Batches 1 to 8 and 10 of the parity work landed on 2026-11-27;
+  batch 11 (tests, docs, tidying) was still being built. Of the 157
+  differences catalogued, 106 are mended; the rest are marked on
+  their notes. The state, and what a Neovim user would notice at
+  once, open the catalog:
+  [[id:d4206501-05ac-44b4-ad0b-d1aaf523b598][what was compared, and how]].

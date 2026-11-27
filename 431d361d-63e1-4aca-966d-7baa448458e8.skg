@@ -1,0 +1,6 @@
+title: TODO cycling from a body line keeps the metadata (803f9975c)
+pid: 431d361d-63e1-4aca-966d-7baa448458e8
+body: |2-
+  C-c C-t, S-left or S-right on a body line writes the keyword after
+  the headline's metadata. Before, it went before the metadata, which
+  then became part of the title.

@@ -1,6 +1,11 @@
-title: a search wholly in double quotes is a phrase
+title: quoted words in a search are a phrase
 pid: c07ba0f8-eb62-45b6-9aee-244706a9e3ce
 body: |2-
-  Built 2026-11-27 (f73fcb9db) on your note
-  [[id:bc3c43ad-f7c3-41eb-83db-b68aee2adce7][Let's use quotation marks for pure literal search.]];
-  my reading of it, for you to correct, and examples are under it.
+  Built 2026-11-27 on your note
+  [[id:bc3c43ad-f7c3-41eb-83db-b68aee2adce7][Let's use quotation marks for pure literal search.]].
+  In the default search every balanced pair of double quotes, wherever
+  it stands, is a phrase: '"love and happiness" OR "sex and drugs"'
+  finds either phrase, and '"love and happiness" -diet' leaves out the
+  diet (22992dfe6). That morning only terms quoted whole were
+  (f73fcb9db). My reading of your note, for you to correct, and
+  examples are under it.
