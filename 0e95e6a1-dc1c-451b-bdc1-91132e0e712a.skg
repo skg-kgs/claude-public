@@ -1,6 +1,8 @@
-title: The skgrepo restriction is a filter its own user chose and can lift, not a wall between people; the wall between people is which skgrepos a server loads.
+title: a filter, not a wall
 pid: 0e95e6a1-dc1c-451b-bdc1-91132e0e712a
 body: |2-
+  The skgrepo restriction is a filter its own user chose and can lift, not a wall between
+  people; the wall between people is which skgrepos a server loads.
   A connection's restriction narrows what its user sees, as when
   screen-sharing ('docs/telescopes.org', "The privacy order"), and the
   user switches it at will. So under it skg says openly that something is

@@ -1,0 +1,15 @@
+title: built on 2026-11-27
+pid: 26de2a47-4bec-42d1-9cea-93ff9841dfcb
+body: |2-
+  Before, a narrowed save sent only the narrowed text. Narrowed to
+  a subtree below the root, the save was refused ("jumps too far
+  between levels"); the edits stayed in the buffer, unsaved.
+  Narrowed from the root so as to leave later children out, the
+  save removed those children from their parent: they were not
+  deleted, but the parent no longer contained them.
+  Now, in Emacs (commit 366026b6c), C-x C-s sends the whole view,
+  then narrows it again to the same headlines, found by viewnode
+  ID. If the start headline is gone, the view stays widened and
+  says so. Left as it was: changing the perspective still loses
+  the narrowing.
+  To get it: 'skg-reload' in Emacs; the server did not change.

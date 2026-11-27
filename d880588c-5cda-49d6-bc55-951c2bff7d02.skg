@@ -1,6 +1,7 @@
-title: A cross-file telescope violation warns; it never refuses a load.
+title: telescope violations warn
 pid: d880588c-5cda-49d6-bc55-951c2bff7d02
 body: |2-
+  A cross-file telescope violation warns; it never refuses a load.
   Two correct saves on different machines can produce one, and a pull must never
   brick a skgrepo. One validator, 'telescope_violations_of', serves both loading and
   saving, because two separate ones once diverged and nearly let bad data through.

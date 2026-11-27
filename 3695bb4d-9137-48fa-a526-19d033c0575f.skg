@@ -1,5 +1,6 @@
-title: N's subscriber and overrider folders list C with its skgrepo's herald, which names the forker.
+title: N's forks folder
 pid: 3695bb4d-9137-48fa-a526-19d033c0575f
 body: |2-
-  'C-c l s' and 'C-c l o' in Emacs; 'forest subscribesTo ID' and 'forest
-  overrides ID' in the AI reader.
+  N's forks folder lists C with its skgrepo's herald, which names the forker: 'C-c l f' in
+  Emacs, 'forest forks ID' in the AI reader. (Until 2026-11-16, its subscriber and overrider
+  folders.)

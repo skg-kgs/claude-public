@@ -1,2 +1,5 @@
-title: A remedy, if one were wanted, would have to hide from the author both C's two records naming N and C's containment of N's children, while C itself stays shared.
+title: a remedy, if one were wanted
 pid: 2469e3c0-8bb6-460b-90a9-4fce8faa93c7
+body: |2-
+  A remedy would have to hide from the author both C's record naming N and C's containment of
+  N's children, while C itself stays shared.

@@ -1,6 +1,7 @@
-title: A leak into git history stays there.
+title: a leak stays in git history
 pid: b59d42d3-dd82-4af7-9a57-a9013e8fcbc7
 body: |2-
+  A leak into git history stays there.
   An ID once committed to a public skgrepo remains in its history; nothing in skg
   rewrites history. A foreign skgrepo's files are never rewritten, and what they
   record is never a leak.

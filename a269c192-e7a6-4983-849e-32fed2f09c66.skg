@@ -1,6 +1,7 @@
-title: '"missing" cannot say more, because the server holds nothing to say it by.'
+title: '''missing'' cannot say more'
 pid: a269c192-e7a6-4983-849e-32fed2f09c66
 body: |2-
+  "missing" cannot say more, because the server holds nothing to say it by.
   A note in a skgrepo the server's config does not list is not in its
   graph, its index or its disk reads. So on a specialist's server, Jeff's
   private notes, notes never written and notes deleted all answer

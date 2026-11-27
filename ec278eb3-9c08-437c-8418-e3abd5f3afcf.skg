@@ -1,2 +1,4 @@
-title: N's children count C among their containers, since C contains those very nodes, not copies.
+title: N's children's containers
 pid: ec278eb3-9c08-437c-8418-e3abd5f3afcf
+body: |2-
+  N's children count C among their containers, since C contains those very nodes, not copies.

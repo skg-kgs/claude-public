@@ -1,12 +1,17 @@
-title: A fork is seen by its original's author exactly when the author's server loads the skgrepo the fork was written in; it then names the forker, and on this team every fork is seen by everyone.
+title: who sees a fork
 pid: 22292efb-9203-461e-8310-7ca8d0f19200
 body: |2-
+  A fork is seen by its original's author exactly when the author's server loads the skgrepo
+  the fork was written in; it then names the forker, and on this team every fork is seen by
+  everyone.
   Read from the code and docs on 2026-11-15, nothing run, for Ed's question
   [[id:08c984d6-7955-45fe-9491-50465dd0e6e8][? A fork shows its author what the forker made of the note]].
-  Sue's map of forks is under its "what I know"; this note is only what
-  a fork tells the original's author.
+  The map of forks is the part "following"; this note is only what a fork
+  tells the original's author. Written when a fork was a clone that
+  subscribed to and overrode its original; corrected on 2026-11-27 for the
+  one relation, 'forks', that replaced both on 2026-11-16.
   A fork of N writes nothing in N's author's files. It writes a clone C,
-  which subscribes to N and overrides N, all three records in C's home,
+  which forks N, both records in C's home,
   the owned skgrepo the forker's save chose: by default that of N's
   nearest owned ancestor in the view; '--fork-into', or the clients'
   confirmation buffer, chooses another ('build_fork_clone' in

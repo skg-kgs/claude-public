@@ -1,11 +1,13 @@
-title: To fork unseen today, fork into an owned skgrepo the author's server does not load; then the fork cannot be shared either.
+title: forking unseen
 pid: b4fddaa2-ac1d-4fac-82ae-1eb59ffd1b06
 body: |2-
+  To fork unseen today, fork into an owned skgrepo the author's server does not load; then
+  the fork cannot be shared either.
   Identity is only the skgrepo's name and the Git author, both the
   forker's to choose, so a pseudonymous skgrepo hides who but not that.
-  Moving only the subscription and override records into an unshared
-  skgrepo (the 'set relRepo' gesture accepts both relations; read in
-  'relRepo_info.rs', not tried) takes the heralds off N, but a shared C
+  Moving only the forks record into an unshared skgrepo (the 'set
+  relRepo' gesture, read in 'relRepo_info.rs' on 2026-11-15, when it
+  accepted the subscription and override records; not tried) takes the heralds off N, but a shared C
   still bears N's title and contains N's children, so the author can
   still find it through those children's containers. So "Anonymity and
   lurking are both fine" ('docs/preempt.org') holds of a forker only as

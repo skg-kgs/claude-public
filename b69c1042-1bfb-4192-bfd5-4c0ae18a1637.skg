@@ -1,0 +1,19 @@
+title: saving from a narrowed buffer
+pid: b69c1042-1bfb-4192-bfd5-4c0ae18a1637
+body: |2-
+  When the buffer is narrowed, if the user saves, skg should walk backward from the first character until it finds the start of a headline. It's likely the first character *is* the start of a headline, but maybe not -- the user might be lookoing, e.g., at a proper subset of a body.
+
+  Similarly, on the other side, skg should search forward until it finds the first character of a new headline (or the end of the buffer), and truncate right before that character (or including it, if it's the end of the buffer). Again it's likely that the very next character is the start of a new headline, but not neecessarily.
+
+  Then skg can just restore the narrowed window so that it starts and ends at those two points. This way, even if things change outside the context, it will know exactly where to start and end.
+
+  This isn't perfect, because there might be multiple headlines with the same IDs. If there are, screw it, skg should just report that duplicative IDs are interfering with its ability to save while narrowed, and let the user worry about it.
+contains:
+- 26de2a47-4bec-42d1-9cea-93ff9841dfcb
+forks:
+- b1adf3c3-be96-4525-9aea-88e10a599335
+attribution:
+  original: b1adf3c3-be96-4525-9aea-88e10a599335
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

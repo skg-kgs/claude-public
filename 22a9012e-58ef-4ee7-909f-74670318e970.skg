@@ -1,11 +1,13 @@
-title: 'Privacy is one principle applied in other parts'' files: what the user could not see, the user did not edit; and where to start reading it.'
+title: privacy
 pid: 22a9012e-58ef-4ee7-909f-74670318e970
 body: |2-
-  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
   Privacy spans every layer, so most of privacy's code is one principle applied in
   other experts' files. The principle ('server/skgrepo_sets.rs', its header): the
   skgrepo restriction limits what can be edited as well as what can be seen;
   what the user could not see, the user did not edit.
+  Written at commit 4c475f48 (2026-11-15); its paths and names were
+  checked against 88e13832 on 2026-11-27 and corrected where they had
+  moved. 'git log 88e13832..HEAD -- PATH' shows what may have changed since.
 contains:
 - 0e95e6a1-dc1c-451b-bdc1-91132e0e712a
 - 4e941bf1-e325-414d-9802-7553e7997475

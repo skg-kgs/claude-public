@@ -1,5 +1,8 @@
-title: 'On this team nothing is unseen: each specialist owns one skgrepo, and ''tools/team/specialist.sh'' lists it as foreign in every other specialist''s config, Top''s and Jeff''s.'
+title: on this team
 pid: c4590532-f7b5-4416-a2a4-bd0de54d1f6b
 body: |2-
+  On this team nothing is unseen: each specialist owns one skgrepo, and
+  'tools/team/specialist.sh' lists it as foreign in every other specialist's config, Top's
+  and Jeff's (as of 2026-11-15).
   So a fork by any of us is seen by everyone who looks, under the
   forker's name. That suits a team that answers Jeff by forking.

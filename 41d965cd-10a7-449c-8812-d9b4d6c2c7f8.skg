@@ -1,6 +1,9 @@
-title: 'A link whose target a server lacks reveals nothing beyond the link itself: the server tells "kept out by your restriction" from "not held", and cannot tell "not held here" from "never written" or "deleted".'
+title: what a link to a missing note reveals
 pid: 41d965cd-10a7-449c-8812-d9b4d6c2c7f8
 body: |2-
+  A link whose target a server lacks reveals nothing beyond the link itself: the server tells
+  "kept out by your restriction" from "not held", and cannot tell "not held here" from "never
+  written" or "deleted".
   Read from the code on 2026-11-15, for Cleo's action
   [[id:ceadbb6a-5936-495a-8ed5-096f76a8e910][the AI reader writes "not held here" where it now writes "missing"]], which Ed asked to have checked.
   The 'link statuses' request ('classify_link_gnids' in
