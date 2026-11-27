@@ -1,0 +1,7 @@
+title: '? The default search: I changed what you asked for'
+pid: 2b004ed0-7383-4e86-9e6a-235d31a6cc3d
+body: |2-
+  The pure regex default lost ordinary searches, so it now gives
+  literal hits first and pattern hits after. Say if you would
+  rather have it back:
+  [[id:71a17f60-2f7f-4705-b14d-a771c0e01374][WAITING the default was changed: literal first]]
