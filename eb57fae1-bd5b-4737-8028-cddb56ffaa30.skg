@@ -1,6 +1,8 @@
-title: A principle's limit is obeyed only if written inside the principle, and a fact only if its consequence is written with it.
+title: A principle carries its own limits.
 pid: eb57fae1-bd5b-4737-8028-cddb56ffaa30
 body: |2-
+  A principle's limit is obeyed only if written inside the principle,
+  and a fact only if its consequence is written with it.
   A section set apart, saying which principle yields to which, does
   not stop a reader from letting one override another; a clause inside
   the principle does. And "Jeff is the only user" changes nothing

@@ -1,6 +1,7 @@
-title: Principles sit high. Procedures and particulars sit low, or behind links.
+title: Principles sit high.
 pid: eff3d027-33db-4f8c-9fb5-e2bc863afe65
 body: |2-
+  Procedures and particulars sit low, or behind links.
   A procedure is a derivation someone cached.
   The principle it came from handles the cases the procedure forgot,
   so the principle is what a reader should meet first.
