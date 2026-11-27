@@ -1,5 +1,9 @@
-title: Your skgrepo is the only one you can write.
+title: Write only the skgrepo your mission names.
 pid: 58469131-70f6-4d24-adbe-a3463ecd992e
 body: |2-
-  Jeff's notes, Top's and your teammates' are foreign to you:
-  you can read all of them, and editing one makes a fork of it in your graph.
+  On a specialist's own server, Jeff's notes, Top's and your
+  teammates' were foreign: you could read all of them, and editing one
+  made a fork of it in your graph. On port 1761 only Jeff's are
+  foreign, so the server does not stop you writing Top's or a
+  teammate's: name your skgrepo in 'new TITLE REPO', '⟨new repo:REPO⟩'
+  and 'save --fork-into REPO'.

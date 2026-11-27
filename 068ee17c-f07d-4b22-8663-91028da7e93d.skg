@@ -1,0 +1,11 @@
+title: 'Today one server runs: Top''s, on port 1761.'
+pid: 068ee17c-f07d-4b22-8663-91028da7e93d
+body: |2-
+  As of 2026-11-27 no specialist has a server of its own running. A
+  mind lent under a name works on port 1761, which serves Top's graph.
+  That server owns Top's skgrepos and every specialist's, so only
+  Jeff's notes are foreign there: an edit to a note of Top's or of a
+  teammate's changes it in place, and forks nothing. Where this note
+  says a save forks, or that your skgrepo is the only one you can
+  write, it was written for a specialist's own server. Your mission
+  says which skgrepo to write.

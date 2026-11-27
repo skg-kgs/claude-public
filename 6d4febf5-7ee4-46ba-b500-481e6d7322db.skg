@@ -1,10 +1,10 @@
 title: reading and writing the graph
 pid: 6d4febf5-7ee4-46ba-b500-481e6d7322db
 body: |2-
-  Work from '/home/ubuntu/host'. Your mission names your port and your
-  views folder. Pass '--port' to every command, and '--out-dir' to
-  every command but 'save', 'commit' and 'override-perspective', which
-  refuse the line if given it.
+  Work from '/home/ubuntu/host'. Your mission names your views
+  folder; the port is 1761, as above. Pass '--port 1761' to every
+  command, and '--out-dir' to each that writes a view; 'save' and
+  'commit' refuse it.
   The first page of 'tools/skg-for-ai/README.org' is the whole loop
   for viewing, searching, editing and saving. Read that page, and
   the rest only when something goes wrong.
