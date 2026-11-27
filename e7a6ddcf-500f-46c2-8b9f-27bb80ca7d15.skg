@@ -1,0 +1,13 @@
+title: simplifications
+pid: e7a6ddcf-500f-46c2-8b9f-27bb80ca7d15
+body: |2-
+  #+begin_example
+  remedy                                     lines, rough
+  TODO/simplify candidates, server code      1,700 to 2,100
+  unreached code nothing names                 about 450
+  exact clones merged                          300 to 500
+  near-clones parameterized                    300 to 1,000
+  special cases folded into general code       200 to 600
+  messages shortened or tabulated              400 to 700
+  #+end_example
+  Moving 950 lines of test-only wrappers to test_utils would take them out of production, not out of server/.

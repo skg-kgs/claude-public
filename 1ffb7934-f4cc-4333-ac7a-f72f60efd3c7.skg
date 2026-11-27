@@ -1,0 +1,6 @@
+title: new code is not wordier per function
+pid: 1ffb7934-f4cc-4333-ac7a-f72f60efd3c7
+body: |2-
+  A function written in the month has 20.6 lines on average; an older one 20.2.
+  Tokens per code line stayed at 8.4.
+  There are simply more functions: about 1,160 new ones in the month.

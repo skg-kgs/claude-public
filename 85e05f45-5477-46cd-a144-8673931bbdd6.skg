@@ -1,0 +1,13 @@
+title: which kinds of work
+pid: 85e05f45-5477-46cd-a144-8673931bbdd6
+body: |2-
+  About a quarter of the production lines are core logic.
+  The rest is docs, signatures, plumbing, checks, types and imports.
+  The month's code has the same mix as older code, but for more doc comments.
+contains:
+- c121341e-37fb-4d7e-95fa-1144e72a18a4
+- e3cf667d-c1bd-4357-8e48-908d8b8d3cdd
+- ce3aeded-0ae8-43e3-a936-fc89386665a1
+- 3a16db25-2817-4a9a-b8b4-1d6fff2e8ae8
+- f0bf2770-af37-4f37-82fd-3529f3a275ea
+- 56fde34d-0de0-4419-a4a0-9a5af10dea97

@@ -1,0 +1,5 @@
+title: special cases may be growing
+pid: f0bf2770-af37-4f37-82fd-3529f3a275ea
+body: |2-
+  Of sampled new body lines, 4.5% handle one feature inside general code; of old ones, 1.5%.
+  That rests on 9 lines against 3, so it is a weak signal.

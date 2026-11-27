@@ -1,4 +1,4 @@
-title: Read.
+title: Done.
 pid: 1865b677-d190-4416-8da7-5507aabd0ad2
 body: |2-
-  Read; working on it: an agent is measuring the growth of server/ by date, by plan, by functionality and by kind of work. The report will stand under your note.
+  server/ grew 51% from 2026-10-27 to 2026-11-27 because features were built faster, not because each cost more: first builds added 17,851 of the 21,718 production lines, and simplification as surveyed would take out only 3,300 to 5,300. The answers start at [[id:cf1a028b-fb50-4bb0-82e3-3f540b44e9be][why now]].

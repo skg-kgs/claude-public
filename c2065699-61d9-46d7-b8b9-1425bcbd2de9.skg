@@ -1,0 +1,22 @@
+title: growth by plan
+pid: c2065699-61d9-46d7-b8b9-1425bcbd2de9
+body: |2-
+  Production lines, net, 2026-10-28 to 2026-11-27.
+  #+begin_example
+  plan                                  prod net  of it repair
+  export-obsidian                          2,992        0
+  team: repo watcher, stale saves          2,488        0
+  refactor-for-dev (restructuring)         2,258        9
+  flat-fork-view                           1,958      639
+  diff-view processed marks                1,808      438
+  every-mirror                             1,689      427
+  forks-follow-text                        1,327        0
+  mailbox, receipts and hides              1,235        0
+  heralds, described in sentences          1,208        1
+  search                                   1,072       12
+  override-perspectives                      897        0
+  fork-attribution                           801        3
+  merge-save-refused                         580      321
+  others (4 plans)                         1,405      913
+  all                                     21,718    2,763
+  #+end_example

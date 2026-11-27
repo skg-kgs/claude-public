@@ -1,0 +1,11 @@
+title: which functionalities
+pid: 39368983-e8a4-4769-973d-81a573b2872e
+body: |2-
+  Saving dominates.
+  The save request reaches 42,036 of the 63,546 production lines (2026-11-27).
+  15,088 of them (24%) serve only the save.
+  29,475 lines (46%) are shared by two or more functionalities.
+contains:
+- 339c8828-25b1-48ab-bc78-fc98c5b467d9
+- 519b2f25-911a-4b0b-a064-7c56b51eb28a
+- 9597c4e3-84e9-48e7-bbea-79f9ff476007

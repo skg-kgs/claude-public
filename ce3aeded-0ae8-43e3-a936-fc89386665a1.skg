@@ -1,0 +1,6 @@
+title: little duplication
+pid: ce3aeded-0ae8-43e3-a936-fc89386665a1
+body: |2-
+  Merging every exact clone family would remove 312 lines (34 families, 6-line windows).
+  With names abstracted the bound is 2,418, but those families chain unrelated code.
+  The largest exact family is one check copied nine times in from_text/buffer_to_viewnodes/local.rs.

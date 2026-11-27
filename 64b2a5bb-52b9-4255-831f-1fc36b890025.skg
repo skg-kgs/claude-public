@@ -1,0 +1,10 @@
+title: how it was measured
+pid: 64b2a5bb-52b9-4255-831f-1fc36b890025
+body: |2-
+  The report, scripts and data are in TODO/complexity-audit/ on main, measured at commit e72bc0752 (2026-11-27).
+  audit.org answers first, then the tables, then the method and its limits.
+  scripts/run_all.sh reproduces every number in about three minutes.
+  Lines were counted by a Rust tokenizer of my own; no line counter was installed.
+  The call graph was built with syn and resolves calls by name, so it over-connects same-named methods.
+  Plans were read from commit messages by rules plus 56 hand overrides; 59 of 652 labels are judgement.
+  Two helper agents labelled the sample of 400 lines; on 40 shared lines they agreed on 34.

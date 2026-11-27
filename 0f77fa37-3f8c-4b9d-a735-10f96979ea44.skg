@@ -1,0 +1,11 @@
+title: choices beyond simplification
+pid: 0f77fa37-3f8c-4b9d-a735-10f96979ea44
+body: |2-
+  #+begin_example
+  choice                                        lines, rough
+  drop the Obsidian line                         about 3,100
+  drop the org-roam importer                       about 800
+  doc comments back to October's density         about 2,900
+  signatures on one line where they fit          about 2,700
+  #+end_example
+  With all of these and the simplifications, 13,000 to 15,000 lines would go: three quarters of the way to 50k.

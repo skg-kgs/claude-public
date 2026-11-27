@@ -1,0 +1,7 @@
+title: the refresh is the one big shared core
+pid: 9597c4e3-84e9-48e7-bbea-79f9ff476007
+body: |2-
+  'refresh_viewforest' and what only it reaches hold 7,268 lines.
+  Six functionalities redraw through it.
+  It held 4,996 lines on 2026-10-27.
+  The other shared lines fall into about 2,180 small pieces: types, graph and file access, the telescope, diff-view helpers.

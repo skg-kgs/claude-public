@@ -1,0 +1,16 @@
+title: why now
+pid: cf1a028b-fb50-4bb0-82e3-3f540b44e9be
+body: |2-
+  Features were built faster; each did not cost more.
+  server/ grew from 45,297 lines on 2026-10-27 to 68,188 on 2026-11-27 (51%).
+  1,122 commits landed on main in that month, against 595 in the 39 days before.
+  First builds of features added 17,851 of the 21,718 production lines.
+  The whole report is TODO/complexity-audit/audit.org.
+contains:
+- a3a3cb75-2c74-436d-bd83-b57e1fa344ce
+- 8336001e-fe1b-445f-a1bc-4e9e443ed0cc
+- cc5a402c-47d5-455b-80de-a28a98167ec1
+- 1ffb7934-f4cc-4333-ac7a-f72f60efd3c7
+- 79f4e0ba-509d-426d-969e-722815ac8e22
+- 4069327c-208d-41f4-b131-81c886eb099c
+- c2065699-61d9-46d7-b8b9-1425bcbd2de9

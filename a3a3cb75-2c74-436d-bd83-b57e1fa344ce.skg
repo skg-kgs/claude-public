@@ -1,0 +1,15 @@
+title: the growth, dated
+pid: a3a3cb75-2c74-436d-bd83-b57e1fa344ce
+body: |2-
+  Your figures hold.
+  server/ was last under 50k lines on 2026-11-12, at 49,608.
+  On 2026-11-27 it held 68,188: 37% more in 15 days.
+  #+begin_example
+  date        server/ lines   production lines
+  2026-09-18  41,519          39,580
+  2026-10-23  51,439          47,738
+  2026-10-27  45,297          41,937   (after simplify-refresh)
+  2026-11-12  49,608          45,847
+  2026-11-20  55,695          51,582
+  2026-11-27  68,188          63,655
+  #+end_example

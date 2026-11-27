@@ -1,0 +1,20 @@
+title: what only one functionality uses
+pid: 339c8828-25b1-48ab-bc78-fc98c5b467d9
+body: |2-
+  Production lines that only one entry group reaches, 2026-11-27, and their change in the month.
+  #+begin_example
+  functionality                   lines   month
+  save                           15,088  +4,705
+  import/export                   6,819  +3,207
+  text search                     2,303    +991
+  node queries, heralds           1,864  +1,063
+  views (draw, refresh, close)    1,558    +562
+  receipts, empty forks, bulk     1,372    +861
+  diff view and git               1,288    +627
+  startup and serve loop          1,272    +198
+  repos, config, server state       571    +202
+  repo watcher                      388    +388
+  attribution subcommands           134    +134
+  shared by two or more          29,475  +9,022
+  reached by nothing              1,414    -267
+  #+end_example

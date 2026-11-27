@@ -1,0 +1,6 @@
+title: the style spends few lines
+pid: 3a16db25-2817-4a9a-b8b4-1d6fff2e8ae8
+body: |2-
+  The server holds 8.4 tokens per code line; crates formatted by rustfmt hold 6.4 to 8.2.
+  Brackets closed on the last line save what one-argument-per-line signatures spend.
+  The signatures alone spend about 2,700 lines.

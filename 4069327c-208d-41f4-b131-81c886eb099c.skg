@@ -1,0 +1,7 @@
+title: repair after review was 12%
+pid: 4069327c-208d-41f4-b131-81c886eb099c
+body: |2-
+  Commits that mend a review's findings or a fresh bug added 2,763 production lines in the month.
+  That is 12% of the production growth.
+  Over ten weeks it was 7,175 lines, most of them October's total-diff-view plans.
+  Findings mended in a plan before its build are inside the build's lines; I could not separate them.

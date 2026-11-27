@@ -1,0 +1,6 @@
+title: doc comments were a quarter of the growth
+pid: 79f4e0ba-509d-426d-969e-722815ac8e22
+body: |2-
+  Doc comments grew by 5,761 lines in the month, 27% of the production growth.
+  New code carries 0.46 doc lines per code line; the code of 2026-10-27 carried 0.20.
+  Module headers account for 1,633 of them, function docs for 2,912.

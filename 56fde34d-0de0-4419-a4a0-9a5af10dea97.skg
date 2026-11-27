@@ -1,0 +1,5 @@
+title: unreached code
+pid: 56fde34d-0de0-4419-a4a0-9a5af10dea97
+body: |2-
+  1,414 production lines are reached from no entry point.
+  952 of them are called by tests only; about 450 by nothing.

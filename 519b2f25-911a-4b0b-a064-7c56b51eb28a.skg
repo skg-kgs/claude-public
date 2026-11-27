@@ -1,0 +1,7 @@
+title: inside the save
+pid: 519b2f25-911a-4b0b-a064-7c56b51eb28a
+body: |2-
+  Parsing and validating the buffer take 4,033 lines.
+  Turning it into a save plan takes 3,766, of which resolving visibility 1,312.
+  Reading the Org text into a tree takes 1,669.
+  The save-only code grew most in from_text/: 4,238 lines in the month.

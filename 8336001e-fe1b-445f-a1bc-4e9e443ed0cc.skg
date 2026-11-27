@@ -1,0 +1,6 @@
+title: the whole repo grew alike
+pid: 8336001e-fe1b-445f-a1bc-4e9e443ed0cc
+body: |2-
+  From 2026-10-27 to 2026-11-27, tests/ grew 54%, nvim/ 54%, elisp/ 44%, tools/ 187%.
+  tests/ gained 41,466 lines, nearly twice what server/ gained.
+  So the server is not special: the pace of work is.

@@ -1,0 +1,9 @@
+title: what could come out
+pid: 0a5180fe-18c1-4739-a214-f9c28bc107d8
+body: |2-
+  Simplifications would take out about 3,300 to 5,300 lines, 5% to 8% of server/.
+  Getting back to 50k would take 18,000 out.
+  So most of the growth is the features built, and would stay unless features went.
+contains:
+- e7a6ddcf-500f-46c2-8b9f-27bb80ca7d15
+- 0f77fa37-3f8c-4b9d-a735-10f96979ea44
