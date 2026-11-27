@@ -1,0 +1,11 @@
+title: WAITING 'its mirrors' bare beside it?
+pid: 3d51fb3a-1426-49c9-8765-5124d8ea4b1c
+body: |2-
+  While the folder stood, would 'its mirrors' list only the mirrors,
+  with no content under them?
+  The default: yes. Each node would then be drawn once. 'C-c s e' on a
+  mirror would still draw its content under it, as usual, and that
+  content would leave the flat folder.
+  The other answer, both folders showing everything, would draw most
+  nodes twice. One save could then remove a node from one place and
+  keep it in the other, and the save would need a rule for that.

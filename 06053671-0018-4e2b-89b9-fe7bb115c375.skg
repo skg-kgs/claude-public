@@ -1,0 +1,18 @@
+title: WAITING which refused edit returns first?
+pid: 06053671-0018-4e2b-89b9-fe7bb115c375
+body: |2-
+  In this version a save would refuse every change in the folder but
+  moving a member directly under x. These gestures of the fuller design
+  would come back later, each as a plan of its own with its own review:
+  - deleting a member, to hide it;
+  - editing the subfolder of what x hides;
+  - moving a member into a note other than x;
+  - writing in a member, so that a reply typed under it would be filed in x.
+  The default: none until you ask, and then in that order. Writing in a
+  member would come last: the third review found it needed a rule for
+  outline edits under editable members first.
+  Meanwhile, to hide a member, you would do as you have: 'C-c s e' on
+  the mirror holding it, in 'its mirrors', and delete it there.
+  A fourth question was put off with the first gesture: whether
+  deleting a member would make x fork the mirror that showed it. It
+  would be asked with that plan.

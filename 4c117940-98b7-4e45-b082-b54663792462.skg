@@ -1,0 +1,10 @@
+title: WAITING drawn only when asked?
+pid: 4c117940-98b7-4e45-b082-b54663792462
+body: |2-
+  Would you want the folder drawn in every view of a note that has
+  mirrors, or only when you asked for it with 'C-c l u'?
+  The default: only when asked, and then kept in that view.
+  Drawing it always would change every view of a forked note at once,
+  your mail and its read receipts among them, and every redraw would
+  pay its cost. The first slice would be reworked, with every test of
+  a fresh view of a forked note.

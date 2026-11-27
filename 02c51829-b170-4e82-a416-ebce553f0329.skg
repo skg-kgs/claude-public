@@ -1,0 +1,20 @@
+title: 'Claude: planned, and partly built'
+pid: 02c51829-b170-4e82-a416-ebce553f0329
+body: |2-
+  On 2026-11-27 a plan for this folder was written and reviewed three
+  times. It stands in 'TODO/flat-fork-view/' in the code repo.
+  The reviews found that reading every edit in the folder at a save
+  would have written things you had not asked for. So the first version
+  was cut down. A save would accept one gesture there: moving a member
+  directly under x, which would integrate it. It would refuse every
+  other change in the folder with a message, and write nothing.
+  The first of four slices landed on main as 720ec3c55. The folder and
+  its subfolder of what x hides were built in the server, with what
+  they would list, but nothing drew them yet. So nothing you could see
+  had changed. The other three slices (the save, the request 'C-c l u',
+  and the clients) were being built on the morning of 2026-11-27, UTC,
+  and were not done when this was written.
+  It would meet your
+  [[id:12042d2b-88cc-422b-af1d-8bebceef02cf][modifier command]]:
+  'C-c i c C-c s e' on the folder's headline, then a save, would make
+  every member editable.
