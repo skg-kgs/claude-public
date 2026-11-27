@@ -1,7 +1,9 @@
-title: What a subscription does not report
+title: what a fork does not report
 pid: 5d390cf5-dae5-4865-a721-64aec9d9cf94
 body: |2-
-  - edits to the subscribee's own title or body;
+  What a fork does not report of its forkee:
+  - edits to the forkee's own title or body (but a fork that follows its original's text
+    reads it as it is now: 'docs/forks.org', "A fork that has not changed its text");
   - children the author removed (the fork still holds them);
   - reordering;
   - anything below the subscribee's children;

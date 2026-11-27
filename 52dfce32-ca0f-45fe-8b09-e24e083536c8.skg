@@ -1,7 +1,12 @@
-title: '? Record, in each fork, a fingerprint of the original it copied. Not plan-complete: four choices are open, two of them Jeff''s.'
+title: '? a fingerprint of the original in each fork'
 pid: 52dfce32-ca0f-45fe-8b09-e24e083536c8
 body: |2-
-  At fork time, keep with the subscription a hash of what the original
+  Record, in each fork, a fingerprint of the original it copied. Not plan-complete: four
+  choices are open, two of them Jeff's. Partly met since: the attribution, written once by
+  the fork operation, records the original's pid and its gitrepo's HEAD commit
+  ('docs/forks.org', "Attribution"), so what the original said can be read back; it holds
+  no hash, and nothing compares it with the original as it is now.
+  At fork time, keep with the forks record a hash of what the original
   was: its title, body and contains. Then "the original changed since I
   forked it" is one comparison, and the fork is its own first receipt.
 contains:

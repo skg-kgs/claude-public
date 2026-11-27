@@ -1,6 +1,10 @@
-title: It is drawn only where the subscribee is drawn.
+title: where unintegrated content is drawn
 pid: 188500c2-ede2-49a0-a2f8-1a30c6b0b05e
 body: |2-
+  It is drawn only where the forkee is drawn: in a forks folder, drawn unasked on an editable
+  occurrence with a fork partner ('docs/mirrors.org', "Direct visits are exact"). Below, as
+  seen 2026-11-14 with subscriptions; whether a fresh view still draws the count without
+  the children was not checked on 2026-11-27.
   An occurrence drawn editable (a view's root, among others) gets a
   subscribeeFolder when it subscribes to anything. In it each subscribee
   shows its unintegrated children, and its contains herald reads 'C2/8'
@@ -13,7 +17,8 @@ body: |2-
   fixture where the subscriber had forked nothing. So a fresh view
   does not draw the unintegrated children this note promises; why was
   not looked into. A clue, seen the same day in the fixture
-  'tests/override_substitution/fixtures-replaced-root-folders': a fresh
+  'tests/override_substitution/fixtures-replaced-root-folders' (gone; 'tests/mirror_substitution/'
+  holds its successors): a fresh
   view of the fork J draws its subscribee L in the folder
   write-protected, with the right count ('(unintegrated 1)') and only
   L's containerward chain under it. That may be why, unchecked: the

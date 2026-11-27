@@ -1,9 +1,10 @@
-title: A fork copies one layer and shares everything below it.
+title: a fork is one layer deep
 pid: 7a983622-e1be-4ecf-ae55-0069ac90f516
 body: |2-
+  A fork copies one layer and shares everything below it.
   The clone C of a foreign node N copies N's title, body and the IDs of
-  N's children, then subscribes to N and overrides N ('build_fork_clone'
-  in 'server/from_text/fork.rs'). N's children are not copied: C
+  N's children, then forks N ('build_fork_clone' in 'server/from_text/fork.rs';
+  'docs/forks.org', "What the clone is"). N's children are not copied: C
   contains the very nodes N does. So everything below the first layer
   is the author's live notes. When the author changes a grandchild, you
   see the change in place, at once, and nothing tells you.

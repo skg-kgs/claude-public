@@ -1,6 +1,9 @@
-title: A child removed from a subscriber hides the subscribee's member it overrides. Since 2026-11-14.
+title: a removed fork hides its original
 pid: 27c41a2f-aa93-4db5-8990-d05d5b429e7a
 body: |2-
+  A child removed from a forker hides the forkee's member it stands for, since 2026-11-14
+  (then: a subscriber, the subscribee's member it overrides). The user's account is
+  'docs/forks.org', "Editing the clone: deletions become hides"; below is why.
   Every contains list records the original; an overrider is drawn in
   its place only where its author's overrides are followed
   ('docs/sharing-model.org', "It round-trips to the original on save").

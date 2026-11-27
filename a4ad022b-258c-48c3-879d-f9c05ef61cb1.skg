@@ -1,9 +1,12 @@
-title: 'Consequence: a fork made in such a view vanishes from it.'
+title: a fork made under a foreign root vanishes
 pid: a4ad022b-258c-48c3-879d-f9c05ef61cb1
 body: |2-
+  Consequence: a fork made in such a view vanishes from it. Still so on 2026-11-27: the view
+  is drawn from the root's home, which ranks the original first, and the save warns
+  ('docs/mirrors.org', "Perspectives").
   Editing a foreign child under a foreign root forks it, and the
   rerender, following the author, shows the original again, unedited;
-  only its stats (one subscriber, one overrider) hint at the clone. A
+  only its stats (then one subscriber, one overrider; now 'K') hint at the clone. A
   second edit there is refused (ForkAlreadyExists, naming the clone).
   Editing the root itself is different: the save makes the clone the
   view's root, and that tree then follows one's own overrides. This is

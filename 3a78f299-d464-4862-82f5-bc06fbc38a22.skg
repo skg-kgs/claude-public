@@ -1,6 +1,9 @@
-title: Writing in an unintegrated child, where the subscribee as such draws it, integrates it. Since 2026-11-14.
+title: writing in a child integrates it
 pid: 3a78f299-d464-4862-82f5-bc06fbc38a22
 body: |2-
+  Writing in an unintegrated child, where the forkee as such draws it, integrates it; since
+  2026-11-14. The user's account is 'docs/forks.org', "Writing in an unintegrated child
+  integrates it"; below is why, and what the review added.
   Jeff reads Top's mail in his fork of Top's 'to Jeff', whose
   subscribee folder lists the messages he has neither filed nor hidden:
   his unread list (Ed's finding). Tested on two skgrepos, sender and

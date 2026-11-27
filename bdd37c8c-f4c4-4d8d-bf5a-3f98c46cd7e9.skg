@@ -1,12 +1,15 @@
-title: Deleting one's fork where it is drawn in its original's place under another's note deletes only the fork; under one's own note it removes the original too. Since 2026-11-15.
+title: taking back a fork
 pid: bdd37c8c-f4c4-4d8d-bf5a-3f98c46cd7e9
 body: |2-
+  Deleting one's fork where it is drawn in its original's place under another's note deletes
+  only the fork; under one's own note it removes the original too. Since 2026-11-15; the
+  user's account is 'docs/forks.org', "Taking back a fork".
   Every list names the original even where an overrider is drawn in its
   place ("It round-trips to the original on save" in
   'docs/sharing-model.org'). Under a parent the user does not own,
   'delete' on the drawn overrider now deletes it and leaves the original
   in the list: the save forks nothing, and the rerender draws the
-  original there again ('deleted_overrider_keeps_its_original' in
+  original there again ('deleted_mirror_keeps_its_original', then '..._overrider_...', in
   'server/from_text/local_fieldintent_collection/predicates.rs', asked
   by 'content_members' in 'traverse.rs', files of Terry's). Before, a
   deletion dropped the original from the list as a removal does, so in

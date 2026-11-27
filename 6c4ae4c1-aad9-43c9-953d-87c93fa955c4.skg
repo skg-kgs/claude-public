@@ -1,14 +1,16 @@
-title: Each relation is a list in the follower's own file.
+title: the forker's file holds it all
 pid: 6c4ae4c1-aad9-43c9-953d-87c93fa955c4
 body: |2-
-  'subscribesTo', 'overrides' and 'hidesFromSubs' are ID lists in the
-  subscriber's '.skg' file, beside 'contains', each record with its
-  relRepo. The author's files never learn of them. Nothing else is
-  recorded: not when the fork happened, not what N's title or body were
-  then, nothing of N's grandchildren.
-  - subscribes: N's children that C neither contains nor hides are shown under C as unintegrated.
-  - overrides: wherever N would appear as content, C is shown instead; one level deep, and only the overrides of one owner per tree: its root's author, or, in every tree of a view switched to another perspective, that owner's. A fresh view of N itself shows N raw.
+  Each relation is a list in the forker's own file.
+  'forks' and 'hides' are ID lists in the forker's '.skg' file, beside 'contains', each
+  record with its relRepo ('subscribesTo', 'overrides' and 'hidesFromSubs' until
+  2026-11-16). The author's files never learn of them. Besides them the fork operation
+  records, once, an attribution: the original's pid, its skgrepo's name and remote's hash,
+  and the HEAD commit then, so that 'skg show-forked-original' can print what the original
+  said ('docs/forks.org', "Attribution"). Nothing of N's grandchildren is recorded.
+  - forks: N's children that C neither contains nor hides, nor keeps in another note of the
+    user's, are shown in C's forks folder as unintegrated; and C and N are mirrors, so the
+    perspective's skgrepo list decides which of them stands where N occurs as content.
   - hides: children of N that C deleted, so they do not come back as unintegrated.
-  A subscription need not come with an override: the subscribeeFolder
-  is writable, and a node placed in it becomes a subscribee with
-  nothing substituted.
+  Attaching a member of the forks folder makes C fork it ('docs/sharing-model.org', "The
+  forks folder").

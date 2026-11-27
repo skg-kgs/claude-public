@@ -1,16 +1,25 @@
-title: 'Following: how one graph follows another through subscriptions, forks, overrides and hides, and what a subscriber is shown of what changed; and where to start reading it.'
+title: following
 pid: 9de8dfe7-44b0-4154-b24d-2152728373d9
 body: |2-
-  How one graph follows another today, as of 2026-11-15. The code is
-  the authority; this says what it cannot say cheaply. The user's
-  walkthroughs are 'docs/forks.org' and 'docs/sharing-model.org'.
-  What is drawn where was read from 'server/refresh/'. Only the
-  substitution under a foreign root and of a root itself, from each of
-  three perspectives, has been seen in a running view (2026-11-14, in
-  both clients, on the fixture of 'tests/integration/overrides-followed'),
-  and the taking back of a fork under another's note (2026-11-15, on a
-  scratch server); the rest of this map has not, but where a note below says what a
-  running view drew.
+  How one graph follows another: forks, mirrors and hides, and what a forker is shown of
+  what changed. Start with 'docs/forks.org' (the user's walkthrough), 'docs/mirrors.org'
+  (substitution and perspectives; its last section, "Principal implementation references",
+  maps the code) and 'docs/sharing-model.org'. The code is the authority; the notes below
+  say what it cannot say cheaply.
+  Since the every-mirror plans of 2026-11-16 ('TODO/every-mirror/') one relation, 'forks',
+  replaced 'subscribesTo' and 'overrides': a fork's forkee shows, in the forks folder, the
+  content the forker has not integrated, and a fork and its original are mirrors, either of
+  which may stand in the other's place; a perspective is a skgrepo (or the root homes), not
+  an author. Forks that follow their original's text are half-built ('TODO/forks-follow-text/',
+  2026-11-26). Most notes below were written 2026-11-12 to 15, before that change; on
+  2026-11-27 their titles and names were corrected, and their bodies kept. Read their old
+  words so: subscriber, subscribee → forker, forkee; subscribee folder → forks folder
+  ("Its mirrors are these."); overrider → a fork shown in its original's place; "whose
+  overrides a view follows", "the root authors'" → its perspective, "the root homes".
+  What was seen in a running view, not only read from 'server/refresh/': the substitution
+  under a foreign root and of a root itself, from three perspectives (2026-11-14, in both
+  clients, on a fixture now 'tests/integration/perspective'), and the taking back of a fork
+  under another's note (2026-11-15, on a scratch server).
 contains:
 - 7a983622-e1be-4ecf-ae55-0069ac90f516
 - 6c4ae4c1-aad9-43c9-953d-87c93fa955c4

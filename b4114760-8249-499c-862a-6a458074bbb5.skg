@@ -1,6 +1,8 @@
-title: A save says what it hides and stops hiding, and why a child that left a subscriber hid nothing. Since 2026-11-14.
+title: the hide report
 pid: b4114760-8249-499c-862a-6a458074bbb5
 body: |2-
+  A save says what it hides and stops hiding, and why a child that left a forker hid nothing;
+  since 2026-11-14.
   No edit shows a hide: the server infers it from what left a
   subscriber. So a gesture that hid nothing looked like one that worked,
   as Top found twice on 2026-11-14. Now the save's answer carries one
