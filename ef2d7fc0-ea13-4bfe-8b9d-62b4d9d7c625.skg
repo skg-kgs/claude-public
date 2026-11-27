@@ -1,12 +1,8 @@
-title: tests, and how to run them safely
+title: interpretation's tests
 pid: ef2d7fc0-ea13-4bfe-8b9d-62b4d9d7c625
 body: |2-
-  Rust tests are built as five binaries, 'tests/grouped_*.rs' (Cargo.toml says
-  'autotests = false'); each 'tests/X.rs' is a module of one of them, and
-  'tests/unit/X.rs' is compiled into the server library by a '#[path]'
-  line in the module it tests.
-  Interpretation's: in 'grouped_saves', 'tests/new.rs' (its 'local_fieldintent_collection/'),
-  'merge.rs', 'strandeds.rs', 'orphan_warning.rs', 'save.rs'; in 'grouped_overrides',
+  How a test is declared and run is the tests part's. Interpretation's: in 'grouped_saves', 'tests/new.rs' (its 'local_fieldintent_collection/'),
+  'merge.rs', 'strandeds.rs', 'orphan_warning.rs', 'save.rs'; in 'grouped_forks' (named 'grouped_overrides' until 2026-11-16),
   'idempotence.rs', 'partner_folder_matrix.rs', 'restricted_suppression.rs'; unit tests
   'tests/unit/save_leveling.rs', 'weave.rs', 'strandeds.rs'.
   From the repo root: 'bash/nextest.sh --test grouped_saves' and 'bash/nextest.sh --lib'

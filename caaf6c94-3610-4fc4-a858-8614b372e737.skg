@@ -1,6 +1,7 @@
-title: Some facts exist only while the viewforest is live.
+title: facts the flat plan loses
 pid: caaf6c94-3610-4fc4-a858-8614b372e737
 body: |2-
+  Some facts exist only while the viewforest is live.
   A node's ancestors in the view are lost once the plan is flat instructions, so
   anything that needs them (the skgrepo a fork's clone goes into) is computed in the
   spine, not later.

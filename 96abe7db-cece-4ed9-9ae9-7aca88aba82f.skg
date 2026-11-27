@@ -1,4 +1,4 @@
-title: which code is interpretation, and where its neighbours begin
+title: interpretation's code, and where its neighbours begin
 pid: 96abe7db-cece-4ed9-9ae9-7aca88aba82f
 body: |2-
   Interpretation's: 'server/from_text/local_fieldintent_collection/' (but 'validate_text_claims.rs',
@@ -6,10 +6,10 @@ body: |2-
   (but its two restricted-section refusals), 'server/from_text/weave.rs',
   'server/from_text/strandeds.rs', 'server/types/save.rs', 'server/nodeMerge/nodeMergeInstructionTriple.rs',
   'server/delete_references_to_absent_node.rs' (a repair request that builds instructions
-  without the save path), and 'apply_delete_propagation_cleanup' in 'server/save.rs'.
+  without the save path), and 'apply_delete_propagation_cleanup' in 'server/save/delete_propagation.rs'.
   [[id:375b7362-f8d6-4c5c-bf53-e9644891f883][Val]] (validation) runs up to 'errors_for_writeProtected_occurrences' and
   keeps checking the partial plan afterwards. [[id:d2541653-2df0-4b97-ba7b-3297558f12bc][Jesus]] (saving: disk and the in-memory stores)
   begins at 'server/save.rs:prepare_save_under_mutation_gate', which takes interpretation's instructions,
   nodeMerge pairs and skgrepo moves. Forks ('server/from_text/fork.rs') are
-  [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (subscriptions, forks, overrides, hides)'s; which stranded relationships
+  [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (following: forks, mirrors, hides)'s; which stranded relationships
   would leak is [[id:9327f310-8082-4e42-91b4-f116ccac24ce][Praveen]] (privacy)'s decision, applied in interpretation's 'strandeds.rs'.

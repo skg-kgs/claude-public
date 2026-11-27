@@ -1,10 +1,12 @@
-title: Interpretation turns a saved buffer that validation accepted into a plan of changes, and where to start reading it.
+title: interpretation
 pid: 6eb98089-7241-43af-a445-81f6573ea692
 body: |2-
-  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
   Interpretation turns a saved buffer that validation accepted into a SavePlan
   ('server/types/save.rs'): node instructions, nodeMerge pairs, skgrepo moves and
   fork specs. Like validation it has no module border; the two are interleaved.
+  Written at commit 4c475f48 (2026-11-15); its paths and names were
+  checked against 88e13832 on 2026-11-27 and corrected where they had
+  moved. 'git log 88e13832..HEAD -- PATH' shows what may have changed since.
 contains:
 - 96abe7db-cece-4ed9-9ae9-7aca88aba82f
 - 59b96a6e-9d71-40c6-9857-52bd2bd85444

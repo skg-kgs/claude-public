@@ -1,6 +1,7 @@
-title: nodeMerges come last, and delete cleanup runs twice.
+title: merges last, delete cleanup twice
 pid: 24455a51-f76a-4384-9dbf-84920a034817
 body: |2-
+  nodeMerges come last, and delete cleanup runs twice.
   The plan carries merge pairs; the merge instructions are built later from the graph
   the other instructions produce, inside the saving step. 'apply_delete_propagation_cleanup'
   runs in the handler and again in 'prepare_save_under_mutation_gate'. In the handler
