@@ -1,0 +1,18 @@
+title: six small wishes from your skg notes
+pid: 345da520-f5e9-4b32-9bb8-1aa9983e47c8
+body: |2-
+  Built and reviewed on 2026-11-27. Each has a child "built on
+  2026-11-27" under your note.
+  - [[id:18d4556b-c39a-4885-8b3c-0c98abb6a9e7][TODO bug : C-c G on an alias kills the buffer]]:
+    "and close this" closes only when it went somewhere.
+  - [[id:ed788f00-3f0e-4e2f-ae7d-6e59a32ad51f][TODO changing editRequest from delete to none in metadata buffer]]:
+    the metadata editor's herald hints follow the values.
+  - [[id:b1adf3c3-be96-4525-9aea-88e10a599335][saving from a narrowed buffer]]:
+    a narrowed Emacs view saves the whole view and keeps the narrowing.
+  - [[id:e2718fc6-2b93-44a3-9654-b2bd698755ff][should be able to follow links to paths]]:
+    'C-c C-o' follows file and web links, and only those.
+  - [[id:b9687e5e-5b21-4eed-a47a-2152ef815a31][skg-show-definition]]:
+    'skg-define' ('C-c f d') goes to where the docs define a term.
+  - [[id:74be3019-6330-4616-ba6e-a5f0ed92a786][dired should offer skg-goto shortcuts]]:
+    in dired, 'C-c g RET' visits the note of the '.skg' file on the
+    line.

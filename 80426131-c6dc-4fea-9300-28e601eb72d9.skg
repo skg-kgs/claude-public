@@ -1,0 +1,36 @@
+title: the final review
+pid: 80426131-c6dc-4fea-9300-28e601eb72d9
+body: |2-
+  A final review tried it through Emacs, Neovim and the AI tool, as a
+  user would: 'TODO/flat-fork-view/6_final_review.org'. It found no
+  write that nobody had asked for. Two faults were of middle weight;
+  the other nine were mostly of words. By the evening of 2026-11-27
+  two builders had mended most of them (3118dde94, 5c2f6a405,
+  5c7df9d6c; the record is "Repairs after the final review" in
+  'TODO/flat-fork-view/progress.org'):
+  - Each refusal's advice fits the view it is shown in: a note of
+    yours that is editable, a note not yours, or a write-protected
+    occurrence such as a search hit. The advice to hide by deleting
+    under a mirror says when that save would also make your note fork
+    the mirror.
+  - Dismissing the folder (delete its headline with everything under
+    it, and save) draws 'its mirrors' with their content again in that
+    same save. 'C-c l u' draws the folder again.
+  - The structural refusals name the two folders as the clients label
+    them, and say how to undo. The stale-view report says what
+    changed. The AI tool's preview of a refused save no longer says to
+    run it again with '--yes'.
+  Still as it was, and older than the fork view: in Emacs a single
+  'C-k' on a folder's first member leaves a blank line, read as the
+  folder's body; in Neovim an untitled headline keeps a trailing
+  space.
+  Still open: an undo past a redraw leaves the view refused until you
+  redo or reopen it. The message says so now. Whether such an undo
+  should be stopped is asked under
+  [[id:95881765-daf8-4a28-8407-54399f48078d][WAITING after an undo past a redraw, saves are refused]].
+  For a first user, after these repairs:
+  - To dismiss the folder, delete its headline with everything under
+    it, and save.
+  - Hiding through a mirror your note does not fork makes your note
+    fork that mirror, and the message says so.
+  - Do not undo past 'C-c l u'. If you did, redo, or reopen the view.

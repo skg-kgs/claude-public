@@ -1,0 +1,22 @@
+title: built, 2026-11-27
+pid: 8ce59c13-d390-4742-862a-a08f9a148655
+body: |2-
+  Commit f73fcb9db on main, not pushed; every suite passed.
+  What was found: the literal search had been a bag of words, and had
+  read quote characters as text. So "love and happiness" gave the
+  same hits quoted and unquoted, "happiness and love" among them.
+  What was built: a default search whose whole text is one pair of
+  double quotes is searched once, as a phrase: the words next to each
+  other, in order. Case and punctuation are handled as the literal
+  search handles them, no character is syntax, and there is no
+  pattern pass. The long-title rule still applies. Text quoted only
+  in part is searched as before.
+  - "love and happiness", quoted, finds "Love and Happiness", "on
+    love, and happiness" and "the love and happiness diet". Unquoted
+    it finds those, and also "happiness and love" and "love".
+  - "C++ tips", quoted, finds only that. Unquoted it also finds "a
+    C++ tip".
+  - The index splits words at an apostrophe, so "Jeff's notes",
+    quoted, also finds "jeff s notes".
+  To get it: rebuild and restart your server, then reload Emacs and
+  Neovim.

@@ -1,0 +1,12 @@
+title: WAITING should an excluded word count toward long titles?
+pid: ef97bce6-9e20-4a71-825d-e3ec40174ba3
+body: |2-
+  In the default search a word excluded with a minus or NOT has
+  counted as a word searched for. So 'heron -grey' counts 2, and a
+  title is left out only from 10 words, not from 9, though no title
+  kept holds 'grey'. You asked to leave operators such as AND out of
+  the count, and said nothing of an excluded word.
+  I would not count it: it adds no word to any title the search
+  keeps. If you say nothing, it would stay as it is. It is written
+  in 'TODO/problems.org', "An excluded pattern counts as a searched
+  word".

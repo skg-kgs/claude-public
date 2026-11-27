@@ -8,7 +8,8 @@ body: |2-
   review found three ways it could have lost or leaked text; the
   second found nine smaller defects. The plan was corrected after
   each.
-  Slices 1 to 4 began on 2026-11-26. By the plan they change
+  Slices 1 to 4 landed on main on 2026-11-26 (1907eeb2c to
+  8e07182df), and the run stopped there. By the plan they changed
   nothing for a file that does not list 'follows', but for one
   thing: a save that would give a note the placeholder's exact
   words as its title would be refused. Slice 5, where new forks

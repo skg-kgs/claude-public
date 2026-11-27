@@ -1,0 +1,6 @@
+title: '? Should an excluded word count toward long titles?'
+pid: 5d270b31-4266-48ba-8c4b-15b4d999157c
+body: |2-
+  One design choice left open by the default search; the default
+  would leave it as it is:
+  [[id:ef97bce6-9e20-4a71-825d-e3ec40174ba3][WAITING should an excluded word count toward long titles?]]

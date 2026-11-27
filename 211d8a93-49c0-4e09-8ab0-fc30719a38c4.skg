@@ -1,0 +1,7 @@
+title: '! Built since 2026-11-26; rebuild to use it'
+pid: 211d8a93-49c0-4e09-8ab0-fc30719a38c4
+body: |2-
+  Rebuild and restart your server first, then reload Emacs and
+  Neovim. What was built, one child a topic, each pointing to where
+  it is told:
+  [[id:763ee756-cb6d-403e-b00d-59c9feff4569][built since 2026-11-26]]

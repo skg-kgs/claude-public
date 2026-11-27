@@ -1,0 +1,11 @@
+title: rough edges you may meet
+pid: ae59daa9-2865-45e4-83aa-127cf8999c15
+body: |2-
+  - A note rooted twice in one buffer draws two forks folders. It is
+    older than the fork view, and only a buffer made by hand reaches
+    it.
+  - In Emacs a single 'C-k' on a folder's first member leaves a blank
+    line, which is read as the folder's body, so the save is refused
+    naming the folder. 'C-k C-k' takes the whole line.
+  - The AI tool's linkstack file in its old form, one night old, is
+    not read; its refusal says to edit or delete the file.

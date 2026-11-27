@@ -1,0 +1,6 @@
+title: '? After an undo past a redraw, saves are refused'
+pid: 8f56a288-3d4d-40f2-bf0e-b23265ae5bda
+body: |2-
+  Your decision on a mark removed by hand was built today, and it
+  raised one question; the default would leave it as it is:
+  [[id:95881765-daf8-4a28-8407-54399f48078d][WAITING after an undo past a redraw, saves are refused]]

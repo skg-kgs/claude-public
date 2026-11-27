@@ -5,6 +5,7 @@ body: |2-
   actions required for a typical search, and to speed up search.
   If we count words each time on the fly the search will be slower than optimal.
 contains:
+- 70a1d6f5-b434-440a-97f1-467f6e517324
 - 3b623b47-ebf2-4195-9dbd-a0d7df719a6a
 forks:
 - afef3cfb-5371-47bb-a8fa-cd352316b479

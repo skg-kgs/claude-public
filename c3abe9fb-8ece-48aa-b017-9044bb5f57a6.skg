@@ -1,0 +1,9 @@
+title: mended after the morning's reviews
+pid: c3abe9fb-8ece-48aa-b017-9044bb5f57a6
+body: |2-
+  - The linkstack buffer's save ('C-c v s') refuses a relation the
+    paste cannot print, and names a tree that will not paste
+    (6599cc24a).
+  - A search hit is ranked by its note's best match, not its first.
+    Before, a note found through an alias could rank too low
+    (4aca43bf4).

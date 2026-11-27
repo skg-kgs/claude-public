@@ -1,0 +1,6 @@
+title: 'the herald split: foreign over total'
+pid: 212595f9-ebbd-48a2-ad1e-467d32ae8559
+body: |2-
+  Built 2026-11-27 (b591440ea): the count before C counts foreign
+  containers over all, and the dot is gone. Told under
+  [[id:d8854916-8193-4014-8fea-ef5af6c59917][SETTLED the number on top counts foreign containers]].

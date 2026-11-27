@@ -9,3 +9,5 @@ body: |2-
     path = "../../skg-system"
   Then restart your server, or run 'skg-rebuild-session-lifetime-stores'.
   Still absent when checked on 2026-11-24.
+contains:
+- 9fffeed9-507c-4258-856f-d933b752c342

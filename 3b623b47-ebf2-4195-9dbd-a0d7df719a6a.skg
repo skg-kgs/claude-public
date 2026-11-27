@@ -1,8 +1,6 @@
-title: Understood; being built
+title: Understood
 pid: 3b623b47-ebf2-4195-9dbd-a0d7df719a6a
 body: |2-
   I read it so: the index would store how many words each title and
   each alias has, so that leaving out long titles would cost nothing
   at search time and no word would be counted while searching.
-  A builder was started on it on 2026-11-27, together with your
-  quotation marks for a pure literal search.

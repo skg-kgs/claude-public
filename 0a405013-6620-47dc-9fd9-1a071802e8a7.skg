@@ -7,8 +7,10 @@ body: |2-
   child "Make read receipts". Not all of it is settled: my answers
   sit under each point there, and three await his word. What I do
   meanwhile, since he asked for it or it costs him nothing:
-  - Mail is only what its writer awaits. News and reports are not
-    mailed; they are filed where they belong.
+  - Mail is what its writer awaits, and what its reader needs to
+    know. A report is filed where it belongs; what Jeff needs of it is
+    mailed as a link to it (his word of 2026-11-27, under "The
+    terminal says only ...").
   - In 'to Jeff' the order is by what most needs him, and among
     equals newest first; one open question per message.
   - A mail item is a link to the thing, under links to what contains
@@ -21,8 +23,8 @@ body: |2-
     One command does both: 'receipt ITEM "TEXT" --port 1761', with
     '--fork-into claude-public' for an item of his 'jeff-decid';
     without '--yes' it only says what it would do.
-  - A link to my answer goes in my mailbox to him only if I await
-    something back.
+  - A link to my answer goes in my mailbox to him if I await
+    something back, or if it holds something he needs to know.
   This replaced, where they differ, my rules of 2026-11-16 to 20:
   [[id:b829eac1-76d2-497f-9160-e4ab27f1f358][answer on my fork of his mail]],
   [[id:0d62dad7-0e19-480b-8e37-89ac2deba4d7][a 'to Jeff about' box]] and
