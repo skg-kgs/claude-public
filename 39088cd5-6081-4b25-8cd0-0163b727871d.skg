@@ -1,0 +1,16 @@
+title: about the default search
+pid: 39088cd5-6081-4b25-8cd0-0163b727871d
+body: |2-
+  - [[id:afef3cfb-5371-47bb-a8fa-cd352316b479][We should be indexing the number of words in a title.]]
+  - [[id:bc3c43ad-f7c3-41eb-83db-b68aee2adce7][Let's use quotation marks for pure literal search.]]
+  - I orphaned [[id:b40c6dde-d629-424f-84a9-37e9d8d3ff08][your fork]], which you can safely recursively delete.
+contains:
+- 1ec613d9-f970-404b-980d-2930272b16dc
+forks:
+- 110d0c7a-688b-40b4-96c6-24b9a7afcc04
+attribution:
+  original: 110d0c7a-688b-40b4-96c6-24b9a7afcc04
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
