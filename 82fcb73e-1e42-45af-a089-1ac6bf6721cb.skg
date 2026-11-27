@@ -1,0 +1,13 @@
+title: TODO changing editRequest from delete to none in metadata buffer
+pid: 82fcb73e-1e42-45af-a089-1ac6bf6721cb
+body: |2-
+  works, but leaves a red DELETE herald in the metadata buffer.
+contains:
+- d2c8c9fc-03c4-4f56-bdda-047798d2ad93
+forks:
+- ed788f00-3f0e-4e2f-ae7d-6e59a32ad51f
+attribution:
+  original: ed788f00-3f0e-4e2f-ae7d-6e59a32ad51f
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

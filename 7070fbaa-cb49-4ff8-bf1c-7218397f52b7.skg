@@ -1,0 +1,13 @@
+title: built on 2026-11-27
+pid: 7070fbaa-cb49-4ff8-bf1c-7218397f52b7
+body: |2-
+  C-c G RET, C-c G i, C-c G m and C-c G M now close the buffer
+  only if the goto sent a request, in Emacs and Neovim (commit
+  99d5f177a). On an alias line the message is "No ID found on
+  this line" and the buffer stays. If the buffer has unsaved
+  edits, it asks "This view has unsaved edits. Close it anyway?";
+  on no, the buffer stays and the new view still opens. A blank ID
+  at C-c G i sends nothing. Left as it was: 'skg-goto' on a line
+  with no ID at the very start of a buffer raises a
+  beginning-of-buffer error.
+  To get it: 'skg-reload' in Emacs; the server did not change.

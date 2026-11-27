@@ -1,4 +1,4 @@
-title: which code is drawing, and where its neighbours begin
+title: drawing's code, and where its neighbours begin
 pid: df60c797-bd12-4bac-a137-e15a4fbb5e90
 body: |2-
   Drawing's own: 'server/refresh/' (but 'refresh/diff_view.rs'), 'server/rerender_pass.rs',
@@ -8,8 +8,8 @@ body: |2-
   and the handlers 'single_root_view.rs', 'rerender_views.rs', 'rerender_all_views.rs', 'herald_rules.rs'.
   [[id:d2541653-2df0-4b97-ba7b-3297558f12bc][Jesus]] (saving) hands drawing the swapped-in graph at 'update_views_after_save'.
   [[id:193e5740-ecd9-45df-ac13-e1b0b17ceecc][Vic]] (version control and the diff view) owns 'server/graph_straddle/' and
-  'server/diff_view/', whose 'buffer_rerender.rs' calls the refresh. The override rules of
-  [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (subscriptions, forks, overrides, hides) shape 'refresh/id_rule.rs' and the
-  substitution steps of 'refresh/visit.rs'. [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Elle]] (the Emacs client) shows what drawing
+  'server/diff_view/', whose 'buffer_rerender.rs' calls the refresh. The fork rules of
+  [[id:deb5f0e5-6abe-436e-85bd-d9e7d0d41238][Sue]] (following: forks, mirrors, hides) shape 'refresh/id_rule.rs' and the
+  mirror substitution of 'refresh/substitution.rs' (in 'refresh/visit.rs' until 2026-11-16). [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Cleo]] (the Emacs client) shows what drawing
   sends: the text, the redraw delta and the herald facts are the contract, the client's
   overlays and buffer handling are the client's. What a restricted viewnode may show is [[id:9327f310-8082-4e42-91b4-f116ccac24ce][Praveen]] (privacy)'s.

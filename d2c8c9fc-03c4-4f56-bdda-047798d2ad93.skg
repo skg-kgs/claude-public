@@ -1,0 +1,8 @@
+title: built on 2026-11-27
+pid: d2c8c9fc-03c4-4f56-bdda-047798d2ad93
+body: |2-
+  In the metadata editor (C-c v m), the herald hints are now
+  redrawn after every change to the text, in Emacs and Neovim
+  (commit 85a602866). Cycling editRequest from delete to none
+  removes the red DELETE hint.
+  To get it: 'skg-reload' in Emacs; the server did not change.

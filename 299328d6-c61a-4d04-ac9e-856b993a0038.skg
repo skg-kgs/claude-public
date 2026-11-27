@@ -1,0 +1,14 @@
+title: 'TODO bug : C-c G on an alias kills the buffer'
+pid: 299328d6-c61a-4d04-ac9e-856b993a0038
+body: |2-
+  intending to replace it, but can't replace it.
+  There are likely other viewnode kinds for which this happens.
+contains:
+- 7070fbaa-cb49-4ff8-bf1c-7218397f52b7
+forks:
+- 18d4556b-c39a-4885-8b3c-0c98abb6a9e7
+attribution:
+  original: 18d4556b-c39a-4885-8b3c-0c98abb6a9e7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

@@ -1,12 +1,15 @@
-title: Drawing decides what a view's buffer says and writes it as text for a client to show; and where to start reading it.
+title: drawing
 pid: b8664782-5d90-47f0-8485-32548fb34ca7
 body: |2-
-  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
+  Drawing decides what a view's buffer says and writes it as text for a client to show.
   Every buffer the server sends is drawn by one operation, the refresh
   ('refresh_viewforest'): it corrects a parsed buffer against the graph in
   place and reports nothing, and its caller renders the result as text. A fresh
   view, each rerender after a save or request, search results and the diff
-  view's buffers are all refreshes. 'server/to_org/' holds no code, only an editor backup.
+  view's buffers are all refreshes. 'server/to_org/' holds no code, only editor backups.
+  Written at commit 4c475f48 (2026-11-15); its paths and names were
+  checked against 88e13832 on 2026-11-27 and corrected where they had
+  moved. 'git log 88e13832..HEAD -- PATH' shows what may have changed since.
 contains:
 - df60c797-bd12-4bac-a137-e15a4fbb5e90
 - a87a2014-1ed3-4e44-8264-4aff9cddcd0f
