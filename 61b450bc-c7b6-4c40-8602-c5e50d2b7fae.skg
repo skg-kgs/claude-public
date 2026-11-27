@@ -1,4 +1,4 @@
-title: read these first
+title: 'validation: read these first'
 pid: 61b450bc-c7b6-4c40-8602-c5e50d2b7fae
 body: |2-
   'server/from_text.rs:buffer_to_validated_saveplan_with_fork_skgrepos_in_graph' (the spine; its doc comment lists the stages)
@@ -6,4 +6,4 @@ body: |2-
   'server/from_text/buffer_to_viewnodes/validate_tree.rs:find_buffer_errors_for_saving_in_graph'
   'server/from_text/write_protected_edits.rs:errors_for_writeProtected_occurrences'
   'server/from_text/validate.rs:validate_and_filter_foreign_instructions'
-  'server/dbs/in_rust_graph/override_invariants.rs:validate_affected_override_invariants'
+  'server/dbs/in_rust_graph/fork_rules.rs:validate_fork_rules_of_affected_notes' (what an owned note may not fork, contain or hide; 'override_invariants.rs' until the every-mirror plans of 2026-11-16)

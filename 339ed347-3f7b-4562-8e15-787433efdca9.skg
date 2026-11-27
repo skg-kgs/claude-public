@@ -1,7 +1,8 @@
-title: Validation does not end where the plan begins.
+title: validation past the plan
 pid: 339ed347-3f7b-4562-8e15-787433efdca9
 body: |2-
+  Validation does not end where the plan begins.
   After the plan exists, 'server/serve/handlers/save_buffer.rs:update_from_and_rerender_buffer_with_approvals'
   refuses stale writes, and 'server/dbs/in_rust_graph/prepared_update.rs:prepare_graph_update'
-  checks identity and override invariants on the simulated post-save graph. So
+  checks identity and the fork rules on the simulated post-save graph. So
   fork clones must already be among the instructions, or that check cannot see them.
