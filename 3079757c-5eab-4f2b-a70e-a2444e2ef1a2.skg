@@ -1,6 +1,8 @@
-title: No page says how to see someone else's notes on the first day, though 'docs/README.org' links Jeff's public notes.
+title: no first view of another's notes
 pid: 3079757c-5eab-4f2b-a70e-a2444e2ef1a2
 body: |2-
+  No page says how to see someone else's notes on the first day, though 'docs/README.org'
+  links Jeff's public notes.
   The pieces are on three pages: notes are shared as git repositories
   ('data-model_friendly.org'); another's skgrepo is a config entry
   with 'foreign = true' ('setup.org'); a changed config needs

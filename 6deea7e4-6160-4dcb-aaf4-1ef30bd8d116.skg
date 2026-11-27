@@ -1,0 +1,17 @@
+title: '? Narrowed saves had been dropping children'
+pid: 6deea7e4-6160-4dcb-aaf4-1ef30bd8d116
+body: |2-
+  A save from a view narrowed from its root, leaving later children
+  outside the narrowing, removed those children from their parent;
+  they were not deleted, only dropped from that parent. Emacs mends
+  this since commit 366026b6c, after 'M-x load-file
+  elisp/skg-reload.el' and then 'M-x skg-reload'. If you have saved
+  while narrowed before, notes may have lost children that way; the
+  git history of your skgrepos would show it as removed 'contains'
+  lines. Would you want an agent to search that history for such
+  losses? It would only read, and nothing is searched without your word.
+  Six small wishes from your skg notes were built tonight, each recorded under its note: [[id:18d4556b-c39a-4885-8b3c-0c98abb6a9e7][TODO bug : C-c G on an alias kills the buffer]], [[id:ed788f00-3f0e-4e2f-ae7d-6e59a32ad51f][TODO changing editRequest from delete to none in metadata buffer]], [[id:b1adf3c3-be96-4525-9aea-88e10a599335][saving from a narrowed buffer]], [[id:e2718fc6-2b93-44a3-9654-b2bd698755ff][should be able to follow links to paths]], [[id:b9687e5e-5b21-4eed-a47a-2152ef815a31][skg-show-definition]], [[id:74be3019-6330-4616-ba6e-a5f0ed92a786][dired should offer skg-goto shortcuts]].
+  The triage judged about 170 of your wishes (43 already built, 29
+  obsolete, 9 dominated, about 37 good but not small, 48 unclear);
+  it is kept in TODO/wishes-triage/triage.org in the code repo, for
+  when you want to tidy those notes.

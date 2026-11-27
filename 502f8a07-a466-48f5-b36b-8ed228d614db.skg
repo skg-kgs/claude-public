@@ -1,6 +1,8 @@
-title: Most of setup's "start the Skg server" is for someone who has run it before, and its paths are written from two different folders.
+title: setup's server section
 pid: 502f8a07-a466-48f5-b36b-8ed228d614db
 body: |2-
+  Most of setup's "start the Skg server" is for someone who has run it before, and its paths
+  are written from two different folders.
   Misspelled config keys and an old spelling of one, an environment
   variable "that used to select release" and is gone, the compiled
   elisp's Emacs version and the native-compilation cache: history and

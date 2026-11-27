@@ -1,6 +1,8 @@
-title: Setup's first step, building the Docker container, sends the reader to 'bash/docker.sh', which is not in the repository.
+title: the missing docker.sh
 pid: 0126cbac-d8a3-40be-ac7c-8868412858be
 body: |2-
+  Setup's first step, building the Docker container, sends the reader to 'bash/docker.sh',
+  which is not in the repository.
   'setup.org' says "See the image and mounts documented in
   ../bash/docker.sh" to build and to start the container, and
   'usage.org' says the same; 'bash/' has no such file. 'nvim/README.org'

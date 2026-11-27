@@ -1,6 +1,8 @@
-title: A stranger browsing 'docs/' would find the retired pages; 'orphaned/' and 'usage.org' would mislead, the two '-old' pages would not.
+title: the retired pages
 pid: cfe2b61e-4c1b-42cf-b2b4-050079cd2955
 body: |2-
+  A stranger browsing 'docs/' would find the retired pages; 'orphaned/' and 'usage.org' would
+  mislead, the two '-old' pages would not.
   Tay asked whether a stranger would find 'docs/orphaned/'. Yes: it
   and the two '-old' pages are in Git, so on any listing of the
   folder. 'README-old.org' calls itself "an early, flabby

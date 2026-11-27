@@ -1,0 +1,10 @@
+title: built on 2026-11-27
+pid: 7b619aba-86e1-4975-bbf8-75092f556745
+body: |2-
+  'skg-define' now exists in Emacs and Neovim (commit 9d3db5d8d):
+  C-c f d in Emacs, <localleader>fd or :SkgDefine in Neovim. It
+  asks "Define: ", completing over about 600 terms (glossary
+  headline names, glossary bold terms, and COMMANDS keys and
+  commands), then opens the doc at that term's line. Left out:
+  section titles such as "text search", and the Rust types.
+  To get it: 'skg-reload' in Emacs; the server did not change.

@@ -1,6 +1,8 @@
-title: After setup, "Now you can use it" sends the reader to a reference that opens on refused saves, and no page says how to make a first note.
+title: no first note
 pid: 30dc2820-88fc-4a96-9999-62421f653332
 body: |2-
+  After setup, "Now you can use it" sends the reader to a reference that opens on refused
+  saves, and no page says how to make a first note.
   'COMMANDS.org' spends its first ninety lines on conflicts between
   views, baselines, recovering a refused save, Hoist, overPrivateText
   telescopes and "skgsave-committed": none of it met before. That a

@@ -1,6 +1,8 @@
-title: '''docs/README.org'' opens with a plea for an algebra, a meditation and "Skg is only currently useable with the help of AI", and says what skg is only at its 33rd line.'
+title: the README's opening
 pid: 3e3a84c1-48b0-40b4-8bd3-96779a29f063
 body: |2-
+  'docs/README.org' opens with a plea for an algebra, a meditation and "Skg is only currently
+  useable with the help of AI", and says what skg is only at its 33rd line.
   The fourth heading tells the reader, who has no AI, to "Just ask for
   this", above questions it does not answer ("How do I make a node?",
   "Save?", "Fork?"). A reader who takes it at its word stops here;

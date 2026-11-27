@@ -1,6 +1,8 @@
-title: Setup starts the server before the reader has a config, and the config it defaults to is Jeff's, which the repository does not hold.
+title: server before config
 pid: e0d95c9b-2f22-47de-8d75-ecf64b16b897
 body: |2-
+  Setup starts the server before the reader has a config, and the config it defaults to is
+  Jeff's, which the repository does not hold.
   "start the Skg server" comes before "set up your data folder", and
   without an argument the script uses 'data/jeff/skgconfig.toml';
   'data/jeff/' is Jeff's own data and is not in the repository, and the

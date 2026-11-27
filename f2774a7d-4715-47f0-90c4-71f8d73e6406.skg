@@ -1,6 +1,10 @@
-title: On forking a friend's note, 'sharing-model.org' says your overrides are those of skgrepos "under your owned folder", which 'setup.org' and 'telescopes.org' say no longer exists.
+title: sharing-model's "owned folder", fixed
 pid: f2774a7d-4715-47f0-90c4-71f8d73e6406
 body: |2-
+  Fixed by 2026-11-27: 'sharing-model.org' no longer says "owned folder", and was rewritten
+  for forks and mirrors. On 2026-11-15, on forking a friend's note, it said your overrides
+  were those of skgrepos "under your owned folder", which 'setup.org' and 'telescopes.org'
+  said no longer existed.
   'setup.org': every skgrepo is yours unless its entry says
   'foreign = true', and a config with 'owned_folder' is migrated.
   'telescopes.org': "no folder name is special". The reader cannot

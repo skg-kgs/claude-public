@@ -1,0 +1,11 @@
+title: dired should offer skg-goto shortcuts
+pid: 97defe44-702c-483f-a6d8-02dde7347885
+contains:
+- cc45f059-753a-4b99-b394-d6944f857eac
+forks:
+- 74be3019-6330-4616-ba6e-a5f0ed92a786
+attribution:
+  original: 74be3019-6330-4616-ba6e-a5f0ed92a786
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

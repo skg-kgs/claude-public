@@ -1,6 +1,8 @@
-title: No page in 'docs/' says how to start the Neovim client, and 'docs/README.org' links only the Emacs command list.
+title: the Neovim client's setup
 pid: bb6abc7e-617c-4968-a233-c8cdf91c5c80
 body: |2-
+  No page in 'docs/' says how to start the Neovim client, and 'docs/README.org' links only
+  the Emacs command list.
   'setup.org' names Neovim once, for a warnings buffer. Its setup,
   two lines, is in 'nvim/README.org'; 'COMMANDS-nvim.org' is reached
   from 'docs/README.org' only through the glossary or the protocol.

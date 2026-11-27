@@ -1,6 +1,8 @@
-title: The pitch page twice promises something "below" that is not on it, and the gentlest pages are reached only through 'README-old.org', which nothing links.
+title: the pitch page, and the unlinked essays
 pid: 700be5f2-07a5-4fd1-989d-d984cebe126f
 body: |2-
+  The pitch page twice promises something "below" that is not on it, and the gentlest pages
+  are reached only through 'README-old.org', which nothing links.
   'this-is-awesome.org' says how skg allows reshaping another's data
   "is described below", and "See 'the data model' below"; neither is
   on the page, which seems cut from a longer one. 'vocabulary.org'

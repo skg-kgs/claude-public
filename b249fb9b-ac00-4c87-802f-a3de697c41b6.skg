@@ -1,6 +1,8 @@
-title: A stranger who starts at 'docs/README.org' with no AI stops first at its opening, and for good at setup's first step, which names a file that is not there.
+title: where a stranger stops
 pid: b249fb9b-ac00-4c87-802f-a3de697c41b6
 body: |2-
+  A stranger who starts at 'docs/README.org' with no AI stops first at its opening, and for
+  good at setup's first step, which names a file that is not there.
   Read on 2026-11-15 at commit f50eb4e0, as someone who has heard skg
   is worth trying, knows Emacs or Neovim and Org, and has no AI and
   nobody to ask, going from installing it to a first note, a first

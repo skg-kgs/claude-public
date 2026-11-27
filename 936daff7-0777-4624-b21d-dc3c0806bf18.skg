@@ -1,0 +1,16 @@
+title: skg-show-definition
+pid: 936daff7-0777-4624-b21d-dc3c0806bf18
+body: |2-
+  Implement a function 'skg-define' that prompts for a phrase
+  and brings them to the relevant line in
+  docs/COMMANDS.org, or glossary.org, or types/../something.rs.
+  Should cover terms like STALE from the modeline.
+contains:
+- 7b619aba-86e1-4975-bbf8-75092f556745
+forks:
+- b9687e5e-5b21-4eed-a47a-2152ef815a31
+attribution:
+  original: b9687e5e-5b21-4eed-a47a-2152ef815a31
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

@@ -1,0 +1,7 @@
+title: built on 2026-11-27
+pid: cc45f059-753a-4b99-b394-d6944f857eac
+body: |2-
+  In dired, C-c g RET now visits the note of the .skg file on the
+  line, and C-c G RET does that and also closes dired; Emacs only
+  (commit 2d24850c8). On any other file it says "Not a .skg file".
+  To get it: 'skg-reload' in Emacs; the server did not change.
