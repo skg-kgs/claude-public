@@ -1,0 +1,15 @@
+title: about [[id:455c537c-8be9-4d3a-b667-341867ac8f28][org ancestries]]
+pid: ef338dd0-8b13-4766-b828-20a6c2b9a7b8
+body: |2-
+  - [[id:e3298c18-2dcb-4e76-82c8-233ec1c654a4][Neovim should be the same.]]
+  - This [[id:48081571-4854-40ef-a8e9-e7d03111fa12][mail fork]] is now recursive garbage.
+contains:
+- 88e63add-90a1-4f5c-93be-8dc83e29e420
+forks:
+- 05f66955-17c5-4230-aea3-39c3b7703d8a
+attribution:
+  original: 05f66955-17c5-4230-aea3-39c3b7703d8a
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,14 @@
+title: re. search
+pid: 80f58d3c-7991-482e-8acd-5c3d014ad499
+body: |2-
+  - I'm aiming for a [[id:a919715c-472d-4a7a-9885-cf59322dfc6c][general pattern]].
+contains:
+- debba6f7-681a-41aa-bd13-5173298311ca
+forks:
+- 455202cb-acaa-4d9b-ae33-b6ae2f9f9007
+attribution:
+  original: 455202cb-acaa-4d9b-ae33-b6ae2f9f9007
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

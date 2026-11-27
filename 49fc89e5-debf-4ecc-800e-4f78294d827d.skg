@@ -12,7 +12,7 @@ body: |2-
     parentheses outside the quotes are operators, in both the literal
     and the pattern pass, each phrase one operand. Otherwise your own
     example would also have found titles holding the word "or", and
-    "x" -diet would have brought the diet titles back.
+    "love and happiness" -diet would have kept the diet titles.
   - A quote inside a word (5" screen) opens no phrase. Quotes that do
     not pair up, and an empty pair, are plain text. Terms whose
     operators cannot be read are searched word by word and phrase by

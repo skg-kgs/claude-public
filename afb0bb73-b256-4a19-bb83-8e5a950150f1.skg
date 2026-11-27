@@ -8,10 +8,10 @@ body: |2-
   [[id:a919715c-472d-4a7a-9885-cf59322dfc6c][a phrase, whole or part]]: "a collection of words in quotes is a
   phrase, whether it is the entire search pattern or a subset."
   So the default as changed stands, and any words in double quotes
-  would be one phrase, combined by the operators outside the quotes:
-  ("love and happiness" OR "sex and drugs") would find either phrase.
+  are one phrase, combined by the operators outside the quotes:
+  ("love and happiness" OR "sex and drugs") finds either phrase.
   The rule built that morning (f73fcb9db) read a phrase only when the
-  whole search was one pair of quotes; a builder was started the same
-  day on the general rule, to replace it. The count of the words in
+  whole search was one pair of quotes; the general rule replaced it
+  the same day (22992dfe6). The count of the words in
   each title was built that day too (1fdf1afc5); the records are
   under those notes of yours.
