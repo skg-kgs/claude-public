@@ -1,12 +1,15 @@
-title: Saving writes a plan's changes to the .skg files, which are the truth, and to the two stores that last a session; and where to start reading it.
+title: saving
 pid: 8f055435-a0b2-487a-9091-75e96d0f4958
 body: |2-
-  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
-  The .skg files are the truth. The stores that last a session are two, the
+  Saving writes a plan's changes to the .skg files, and to the two
+  stores that last a session. The .skg files are the truth. The stores that last a session are two, the
   in-Rust graph and the Tantivy search index, swapped in together as one
   RuntimeGeneration ('server/types/env.rs'); both can be rebuilt from the files.
   TypeDB is gone: only editor backups remain in 'server/dbs/typedb/', and
   'reject_retired_config_keys' refuses its old config keys.
+  Written at commit 4c475f48 (2026-11-15); its paths and names were
+  checked against 88e13832 on 2026-11-27 and corrected where they had
+  moved. 'git log 88e13832..HEAD -- PATH' shows what may have changed since.
 contains:
 - 6bef8de6-6420-4a16-b85c-4e8caf75251e
 - 052b4d7e-4ea8-42eb-bfef-11e90e5f3f6e

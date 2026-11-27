@@ -1,4 +1,4 @@
-title: read these first
+title: 'the tests: read these first'
 pid: 344eba98-f35d-4ac9-97b2-77c20158903c
 body: |2-
   'Cargo.toml' (its five '[[test]]' targets) and 'tests/grouped_unit.rs' (why five)

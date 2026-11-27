@@ -1,6 +1,7 @@
-title: Integration tests edit their fixtures in place.
+title: fixtures edited in place
 pid: 3649e82e-def4-41cd-9983-9a10b91d70ce
 body: |2-
+  Integration tests edit their fixtures in place.
   They restore them in an EXIT trap, so two runs of one directory at once clash.
   'tests/shared/herald-rules.sexp' is pinned to the server's table by a Rust test;
   regenerate it with 'cargo run --bin emit-herald-rules > tests/shared/herald-rules.sexp'.

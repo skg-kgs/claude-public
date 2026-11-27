@@ -1,6 +1,10 @@
-title: '''bash/all-tests.sh'' runs the AI reader''s suite too, as a suite of its own after the team tool tests, since dfad400d.'
+title: the AI reader's suite
 pid: fc588e4d-b3f5-4d43-8c14-a2dd81a0766e
 body: |2-
-  Its log is 'tests/results/ai-reader.log'. The reader's suite still takes port 1793 by
-  default, inside the range the specialists' servers used; moving it is a piece under
-  "changes to the skg code" in "what to do next".
+  'bash/all-tests.sh' runs the AI reader's suite too, as a suite of its own after the
+  team tool tests, since dfad400d (2026-11-15); before that it ran nowhere unasked.
+  Its log is 'tests/results/ai-reader.log'; its checks are in 'tools/skg-for-ai/tests/',
+  a module per group, since 2026-11-22. It takes port 'SKG_FOR_AI_TEST_PORT', by default
+  1793, inside the range the specialists' servers used, or in a linked worktree a port
+  derived from its path ('skg_port_for_this_checkout' in 'bash/all-tests.sh'); moving
+  1793 was a piece under "changes to the skg code" in "what to do next".

@@ -1,6 +1,7 @@
-title: The mutation gate spans the read, not just the write.
+title: the mutation gate
 pid: 121e3789-b1fe-4d85-b9cb-384fa3fc5532
 body: |2-
+  The mutation gate spans the read, not just the write.
   It is held from before the plan reads disk and graph until the swap-in, or two
   saves act on the same stale disk state; it is released before the rerender.
   Files are written first, then the graph is swapped in, then Tantivy is queued.

@@ -1,4 +1,4 @@
-title: which code is the tests, and where its neighbours begin
+title: the tests' code, and where its neighbours begin
 pid: f82c310e-d3eb-40af-a5a2-2470849672e1
 body: |2-
   The tests' own: 'tests/USAGE.md', 'tests/grouped_*.rs', 'tests/test_utils.rs', 'server/test_utils.rs',
@@ -6,5 +6,5 @@ body: |2-
   'tests/integration/test-lib.sh' and 'run-all-tests.sh', 'tests/results/', and the runners
   'bash/all-tests.sh', 'nextest.sh', 'emacs-tests.sh', 'nvim-tests.sh', 'integration-tests.sh',
   'quiet-test.sh', 'test-runner-lib.sh'. [[id:dc140cc2-c990-4cfe-b171-5b61f9896139][Mario]] (scripts, configs, servers) owns the
-  rest of 'bash/' and 'tools/emit-herald-rules.rs'; [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Elle]] (the Emacs client) owns
+  rest of 'bash/' and 'tools/emit-herald-rules.rs'; [[id:c1c373a8-06a5-4b13-9379-8e3eaed8efa3][Cleo]] (the Emacs client) owns
   what 'tests/elisp/' tests.

@@ -1,4 +1,4 @@
-title: the commands, from the repo root
+title: the test commands, from the repo root
 pid: 2984cf30-2107-47cc-b142-699aeb4742af
 body: |2-
   One Rust binary: 'bash/nextest.sh --test grouped_saves' (add a filter to narrow).
@@ -7,4 +7,8 @@ body: |2-
   Integration: 'cargo build --bin skg', then 'bash/integration-tests.sh' (it runs
   'target/debug/skg' and does not build it). Everything: 'bash/all-tests.sh', which writes
   'tests/results/ALL.org' and deletes the previous results.
-  Rust tests copy their fixtures to /tmp and start no server.
+  Rust tests copy their fixtures to /tmp and start no server, so they are safe beside
+  the running servers; so are 'bash/emacs-tests.sh' and 'bash/nvim-tests.sh', which start
+  none. 'bash/integration-tests.sh' and the AI reader's 'python3 tools/skg-for-ai/test_skg_for_ai.py'
+  run 'target/debug/skg' on ports of their own, so 'cargo build' first; the team's servers
+  run 'target/release/skg'.

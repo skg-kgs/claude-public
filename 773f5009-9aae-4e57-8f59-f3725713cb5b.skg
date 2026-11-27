@@ -1,9 +1,11 @@
-title: 'The tests: how one is declared, isolated and run, and where to start reading.'
+title: the tests
 pid: 773f5009-9aae-4e57-8f59-f3725713cb5b
 body: |2-
-  True as of commit 4c475f48 of the code repo, '/home/ubuntu/host'. 'git log 4c475f48..HEAD -- PATH' shows what may have changed since.
   This part is how a test is declared, isolated and run. What a test checks belongs to
-  the part of the code it tests.
+  the part of the code it tests, and each part's note lists its own.
+  Written at commit 4c475f48 (2026-11-15); its paths and names were
+  checked against 88e13832 on 2026-11-27 and corrected where they had
+  moved. 'git log 88e13832..HEAD -- PATH' shows what may have changed since.
 contains:
 - f82c310e-d3eb-40af-a5a2-2470849672e1
 - 344eba98-f35d-4ac9-97b2-77c20158903c

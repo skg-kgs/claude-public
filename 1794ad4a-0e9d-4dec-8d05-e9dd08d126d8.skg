@@ -1,6 +1,11 @@
 title: adding a test
 pid: 1794ad4a-0e9d-4dec-8d05-e9dd08d126d8
 body: |2-
+  Rust tests are built as five binaries, 'tests/grouped_*.rs' (unit, views, forks, saves,
+  repos; Cargo.toml says 'autotests = false', and 'tests/grouped_unit.rs' says why five).
+  Each 'tests/X.rs' is a module of one of them, and 'tests/unit/X.rs' is compiled into the
+  server library by a '#[path]' line in the module it tests ('tests/refresh/' from
+  'server/refresh/mod.rs', say).
   Rust: write 'tests/foo.rs' and add '#[path = "foo.rs"] mod foo;' to the right
   'tests/grouped_*.rs'; without that line it is never compiled. Fixtures go in
   'tests/foo/fixtures/', used through 'run_with_test_stores'. Emacs: 'tests/elisp/test-*.el'.
