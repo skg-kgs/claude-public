@@ -1,18 +1,19 @@
-title: Every place a client reuses a buffer for a fresh view must clear such a choice.
+title: reused buffers must clear them
 pid: 46be9ff9-2158-4002-97f9-75970a130e6c
 body: |2-
+  Every place a client reuses a buffer for a fresh view must clear such a choice.
   Emacs gives a fresh view a new buffer ('skg--generate-contentView-buffer' never reuses)
   except for a search run again, which reuses the search's buffer
   ('skg--display-search-results'). Neovim reuses by name, for every fresh view, in
   'buffer.open_org_buffer_from_text'. Both clear the perspective there, by its setter with
-  nils ('(skg--set-override-perspective nil nil)', 'M.set_override_perspective(buf, nil, nil)').
+  nils ('(skg--set-perspective nil nil)', 'M.set_perspective(buf, nil, nil)').
   That setter is not the one function for a fresh view's buffer this note wants: it clears
   the perspective's pair and nothing else. 'skg-diffView-buffer-kind' is set after the
   buffer opens (by the diff view's handler) and cleared nowhere; it is safe only because
   no other view reuses a "diff-view: " buffer's name. A third choice would need a third
   call at every reuse site, so one function per client that sets up a fresh view's buffer,
   clearing every such choice, is still worth building. The
-  Emacs search was missed when the overrides switch was built, and was the one bug its
-  review found (fixed in 5ee1e438): the mode line claimed the user's overrides over a
-  drawing of the root authors', and the next save would have been refused by the
+  Emacs search was missed when the perspective switch was built (2026-11-14, then a switch of
+  whose overrides a view followed), and was the one bug its review found (fixed in
+  5ee1e438): the mode line claimed the user's overrides over a drawing of the root authors', and the next save would have been refused by the
   server's tamper check. A new choice needs both sites, and any reuse added later.

@@ -1,6 +1,7 @@
-title: A key the server's messages name is written in four places, so rebinding it moves all four.
+title: rebinding a key the server names
 pid: 077ec76d-b0a0-4ff0-95a5-03cedd9d2509
 body: |2-
+  A key the server's messages name is written in four places, so rebinding it moves all four.
   The server's errors name Emacs chords ("request this one editable (C-c s e)") in its
   Rust text. Neovim rewrites each chord it knows into its own binding, by the table
   'command_names_of_emacs_chords' in 'nvim/lua/skg/messages.lua'; a chord missing there

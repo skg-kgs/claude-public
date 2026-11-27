@@ -1,6 +1,7 @@
-title: An unasked redraw records each window's point by viewnode ID with the save's measures.
+title: point across an unasked redraw
 pid: 5ab6915f-268b-4d33-8f02-54de896fffbc
 body: |2-
+  An unasked redraw records each window's point by viewnode ID with the save's measures.
   Both kinds pass through 'skg--apply-streamed-view-update', which calls
   'skg--replace-buffer-keeping-viewnode-points-and-folds' (Neovim:
   'M.replace_buffer_keeping_viewnode_points_and_folds').
@@ -15,11 +16,12 @@ body: |2-
   takes the nearest surviving headline, often a sibling, because Jeff said "nearest".
   A change of perspective makes such cases below the root, not at it. The server
   re-points a root where it stands, keeping its viewnode ID, so point on a root stays put
-  both ways. A content override is not re-pointed: switched back to the root authors',
-  the original returns with a new viewnode ID where the clone stood, so point on it moves.
+  both ways. A substituted content occurrence is not re-pointed in place: switched back to
+  the root homes, the original returns with a new viewnode ID where the clone stood, so point
+  on it moves (as of 2026-11-15; 'docs/mirrors.org', "Perspectives", says how it is drawn now).
   And since b29c20f6 (0cde1222 began it, for the containers folder alone) every folder under
   a root a perspective replaces is drawn afresh at each switch, for the node the root now
-  shows ('redraw_folders' in 'server/refresh/visit.rs'), so each folder and its members get
+  shows ('redraw_folders', now in 'server/refresh/substitution.rs'), so each folder and its members get
   new viewnode IDs; the server draws the members unfolded, and the client, finding the folder
   new, keeps that, so a folder that was collapsed comes back open. Point inside any of them
   goes to the nearest surviving headline by lines: the root, or the first surviving headline

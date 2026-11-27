@@ -1,6 +1,7 @@
-title: A collapse is written on the children, so it must be decided by the new parent.
+title: a collapse lives on the children
 pid: 88029dc2-e749-435b-b3b4-f287c1b5a36e
 body: |2-
+  A collapse is written on the children, so it must be decided by the new parent.
   The 'folded' atom means "my parent's fold hides me"; a collapsed headline carries no
   atom of its own. Copying atoms per viewnode therefore lost a collapse when its children
   left (deleted, or moved), and a child moved under an open headline collapsed it. So a

@@ -1,6 +1,7 @@
-title: Windows can be tested in batch Emacs.
+title: windows in batch Emacs
 pid: 910288a6-43ae-4bc2-a2aa-c27548ed2ace
 body: |2-
+  Windows can be tested in batch Emacs.
   'split-window', 'set-window-buffer', 'recenter' and 'count-screen-lines' all work under
   'emacs --batch' (the frame is 25 lines), provided the window's buffer is current:
   'count-screen-lines' given another buffer's window signals an error.

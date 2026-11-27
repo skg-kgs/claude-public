@@ -1,8 +1,10 @@
-title: '[[id:38f4ad02-4514-4604-8a83-81515327bdc8][Ward''s wiki told a page not yet written from one that vanished; skg''s clients draw both, and a note in a skgrepo the server does not load, as one fault]]'
+title: '[[id:38f4ad02-4514-4604-8a83-81515327bdc8][Ward''s wiki''s two kinds of missing page]]'
 pid: 0f22f578-3f05-4993-a153-49a40c6fb5c3
 body: |2-
+  Ward's wiki told a page not yet written from one that vanished; skg's clients drew both, and
+  a note in a skgrepo the server does not load, as one fault.
   The case behind this principle: the wiki's "DanglingLink" and "BrokenLink", read on
   c2.com, and how each client now draws a link whose target its server holds no node of
   (the server's three link statuses, the editors' underline with no word, the AI reader's
-  '⟦✗ missing⟧'), and why that serves Jeff's server and misleads a specialist's. Open it
+  '⟦✗ missing⟧', since 10c63fac '⟦not held here⟧'), and why that serves Jeff's server and misleads a specialist's. Open it
   before changing how any client draws a link.

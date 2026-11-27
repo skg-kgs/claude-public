@@ -1,6 +1,8 @@
-title: C-c r c commits the processed nodes and asks nothing; C-c r C commits every changed node, asking first; the server chooses what goes in, and the client only asks and words the answer.
+title: the commit keys
 pid: 0c9ecd56-bf88-4835-8a4a-25444895538f
 body: |2-
+  C-c r c commits the processed nodes and asks nothing; C-c r C commits every changed node,
+  asking first; the server chooses what goes in, and the client only asks and words the answer.
   The user's rule, first in each command's doc: "C-c r c commits every node whose changes are
   all processed, except one that needs a node whose changes are not." Which nodes go in, which
   wait and why, and the check before any commit are the server's, in

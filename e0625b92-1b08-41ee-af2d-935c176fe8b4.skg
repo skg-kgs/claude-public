@@ -1,4 +1,4 @@
-title: which code is the clients', and where their neighbours begin
+title: the clients' code, and where their neighbours begin
 pid: e0625b92-1b08-41ee-af2d-935c176fe8b4
 body: |2-
   The clients' own: 'elisp/' (but 'elisp/abandoned/' and 'elisp/experim/', which are dead),

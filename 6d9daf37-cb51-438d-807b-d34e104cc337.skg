@@ -1,4 +1,4 @@
-title: tests, and how to run them safely
+title: the clients' tests
 pid: 6d9daf37-cb51-438d-807b-d34e104cc337
 body: |2-
   'bash/emacs-tests.sh' runs 'tests/elisp/test-*.el' in batch with no server. End to end:

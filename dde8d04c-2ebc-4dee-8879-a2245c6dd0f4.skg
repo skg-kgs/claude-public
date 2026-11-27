@@ -1,12 +1,15 @@
-title: After a switch the view's root is the overrider, so a request to view the overrider on that connection lands in this view; the reader's 'view' prints this view's files and says why.
+title: viewing a root a switch put in place
 pid: dde8d04c-2ebc-4dee-8879-a2245c6dd0f4
 body: |2-
+  After a switch the view's root may be a fork shown in its original's place, so a request to
+  view that fork on that connection lands in this view; the reader's 'view' prints this
+  view's files and says why.
   The server answers such a view with '(switch-to-view ID)', as for a link to any open root.
   The editors always handled it ('skg-request-single-root-content-view.el', Neovim
   'single_root_content_view.lua'). The reader read it as an empty view until b29c20f6: now
   'fetch_single_root_view' raises 'SkgViewAlreadyOpen', and 'view', through a daemon that holds
   that view's files, prints their paths and, on standard error, how to switch back
-  ('override-perspective SIDECAR root-authors'); without a daemon, and in 'containers',
+  ('perspective SIDECAR root homes'); without a daemon, and in 'containers',
   'links-here' and 'forest', which call the same function, it is an error with that text.
   A rare case older than the build: 'view U' when the daemon holds a view of U and also
   another whose perspective put U at its root closes the first, marks its files closed, and

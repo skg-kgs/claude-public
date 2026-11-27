@@ -1,6 +1,7 @@
-title: A batch Emacs run outside 'bash/emacs-tests.sh' must set 'load-prefer-newer'.
+title: load-prefer-newer
 pid: a6b9cb71-833d-4c32-ac6b-200580f68b6e
 body: |2-
+  A batch Emacs run outside 'bash/emacs-tests.sh' must set 'load-prefer-newer'.
   'elisp/' holds ignored '.elc' files older than their sources, and Emacs loads the '.elc'
   by default, so 'emacs --batch -l ...' without '--eval "(setq load-prefer-newer t)"'
   first tests the old code: a working fix looks broken. The suite script sets it.

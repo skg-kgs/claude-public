@@ -1,7 +1,0 @@
-title: The letter in the labels of the two folders of what a subscriber hides takes its look from two keys of 'shared/herald-styles.json', and no client's code names them.
-pid: abb7d67c-c97f-466f-a831-536c4e8b55d2
-body: |2-
-  'hiddenInSubscribeeFolder_subscriber' and 'hiddenOutsideOfSubscribeeFolder_subscriber',
-  both "high", added in f79b8a33 on 2026-11-15. Jeff was asked that day, in the news, whether
-  each label should be the letter only; if he says so, the server's labels change and these
-  keys stay.

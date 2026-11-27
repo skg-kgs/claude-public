@@ -1,10 +1,13 @@
-title: 'A save''s answer reaches each editor through one handler per terminal type, and every field of ''save-result'' is read in one function: ''skg-handle-save-sexp'' (Neovim ''M.handle_save_sexp''); the reader prints it in ''rerendered_view_of_save''.'
+title: a save's answer in each client
 pid: 37e28527-33b2-4d12-bcce-0b1180c8f0e7
 body: |2-
+  A save's answer reaches each editor through one handler per terminal type, and every field
+  of 'save-result' is read in one function: 'skg-handle-save-sexp' (Neovim
+  'M.handle_save_sexp'); the reader prints it in 'rerendered_view_of_save'.
   So a new field of a save's answer is read in those three functions, and a new terminal
   type needs a handler in each editor's send function and a place in the reader's list.
   'skg--send-save-buffer' (Neovim 'M.send_save_buffer' in 'save.lua') registers, before it
-  sends, a handler for every message a save can bring: 'save-lock' and 'save-result'
+  sends (in Emacs through 'skg--register-save-response-handlers'), a handler for every message a save can bring: 'save-lock' and 'save-result'
   one-shot; 'save-relax-lock' and 'collateral-view' not one-shot, since an invalid save
   never sends them and a one-shot would leak the pending count; and the five alternative
   terminals (the fork, delete-from, strandeds, telescope-hoist and overPrivateText-telescope

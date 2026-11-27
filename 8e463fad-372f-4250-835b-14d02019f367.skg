@@ -1,12 +1,14 @@
-title: A command answered by a message and then a rerender stream goes through 'skg--send-streaming-request', and records what it changed in the answer's one-shot handler.
+title: streaming requests
 pid: 8e463fad-372f-4250-835b-14d02019f367
 body: |2-
+  A command answered by a message and then a rerender stream goes through
+  'skg--send-streaming-request', and records what it changed in the answer's one-shot handler.
   Neovim: 'send_streaming_request' in 'rerender_all_views.lua'. It locks the buffers,
   registers the stream's handlers and the answer's, refuses a request holding a newline,
   and resends on a privacy challenge. A challenge replaces the answer, so a handler that
-  records the change (as 'skg--override-perspective-handler' records the buffer's perspective)
+  records the change (as 'skg--cycle-perspective-handler' records the buffer's perspective)
   records nothing when the request was stopped. Models: the skgrepo restriction switch
   ('skg-request-repo-sets.el', 'repo_sets.lua') and the perspective cycle
-  ('skg-request-override-perspective.el', 'override_perspective.lua').
-  Neovim's spec tests the resend after a challenge; Emacs's 'test-skg-override-perspective.el'
-  does not yet (2026-11-14).
+  ('skg-request-perspective.el', 'perspective.lua').
+  Neovim's spec tests the resend after a challenge; Emacs's 'test-skg-perspective.el'
+  did not on 2026-11-14, nor on 2026-11-27.

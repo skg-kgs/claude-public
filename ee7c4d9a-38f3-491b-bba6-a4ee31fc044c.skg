@@ -1,6 +1,8 @@
-title: A save whose rerender the skgrepo restriction withholds is written, but its hides and processed summary never reach any client.
+title: a withheld rerender's lost report
 pid: ee7c4d9a-38f3-491b-bba6-a4ee31fc044c
 body: |2-
+  A save whose rerender the skgrepo restriction withholds is written, but its hides and
+  processed summary never reach any client.
   Its terminal is 'overPrivateText-telescope-confirmation'; approving it asks for a rerender
   ('skg--save-text-release-confirmation-handler'; the reader's 'release_withheld_save_rerender',
   which builds a 'save-result' from 'rerender-done' with the content, errors and warnings only).

@@ -1,5 +1,7 @@
-title: A batch Emacs never evaluates ':eval' in 'format-mode-line', so a test of a mode-line mark evaluates the form itself.
+title: testing a mode-line mark
 pid: 6ad9347a-d8bb-420b-b9b8-641fde358c00
 body: |2-
-  Not even with the buffer named. 'test-skg-override-perspective.el' does it:
+  A batch Emacs never evaluates ':eval' in 'format-mode-line', so a test of a mode-line mark
+  evaluates the form itself. Not even with the buffer named. 'test-skg-perspective.el'
+  ('test-skg-override-perspective.el' then) does it:
   '(eval (cadr mode-line-process) t)'. Learned by the mind lent to Sue, 2026-11-14.

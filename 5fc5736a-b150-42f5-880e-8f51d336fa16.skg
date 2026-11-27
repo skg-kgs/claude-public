@@ -1,11 +1,15 @@
-title: The plain motions between changes skip a ☮ occurrence (not a ghost) standing directly in an "(other files)" folder; a capital last letter skips nothing.
+title: what the motions between changes skip
 pid: 5fc5736a-b150-42f5-880e-8f51d336fa16
 body: |2-
+  The plain motions between changes skip a ☮ occurrence (not a ghost) standing directly in an
+  "(other files)" folder; a capital last letter skips nothing.
   'C-c r n c' and its five siblings (Neovim '<localleader>rnc' ...) skip a write-protected
   occurrence (not a ghost) whose parent is a folder labelled "its other containers / mentioners /
-  subscribers / overriders / hiders changed (other files)": that member records the
-  relationship in its own file, and its change is drawn, and visited, where its node stands
-  editable. 'C-c r n C' (and 'U', 'P'; the commands end in '-anywhere') visits every change.
+  hiders changed (other files)" ('other_files' in 'shared/herald-styles.json'; until
+  2026-11-16 also subscribers and overriders): that member records the relationship in its
+  own file, and its change is drawn, and visited, where its node stands editable. In the forks
+  folder they skip a ☮ member born only of its forking the folder's viewparent (the comment
+  of 'changed_labels' there). 'C-c r n C' (and 'U', 'P'; the commands end in '-anywhere') visits every change.
   Everything else is visited, at any depth. Built 2026-11-14 at Jeff's request, in
   [[id:4c82dc75-a92b-4c8f-9da4-0ae5a99ead88][his note]]: "I'd like C-c r n c to go only to the first change in an owned
   direction". An owned direction is one the viewparent's own file records.

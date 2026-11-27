@@ -1,11 +1,13 @@
-title: 'A redraw keeps point and folds: a save''s by its focused headline and fold atoms, any other by viewnode ID.'
+title: point and folds across a redraw
 pid: 907adb7e-316a-4a7b-bb61-de0654adcb71
 body: |2-
+  A redraw keeps point and folds: a save's by its focused headline and fold atoms, any other
+  by viewnode ID.
   A redraw is either one the user asked for (a save of that buffer) or one the server
   sends unasked: 'rerender-view' after another writer's change on disk
   ('repo-files-reloaded'), or 'collateral-view' when a save in one buffer redraws another.
   A redraw the user asks for by any command but a save (redraw all views, a switch of the
-  skgrepo restriction or of whose overrides a view follows, an import) arrives on the same
+  skgrepo restriction or of a view's perspective, an import) arrives on the same
   rerender stream, and is kept as an unasked one is.
   The server keeps each view's 'focused' and fold atoms as of its last save or opening,
   so an unasked redraw carries a stale focus and stale folds. Code that places point by

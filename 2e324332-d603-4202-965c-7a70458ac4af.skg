@@ -1,6 +1,8 @@
-title: A mark says what and which way; the client names the letter's objects among those a headline lists, and sends the letters whole beside a walk.
+title: marking processed
 pid: 2e324332-d603-4202-965c-7a70458ac4af
 body: |2-
+  A mark says what and which way; the client names the letter's objects among those a
+  headline lists, and sends the letters whole beside a walk.
   'C-c m', then 'n' (the node), 'r' (its relationship to its viewparent) or 'b', then 'p' or
   'u'; Neovim '<localleader>m...', a capital last letter for C-u, a capital 'M' for C-u C-u.
   The client's rule is the commentary of 'elisp/skg-processed.el'; what each object names on

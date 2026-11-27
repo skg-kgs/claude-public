@@ -1,6 +1,7 @@
-title: Some state survives what one would expect to clear it.
+title: state that survives
 pid: 92b775e6-749c-411a-94d7-e885bebcea8c
 body: |2-
+  Some state survives what one would expect to clear it.
   Herald overlays survive a major-mode switch. Keymaps are refilled with 'setcdr',
   because a 'defvar' does not rerun on a second load. Redraws must use the 'overlays'
   fold style: with 'text-properties' a rewritten folded headline hides itself.

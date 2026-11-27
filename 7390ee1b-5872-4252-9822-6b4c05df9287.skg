@@ -1,12 +1,20 @@
-title: 'The clients, Emacs first, then Neovim and the AI reader: each shows the buffers the server draws and sends one back on a save; and where to start reading them.'
+title: the clients
 pid: 7390ee1b-5872-4252-9822-6b4c05df9287
 body: |2-
-  True as of commit b534230e of the code repo, '/home/ubuntu/host' (2026-11-15): every change others made to the clients up to it was read into these notes (the last two, Sue's builds b29c20f6 and b534230e, on 2026-11-15). 'git log b534230e..HEAD -- elisp nvim tools/skg-for-ai shared' shows what may have changed since.
+  Emacs first, then Neovim and the AI reader: each shows the buffers the server draws and
+  sends one back on a save.
   The Emacs client: everything in 'elisp/'. It receives whole buffers of Org text
   from the server, shows them, and sends a buffer back on save. The Neovim client
   ('nvim/', about as large) mirrors it file for file, and the AI reader
   ('tools/skg-for-ai/') is a third client. One mind was given all three and has
-  built in each, and no map of the Neovim files or the reader's is written here yet.
+  built in each, and no map of the Neovim files or the reader's is written here yet: thin
+  there. The reader, one file until 2026-11-22, is now a module per concern in
+  'tools/skg-for-ai/' ('views.py', 'save.py', 'daemon.py', ...); grep it for a name.
+  Written up to commit b534230e (2026-11-15); its names were checked against 88e13832 on
+  2026-11-27 and corrected where they had moved, the perspective's above all (renamed
+  when it became a skgrepo, 2026-11-16, and moved to 'C-c v p', 2026-11-26).
+  'git log 88e13832..HEAD -- elisp nvim tools/skg-for-ai shared' shows what may have
+  changed since.
 contains:
 - e0625b92-1b08-41ee-af2d-935c176fe8b4
 - f8a43e82-3802-4b35-92a6-34957caee2e1
@@ -26,5 +34,4 @@ contains:
 - 077ec76d-b0a0-4ff0-95a5-03cedd9d2509
 - 3872093a-8ffe-4521-88ee-a5f3e088d86b
 - ceadbb6a-5936-495a-8ed5-096f76a8e910
-- abb7d67c-c97f-466f-a831-536c4e8b55d2
 - 22f86fb9-7434-46c4-99ff-8274f62dc763

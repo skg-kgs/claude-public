@@ -1,6 +1,7 @@
-title: After a commit, compare a file with HEAD by content, not by 'git status'.
+title: compare with HEAD by content
 pid: 586afdca-9173-4226-881d-db2c7ec8a006
 body: |2-
+  After a commit, compare a file with HEAD by content, not by 'git status'.
   The server writes the git index through libgit2 after a commit, and loses git's guard on a
   file changed in the same second as the index was last written: at an unchanged size it
   then looks clean to 'git status' and magit. skg itself compares contents. A test compares

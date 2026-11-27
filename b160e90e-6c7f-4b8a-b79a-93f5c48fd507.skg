@@ -1,7 +1,9 @@
-title: '''bash/all-tests.sh'' does not run the AI reader''s tests, so run ''python3 tools/skg-for-ai/test_skg_for_ai.py'' yourself after any change the reader sees.'
+title: the AI reader's tests
 pid: b160e90e-6c7f-4b8a-b79a-93f5c48fd507
 body: |2-
-  It needs 'target/debug/skg' and takes about a minute. On 2026-11-14 it was already failing at
+  Run 'python3 tools/skg-for-ai/test_skg_for_ai.py' after any change the reader sees.
+  'bash/all-tests.sh' runs it too since dfad400d (see the tests part); before that nothing
+  did. It needs 'target/debug/skg' and takes about a minute. On 2026-11-14 it was already failing at
   4b340125, on a count the server's change had made stale, though that change's report said
   every suite passed. To tell a failure of yours from one already there, extract HEAD
   ('git archive HEAD tools/skg-for-ai shared tests | tar -x -C SCRATCH') and run that copy

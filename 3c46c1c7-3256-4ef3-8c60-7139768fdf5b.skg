@@ -1,6 +1,7 @@
-title: A screen line must be measured and restored in the same unit.
+title: one unit for a screen line
 pid: 3c46c1c7-3256-4ef3-8c60-7139768fdf5b
 body: |2-
+  A screen line must be measured and restored in the same unit.
   Emacs measures with 'count-screen-lines' up to the start of point's screen line and
   restores with 'recenter'; Neovim measures with 'winline()' and restores by climbing
   the top line until 'winline()' agrees ('M.put_cursor_on_screen_line'). Both count

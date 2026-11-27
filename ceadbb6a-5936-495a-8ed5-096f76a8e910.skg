@@ -1,7 +1,14 @@
-title: 'Built in 10c63fac, as planned here: the AI reader writes "⟦not held here⟧" where it wrote "⟦✗ missing⟧", for a link whose target this server holds no node of.'
+title: '''not held here'', built'
 pid: ceadbb6a-5936-495a-8ed5-096f76a8e910
+body: |2-
+  Built in 10c63fac (2026-11-15), as planned here: the AI reader writes "⟦not held here⟧"
+  where it wrote "⟦✗ missing⟧", for a link whose target this server holds no node of, and
+  "⟦✗ lookup failed⟧" for a link whose status never came back ('link_annotation' in
+  'tools/skg-for-ai/compact_view.py'; its README, "Link annotations"). That the new words
+  reveal no more than the old, as Ed asked, is the privacy part's "what a link to a missing
+  note reveals". What it helps and the choices it made are below; the principle it serves
+  is "a horizon, not a fault", above.
 contains:
-- ef26ebb2-81ee-4c93-a1c7-4f1df7eba54f
-- 7e4ee95b-ae31-4751-9871-844072de027a
-- 62098634-bf70-4b0c-9c51-532404fd97c0
-- 9d380709-c2f8-4d7e-a130-c6e74b6a60d3
+- 531243e1-e674-4eb9-bb3d-929927d14707
+- 6e9237cd-4a4d-49e1-93af-8cebb2bb94b3
+- d2fb5e3e-ffe8-4483-9baf-e1491b2ccd9b

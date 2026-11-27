@@ -1,6 +1,7 @@
-title: Response handlers are keyed by response type, not by request.
+title: response handlers
 pid: 15b6d9e7-a178-4074-8be1-fe6345c1b802
 body: |2-
+  Response handlers are keyed by response type, not by request.
   A second request of one type replaces the first's handler. A command whose answer is
   followed by a rerender stream is sent through 'skg--send-streaming-request' (below);
   every other 'skg-request-*.el' sends with 'process-send-string' itself.

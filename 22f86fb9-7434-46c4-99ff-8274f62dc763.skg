@@ -1,6 +1,9 @@
-title: 'In the AI reader since db470627: ''save'' takes a view''s Org file for its sidecar, a title holding a handle''s bracket is refused, and ''forest'' of an ID no node has refuses as ''view'' does.'
+title: three AI reader refusals
 pid: 22f86fb9-7434-46c4-99ff-8274f62dc763
 body: |2-
+  In the AI reader since db470627: 'save' takes a view's Org file for its sidecar, a title
+  holding a handle's bracket is refused, and 'forest' of an ID no node has refuses as 'view'
+  does.
   'save' takes a view's '.compact.org' or '.full.org' for the '.view.json' beside it. It
   refuses a new or edited title that holds '⟨' or '⟩', though not one that ends in
   something shaped exactly like a handle. The README's first page names 'new TITLE REPO'.
