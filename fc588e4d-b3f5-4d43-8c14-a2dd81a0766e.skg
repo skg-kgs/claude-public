@@ -1,7 +1,7 @@
-title: the AI reader's suite
+title: the AI tool's suite
 pid: fc588e4d-b3f5-4d43-8c14-a2dd81a0766e
 body: |2-
-  'bash/all-tests.sh' runs the AI reader's suite too, as a suite of its own after the
+  'bash/all-tests.sh' runs the AI tool's suite too, as a suite of its own after the
   team tool tests, since dfad400d (2026-11-15); before that it ran nowhere unasked.
   Its log is 'tests/results/ai-reader.log'; its checks are in 'tools/skg-for-ai/tests/',
   a module per group, since 2026-11-22. It takes port 'SKG_FOR_AI_TEST_PORT', by default

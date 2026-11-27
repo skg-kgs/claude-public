@@ -1,7 +1,7 @@
-title: the AI reader, measured the same way
+title: the AI tool, measured the same way
 pid: 5f270eb9-c5ee-46de-a680-ef60e351066d
 body: |2-
-  The AI reader ('tools/skg-for-ai/', the tool agents use to read and
+  The AI tool ('tools/skg-for-ai/', the tool agents use to read and
   edit the graph as files) was measured too, its tests left out. Its
   longest function is its command-line parser, a declaration that reads
   best whole; one of the next four was split. The list is in

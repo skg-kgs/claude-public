@@ -1,7 +1,7 @@
 title: Predicting a save's forks settles where the clones go in a function of its own.
 pid: be812951-02df-4ab4-bc83-b4b2b0d63fa5
 body: |2-
-  The AI reader's save report finds the forks an edit asks for, then
+  The AI tool's save report finds the forks an edit asks for, then
   chooses the owned skgrepo the clones go to or says why it cannot;
   the second step is a function now, and the first fell from 92 lines
   to 70. Commit c86f31ed6.

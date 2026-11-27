@@ -1,7 +1,7 @@
-title: the AI reader's sidecar
+title: the AI tool's sidecar
 pid: e841a7b3-64b9-4802-a6f0-c10d6beb9b72
 body: |2-
-  In the AI reader, a view's sidecar holds its per-view choices, and every path that saves or
+  In the AI tool, a view's sidecar holds its per-view choices, and every path that saves or
   rewrites the view must carry them.
   'write_view_files' ('views.py') rebuilds the sidecar from the view dict, so a field not
   copied is lost. The perspective is two fields, 'perspective' (the wire name, "root homes"
