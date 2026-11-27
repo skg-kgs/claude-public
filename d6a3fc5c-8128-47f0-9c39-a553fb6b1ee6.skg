@@ -1,7 +1,7 @@
-title: which code is logging, and where its neighbours begin
+title: logging's code, and where its neighbours begin
 pid: d6a3fc5c-8128-47f0-9c39-a553fb6b1ee6
 body: |2-
-  Logging's own: 'server/main.rs:init_tracing', 'logs_dir' in 'server/types/misc.rs',
+  Logging's own: 'server/main.rs:init_tracing', 'SkgConfig::logs_dir' in 'server/types/config.rs',
   'server/view_snapshots.rs' (and its two calls in 'server/types/views_state.rs'
   and one in 'server/serve/handlers/save_buffer.rs', in Drew's and Cleo's files),
   'elisp/skg-log.el', 'tools/introspect/profile-with-org-report/' (reads server.jsonl).

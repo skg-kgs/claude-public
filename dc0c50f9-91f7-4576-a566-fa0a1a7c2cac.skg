@@ -1,6 +1,7 @@
-title: Find the moment first, from file times; then read the requests around it.
+title: the moment first
 pid: dc0c50f9-91f7-4576-a566-fa0a1a7c2cac
 body: |2-
+  Find the moment first, from file times; then read the requests around it.
   A '.skg' file's mtime is when a save (or an editor, or git) wrote it, and a note
   Jeff writes about a bug has one too.
   'find DATAROOT -name "*.skg" -newermt "2026-11-13 20:34" -printf "%TT %p\n" | sort'

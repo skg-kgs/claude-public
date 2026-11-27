@@ -1,0 +1,9 @@
+title: built on 2026-11-27
+pid: 9a14d37e-1ed7-4b46-abe8-73473c4000ae
+body: |2-
+  With point inside a bracket link that is not an 'id:' link, C-c
+  C-o and C-c g RET now open the link the way Org does, in Emacs
+  and Neovim (commit 2bc1ed701). Anywhere else on the line they
+  still visit the node. C-c G RET on a file link also closes the
+  view.
+  To get it: 'skg-reload' in Emacs; the server did not change.

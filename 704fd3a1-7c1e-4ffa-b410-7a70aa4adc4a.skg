@@ -1,6 +1,7 @@
-title: In 'server-to-user.log', a session is request header lines among span timings.
+title: a session in 'server-to-user.log'
 pid: 704fd3a1-7c1e-4ffa-b410-7a70aa4adc4a
 body: |2-
+  In 'server-to-user.log', a session is request header lines among span timings.
   - Drop "link statuses" first: the client sends a burst after every render.
     'grep "Received request" | grep -v "link statuses"' leaves the session.
   - Opening the diff view is four "diff view" requests, one per buffer, each with

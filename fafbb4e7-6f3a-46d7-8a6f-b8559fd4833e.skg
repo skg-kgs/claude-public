@@ -1,6 +1,7 @@
-title: Replay on a copy rolled back to the moment, and check that the viewnode IDs match.
+title: the replay
 pid: fafbb4e7-6f3a-46d7-8a6f-b8559fd4833e
 body: |2-
+  Replay on a copy rolled back to the moment, and check that the viewnode IDs match.
   Copy the data root and every skgrepo its config reaches (Jeff's reaches
   '../claude/...'), '.git' included, into the scratchpad, keeping their relative
   places and leaving out 'RETIRED', the run folders and '.index.tantivy'. There is

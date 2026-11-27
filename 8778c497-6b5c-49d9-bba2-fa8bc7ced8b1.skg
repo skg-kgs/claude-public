@@ -1,6 +1,8 @@
-title: A run is measured through its process group in /proc, and a running server's memory is read there too, without connecting to it.
+title: measuring a run
 pid: 8778c497-6b5c-49d9-bba2-fa8bc7ced8b1
 body: |2-
+  A run is measured through its process group in /proc, and a running server's memory is read
+  there too, without connecting to it.
   Learned 2026-11-15, measuring what this machine uses, to answer Jeff's
   question of the least machine to rent: [[id:71fea003-732f-4c14-ac71-b98bc05de105][the answer]].
   'tools/introspect/machine-measures/measure_run.py' (built then)

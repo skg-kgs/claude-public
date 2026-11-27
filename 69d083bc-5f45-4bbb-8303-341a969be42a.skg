@@ -1,6 +1,7 @@
-title: A session is read from its run folder's request lines, then replayed on a scratch copy of the data.
+title: reading and replaying a session
 pid: 69d083bc-5f45-4bbb-8303-341a969be42a
 body: |2-
+  A session is read from its run folder's request lines, then replayed on a scratch copy of the data.
   Written 2026-11-13 from the first case, for the next mind to do the same.
   Jeff's server is his: read its files, never connect to it.
   The case, with its timeline and what the replay showed; open it when a new

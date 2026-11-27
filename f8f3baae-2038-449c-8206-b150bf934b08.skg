@@ -1,4 +1,4 @@
-title: tests, and how to run them safely
+title: logging's tests
 pid: f8f3baae-2038-449c-8206-b150bf934b08
 body: |2-
   None are dedicated to logging. 'tests/elisp/test-skg-client.el' checks that the
