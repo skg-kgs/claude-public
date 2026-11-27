@@ -1,0 +1,8 @@
+title: the editor splits a value of several words
+pid: 51c7eac6-e86e-4791-901b-7a5c7f3c7388
+body: |2-
+  Emacs: a value typed as several words, or with tags, saves as one
+  escaped symbol.
+  Neovim: prints it raw, so it reads back as several atoms or a list.
+  Where: elisp/skg-sexpr-edit.el:94; nvim/lua/skg/sexpr_edit.lua:324, sexpr/parse.lua:282.
+  Ran. Size: small.

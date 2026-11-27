@@ -1,0 +1,8 @@
+title: the cursor sits on a character
+pid: 7d6abcf8-35cb-4980-b389-0e414c541873
+body: |2-
+  Emacs: point lies between characters.
+  Neovim: the normal-mode cursor sits on one. A paste with the cursor on
+  a line's last character goes after it, by the linkstack's rule; Emacs
+  would insert before it.
+  Where: nvim/lua/skg/linkstack.lua:375-405.

@@ -1,0 +1,5 @@
+title: sexp search and overlays
+pid: a42112d2-f3fa-46c5-8d2e-40ce1e41b759
+body: |2-
+  Emacs: test-skg-sexpr-search.el (11 cases) and test-skg-overlays.el.
+  Neovim: no spec for either; the overlay one may not apply.

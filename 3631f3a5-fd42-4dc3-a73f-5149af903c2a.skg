@@ -1,0 +1,25 @@
+title: client irregularities
+pid: 3631f3a5-fd42-4dc3-a73f-5149af903c2a
+body: |2-
+  How the Neovim client differs from the Emacs one.
+  Every difference is a problem, unless noted otherwise.
+contains:
+- d4206501-05ac-44b4-ad0b-d1aaf523b598
+- 0591140e-58df-491a-82f1-44d98925aa38
+- 876197dc-254c-4e64-847a-fddbb99032ac
+- 294fc8d2-372c-4444-b703-244f87ce87d8
+- b1cca2fd-3987-425b-b3c0-2e3b5b5d195a
+- 34273112-d703-45c6-a928-f823ea01e778
+- 74e73a2f-6b79-472f-8ba9-6cef6b290155
+- 3b1ed6b2-8690-4fb0-ad5b-7dad6b89a6ad
+- dcd1615b-ec1e-4b68-8063-dd1903dad9dc
+- 3cbd7c57-d628-43a1-ba17-16b4c8a57277
+- 2f7aff28-94b0-47b1-8619-d5ce55be653a
+forks:
+- aa74ed4f-951f-46af-afd1-828b60596375
+attribution:
+  original: aa74ed4f-951f-46af-afd1-828b60596375
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

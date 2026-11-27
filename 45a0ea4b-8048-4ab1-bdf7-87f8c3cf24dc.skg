@@ -1,0 +1,5 @@
+title: a cursor colour per frame
+pid: 45a0ea4b-8048-4ab1-bdf7-87f8c3cf24dc
+body: |2-
+  Emacs: zippy colours the frame's cursor.
+  Neovim: 'guicursor' and a highlight group would do it.

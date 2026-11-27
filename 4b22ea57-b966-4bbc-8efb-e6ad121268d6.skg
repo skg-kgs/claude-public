@@ -1,0 +1,7 @@
+title: switching to an open view takes this window
+pid: 4b22ea57-b966-4bbc-8efb-e6ad121268d6
+body: |2-
+  Emacs: 'pop-to-buffer' selects a window already showing the view.
+  Neovim: shows it in the current window, even when another shows it.
+  Where: elisp/skg-request-single-root-content-view.el:95-104; nvim/lua/skg/single_root_content_view.lua:84-88.
+  Read. Size: small.

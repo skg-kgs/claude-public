@@ -1,0 +1,8 @@
+title: a closed fold shows raw metadata
+pid: 67ed9f07-edba-4c56-b79d-e5225f1c682e
+body: |2-
+  Emacs: a folded headline keeps its heralds and title, then "...".
+  Neovim: the fold line reads "+--- 3 lines: ** (skg node (gnid ...",
+  without heralds, often cutting off the title.
+  Where: nvim/lua/skg/folds.lua:165-172.
+  Ran. Size: medium.

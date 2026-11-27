@@ -1,0 +1,6 @@
+title: no veto on an edit
+pid: 1c709c00-b13c-4832-8dc2-bd2b5744c2e3
+body: |2-
+  Emacs: a first-change hook can refuse an edit, with its own message.
+  Neovim: none; it reverts after the edit, or locks with 'modifiable'
+  and shows E21 (known).

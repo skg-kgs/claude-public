@@ -1,0 +1,5 @@
+title: '11: tests and docs left over'
+pid: 8f1484ae-fc2b-4b53-aaac-217bceb039e1
+body: |2-
+  The stale integration folders, the deviations doc, setup.org,
+  COMMANDS-nvim.org, nvim/README.org: last, once the others have landed.

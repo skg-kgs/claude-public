@@ -1,0 +1,9 @@
+title: where the cursor lands after a save
+pid: 0febb1ad-1f21-47e3-8e9b-cf13ac9275d4
+body: |2-
+  Emacs: restores point in the saved buffer and the selected window; a
+  hidden view's point goes back to its headline.
+  Neovim: restores in the first window that shows the buffer, which may
+  not be the one saved from; a hidden view keeps no cursor.
+  Where: elisp/skg-redraw-whole-view.el:125-146, 354, 408-413; nvim/lua/skg/buffer.lua:258-288.
+  Read. Size: small.

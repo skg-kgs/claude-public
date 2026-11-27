@@ -1,0 +1,8 @@
+title: view colours come with heralds
+pid: 0a8e5384-0f98-4e1f-bd48-95fd599c7f6a
+body: |2-
+  Emacs: a view's faces belong to the view, heralds on or off.
+  Neovim: they are set when heralds start; with no rule table, or in a
+  new window while heralds are off, a view has none.
+  Where: elisp/skg-buffer.el:55-84; nvim/lua/skg/heralds.lua:599-617.
+  Read. Size: small.

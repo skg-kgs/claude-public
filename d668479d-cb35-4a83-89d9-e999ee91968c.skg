@@ -1,0 +1,6 @@
+title: view names and IDs
+pid: d668479d-cb35-4a83-89d9-e999ee91968c
+body: |2-
+  Emacs tests '<2>', the skgrepo in a clashing name, sparing an
+  unrelated buffer, and the view ID surviving erase, rename and revert.
+  Neovim: none of these; its code fails the first three.

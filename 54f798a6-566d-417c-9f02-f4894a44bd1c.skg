@@ -1,0 +1,8 @@
+title: import with no folder or repo is silent
+pid: 54f798a6-566d-417c-9f02-f4894a44bd1c
+body: |2-
+  Emacs: sends an empty input folder to the server; refuses "No owned
+  repo selected".
+  Neovim: returns silently in both cases.
+  Where: elisp/skg-request-import-md-and-org.el:42-44; nvim/lua/skg/import_md_and_org.lua:96-102.
+  Read. Size: small.

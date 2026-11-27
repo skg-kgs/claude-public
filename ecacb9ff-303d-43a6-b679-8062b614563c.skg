@@ -1,0 +1,8 @@
+title: 'refusals begin ''skg: '''
+pid: ecacb9ff-303d-43a6-b679-8062b614563c
+body: |2-
+  Emacs: a refusal is a 'user-error', most begin with a capital.
+  Neovim: an 'error ()' shown as one red line by the dispatcher; many
+  begin "skg: " in lowercase. Known.
+  Where: nvim/lua/skg/keymaps.lua:354-374.
+  Read. Size: small.

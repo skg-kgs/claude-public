@@ -1,0 +1,6 @@
+title: Emacs lacks Neovim's own specs
+pid: 0d460a59-446d-4476-8ebf-aea718773e79
+body: |2-
+  Neovim has specs Emacs has no twin of: the reader and printer, the
+  log, the key table, the config, buffer naming, and a few in the diff
+  view and stage-and-commit.

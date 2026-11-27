@@ -1,0 +1,7 @@
+title: id-prev stops at the link it is in
+pid: 356397ab-14bb-4cb2-a0cb-9b7eb30378b6
+body: |2-
+  Emacs: from inside a link, or just after it, goes to the ID before it.
+  Neovim: goes to the start of that link.
+  Where: elisp/skg-id-search.el:369-391; nvim/lua/skg/id_search.lua:251-281.
+  Ran. Size: small.

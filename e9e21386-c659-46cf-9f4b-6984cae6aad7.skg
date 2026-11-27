@@ -1,0 +1,19 @@
+title: 'edge 1: a single C-k on the first member'
+pid: e9e21386-c659-46cf-9f4b-6984cae6aad7
+body: |2-
+  In Emacs, with the cursor at the start of y's line:
+  #+begin_example
+    - (you) x
+    -- "mirrored content"
+    --- (theirs) y // <- the cursor; y is the folder's first member
+    --- (other) z
+    After one C-k, y's text went but its line stayed:
+    -- "mirrored content"
+                    // <- a blank line, read as the folder's body
+    --- (other) z
+    The save: refused, nothing written. "mirroredContentFolder node has
+      a body (not allowed)": it names the folder, not y.
+    Instead press C-k C-k: the whole line goes. The save is still
+      refused, but it names y ("'y' left the mirrored-content folder
+      of 'x' ...") and says how to hide y.
+  #+end_example

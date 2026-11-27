@@ -1,0 +1,16 @@
+title: 'Claude: the two faults, drawn'
+pid: 559cfdb8-7973-4a36-8a85-ab91bf51a6e5
+body: |2-
+  Each picture is one case from the review, in your notation. x is
+  your note. It forks N, a teammate's note, and hides w. T, another
+  teammate's note, also forks N, and holds y, z and w. So 'its
+  mirrors' lists N and T, and 'mirrored content' lists y and z.
+  Both faults began with a line's 'writeProtected' mark removed by
+  hand. In Emacs 'C-c v m' had cycled that mark off; since 83dccafa6
+  it asks for an editable view instead. Since 410b865d3 both saves are
+  refused, and since 3118dde94 (the rule in
+  'server/from_text/write_protected_edits.rs') every such save is
+  refused, in any view.
+contains:
+- 218cc2a4-c4bd-41f7-88b6-22d99004d2c2
+- 5cc5a521-0c55-4ddd-9d7e-b5f368a82279

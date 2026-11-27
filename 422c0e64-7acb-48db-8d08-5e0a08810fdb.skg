@@ -1,0 +1,9 @@
+title: a rule table without labels installs no rules
+pid: 422c0e64-7acb-48db-8d08-5e0a08810fdb
+body: |2-
+  Emacs: installs the rules, then the skgrepo labels, and refuses a
+  table whose head is not 'skg'.
+  Neovim: installs the labels first, so an answer without them installs
+  no rules; and it takes any table.
+  Where: elisp/skg-request-herald-rules.el:56-62, heralds-minor-mode.el:124-131; nvim/lua/skg/herald_rules.lua:41-43, 117-121.
+  Read. Size: small.

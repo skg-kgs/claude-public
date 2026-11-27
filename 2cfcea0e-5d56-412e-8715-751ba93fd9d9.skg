@@ -1,0 +1,12 @@
+title: yes, that's good; prune the mirrors to avoid duplication
+pid: 2cfcea0e-5d56-412e-8715-751ba93fd9d9
+contains:
+- 59653715-17ef-4d9a-95f1-d850a4bffccb
+forks:
+- cbfb93e1-940a-47db-a9d7-bee3cae6b9f6
+attribution:
+  original: cbfb93e1-940a-47db-a9d7-bee3cae6b9f6
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

@@ -1,0 +1,20 @@
+title: 'edge 2: a move and an edit in one save'
+pid: 89ff2b01-85a5-4607-91a3-07be7cce7454
+body: |2-
+  y was first made editable ('C-c s e'), so yc stands under it.
+  #+begin_example
+    One save, refused, nothing written:
+    - (you) x
+    -- "mirrored content"
+    -- (theirs) y, retitled // <- moved here AND edited
+    --- (theirs) yc
+    -- (you) a
+    "'y' came from the mirrored-content folder of 'x' and stands directly
+     under 'x', but not as the folder drew it, so it is not integrated.
+     Move it there as drawn, with everything under it, and save; then
+     edit it there in a later save."
+    Two saves that work:
+    1. -- (theirs) y // moved under x as drawn, yc with it; save: x gains y
+    2. -- (theirs) y, retitled // edited there; save (it forks y, as any
+                               // edit of a teammate's note does)
+  #+end_example

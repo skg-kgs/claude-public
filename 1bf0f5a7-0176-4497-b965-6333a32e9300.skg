@@ -1,0 +1,8 @@
+title: a folder member without metadata
+pid: 1bf0f5a7-0176-4497-b965-6333a32e9300
+body: |2-
+  Emacs: a member whose children are relRepo moves counts as a change.
+  Neovim: skips it, so the folder reads unchanged. Only if the server
+  ever writes such a member.
+  Where: elisp/skg-change-facts.el:66-135; nvim/lua/skg/change_facts.lua:131-144.
+  Ran. Size: small.

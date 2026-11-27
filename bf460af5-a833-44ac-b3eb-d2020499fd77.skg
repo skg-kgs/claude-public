@@ -1,0 +1,11 @@
+title: the git jumps say different things
+pid: bf460af5-a833-44ac-b3eb-d2020499fd77
+body: |2-
+  Emacs: "magit: F has not changed." at once; names the section; counts
+  sections; an untracked parent file is a section.
+  Neovim: "git status: ..." after a 5-second wait; counts lines holding
+  the name; an untracked file reads as "no changes"; a parent that is a
+  folder gives "Could not extract id or repo from parent."; answers
+  starting "File " count as errors.
+  Where: elisp/skg-request-file-path.el:113-283; nvim/lua/skg/goto_git.lua:56-216.
+  Read. Size: medium.

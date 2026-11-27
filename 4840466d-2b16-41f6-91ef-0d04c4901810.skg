@@ -1,0 +1,10 @@
+title: init says less, and fetches rules late
+pid: 4840466d-2b16-41f6-91ef-0d04c4901810
+body: |2-
+  Emacs: init waits for the herald rule table (three tries) and says
+  "skg ready on port N -- K herald rules loaded.", or warns that the
+  table came back empty.
+  Neovim: asks for the table without waiting, keeps the old one until
+  the answer, and says neither.
+  Where: elisp/skg-client.el:81-102; nvim/lua/skg/init.lua:50-52.
+  Read. Size: small.

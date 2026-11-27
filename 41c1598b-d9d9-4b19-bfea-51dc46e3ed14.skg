@@ -1,0 +1,9 @@
+title: WAITING OR and AND without quotes?
+pid: 41c1598b-d9d9-4b19-bfea-51dc46e3ed14
+body: |2-
+  Since 22992dfe6, a search with no quotes has still read OR and AND
+  as words in its literal pass, as before: heron OR egret has also
+  found titles holding the word "or". With a phrase present they have
+  been operators. Reading them as operators always would make one
+  rule, but would change searches with no quotes, which you did not
+  ask for. Default: it would stay as it is.

@@ -1,0 +1,22 @@
+title: I'm not sure about this refusal.
+pid: 36393c12-9720-46e6-8706-8e1497c315c1
+body: |2-
+  You wrote "A save would accept one gesture there: moving a member
+  directly under x, which would integrate it. It would refuse every
+  other change ..."
+
+  Referring to [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][the diagram]], you're saying I can move something
+  from the 'mirrored content' folder to x, but I can't move it
+  to some other node that I own?
+  And you're also saying I can't delete it?
+  Both restrictions seem unnatural to me.
+contains:
+- e1d04eea-bcf4-41ec-ac23-57e1f9e72428
+forks:
+- 0a98f5e4-3521-4ba8-9a0b-ce4c755473e0
+attribution:
+  original: 0a98f5e4-3521-4ba8-9a0b-ce4c755473e0
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

@@ -1,0 +1,5 @@
+title: narrowed save
+pid: 17ab425f-5a8e-4616-bb71-745ef5cc8571
+body: |2-
+  Emacs: tests/elisp/test-skg-narrowed-save.el (10 cases) and
+  tests/integration/narrowed-save/. Neovim: none; it has no narrowing.

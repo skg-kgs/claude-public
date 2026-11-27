@@ -1,0 +1,13 @@
+title: WAITING does deletion wait on the undo question?
+pid: 4f366b4e-730b-493f-9dbf-8ad16599730e
+body: |2-
+  An undo past a redraw that had added a member (a mirror gained an
+  item, and the view was redrawn) would bring back text without it.
+  The save could not tell that from a deletion, and would hide the
+  item; "its mirrors" has done the same.
+  Default: no wait. The hide would be reported, and could be undone
+  from the subfolder of what you hid (slice 4).
+  Other answer: hold slice 3 until the clients could cut or watch the
+  undo history at a redraw, which is your open question
+  [[id:95881765-daf8-4a28-8407-54399f48078d][WAITING after an undo past a redraw, saves are refused]].
+  It would change when slice 3 ran, and nothing in it.

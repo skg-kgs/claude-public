@@ -1,0 +1,53 @@
+title: The 'integrated content' subfolder, and reverse order
+pid: 67af0dbc-1fd7-4f05-b5fc-2d8ad06bec5c
+body: |2-
+  Extending the [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][original diagram]] slightly,
+  there should also be a folder to show integrated content:
+  #+begin_example
+    - x
+    -- "its mirrors" // this folder is already implemented
+    "Reverse priority order (most urgent last)"
+    -- "mirrored content" // different authors' work combined
+    --- "these things, which you hid"
+    ---- hidden1
+    ---- hidden2
+    ...
+    --- "these things, which you integrated into your graph"
+    ---- integrated1
+    ---- integrated2
+    ...
+    --- novel1
+    --- novel2
+    ... // gaze here
+    -- familiar1
+    -- familiar2
+    ...
+  #+end_example
+  The reason for the order change is that the user is likely
+  to focus their gaze between the end of the mirrored content folder
+  and the beginning of their own (familiar) content.
+
+  Priority is lexical: First determined by author priority,
+  and within a single author's content,
+  by how close it is to the top of the note.
+  This means the user is seeing the other author's note's content backward:
+
+  #+begin_example
+    - (foreign) x'
+    -- a
+    -- b
+    - (owned) x
+    -- mirrored content
+    --- (foreign) b
+    --- (foreign) a
+  #+end_example
+contains:
+- 5d4e9808-94f7-476b-a3bc-d0d41fb8bd80
+forks:
+- 92716dcc-b012-4314-bb27-bab532c53709
+attribution:
+  original: 92716dcc-b012-4314-bb27-bab532c53709
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

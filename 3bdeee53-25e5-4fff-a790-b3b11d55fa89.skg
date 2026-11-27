@@ -1,0 +1,7 @@
+title: receipt choices cancel instead of resending
+pid: 3bdeee53-25e5-4fff-a790-b3b11d55fa89
+body: |2-
+  Emacs: a blank choice of item or mailbox sends again with it blank.
+  Neovim: a cancelled menu sends nothing.
+  Where: elisp/skg-request-receipt.el:84-106; nvim/lua/skg/receipt.lua:93-107.
+  Read. Size: small.

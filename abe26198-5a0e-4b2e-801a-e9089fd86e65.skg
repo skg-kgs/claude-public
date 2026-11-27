@@ -1,0 +1,8 @@
+title: '6: metadata and editing'
+pid: abe26198-5a0e-4b2e-801a-e9089fd86e65
+body: |2-
+  metadata.lua, sexpr_edit.lua, sexpr_edit/sexpr_cycling.lua,
+  sexpr/*.lua, set_repo.lua, relRepo_info.lua, flag_state.lua, views.lua,
+  fork_dedup.lua, fork_empty.lua, receipt.lua, modify_graph.lua,
+  iterate.lua. ENSURE, the sliding extmark, quoting, TODO routes, the
+  editor, and the validation notes on these commands.

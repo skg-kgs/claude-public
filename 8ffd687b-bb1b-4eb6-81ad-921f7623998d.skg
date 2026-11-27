@@ -1,0 +1,8 @@
+title: view-without-metadata copies whole lines
+pid: 8ffd687b-bb1b-4eb6-81ad-921f7623998d
+body: |2-
+  Emacs: copies the region exactly, into '*skg-without-metadata*'.
+  Neovim: copies whole lines into an unnamed buffer. The selection in
+  place of the region is known.
+  Where: elisp/skg-metadata.el:151-168; nvim/lua/skg/metadata.lua:744-766.
+  Read. Size: small.

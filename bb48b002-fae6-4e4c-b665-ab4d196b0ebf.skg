@@ -1,0 +1,9 @@
+title: ending the connection cleans up nothing
+pid: bb48b002-fae6-4e4c-b665-ab4d196b0ebf
+body: |2-
+  Emacs: ending the connection, or a reload, unlocks buffers locked by a
+  save, ends the stream and clears the waiting handlers.
+  Neovim: closes the socket only; locked buffers stay locked, and two
+  pending handlers stayed pending in the run.
+  Where: elisp/skg-client.el:206-211; nvim/lua/skg/client.lua:170-172, reload.lua:32-37.
+  Ran. Size: small.

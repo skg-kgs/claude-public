@@ -4,9 +4,14 @@ body: |2-
   Jeff, 2026-11-27, under this:
   [[id:bc3c43ad-f7c3-41eb-83db-b68aee2adce7][Let's use quotation marks for pure literal search.]]
   "e.g. if I want "love and happiness", I can just put it in quotes."
-  I read it so: the default as changed would stand, and a search typed
-  wholly in double quotes would be searched as a phrase. That reading
-  stands under the note linked; correct it there if it is wrong. It
-  was built the same day (f73fcb9db), and so was the count of the
-  words in each title (1fdf1afc5); the records are under those two
-  notes of yours.
+  And the same day, under the first build:
+  [[id:a919715c-472d-4a7a-9885-cf59322dfc6c][a phrase, whole or part]]: "a collection of words in quotes is a
+  phrase, whether it is the entire search pattern or a subset."
+  So the default as changed stands, and any words in double quotes
+  would be one phrase, combined by the operators outside the quotes:
+  ("love and happiness" OR "sex and drugs") would find either phrase.
+  The rule built that morning (f73fcb9db) read a phrase only when the
+  whole search was one pair of quotes; a builder was started the same
+  day on the general rule, to replace it. The count of the words in
+  each title was built that day too (1fdf1afc5); the records are
+  under those notes of yours.

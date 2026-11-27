@@ -1,0 +1,7 @@
+title: typed text in read-only parts
+pid: bd1bab11-4f31-42e2-9e7d-a873d81c9fdc
+body: |2-
+  Emacs: refuses typing in the metadata editor's title group and in the
+  fork confirmation as it happens.
+  Neovim: lets it happen and drops or refuses it at commit. Known.
+  Read. Size: medium.

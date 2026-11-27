@@ -1,0 +1,8 @@
+title: fork-dedup reads trailing spaces differently
+pid: a65fb89e-849c-457e-8aca-cb128d65da81
+body: |2-
+  Emacs: compares titles with their trailing spaces, bodies without.
+  Neovim: trims titles, keeps bodies' spaces; in the run it drew a
+  different cover, over the wrong columns.
+  Where: elisp/skg-fork-dedup.el:152-181; nvim/lua/skg/fork_dedup.lua:67-88.
+  Ran. Size: small.

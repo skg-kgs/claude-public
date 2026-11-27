@@ -1,0 +1,9 @@
+title: the relationship menu explains nothing
+pid: 7a2db72f-cfa6-42ef-b494-a75b0239b21d
+body: |2-
+  Emacs: an org buffer shows each role and what it means, and stays open
+  after a role that cannot be set.
+  Neovim: a selection menu without the explanations, which closes.
+  Known in part.
+  Where: elisp/skg-request-relRepo-info.el; nvim/lua/skg/relRepo_info.lua:490.
+  Read. Size: small.

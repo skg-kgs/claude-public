@@ -1,0 +1,12 @@
+title: Please draw a diagram.
+pid: fda98359-226e-4891-94e3-245f47b497f3
+contains:
+- 559cfdb8-7973-4a36-8a85-ab91bf51a6e5
+forks:
+- 2eb81055-8c05-40b2-a916-efa518680a06
+attribution:
+  original: 2eb81055-8c05-40b2-a916-efa518680a06
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

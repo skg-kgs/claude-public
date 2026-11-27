@@ -1,0 +1,7 @@
+title: a search with no hits drops its notices
+pid: e2bfd876-fc7f-4a9f-9903-48fc9e8bc83b
+body: |2-
+  Emacs: makes no buffer but still shows warnings and notices.
+  Neovim: returns at once; they are lost.
+  Where: elisp/skg-request-text-search.el:222-253; nvim/lua/skg/text_search.lua:213-214.
+  Read. Size: small.

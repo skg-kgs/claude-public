@@ -1,0 +1,9 @@
+title: set-repo writes a raw ENSURE
+pid: 5cdae970-66bd-4d6c-b109-0addd8c7abcd
+body: |2-
+  Emacs: on a headline with no '(skgRepos ...)', writes '(skgRepos
+  (nodeRepo X))'.
+  Neovim: writes '(skgRepos (ENSURE (nodeRepo X)))' into the buffer,
+  which is then saved. The fork confirmation uses the same code.
+  Where: elisp/skg-set-repo.el:176-180; nvim/lua/skg/set_repo.lua:174-178.
+  Ran. Size: small.

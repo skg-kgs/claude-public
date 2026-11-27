@@ -1,0 +1,5 @@
+title: conceal in place of overlays
+pid: bd05ea77-f957-4ba3-a3db-c42b5f688fa8
+body: |2-
+  Emacs: display overlays cover the metadata.
+  Neovim: conceal and virtual text; 'concealcursor' can stop the reveal.

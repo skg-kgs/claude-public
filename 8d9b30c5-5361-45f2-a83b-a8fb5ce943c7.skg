@@ -1,0 +1,6 @@
+title: integration runs Emacs by default
+pid: 8d9b30c5-5361-45f2-a83b-a8fb5ce943c7
+body: |2-
+  Each integration test has both clients, but runs Neovim only with
+  'SKG_TEST_CLIENT=nvim'.
+  Where: tests/integration/test-lib.sh:278.

@@ -1,0 +1,8 @@
+title: a bare ID in a .skg file counts only under the cursor
+pid: 4d0a81cb-2091-4b4b-bfd8-f92d97a812aa
+body: |2-
+  Emacs: in a .skg file, the nearest UUID on the line is taken; UUIDs on
+  both sides say "Point sits between IDs".
+  Neovim: only a UUID under the cursor; else "No ID found on this line".
+  Where: elisp/skg-id-search.el:106-158, 216-218; nvim/lua/skg/id_search.lua:199-217, 361-372.
+  Ran. Size: medium.

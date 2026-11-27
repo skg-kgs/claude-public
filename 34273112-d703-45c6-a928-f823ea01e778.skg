@@ -1,0 +1,13 @@
+title: validation
+pid: 34273112-d703-45c6-a928-f823ea01e778
+body: |2-
+  Checks one client makes and the other does not.
+contains:
+- 995c8cf1-9887-4a10-9e77-2c138820c68e
+- 2065e05e-c179-4cf0-8857-a61e0041b80f
+- 3b0841d6-b0c2-4288-9163-280160bc638e
+- a1bc8f05-0d98-4998-a151-85515008103d
+- b137649f-fa2d-4f74-ac31-21d638c28d85
+- 6184a793-a1be-4fbe-899c-4ce276867046
+- 0994f6fb-45a7-45c2-8bfe-0254941fc04e
+- bd1bab11-4f31-42e2-9e7d-a873d81c9fdc

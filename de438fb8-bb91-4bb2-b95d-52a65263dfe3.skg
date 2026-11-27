@@ -1,0 +1,9 @@
+title: describe-at-point opens a split each time
+pid: de438fb8-bb91-4bb2-b95d-52a65263dfe3
+body: |2-
+  Emacs: a reused help window, focus stays in the view; short output in
+  the echo area; an error is a plain message.
+  Neovim: a new unnamed split per call, focus moved into it; short output
+  as a notification; an error in red.
+  Where: elisp/skg-request-describe-heralds.el:84-94; nvim/lua/skg/describe_heralds.lua:79-102.
+  Read. Size: small.

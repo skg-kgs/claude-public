@@ -1,0 +1,7 @@
+title: '1: reload, connection and init'
+pid: b0f4dfe6-9997-45fd-baf5-7cccf266ae9b
+body: |2-
+  reload.lua, client.lua, init.lua, state.lua, config.lua, log.lua,
+  herald_rules.lua, misc_requests.lua, single_root_content_view.lua,
+  length_prefix.lua. All of "reload and the connection", the handler
+  errors, Lua paths in errors.

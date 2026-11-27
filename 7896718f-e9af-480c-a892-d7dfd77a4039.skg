@@ -1,0 +1,7 @@
+title: a skgrepo name with a space
+pid: 7896718f-e9af-480c-a892-d7dfd77a4039
+body: |2-
+  Emacs: '(relRepo my\ repo)', one symbol.
+  Neovim: '(relRepo my repo)', two atoms.
+  Where: elisp/skg-request-relRepo-info.el:310-313; nvim/lua/skg/relRepo_info.lua:367.
+  Ran. Size: small.

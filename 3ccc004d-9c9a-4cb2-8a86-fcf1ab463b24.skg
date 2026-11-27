@@ -1,0 +1,9 @@
+title: the fork question comes at once
+pid: 3ccc004d-9c9a-4cb2-8a86-fcf1ab463b24
+body: |2-
+  Emacs: the server's notice says to save again to approve, or kill the
+  buffer to decline; nothing is asked.
+  Neovim: asks "Fork the listed node(s)?" at once; later
+  '<localleader>cc' approves and '<localleader>ck' declines. Known.
+  Where: nvim/lua/skg/save/confirmations.lua:77-89.
+  Read. Size: small.

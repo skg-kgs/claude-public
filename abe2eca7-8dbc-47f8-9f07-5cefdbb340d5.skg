@@ -1,0 +1,6 @@
+title: hidden stars have no colour
+pid: abe2eca7-8dbc-47f8-9f07-5cefdbb340d5
+body: |2-
+  Emacs: 'org-hide' is remapped to black in views.
+  Neovim: no group for it; shows only with hide-leading-stars on.
+  Read. Size: small.

@@ -1,0 +1,9 @@
+title: reload misses new commands and keys
+pid: a7f187b5-6b98-4839-a46a-0f21ca1f622b
+body: |2-
+  Emacs: reload re-reads the key file, so commands and keys added since
+  start work.
+  Neovim: 'plugin/skg.lua' is not run again; new ':Skg*' commands and
+  keys wait for a restart.
+  Where: elisp/skg-reload.el:222-224; nvim/plugin/skg.lua:12-13, 48.
+  Read. Size: medium.

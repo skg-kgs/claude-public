@@ -1,0 +1,8 @@
+title: no commands to send or cancel a commit message
+pid: ba928442-b666-43e0-98b4-ad04ea6e89bb
+body: |2-
+  Emacs: M-x skg-commit-message-send and -cancel exist, and refuse
+  outside the commit-message buffer.
+  Neovim: only the buffer's own keys.
+  Where: elisp/skg-request-stage-and-commit.el:128-131; nvim/lua/skg/keymaps.lua.
+  Ran (Emacs). Size: small.

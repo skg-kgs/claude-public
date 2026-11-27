@@ -1,0 +1,9 @@
+title: no word on how a fork went
+pid: 688c2163-1d97-4abc-bf33-5580acf21881
+body: |2-
+  Emacs: "Fork approved; saving N nodes into A...", then "Forked N nodes
+  into A." or "Forking ... failed", and a buffer for an unreadable
+  result; the confirmation's window closes.
+  Neovim: none of it.
+  Where: elisp/skg-save-confirmations.el:104-153; nvim/lua/skg/save/confirmations.lua:466-488.
+  Read. Size: medium.

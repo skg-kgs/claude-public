@@ -1,0 +1,7 @@
+title: no keys in the git buffers
+pid: 54511200-bf33-4eb5-856c-6944975765c0
+body: |2-
+  Emacs: goto, goto-and-close and id-next/prev are bound in magit.
+  Neovim: none in neogit. Known.
+  Where: elisp/skg-keymaps-and-aliases.el:64-72.
+  Read. Size: small.

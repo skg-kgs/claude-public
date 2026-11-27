@@ -1,0 +1,8 @@
+title: the absent-reference preview fails the second time
+pid: 5e7c653d-dc8b-43f3-a218-ba98bb4b0c13
+body: |2-
+  Emacs: reuses its warning buffer.
+  Neovim: names a new buffer the same each time; the second run fails
+  with E95 inside the handler, showing no preview and asking nothing.
+  Where: elisp/skg-request-delete-references-to-absent-node.el:70-79; nvim/lua/skg/delete_references_to_absent_node.lua:31-33.
+  Ran. Size: small.

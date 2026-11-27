@@ -1,0 +1,7 @@
+title: long names are cut by bytes
+pid: 4b94c102-be47-4e86-b0df-ed7fb635ae38
+body: |2-
+  Emacs: cuts a long buffer name by characters.
+  Neovim: by bytes, which can split a character.
+  Where: elisp/skg-buffer.el:325-335; nvim/lua/skg/buffer.lua:95-102.
+  Ran. Size: small.

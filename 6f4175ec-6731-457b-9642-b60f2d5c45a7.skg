@@ -1,0 +1,12 @@
+title: yes to all
+pid: 6f4175ec-6731-457b-9642-b60f2d5c45a7
+contains:
+- ce135d40-1b46-4e05-8dbd-d097bc8b5a28
+forks:
+- 0d65137e-c5b1-4557-8e11-0e7b7c05fc59
+attribution:
+  original: 0d65137e-c5b1-4557-8e11-0e7b7c05fc59
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

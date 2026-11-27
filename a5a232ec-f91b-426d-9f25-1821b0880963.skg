@@ -1,0 +1,15 @@
+title: Neovim should be the same.
+pid: a5a232ec-f91b-426d-9f25-1821b0880963
+body: |2-
+  Let's [[id:aa74ed4f-951f-46af-afd1-828b60596375][catalog]] all the ways Neovim differs.
+  They are all problems.
+contains:
+- c9d79349-ba1b-417a-9f9b-f86151c98c52
+forks:
+- e3298c18-2dcb-4e76-82c8-233ec1c654a4
+attribution:
+  original: e3298c18-2dcb-4e76-82c8-233ec1c654a4
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

@@ -1,0 +1,6 @@
+title: the cursor column is in bytes
+pid: 88e49dd9-0718-41ca-98f7-d5caf1175b69
+body: |2-
+  Emacs: characters. Neovim: bytes. Harmless in one client; known.
+  Where: elisp/skg-redraw-whole-view.el:51; nvim/lua/skg/redraw_whole_view.lua:320.
+  Read. Size: small.

@@ -1,0 +1,7 @@
+title: connecting times out after three seconds
+pid: 96ee1759-e933-4364-b19b-590b5b1a02ba
+body: |2-
+  Emacs: waits as long as the system's connect does.
+  Neovim: gives up after 3 seconds ('connect_timeout_ms').
+  Where: elisp/skg-client.el:129-137; nvim/lua/skg/client.lua:33-58.
+  Read. Size: small.

@@ -1,0 +1,9 @@
+title: a failed connect leaves a handler waiting
+pid: cd931403-db33-4476-a2e5-f1e08ce8cccc
+body: |2-
+  Emacs: verify, rebuild, strip and single-root views connect first, so
+  a failed connect leaves nothing registered.
+  Neovim: registers the handler first; a failed connect leaves it, and
+  the pending count at 1.
+  Where: elisp/skg-request-verify-connection.el:28-39; nvim/lua/skg/misc_requests.lua:24-90, single_root_content_view.lua:44-66.
+  Ran. Size: small.

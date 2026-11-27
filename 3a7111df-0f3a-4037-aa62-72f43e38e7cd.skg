@@ -1,0 +1,9 @@
+title: a taken name overwrites that buffer
+pid: 3a7111df-0f3a-4037-aa62-72f43e38e7cd
+body: |2-
+  Emacs: a view, the diff view included, always gets a new buffer; a
+  clash adds '<2>', or the skgrepo when the roots differ.
+  Neovim: finds the buffer of that name and overwrites it; its unsaved
+  edits are lost, and its old view is never closed on the server.
+  Where: elisp/skg-buffer.el:270-298, 342-363; nvim/lua/skg/buffer.lua:222-247.
+  Ran. Size: medium.

@@ -1,0 +1,6 @@
+title: no prefix argument
+pid: 08bf372f-e8f8-4c36-bc70-4ce3d6d90c37
+body: |2-
+  Emacs: 'C-u' asks for the recursive form.
+  Neovim: a separate command per form (known). Nearest: a count or '!'
+  on the Ex command, which is missing.

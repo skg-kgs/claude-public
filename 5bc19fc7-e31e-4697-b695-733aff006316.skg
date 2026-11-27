@@ -1,0 +1,31 @@
+title: WAITING six questions on the second plan
+pid: 5bc19fc7-e31e-4697-b695-733aff006316
+body: |2-
+  The second plan was written on 2026-11-27,
+  'TODO/flat-fork-view/7_plan_2.org' (2d1187651); a review of it was
+  started the same day. It would go on with each default below until
+  you answered. Another answer would change only the slices it names.
+  Three things your words did not settle, and the plan chose a reading:
+  - "Reverse priority order" would apply to "mirrored content" only;
+    "its mirrors" would keep its order.
+  - Drawn by default, the folder would appear only where a note's
+    mirrors held something new to you, so a note whose mirrors added
+    nothing would get no empty folder.
+  - The reversal would also reverse a mailbox's order as shown in the
+    folder, which might put the newest unread item farthest from your
+    own content.
+  Its seven slices, in order:
+  1. reverse priority order, and the folder's layout;
+  2. the subfolder of what you keep elsewhere, for display only;
+  3. deleting a novel member hides it;
+  4. edits in the subfolder of what you hid;
+  5. moving a member under another note you own;
+  6. writing in an opened member files it in the note;
+  7. drawn by default, last.
+contains:
+- 6ac977e9-e116-416c-8e03-7bdacf77d1b0
+- 5d042570-584f-4d95-b368-45a0607ef919
+- 8951dbe2-01b0-4221-823a-575b728b8ddc
+- 5681abef-21f5-4479-9200-0e4005dbdca8
+- 44643140-81ba-4f55-ac62-85a5b96caf5f
+- 4f366b4e-730b-493f-9dbf-8ad16599730e

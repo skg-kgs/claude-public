@@ -1,0 +1,7 @@
+title: the absent-reference result is a notice
+pid: b18f0508-01e2-415f-9d99-c4d91cbcc9eb
+body: |2-
+  Emacs: a report buffer and "Absent-reference cleanup complete".
+  Neovim: a notification only.
+  Where: elisp/skg-request-delete-references-to-absent-node.el:84-90; nvim/lua/skg/delete_references_to_absent_node.lua:42-45.
+  Read. Size: small.

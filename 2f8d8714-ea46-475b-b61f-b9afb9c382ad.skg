@@ -1,0 +1,9 @@
+title: a second save during a save
+pid: 2f8d8714-ea46-475b-b61f-b9afb9c382ad
+body: |2-
+  Emacs: refuses "skg: save blocked -- save already in progress".
+  Neovim: the deviations doc says the buffer's lock refuses it with E21.
+  ':w' may not need the buffer to be modifiable, so the guard's own
+  message may come instead, and the doc be out of date. Not run.
+  Where: nvim/lua/skg/lock.lua:48-53; docs/nvim-client-deviations.org.
+  Read. Size: small.

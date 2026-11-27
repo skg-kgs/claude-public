@@ -1,0 +1,5 @@
+title: '7: the diff view and committing'
+pid: b16284b9-27ac-47a7-a5c3-48177203407e
+body: |2-
+  processed.lua, stage_and_commit.lua, change_facts.lua, diff_view.lua,
+  diff_view_motions.lua, extend_diff_view.lua.

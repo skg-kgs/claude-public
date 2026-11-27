@@ -1,0 +1,8 @@
+title: no command to open a typed ID
+pid: 56089669-6dba-4dd6-9f08-602dbb0ef1e7
+body: |2-
+  Emacs: M-x skg-request-single-root-content-view-from-id asks for an ID
+  and opens it.
+  Neovim: the function exists, with no ':Skg*' command.
+  Where: elisp/skg-request-single-root-content-view.el:39-49; nvim/lua/skg/single_root_content_view.lua:44.
+  Read. Size: small.

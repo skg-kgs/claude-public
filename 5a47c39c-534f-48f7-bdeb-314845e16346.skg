@@ -1,0 +1,8 @@
+title: server messages name Neovim's keys
+pid: 5a47c39c-534f-48f7-bdeb-314845e16346
+body: |2-
+  Emacs: shows the server's words, which name Emacs chords and commands.
+  Neovim: rewrites those it has a twin for to its own keys and ':Skg*'
+  names, and leaves the rest. Known; the rest stay Emacs's.
+  Where: nvim/lua/skg/messages.lua:23-118.
+  Read. Size: small.

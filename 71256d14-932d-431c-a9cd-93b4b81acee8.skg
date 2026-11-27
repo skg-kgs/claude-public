@@ -1,0 +1,8 @@
+title: long headlines wrap at the hidden width
+pid: 71256d14-932d-431c-a9cd-93b4b81acee8
+body: |2-
+  Emacs: view lines are truncated at the window's edge.
+  Neovim: lines wrap as if the concealed metadata were there, leaving a
+  gap and an extra screen row.
+  Where: elisp/skg-buffer.el:49; nvim/lua/skg/heralds.lua:599-604.
+  Ran. Size: small.

@@ -1,0 +1,7 @@
+title: approve does not ask again for placeholders
+pid: 1d31c4d9-8b5b-45da-998a-21e17ee9e737
+body: |2-
+  Emacs: 'C-c C-c' first asks for each clone still at PICK-A-REPO.
+  Neovim: '<localleader>cc' refuses at once.
+  Where: elisp/skg-save-confirmations.el:555-556; nvim/lua/skg/save/confirmations.lua:466-479.
+  Read. Size: small.

@@ -1,0 +1,11 @@
+title: mended, 2026-11-27
+pid: 9bcf3baa-a567-41a2-8e75-7bc30b9b0864
+body: |2-
+  Commits f1dd7aa55 and 7c9a8aeeb: the Neovim stack holds trees;
+  '<localleader>U' or ':SkgPushAncestry' pushes an ancestry; pastes
+  print chains; the stack buffer edits trees in the format Emacs writes;
+  every refusal has Emacs's words; ':SkgReload' keeps the stack.
+  Tried headless and by the specs only, not yet by a person. What still
+  differs there is under "the editors differ here" (no minibuffer, no
+  narrowing, Esc for 'C-g'), and ':SkgReload' still loses the port and
+  the config path ("reload forgets the session").

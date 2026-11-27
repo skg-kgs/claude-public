@@ -1,0 +1,7 @@
+title: no M-x aliases
+pid: 156bdedd-db28-4406-b498-4783bf689cc0
+body: |2-
+  Emacs: 'skg-alias' names and hides commands for M-x.
+  Neovim: the ':Skg*' names are the public ones, and some do not follow
+  the Emacs names: ':SkgHeraldsToggle', ':SkgStripBodyWhitespace',
+  ':SkgGotoInGit'. Known in part.

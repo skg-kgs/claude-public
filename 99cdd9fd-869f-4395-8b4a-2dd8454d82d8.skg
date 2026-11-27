@@ -1,0 +1,9 @@
+title: refusals after an answer show differently
+pid: 99cdd9fd-869f-4395-8b4a-2dd8454d82d8
+body: |2-
+  Emacs: relRepo and flag refusals that follow the server's answer show
+  as "Error running timer: (user-error ...)", with curly apostrophes.
+  Neovim: plain text, at mixed levels, with straight apostrophes;
+  "buffer vanished" is a notice, not a refusal.
+  Where: elisp/skg-request-relRepo-info.el, skg-request-flag-state.el; nvim/lua/skg/relRepo_info.lua, flag_state.lua.
+  Ran. Size: small.

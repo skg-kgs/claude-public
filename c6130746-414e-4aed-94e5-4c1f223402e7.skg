@@ -1,0 +1,14 @@
+title: Draw it by default the first time.
+pid: c6130746-414e-4aed-94e5-4c1f223402e7
+body: |2-
+  If the user deletes the folder, though, don't resurrect it.
+contains:
+- 50d7e55c-89e0-44e1-b2ec-124a35dff65c
+forks:
+- ce41424e-f974-46c9-92da-70accb6d87cf
+attribution:
+  original: ce41424e-f974-46c9-92da-70accb6d87cf
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

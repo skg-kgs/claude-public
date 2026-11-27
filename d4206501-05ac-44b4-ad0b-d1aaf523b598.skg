@@ -1,0 +1,13 @@
+title: what was compared, and how
+pid: d4206501-05ac-44b4-ad0b-d1aaf523b598
+body: |2-
+  Surveyed on 2026-11-27, at commit 5c7df9d6c of main. Seven Opus
+  agents compared 'elisp/' with 'nvim/lua/skg/' file pair by file pair,
+  then the tests, the docs, the TODO files, and the commits since
+  September that changed one client only. The linkstack was read again
+  at commit 7c9a8aeeb, after its builder landed. "Ran" below means run headless
+  on scratch buffers, without a server; everything else was read.
+  Each note says what Emacs does, what Neovim does, where, and a guess
+  at the size of making Neovim the same. Differences of wording alone
+  are grouped by area. A few notes find Emacs the side in the wrong;
+  they say so.

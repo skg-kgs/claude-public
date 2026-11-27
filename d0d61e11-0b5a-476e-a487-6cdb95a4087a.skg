@@ -1,0 +1,12 @@
+title: the reader and printer differ on rare input
+pid: d0d61e11-0b5a-476e-a487-6cdb95a4087a
+body: |2-
+  352 inputs through both clients; 233 matched. Neovim loses a float's
+  point (1.0 to 1), breaks huge numbers, reads most string escapes and
+  escaped symbol characters differently, treats ';' and '[' as atom
+  characters, and fails to open the metadata editor on a nil inside
+  metadata. Its path search returns an empty table where Emacs returns
+  nil. '(leaves)' without a count reads as 0. Real metadata holds
+  almost none of these.
+  Where: nvim/lua/skg/sexpr/*.lua against elisp/skg-sexpr/*.el.
+  Ran. Size: medium.

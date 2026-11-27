@@ -1,0 +1,21 @@
+title: 'fault 1: a mirror unmarked'
+pid: 218cc2a4-c4bd-41f7-88b6-22d99004d2c2
+body: |2-
+  x's view with the folder drawn, the edit, what the save wrote, and
+  what it does now:
+  #+begin_example
+    - (you) x
+    -- "its mirrors" // drawn write-protected and bare beside the folder
+    --- (theirs) N
+    --- (other) T
+    -- "mirrored content"
+    --- (theirs) y
+    --- (other) z
+    -- (you) a
+    The one edit:
+    --- (other) T // <- EDITED: its 'writeProtected' mark removed by hand
+    What the save wrote, asking nothing: x's file gained
+      'hides: y, z' (all T showed) and 'forks: T'.
+    Now: refused, nothing written. "'T' was drawn write-protected and is
+      editable here ... restore it and ask for an editable view (C-c s e)."
+  #+end_example

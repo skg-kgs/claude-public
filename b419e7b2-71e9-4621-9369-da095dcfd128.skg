@@ -1,0 +1,9 @@
+title: the close-this gotos ask differently
+pid: b419e7b2-71e9-4621-9369-da095dcfd128
+body: |2-
+  Emacs: asks only about a modified view or file; goto-by-id asks for the
+  ID first, then about closing.
+  Neovim: asks about any modified buffer, and asks about closing before
+  it reads the ID. Its "kept" message names the full path.
+  Where: elisp/skg-id-search.el:280-318; nvim/lua/skg/id_search.lua:431-468.
+  Read. Size: small.

@@ -1,0 +1,6 @@
+title: the echo area and the mode line
+pid: db2f0a58-bcae-417c-8ce4-7c42dd13fcb8
+body: |2-
+  Emacs: echo area, '*Messages*', lighters, the bell.
+  Neovim: 'vim.notify' and ':messages'; long notices prompt; statusline
+  functions stand for lighters; the bell is off by default.

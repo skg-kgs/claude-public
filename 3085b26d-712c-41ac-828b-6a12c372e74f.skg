@@ -1,0 +1,8 @@
+title: '2: buffers and views'
+pid: 3085b26d-712c-41ac-828b-6a12c372e74f
+body: |2-
+  buffer.lua, view_ancestry.lua, describe_heralds.lua,
+  delete_references_to_absent_node.lua, messages.lua,
+  server_warnings.lua, recovery.lua. Taken names, closing windows,
+  close-all, fold atoms on opening, byte cutting, the dirty-view
+  question, the message buffers.

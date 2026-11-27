@@ -1,0 +1,8 @@
+title: load errors show late, disguised
+pid: 3bcb4872-fc35-4bcc-bf9f-e25f7849a8f5
+body: |2-
+  Emacs: reload loads every file, so a broken one fails at once.
+  Neovim: a broken module fails at first use, as "skg: X is not
+  available yet (skg.Y has not landed)", hiding the real error.
+  Where: nvim/lua/skg/reload.lua:38-43, keymaps.lua:384-389.
+  Read. Size: small.

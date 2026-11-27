@@ -1,0 +1,8 @@
+title: a colorscheme wipes skg's colours
+pid: 0418416b-8a37-4af6-9c07-50a78893b708
+body: |2-
+  Emacs: skg's faces survive 'load-theme'.
+  Neovim: ':colorscheme' empties the Skg highlight groups, and nothing
+  defines them again.
+  Where: nvim/lua/skg/heralds.lua:90-128, link_annotations.lua:35, readable_ids.lua:30.
+  Ran. Size: small.

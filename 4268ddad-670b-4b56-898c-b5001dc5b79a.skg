@@ -1,0 +1,14 @@
+title: the Neovim ID stack cannot hold ancestries
+pid: 4268ddad-670b-4b56-898c-b5001dc5b79a
+body: |2-
+  as of <2026-11-27 Fri>, if I read [[id:b1acea86-acae-4e30-95a1-cb89b19c3637][Claude]] correctly.
+contains:
+- 9bcf3baa-a567-41a2-8e75-7bc30b9b0864
+forks:
+- 2f7aff28-94b0-47b1-8619-d5ce55be653a
+attribution:
+  original: 2f7aff28-94b0-47b1-8619-d5ce55be653a
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,8 @@
+title: twelve integration folders run nothing
+pid: 38620d9e-ff42-48f3-b7e1-2f69f1a03942
+body: |2-
+  containerward-on-phantom, experiment-repeated-detection,
+  focus-and-folded-markers, fork-source, git-diff-view-updates,
+  override-menu, save-when-narrowed, search-enrichment, source-cycling,
+  sourceward-view-request, view-magit-phantom and
+  view-magit-phantom-deleted-file hold only data and logs, untracked.

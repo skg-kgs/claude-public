@@ -1,0 +1,18 @@
+title: proposed batches
+pid: 3cbd7c57-d628-43a1-ba17-16b4c8a57277
+body: |2-
+  For the orchestrator: builder-sized batches, each touching files no
+  other batch touches, so that they can run at once. Tests and the docs'
+  own lines go with each batch.
+contains:
+- b0f4dfe6-9997-45fd-baf5-7cccf266ae9b
+- 3085b26d-712c-41ac-828b-6a12c372e74f
+- 5b10f159-b0af-499e-840b-21f45bc3d4f9
+- f57e7846-4b0f-4fe1-a98b-a3647f2464a5
+- 9e36b8e5-2794-4640-8598-5ca59a72f294
+- abe26198-5a0e-4b2e-801a-e9089fd86e65
+- b16284b9-27ac-47a7-a5c3-48177203407e
+- be1b54eb-3691-4897-b406-fd59922a0489
+- e26f2e4d-c3d8-4850-af47-2c0b13b97fd0
+- f2318072-c38a-4735-ba80-23d3d37b46fc
+- 8f1484ae-fc2b-4b53-aaac-217bceb039e1

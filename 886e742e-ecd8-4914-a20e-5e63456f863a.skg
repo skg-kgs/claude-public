@@ -1,0 +1,4 @@
+title: no magit
+pid: 886e742e-ecd8-4914-a20e-5e63456f863a
+body: |2-
+  Emacs: magit. Neovim: neogit and a plain diff buffer (known).

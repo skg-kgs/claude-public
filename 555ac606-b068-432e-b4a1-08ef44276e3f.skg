@@ -1,0 +1,9 @@
+title: the commit-message buffer
+pid: 555ac606-b068-432e-b4a1-08ef44276e3f
+body: |2-
+  Emacs: reuses a window showing it, and keeps a header line "C-c C-c
+  commits ..., C-c C-k cancels"; 'C-x C-s' does not send.
+  Neovim: opens a second split on a second call, has no header, only a
+  passing message; ':w' also sends.
+  Where: elisp/skg-request-stage-and-commit.el:90-95; nvim/lua/skg/stage_and_commit.lua:73-79, 103-121.
+  Ran. Size: small.

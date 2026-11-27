@@ -1,0 +1,10 @@
+title: zippy mode
+pid: bfc21afe-1cbe-4e0e-bd20-c79786e334c2
+body: |2-
+  Emacs: 'C-c z' turns on a mode for every skg buffer in which typing K
+  runs what 'C-c K' runs; 'z' leaves it, digits give a prefix argument,
+  an unbound key says so, the cursor turns green and the mode line says
+  "Zippy".
+  Neovim: nothing like it.
+  Where: elisp/skg-zippy-mode.el; elisp/skg-keymaps-and-aliases.el:124, 245, 290.
+  Read. Size: medium.

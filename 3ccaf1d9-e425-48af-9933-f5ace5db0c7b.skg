@@ -1,0 +1,8 @@
+title: no minibuffer
+pid: 3ccaf1d9-e425-48af-9933-f5ace5db0c7b
+body: |2-
+  Emacs: 'C-c o i', 'o l', 'O i', 'O l' paste and pop in the minibuffer,
+  and in shell buffers.
+  Neovim: '<C-x>i', 'l', 'I', 'L' in the command line; in a terminal
+  buffer, normal-mode '<localleader>oi', 'ol', 'Oi', 'Ol' send the text
+  to the job (since commit 7c9a8aeeb). Known.

@@ -1,0 +1,9 @@
+title: errors show Lua file paths
+pid: cbbf1c74-f212-46c4-93b7-329ddf957873
+body: |2-
+  Emacs: the bare text.
+  Neovim: some messages carry "FILE:LINE:": the herald-table failure,
+  "answer not applied", and a malformed header, which also brings a
+  traceback and a hit-enter prompt.
+  Where: nvim/lua/skg/heralds.lua:457-459, length_prefix.lua:41-47, 104-108.
+  Ran. Size: small.

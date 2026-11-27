@@ -1,0 +1,11 @@
+title: reload forgets the session
+pid: fcc4bf12-0c3d-4a6c-a6f3-7ee4d232855a
+body: |2-
+  Emacs: 'skg-reload' keeps the port, the config path and the log
+  settings.
+  Neovim: ':SkgReload' forgets them ('client.port',
+  'config.config_file_path'); every request after it says "not
+  initialized; run :SkgInit". It keeps the linkstack since commit
+  f1dd7aa55, 2026-11-27.
+  Where: elisp/skg-reload.el:24-28, 88-115; nvim/lua/skg/reload.lua:29-60.
+  Ran. Size: small.

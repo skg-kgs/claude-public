@@ -1,0 +1,6 @@
+title: '4: display'
+pid: f57e7846-4b0f-4fe1-a98b-a3647f2464a5
+body: |2-
+  heralds.lua, heralds_relationships.lua, folds.lua, readable_ids.lua,
+  link_annotations.lua. Wrapping, fold lines, colourschemes, view
+  colours, reveals, statusline marks, the colon rule.

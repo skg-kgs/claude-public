@@ -1,0 +1,8 @@
+title: '5: search, going places, prompts'
+pid: 9e36b8e5-2794-4640-8598-5ca59a72f294
+body: |2-
+  text_search.lua, search_make_link.lua, define.lua, id_search.lua,
+  picker.lua, repo_sets.lua, goto_git.lua, investigate_unknown_node.lua,
+  export_org.lua, import_md_and_org.lua. The Esc and wrong-answer
+  behaviour of prompts lives mostly in picker.lua; prompts in other
+  batches' files follow it.

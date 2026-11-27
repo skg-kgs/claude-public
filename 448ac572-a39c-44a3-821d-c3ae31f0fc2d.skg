@@ -1,0 +1,9 @@
+title: default prompts start filled in
+pid: 448ac572-a39c-44a3-821d-c3ae31f0fc2d
+body: |2-
+  Emacs: the input is empty and Enter takes the default shown; cycling
+  starts from the first choice.
+  Neovim: the input holds the default, and cycling starts from it: the
+  restriction prompt, the clone skgrepo, fork-empty's skgrepo.
+  Where: elisp/skg-picker.el:34-45, 104-108; nvim/lua/skg/picker.lua:53-66, 149-155, fork_empty.lua:113-119.
+  Read. Size: small.

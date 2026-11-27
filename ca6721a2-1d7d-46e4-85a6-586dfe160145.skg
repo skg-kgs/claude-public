@@ -1,0 +1,8 @@
+title: no list key in the skgrepo prompt
+pid: ca6721a2-1d7d-46e4-85a6-586dfe160145
+body: |2-
+  Emacs: 'C-?' in a skgrepo prompt shows every skgrepo.
+  Neovim: dropped, since terminals rarely deliver it; ':SkgViewRepoList'
+  shows the list. Known.
+  Where: elisp/skg-picker.el; nvim/lua/skg/picker.lua.
+  Read. Size: small.

@@ -16,8 +16,10 @@ body: |2-
   Content can be integrated into x (or elsewhere) from one of its mirrors as usual,
   but can also be integrated from the flat 'mirrored content' folder.
 contains:
+- 5bc19fc7-e31e-4697-b695-733aff006316
 - 02c51829-b170-4e82-a416-ebce553f0329
 - df8ec0fb-512a-4adb-9fe8-66dd9f2ac1be
+- 92716dcc-b012-4314-bb27-bab532c53709
 forks:
 - 1a424a04-538c-4d22-8e25-ccbfa40bca2e
 attribution:

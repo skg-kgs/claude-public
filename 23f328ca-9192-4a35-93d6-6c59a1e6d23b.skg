@@ -1,0 +1,11 @@
+title: Esc at a prompt goes on
+pid: 23f328ca-9192-4a35-93d6-6c59a1e6d23b
+body: |2-
+  Emacs: 'C-g' at any prompt cancels the command.
+  Neovim: Esc gives an empty answer and the command goes on: the search
+  options run a literal search; export goes to 'org-exports'; a receipt
+  is sent as "Read."; replace-link goes on with the default label and
+  saves; import sends a blank host root; the merge prompt says "Acquiree
+  ID cannot be empty"; the clone-skgrepo prompt takes the default.
+  Where: nvim/lua/skg/text_search.lua:64-67, export_org.lua:28-32, receipt.lua:128-129, modify_graph.lua:208-213, import_md_and_org.lua:31-40, metadata.lua:787-799, save/confirmations.lua:327-359.
+  Read. Size: small.

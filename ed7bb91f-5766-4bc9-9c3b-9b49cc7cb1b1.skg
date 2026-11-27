@@ -1,0 +1,9 @@
+title: a new view's fold atoms act at once
+pid: ed7bb91f-5766-4bc9-9c3b-9b49cc7cb1b1
+body: |2-
+  Emacs: a fresh view, search or diff view keeps its 'folded' and
+  'focused' atoms in the text and folds nothing until the first save.
+  Neovim: folds what they mark, moves to the focused headline, and
+  strips them. The server's docs side with Neovim; Emacs is behind.
+  Where: elisp/skg-buffer.el:337-356; nvim/lua/skg/buffer.lua:240-278.
+  Ran. Size: small.

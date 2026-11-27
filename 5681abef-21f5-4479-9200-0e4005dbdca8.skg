@@ -1,0 +1,9 @@
+title: WAITING does "integrated" include the note's own content?
+pid: 5681abef-21f5-4479-9200-0e4005dbdca8
+body: |2-
+  Default: no. "these things, which you integrated into your graph"
+  would list what the mirrors hold that you keep in notes other than
+  this one. The note's own content would stand just below the folder,
+  and listing it there too would draw every shared item twice (all of
+  a fork's content, say).
+  Other answer: yes, at that cost. It would change only slice 2.

@@ -1,0 +1,9 @@
+title: save messages are worded differently
+pid: b5d48511-ce3c-4d04-b903-163106b13148
+body: |2-
+  Emacs: "Save reported warnings"; the hides in one message under the
+  one shown before; no view ID names the mode.
+  Neovim: "Save produced warnings - see skg://...", the hides as a
+  notification of their own.
+  Where: elisp/skg-request-save.el:80-83, 518-536, 614-615; nvim/lua/skg/save.lua:58-63, 464-465, 535-537.
+  Read. Size: small.

@@ -1,0 +1,8 @@
+title: 'the metadata editor: cursor and save key'
+pid: d2307763-1728-4cab-ac17-79839dae7ae4
+body: |2-
+  Emacs: after applying, point is at the end of the metadata; 'C-x C-s'
+  there asks for a file name.
+  Neovim: the cursor is at its start; ':w' applies.
+  Where: elisp/skg-sexpr-edit.el:86-88; nvim/lua/skg/sexpr_edit.lua:312.
+  Ran. Size: small.

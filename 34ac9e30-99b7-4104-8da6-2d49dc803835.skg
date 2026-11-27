@@ -1,0 +1,9 @@
+title: readable IDs change the window
+pid: 34ac9e30-99b7-4104-8da6-2d49dc803835
+body: |2-
+  Emacs: turns line truncation off and changes nothing else; magit
+  refreshes re-annotate magit buffers only.
+  Neovim: leaves wrapping as it is, sets 'conceallevel' and the view
+  colours, and a neogit refresh re-annotates every enabled buffer.
+  Where: elisp/skg-readable-ids.el:259-264; nvim/lua/skg/readable_ids.lua:75, nvim/plugin/skg.lua:78-89.
+  Ran. Size: small.

@@ -1,0 +1,8 @@
+title: a refused init still changes the config
+pid: 5b993d11-70e9-4995-a414-7a711c2b2b93
+body: |2-
+  Emacs: a bad config or a refusal changes nothing.
+  Neovim: the config path is set before the checks, so after a refusal
+  the config is the new file and the port the old one.
+  Where: elisp/skg-client.el:65-70; nvim/lua/skg/init.lua:40-49.
+  Ran. Size: small.

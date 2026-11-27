@@ -1,0 +1,9 @@
+title: a wrong answer closes the prompt
+pid: d04964d7-32cf-4138-8bab-8b8628941b28
+body: |2-
+  Emacs: a prompt that needs a match says "[No match]" and stays open.
+  Neovim: closes with "Not a valid choice: X" and does nothing: the
+  skgrepo pickers, define, the metadata editor's one-of arguments, and
+  a relationship role that cannot be set.
+  Where: nvim/lua/skg/picker.lua:83-91, sexpr_edit/sexpr_cycling.lua:78-88, relRepo_info.lua:490.
+  Read. Size: small.

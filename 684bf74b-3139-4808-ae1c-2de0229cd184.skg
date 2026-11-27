@@ -1,0 +1,8 @@
+title: view-ancestry keeps tags and TODO words
+pid: 684bf74b-3139-4808-ae1c-2de0229cd184
+body: |2-
+  Emacs: rebuilds each line from its bare title.
+  Neovim: copies lines whole, tags included; on metadata that does not
+  close it fails where Emacs uses the whole line.
+  Where: elisp/skg-view-ancestry.el:39, 67-75; nvim/lua/skg/view_ancestry.lua:21-29.
+  Ran. Size: small.

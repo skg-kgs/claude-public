@@ -1,0 +1,8 @@
+title: a missing view is not closed and retried
+pid: ef2e6214-5f34-4c07-9bdf-27ffcbea066a
+body: |2-
+  Emacs: when the server says "switch to view V" and no buffer holds V,
+  it closes V on the server and asks again, once.
+  Neovim: logs a warning; the user sees nothing.
+  Where: elisp/skg-request-single-root-content-view.el:76-95; nvim/lua/skg/single_root_content_view.lua:79-83.
+  Read. Size: medium.

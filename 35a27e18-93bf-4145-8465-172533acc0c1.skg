@@ -1,0 +1,5 @@
+title: chords become '<localleader>' keys
+pid: 35a27e18-93bf-4145-8465-172533acc0c1
+body: |2-
+  Emacs: 'C-c' chords; 'C-x C-s' saves.
+  Neovim: '<localleader>' with the same letters; ':w' saves. Known.

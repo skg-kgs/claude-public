@@ -1,0 +1,12 @@
+title: WAITING where author priority comes from
+pid: 5d042570-584f-4d95-b368-45a0607ef919
+body: |2-
+  Default: the order in which your config declares the skgrepos. An
+  author would rank by the first-declared of his skgrepos (you, by
+  your first owned one). Declared earlier would mean more urgent, so
+  nearer your own content.
+  Other answers: a new optional 'priority' for each skgrepo in the
+  config, or the reverse sense (declared first, shown first). Either
+  would change only slice 1. Under the default, a config that
+  declared your own skgrepos last would rank your mirrors least
+  urgent.

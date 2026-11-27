@@ -1,0 +1,8 @@
+title: no mode-line marks
+pid: 65330390-0b20-4c33-87d1-7cff22e048b4
+body: |2-
+  Emacs: lighters say heralds " ⟪Y⟫", " skg-titles", " Zippy",
+  " Linkstack", " skg-link", and the mode names say "SKG:perspective" and
+  "skg-fork-ask".
+  Neovim: none; a statusline function exists for the perspective only.
+  Read. Size: small.

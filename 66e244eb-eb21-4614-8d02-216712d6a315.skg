@@ -1,0 +1,8 @@
+title: raw metadata shows on the cursor line
+pid: 66e244eb-eb21-4614-8d02-216712d6a315
+body: |2-
+  Emacs: heralds always cover the metadata, and the ID tail stays hidden.
+  Neovim: in insert and visual mode the cursor line shows the raw
+  '(skg ...)' and the whole ID. Insert mode is known; visual is not.
+  Where: nvim/lua/skg/heralds.lua:602, readable_ids.lua:121-125.
+  Ran. Size: small.

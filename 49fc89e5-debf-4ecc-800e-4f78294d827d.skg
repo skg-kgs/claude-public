@@ -1,0 +1,33 @@
+title: 'Claude: built, 2026-11-27'
+pid: 49fc89e5-debf-4ecc-800e-4f78294d827d
+body: |2-
+  Commit 22992dfe6 on main, not pushed; every suite passed. It
+  replaced the rule built that morning (f73fcb9db), which read a
+  phrase only when the whole search was one pair of quotes.
+  - Every balanced pair of double quotes in the default search
+    encloses a phrase, the whole search or a part of it: its words
+    next to each other and in order, case and punctuation ignored.
+    Nothing inside the quotes is syntax.
+  - When the search holds a phrase, AND, OR, NOT, +, - and
+    parentheses outside the quotes are operators, in both the literal
+    and the pattern pass, each phrase one operand. Otherwise your own
+    example would also have found titles holding the word "or", and
+    "x" -diet would have brought the diet titles back.
+  - A quote inside a word (5" screen) opens no phrase. Quotes that do
+    not pair up, and an empty pair, are plain text. Terms whose
+    operators cannot be read are searched word by word and phrase by
+    phrase, literally, with the usual notice. The search never fails
+    with an error.
+  - Among made-up titles: ("love and happiness" OR "sex and drugs")
+    finds the titles holding either phrase, and not "pros or cons";
+    "love and happiness" -diet leaves out "love and happiness diet";
+    "love and" happiness finds the titles holding that phrase or the
+    word happiness.
+  - In the interactive search, the options t and rt read quotes as
+    phrases too.
+  Not checked: that option t agrees with the default beyond four
+  examples; its speed on a large index; anything in your Emacs.
+  To get it: rebuild and restart your server, then reload Emacs and
+  Neovim.
+contains:
+- 41c1598b-d9d9-4b19-bfea-51dc46e3ed14

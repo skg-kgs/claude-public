@@ -1,0 +1,7 @@
+title: goto-viewnode-id on nothing is silent
+pid: 8c7caa51-6e67-421f-b2e3-c7ab3e1a3a48
+body: |2-
+  Emacs: says "No headline here carries viewnode ID ".
+  Neovim: does nothing and says nothing.
+  Where: elisp/skg-id-search.el:242-264; nvim/lua/skg/id_search.lua:393-410.
+  Ran (Emacs). Size: small.

@@ -1,0 +1,8 @@
+title: no owned skgrepos
+pid: 6184a793-a1be-4fbe-899c-4ce276867046
+body: |2-
+  Emacs: the owned-repo prompt runs over an empty list, and a blank
+  answer writes '(nodeRepo ##)'. Here Emacs is the one in the wrong.
+  Neovim: says "No owned skg repos found" and stops.
+  Where: elisp/skg-picker.el:57-65; nvim/lua/skg/picker.lua:99-107.
+  Read. Size: small.

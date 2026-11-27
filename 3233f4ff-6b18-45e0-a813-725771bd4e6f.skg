@@ -1,0 +1,8 @@
+title: the repo-change rerender is named differently
+pid: 3233f4ff-6b18-45e0-a813-725771bd4e6f
+body: |2-
+  Emacs: "repo-change rerender", and "rerender them with
+  skg-request-rerender-all-views" when it gives up.
+  Neovim: "rerender", and "open them again to see the changes".
+  Where: elisp/skg-repo-files-reloaded.el:110-113; nvim/lua/skg/rerender_all_views.lua:65-66, repo_files_reloaded.lua:144-145.
+  Read. Size: small.

@@ -1,0 +1,20 @@
+title: 'fault 2: a member moved and unmarked'
+pid: 5cc5a521-0c55-4ddd-9d7e-b5f368a82279
+body: |2-
+  The same view, the edit, what the save wrote, and what it does now:
+  #+begin_example
+    - (you) x
+    -- "its mirrors" // N and T, bare
+    -- "mirrored content"
+    --- (theirs) y // drawn write-protected; on disk y has a body and holds yc
+    -- (you) a
+    The one edit: y moved directly under x, and unmarked.
+    - (you) x
+    -- (theirs) y // <- EDITED: moved, and its 'writeProtected' mark removed
+    -- (you) a
+    What the save wrote: x's file gained y, and y was forked as an empty
+      clone (no body; yc hidden). Had y been yours, y's own file lost
+      its body and its contents.
+    Now: refused, nothing written, with fault 1's message.
+      The move alone, y as drawn, still integrates y.
+  #+end_example

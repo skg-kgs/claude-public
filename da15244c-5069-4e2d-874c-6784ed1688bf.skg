@@ -1,0 +1,7 @@
+title: Esc in place of C-g
+pid: da15244c-5069-4e2d-874c-6784ed1688bf
+body: |2-
+  Emacs: 'C-g' quits a prompt.
+  Neovim: '<Esc>' cancels a prompt, where the code gives it a cancel
+  value (the linkstack's label prompt does); elsewhere see "Esc at a
+  prompt goes on".

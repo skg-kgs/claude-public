@@ -1,0 +1,7 @@
+title: typing after an ID splits it from its title
+pid: ffbbbf16-d56a-4c73-86c1-797daefe9dd1
+body: |2-
+  Emacs: the readable title stays beside the ID.
+  Neovim: text typed right after the ID lands between it and its title.
+  Where: elisp/skg-readable-ids.el:122; nvim/lua/skg/readable_ids.lua:152-156.
+  Read. Size: small.

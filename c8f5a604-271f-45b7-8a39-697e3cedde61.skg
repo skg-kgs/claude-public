@@ -1,0 +1,6 @@
+title: fork confirmation
+pid: c8f5a604-271f-45b7-8a39-697e3cedde61
+body: |2-
+  Emacs tests the approved, forked and failed messages, the window
+  closing, the clone skgrepo's suggestion, approval after the source is
+  gone, and the hoist retry. Neovim tests none of these.

@@ -1,0 +1,7 @@
+title: a trailing space after a redraw
+pid: 5bbf7197-e79d-48d1-acf9-3b2957c0bf78
+body: |2-
+  A focused headline with no title keeps a trailing space after a whole
+  redraw in Neovim (F10 of the flat fork view's final review).
+  Where: nvim/lua/skg/metadata.lua:249; TODO/flat-fork-view/6_final_review.org:253.
+  Read. Size: small.

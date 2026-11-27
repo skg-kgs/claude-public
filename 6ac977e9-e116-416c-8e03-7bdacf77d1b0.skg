@@ -1,0 +1,15 @@
+title: WAITING what "the first time" and "deletes" mean
+pid: 6ac977e9-e116-416c-8e03-7bdacf77d1b0
+body: |2-
+  Default: in that view only. A fresh view would draw the folder
+  wherever the note's mirrors held something new to you. Once you
+  deleted it (its headline with everything under it) and saved,
+  nothing in that view would draw it again but 'C-c l u', or deleting
+  "its mirrors" too and 'C-c s e' on the note. A new view of the note
+  would draw it again.
+  Other answers: the server could remember the dismissal for each
+  view, which would be the same less that second way back. Or it
+  could be remembered for the note, across views and sessions, until
+  'C-c l u'. That would need a new store, and a note whose folder you
+  had dismissed would never show it unless you remembered doing so.
+  Either would change only slice 7.

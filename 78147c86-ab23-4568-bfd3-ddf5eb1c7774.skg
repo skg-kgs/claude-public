@@ -1,0 +1,6 @@
+title: keys only Neovim has
+pid: 78147c86-ab23-4568-bfd3-ddf5eb1c7774
+body: |2-
+  Neovim adds ']i' and '[i' for id-next and id-prev, '^' for Emacs's
+  'C-a' toggle, '<Tab>' and '<S-Tab>' for folding, 'cit' and 'ciT' for
+  TODO cycling. Known.

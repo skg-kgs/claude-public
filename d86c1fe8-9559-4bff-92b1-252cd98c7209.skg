@@ -1,0 +1,7 @@
+title: a level-1 home-skgrepo move breaks recursion
+pid: d86c1fe8-9559-4bff-92b1-252cd98c7209
+body: |2-
+  Emacs: marking a move at the top level recursively marks that move.
+  Neovim: Lua error "attempt to perform arithmetic on local 'line_number'".
+  Where: elisp/skg-processed.el:170-177; nvim/lua/skg/processed.lua:128-131.
+  Ran. Size: small.

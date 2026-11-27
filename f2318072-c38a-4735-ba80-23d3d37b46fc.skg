@@ -1,0 +1,7 @@
+title: '10: the Emacs side'
+pid: f2318072-c38a-4735-ba80-23d3d37b46fc
+body: |2-
+  elisp/ only, where Emacs is the one in the wrong: fold atoms on
+  opening, '~' in paths, TODO from a body line, '(nodeRepo ##)', edits
+  lost after the source closes, no check on fork of a folder, link
+  marks off in search. Which way each goes is a choice to make first.

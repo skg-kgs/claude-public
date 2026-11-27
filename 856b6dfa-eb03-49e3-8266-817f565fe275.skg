@@ -1,0 +1,7 @@
+title: strandeds are listed in the dialog
+pid: 856b6dfa-eb03-49e3-8266-817f565fe275
+body: |2-
+  Emacs: lists them in '*SKG Stranded Relationships*', which stays.
+  Neovim: lists them inside the question only.
+  Where: elisp/skg-save-confirmations.el:255-346; nvim/lua/skg/save/confirmations.lua:193-230.
+  Read. Size: small.

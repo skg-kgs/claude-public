@@ -1,0 +1,7 @@
+title: COMMANDS-nvim.org lacks some sections
+pid: 483538cd-e9ca-4055-89bb-6fa1a884592c
+body: |2-
+  It has no zippy mode, no dired keys, no single-root command, no
+  org-roam import or Obsidian export, and says less about import.
+  ':SkgViewNewEmpty' is described as asking a repo, which it does not.
+  Where: docs/COMMANDS.org:536, 2020, 2055, 2163, 2381; nvim/lua/skg/keymaps.lua:158.

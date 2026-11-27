@@ -1,0 +1,10 @@
+title: WAITING does deleting a member fork its mirror?
+pid: 44643140-81ba-4f55-ac62-85a5b96caf5f
+body: |2-
+  Put off from the first plan. Default: no. Deleting a member would
+  only make your note hide it, the hide kept at least as private as
+  the mirrors that showed it. In "its mirrors", cutting from a mirror
+  your note did not fork has made your note fork it; but in the flat
+  folder an item stands under no one mirror.
+  Other answer: your note would fork every mirror that showed the
+  item, or only the most urgent one. It would change only slice 3.

@@ -1,0 +1,18 @@
+title: '"[[id:c07ba0f8-eb62-45b6-9aee-244706a9e3ce][a search wholly in double quotes is a phrase]]" seems too specific.'
+pid: d7c727a0-a828-424f-8cc0-271f37b53aa4
+body: |2-
+  The general pattern I'm aiming for is that a collection of words in quotes
+  is a phrase, whether it is the entire search pattern or a subset.
+  So ("love and happiness" OR "sex and drugs")
+  would be a Tantivy OR search of two whole phrases, just like
+  ("love and happiness") would be a search for a single phrase.
+contains:
+- 49fc89e5-debf-4ecc-800e-4f78294d827d
+forks:
+- a919715c-472d-4a7a-9885-cf59322dfc6c
+attribution:
+  original: a919715c-472d-4a7a-9885-cf59322dfc6c
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

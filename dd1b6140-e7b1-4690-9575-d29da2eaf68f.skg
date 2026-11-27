@@ -1,0 +1,9 @@
+title: the git jumps use neogit
+pid: dd1b6140-e7b1-4690-9575-d29da2eaf68f
+body: |2-
+  Emacs: magit status at the file's section; for the parent, its hunk
+  holding the ID.
+  Neovim: neogit with a text search, and a plain diff buffer for the
+  parent. Known.
+  Where: elisp/skg-request-file-path.el:138-318; nvim/lua/skg/goto_git.lua:102-220.
+  Read. Size: large.

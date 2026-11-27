@@ -1,0 +1,8 @@
+title: 'new headlines: stars land above'
+pid: 280b373f-4322-4cb4-9456-e4d12de3fac9
+body: |2-
+  nvim-orgmode's 'insert_heading_respect_content' puts the new stars
+  before the current line in skg buffers. Emacs's C-RET does not.
+  Neovim also asks the skgrepo after M-RET, which Emacs does not.
+  Where: TODO/problems.org:866; nvim/lua/skg/sexpr_edit.lua:370-385; elisp/skg-sexpr-edit.el:343.
+  Read. Size: medium.

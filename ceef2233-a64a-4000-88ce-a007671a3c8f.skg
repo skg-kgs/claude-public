@@ -1,0 +1,5 @@
+title: prefix-only completion
+pid: ceef2233-a64a-4000-88ce-a007671a3c8f
+body: |2-
+  Emacs: the user's completion styles (partial, flex).
+  Neovim: 'input' completes by prefix; a fuzzy picker would match.

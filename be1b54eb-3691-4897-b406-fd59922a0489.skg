@@ -1,0 +1,5 @@
+title: '8: new surfaces'
+pid: be1b54eb-3691-4897-b406-fd59922a0489
+body: |2-
+  keymaps.lua, plugin/skg.lua, and a new zippy module: zippy mode, dired
+  or netrw goto, the missing keys and commands, reload of commands.

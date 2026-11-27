@@ -1,0 +1,12 @@
+title: 'Claude: understood'
+pid: 50d7e55c-89e0-44e1-b2ec-124a35dff65c
+body: |2-
+  I understood: the folder would be drawn unasked the first time a
+  view showed a note with mirrors. Once you had deleted it there, it
+  would not come back by itself; 'C-c l u' would still draw it when
+  asked.
+  The second plan was written on 2026-11-27,
+  'TODO/flat-fork-view/7_plan_2.org'. A review of it was started the
+  same day, and none of it would be built before that review, as with
+  the first. Its questions wait for you under
+  [[id:5bc19fc7-e31e-4697-b695-733aff006316][WAITING six questions on the second plan]], beside the three settled ones.

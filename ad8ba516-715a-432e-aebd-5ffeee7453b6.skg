@@ -1,0 +1,4 @@
+title: zippy mode
+pid: ad8ba516-715a-432e-aebd-5ffeee7453b6
+body: |2-
+  Emacs: tests/elisp/test-skg-zippy-mode.el (8 cases). Neovim: none.

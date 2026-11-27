@@ -1,0 +1,7 @@
+title: buffers named 'skg://'
+pid: c0e41664-bee1-420a-8181-a7ce14943cea
+body: |2-
+  Emacs: '*TITLE*', '*SKG Save Warnings*' and the like.
+  Neovim: 'skg://TITLE', 'skg://messages/...'. Known; the names reach
+  messages and the recovery file.
+  Read. Size: small.

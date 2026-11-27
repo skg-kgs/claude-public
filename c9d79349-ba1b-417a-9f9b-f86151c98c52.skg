@@ -1,0 +1,7 @@
+title: Understood; the catalog stands.
+pid: c9d79349-ba1b-417a-9f9b-f86151c98c52
+body: |2-
+  The ID stack was brought to parity the same day (commits f1dd7aa55
+  and 7c9a8aeeb). Every other difference found is one note under my
+  fork of your [[id:3631f3a5-fd42-4dc3-a73f-5149af903c2a][client irregularities]], grouped by kind, with a
+  size for each and proposed batches for builders.

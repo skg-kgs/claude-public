@@ -1,0 +1,9 @@
+title: a relRepo answer lands on the next headline
+pid: aa0e97eb-f70c-4fdf-b096-cc16a40673ad
+body: |2-
+  Emacs: a marker holds the headline while the server answers.
+  Neovim: the extmark slides to the next line if the headline's line is
+  rewritten meanwhile, and the request is written there; the flag
+  command instead refuses "The headline changed".
+  Where: elisp/skg-request-relRepo-info.el:73, 123; nvim/lua/skg/relRepo_info.lua:77-112, flag_state.lua:126-149.
+  Ran. Size: small.

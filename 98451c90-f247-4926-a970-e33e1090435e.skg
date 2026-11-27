@@ -1,0 +1,8 @@
+title: folds live on windows
+pid: 98451c90-f247-4926-a970-e33e1090435e
+body: |2-
+  Emacs: folds belong to the buffer, any body can fold, and org cycles
+  three states.
+  Neovim: folds belong to windows; one line cannot fold; a closed fold
+  is a placeholder line; two states (known). Three-state cycling can be
+  written in Lua.

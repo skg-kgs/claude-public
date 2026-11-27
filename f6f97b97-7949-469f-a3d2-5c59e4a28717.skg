@@ -1,0 +1,9 @@
+title: message buffers open as splits
+pid: f6f97b97-7949-469f-a3d2-5c59e4a28717
+body: |2-
+  Emacs: 'display-buffer', side by side on a wide frame; point at the
+  start of new warnings.
+  Neovim: always a horizontal split; the cursor is not moved to the new
+  warnings.
+  Where: elisp/skg-messages.el:50-62, skg-request-server-warnings.el:61-82; nvim/lua/skg/messages.lua:126-162.
+  Read. Size: small.

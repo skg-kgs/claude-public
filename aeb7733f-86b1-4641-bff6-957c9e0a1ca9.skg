@@ -1,0 +1,7 @@
+title: the deviations doc claims too much
+pid: aeb7733f-86b1-4641-bff6-957c9e0a1ca9
+body: |2-
+  'docs/nvim-client-deviations.org' says that anything it does not list
+  behaves the same, and 'nvim/README.org' calls the clients
+  interchangeable. This catalog lists over a hundred unlisted
+  differences.

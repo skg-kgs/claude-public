@@ -1,0 +1,8 @@
+title: '3: saving and confirmations'
+pid: 5b10f159-b0af-499e-840b-21f45bc3d4f9
+body: |2-
+  save.lua, save/confirmations.lua, lock.lua, focus.lua,
+  rerender_all_views.lua, repo_files_reloaded.lua, redraw_whole_view.lua,
+  redraw_delta.lua. The snapshot, focus above the first headline, the
+  fork result, the fork and confirmation prompts and windows, strandeds,
+  the newline guard, rerender names.

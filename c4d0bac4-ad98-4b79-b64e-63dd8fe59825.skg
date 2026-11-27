@@ -1,0 +1,5 @@
+title: setup names Emacs only
+pid: c4d0bac4-ad98-4b79-b64e-63dd8fe59825
+body: |2-
+  'docs/setup.org' gives only the Emacs setup and links COMMANDS.org;
+  it never points to 'nvim/README.org' or COMMANDS-nvim.org.
