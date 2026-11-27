@@ -1,0 +1,7 @@
+title: Emacs's words already
+pid: fb9c1753-aa73-4e83-ba74-d764d9b53fa4
+body: |2-
+  ':w' needs no modifiable buffer, so the stream guard refused with
+  "skg: save blocked -- save already in progress". The doc's E21 was
+  wrong and is corrected; a spec pins the message (87628d672, batch
+  3).

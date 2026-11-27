@@ -1,4 +1,4 @@
-title: errors show Lua file paths
+title: MENDED errors show Lua file paths
 pid: cbbf1c74-f212-46c4-93b7-329ddf957873
 body: |2-
   Emacs: the bare text.
@@ -7,3 +7,5 @@ body: |2-
   traceback and a hit-enter prompt.
   Where: nvim/lua/skg/heralds.lua:457-459, length_prefix.lua:41-47, 104-108.
   Ran. Size: small.
+contains:
+- 50f971f2-e390-43aa-b96c-37a3e46e1369

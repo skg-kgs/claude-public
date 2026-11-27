@@ -1,4 +1,4 @@
-title: import with no folder or repo is silent
+title: MENDED import with no folder or repo is silent
 pid: 54f798a6-566d-417c-9f02-f4894a44bd1c
 body: |2-
   Emacs: sends an empty input folder to the server; refuses "No owned
@@ -6,3 +6,5 @@ body: |2-
   Neovim: returns silently in both cases.
   Where: elisp/skg-request-import-md-and-org.el:42-44; nvim/lua/skg/import_md_and_org.lua:96-102.
   Read. Size: small.
+contains:
+- 6f82a806-1f5c-4b32-888f-08bdfc25e017

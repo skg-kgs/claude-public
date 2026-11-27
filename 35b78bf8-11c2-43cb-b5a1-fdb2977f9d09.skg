@@ -1,0 +1,6 @@
+title: ''':'' reads a command; Esc quits (c0ac577e3)'
+pid: 35b78bf8-11c2-43cb-b5a1-fdb2977f9d09
+body: |2-
+  As M-x and C-g (batch 6). Nearest, for the rest: only
+  '<localleader>' keys are read, every command the iteration runs
+  having one; in zippy, the keys without it (batch 8).

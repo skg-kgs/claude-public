@@ -1,4 +1,4 @@
-title: smaller gaps
+title: OPEN smaller gaps
 pid: bd941a0d-3f10-4ac8-88d8-fdf506fb012c
 body: |2-
   Neovim lacks single cases Emacs has in: heralds (4), answer errors,
@@ -8,3 +8,5 @@ body: |2-
   folded root, search-make-link, stage and commit, streaming requests,
   view faces. The list is in the scratch notes of the survey's tests
   agent.
+contains:
+- d7e62d74-7c4f-4838-8769-0667d2a2ecee

@@ -1,0 +1,5 @@
+title: '''Mhp'' and ''Mhu'' bound (029d62c01)'
+pid: d0eb2350-01f7-422e-a6b3-7834188f7e04
+body: |2-
+  '<localleader>Mhp' and 'Mhu' run the recursive home-skgrepo marks,
+  as 'C-u C-u C-c m h p' and 'm h u' do (batch 7).

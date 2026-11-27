@@ -1,0 +1,5 @@
+title: ending cleans up (5f941cfc5)
+pid: a06824f8-5283-4611-8c47-5f8d37f9f273
+body: |2-
+  ':SkgConnectionEnd', a switch of port and a reload unlock locked
+  buffers, end the stream and drop the waiting handlers (batch 1).

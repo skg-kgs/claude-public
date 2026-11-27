@@ -1,0 +1,6 @@
+title: beside the view (2bfd62018)
+pid: 7465607e-7126-4c41-a1bc-410c5100b88c
+body: |2-
+  The view stays current; approving closes the window made for it, or
+  gives a borrowed one back; ':w' there refuses (batch 3). The mode
+  name 'skg-fork-ask' is in 'skg.mode_line' (fc95e0978).

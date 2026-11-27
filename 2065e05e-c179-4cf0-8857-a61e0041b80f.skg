@@ -1,7 +1,9 @@
-title: strip-attribution off a headline
+title: MENDED strip-attribution off a headline
 pid: 2065e05e-c179-4cf0-8857-a61e0041b80f
 body: |2-
   Emacs: refuses "Not on a headline".
   Neovim: says the attribution will go at the save, and does nothing.
   Where: elisp/skg-metadata.el:145; nvim/lua/skg/metadata.lua:716.
   Ran. Size: small.
+contains:
+- e1749273-b84a-486e-85cb-3a63591894cf

@@ -1,0 +1,7 @@
+title: '''<C-x>?'' lists the skgrepos (35d0bfba3)'
+pid: 08ba138c-1db1-4cb5-b85b-6535563e4b09
+body: |2-
+  In the skgrepo-change prompt it shows the list while the prompt
+  waits, and the prompt says so in Emacs's words. C-? itself is not
+  taken: few terminals deliver it, and many send it for Backspace
+  (batch 8).

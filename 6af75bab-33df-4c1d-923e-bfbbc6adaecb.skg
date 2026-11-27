@@ -1,4 +1,4 @@
-title: connection messages are worded differently
+title: MENDED connection messages are worded differently
 pid: 6af75bab-33df-4c1d-923e-bfbbc6adaecb
 body: |2-
   Unreadable config: "Opening input file: ..." against "skg: no
@@ -8,3 +8,5 @@ body: |2-
   rings the bell; Neovim shows failure in red.
   Where: elisp/skg-client.el:150-192, skg-request-rebuild-session-lifetime-stores.el:44-56; nvim/lua/skg/client.lua:43-130, init.lua:41-42, misc_requests.lua:47-59.
   Ran. Size: small.
+contains:
+- d138a92b-951e-473a-be46-7d9a8bcb106e

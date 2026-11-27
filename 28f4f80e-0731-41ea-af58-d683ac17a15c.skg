@@ -1,0 +1,7 @@
+title: any script, nearly (629a041f3)
+pid: 28f4f80e-0731-41ea-af58-d683ac17a15c
+body: |2-
+  Neovim has no Unicode categories: ASCII and Latin-1 are read
+  exactly, and Neovim's 'charclass' beyond, which agrees on letters
+  and digits but leaves out letter-like numbers such as 'Ⅻ'. Recorded
+  (batch 4).

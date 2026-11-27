@@ -1,7 +1,9 @@
-title: the other views come in another order
+title: NOT A DIFFERENCE the other views come in another order
 pid: d8227c6c-4530-48c7-b7a4-ff9c66d600b0
 body: |2-
   Emacs: lists the other views by recent use.
   Neovim: by buffer number. The meaning likely matches; the bytes don't.
   Where: elisp/skg-request-save.el:323-344; nvim/lua/skg/save.lua:233-260.
   Read. Size: small.
+contains:
+- d9f25e3c-284a-4b5a-9b36-6bc67bf822a3

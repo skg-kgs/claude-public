@@ -1,0 +1,8 @@
+title: caller and categories as Emacs's (5e7ad37ee)
+pid: c2890999-8d0c-48e5-9e6d-4fe0c84ebca3
+body: |2-
+  An unnamed caller logs under its nearest named caller, not
+  "file:nil", and the category is 'view-id'; 'heralds' and 'tcp' are
+  gone (batch 1). The settings stay fields of 'skg.log': the nearest,
+  recorded. perspective.lua still logs a category Emacs never writes;
+  it was in no batch.

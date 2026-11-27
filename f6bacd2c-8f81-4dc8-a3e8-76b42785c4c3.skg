@@ -1,0 +1,8 @@
+title: asked just after, in Emacs's words (b11cbe98a)
+pid: f6bacd2c-8f81-4dc8-a3e8-76b42785c4c3
+body: |2-
+  Neovim has no hook that can refuse an edit before it happens. It
+  asks just after it, now as Emacs asks ("... Edit anyway?", yes or
+  no), and on no restores the clean text (batch 2). Recorded. The
+  catalog was wrong on one point: in both clients the approval lasts
+  until the view is clean again.

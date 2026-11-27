@@ -1,4 +1,4 @@
-title: the reader and printer differ on rare input
+title: MENDED the reader and printer differ on rare input
 pid: d0d61e11-0b5a-476e-a487-6cdb95a4087a
 body: |2-
   352 inputs through both clients; 233 matched. Neovim loses a float's
@@ -10,3 +10,5 @@ body: |2-
   almost none of these.
   Where: nvim/lua/skg/sexpr/*.lua against elisp/skg-sexpr/*.el.
   Ran. Size: medium.
+contains:
+- 12214b2c-c2fa-446f-85d1-1bc77bda2dec

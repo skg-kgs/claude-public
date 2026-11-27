@@ -1,4 +1,4 @@
-title: 'TODO cycling: one route wrapped'
+title: 'MENDED TODO cycling: one route wrapped'
 pid: f9bd0fdb-6615-4928-8fd2-aa93aa0658c5
 body: |2-
   Emacs: advice covers every way into 'org-todo'. From a body line it
@@ -7,3 +7,5 @@ body: |2-
   TODO commands bypass the wrap.
   Where: elisp/skg-metadata.el:768-805; nvim/lua/skg/metadata.lua:1018-1043.
   Read; Emacs's body-line fault ran. Size: medium.
+contains:
+- c805cdb8-92bb-43b3-982f-af8905cf1d57

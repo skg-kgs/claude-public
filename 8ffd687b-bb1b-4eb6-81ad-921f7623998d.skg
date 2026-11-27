@@ -1,4 +1,4 @@
-title: view-without-metadata copies whole lines
+title: MENDED view-without-metadata copies whole lines
 pid: 8ffd687b-bb1b-4eb6-81ad-921f7623998d
 body: |2-
   Emacs: copies the region exactly, into '*skg-without-metadata*'.
@@ -6,3 +6,5 @@ body: |2-
   place of the region is known.
   Where: elisp/skg-metadata.el:151-168; nvim/lua/skg/metadata.lua:744-766.
   Read. Size: small.
+contains:
+- 1e70b540-5113-4cdd-b95f-38df04c64479

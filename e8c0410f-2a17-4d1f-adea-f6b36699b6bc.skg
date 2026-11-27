@@ -1,4 +1,4 @@
-title: going to a node from dired
+title: SAME NOW, NEAREST going to a node from dired
 pid: e8c0410f-2a17-4d1f-adea-f6b36699b6bc
 body: |2-
   Emacs: in dired, 'C-c g RET' and 'C-c G RET' open the node of the
@@ -6,3 +6,5 @@ body: |2-
   Neovim: nothing in netrw or oil.
   Where: elisp/skg-id-search.el:326-342; elisp/skg-keymaps-and-aliases.el:74-78.
   Read. Size: small.
+contains:
+- c6262da8-5060-475a-8e38-63680102ab1b

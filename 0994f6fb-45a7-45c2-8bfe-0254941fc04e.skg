@@ -1,7 +1,9 @@
-title: relRepo rules copied by hand
+title: OPEN relRepo rules copied by hand
 pid: 0994f6fb-45a7-45c2-8bfe-0254941fc04e
 body: |2-
   Neovim holds its own copy of the relRepo policy tables, which can
   drift from Emacs's.
   Where: nvim/lua/skg/relRepo_info.lua:158, 173; TODO/problems.org:892-902.
   Read. Size: medium.
+contains:
+- 3737154b-48ca-419a-bfce-cbf417018890

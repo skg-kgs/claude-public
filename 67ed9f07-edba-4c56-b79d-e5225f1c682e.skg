@@ -1,4 +1,4 @@
-title: a closed fold shows raw metadata
+title: MENDED a closed fold shows raw metadata
 pid: 67ed9f07-edba-4c56-b79d-e5225f1c682e
 body: |2-
   Emacs: a folded headline keeps its heralds and title, then "...".
@@ -6,3 +6,5 @@ body: |2-
   without heralds, often cutting off the title.
   Where: nvim/lua/skg/folds.lua:165-172.
   Ran. Size: medium.
+contains:
+- 8eef7f0f-9137-4be9-ba22-899e912c6a8c

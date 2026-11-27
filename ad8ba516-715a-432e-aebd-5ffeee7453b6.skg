@@ -1,4 +1,6 @@
-title: zippy mode
+title: MENDED zippy mode
 pid: ad8ba516-715a-432e-aebd-5ffeee7453b6
 body: |2-
   Emacs: tests/elisp/test-skg-zippy-mode.el (8 cases). Neovim: none.
+contains:
+- ff626716-e23f-4701-b1ea-79c30625f832

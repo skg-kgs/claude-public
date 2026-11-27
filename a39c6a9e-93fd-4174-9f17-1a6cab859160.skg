@@ -1,0 +1,6 @@
+title: both commands exist (4cfb90926)
+pid: a39c6a9e-93fd-4174-9f17-1a6cab859160
+body: |2-
+  ':SkgCommitMessageSend' and ':SkgCommitMessageCancel' run the
+  buffer's keys, and refuse elsewhere: "Not in the skg commit-message
+  buffer" (batch 7).

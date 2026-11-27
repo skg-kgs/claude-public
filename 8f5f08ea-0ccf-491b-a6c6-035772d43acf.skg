@@ -1,0 +1,24 @@
+title: what a Neovim user would notice at once
+pid: 8f5f08ea-0ccf-491b-a6c6-035772d43acf
+body: |2-
+  From the builders' reports:
+  - A second view of the same title opens its own buffer,
+    'skg://TITLE<2>', instead of overwriting the first (batch 2).
+  - Yes-or-no questions are typed, "yes" or "no", not dialogs; a
+    y-or-n question takes one key; Esc at any prompt cancels (batch 5).
+  - View lines no longer wrap, and the metadata never shows, in insert
+    or visual mode either. A folded headline reads "** HERALDS
+    title..." (batch 4).
+  - The fork confirmation and the commit-message buffer open beside
+    the view and give the window back. ':w' no longer sends a commit
+    message or applies the metadata editor; '<localleader>cc' does
+    (batches 3, 6, 7).
+  - '<localleader>z' turns on zippy mode. '<localleader>ff', 'fi',
+    'fl', 'fd', 'gi' and 'vl' work in every buffer, and 'gg' and 'GG'
+    in netrw, oil and neogit (batch 8).
+  - TODO cycling works in views (batch 6), and ':SkgReload' keeps the
+    session and brings in new commands and keys (batch 1).
+  The suite, as the last reports counted it: nextest 1480, Emacs 677
+  (batch 10), Neovim 860 specs (batch 8, after its last rebase),
+  integration 91/91. Most of it ran in headless Neovim and in specs;
+  none of it was tried by a person.

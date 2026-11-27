@@ -1,4 +1,4 @@
-title: the commit-message buffer
+title: MENDED the commit-message buffer
 pid: 555ac606-b068-432e-b4a1-08ef44276e3f
 body: |2-
   Emacs: reuses a window showing it, and keeps a header line "C-c C-c
@@ -7,3 +7,5 @@ body: |2-
   passing message; ':w' also sends.
   Where: elisp/skg-request-stage-and-commit.el:90-95; nvim/lua/skg/stage_and_commit.lua:73-79, 103-121.
   Ran. Size: small.
+contains:
+- 61bd9e4f-bb84-47e6-92f8-63e44ab1477a

@@ -1,4 +1,4 @@
-title: an empty threshold abandons the search
+title: MENDED an empty threshold abandons the search
 pid: d479abb9-4c81-4c8f-aefd-b9496ef61cdc
 body: |2-
   Emacs: an empty answer to the interactive search's threshold asks
@@ -6,3 +6,5 @@ body: |2-
   Neovim: an empty answer, which Esc gives, abandons. Known.
   Where: elisp/skg-request-text-search.el:86-97; nvim/lua/skg/text_search.lua:89-98.
   Read. Size: small.
+contains:
+- 5353bb4c-c274-4cc3-a8c5-11d82d116d28

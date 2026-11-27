@@ -1,0 +1,5 @@
+title: no three-second limit (5f941cfc5)
+pid: ef340b7f-299f-4553-8e37-ee0efc8dc19b
+body: |2-
+  The connect waits as long as the system's does; Ctrl-C quits (batch
+  1).

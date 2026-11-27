@@ -1,0 +1,6 @@
+title: now tested (2bfd62018)
+pid: 784e333e-97b8-4c63-9b60-176152512464
+body: |2-
+  Approved, forked and failed messages, the window closing, the
+  clone's skgrepo, approval after the source is gone, the retry in the
+  saved buffer (batch 3).

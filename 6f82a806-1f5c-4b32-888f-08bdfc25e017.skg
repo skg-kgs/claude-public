@@ -1,0 +1,6 @@
+title: an empty folder is sent (930b1d7c3)
+pid: 6f82a806-1f5c-4b32-888f-08bdfc25e017
+body: |2-
+  Esc at the folder or skgrepo prompt sends nothing (batch 5). With no
+  owned skgrepo both clients now say "No owned skg repos found"
+  (Emacs: 7fbc70dae).

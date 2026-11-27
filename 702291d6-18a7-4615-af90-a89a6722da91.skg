@@ -1,0 +1,4 @@
+title: the atoms go into a copy (bb175c94d)
+pid: 702291d6-18a7-4615-af90-a89a6722da91
+body: |2-
+  Buffer, undo and modified flag untouched (batch 3).

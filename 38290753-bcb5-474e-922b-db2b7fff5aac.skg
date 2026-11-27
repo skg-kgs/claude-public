@@ -1,4 +1,4 @@
-title: handler errors reach the dispatcher
+title: MENDED handler errors reach the dispatcher
 pid: 38290753-bcb5-474e-922b-db2b7fff5aac
 body: |2-
   Emacs: each of server-warnings, repo-files-reloaded, stage-and-commit,
@@ -7,3 +7,5 @@ body: |2-
   acted ..."), and a one-shot handler stays registered.
   Where: elisp/skg-request-server-warnings.el:44-59, skg-repo-files-reloaded.el:52-64, skg-request-stage-and-commit.el:168-179; nvim/lua/skg/length_prefix.lua:119-161.
   Read. Size: small.
+contains:
+- 10c962ae-04fc-4341-a249-b4693dc52737

@@ -1,6 +1,8 @@
-title: reload and the warning channel
+title: MENDED reload and the warning channel
 pid: b6052521-5fff-4b84-9cc9-34ca65836095
 body: |2-
   Emacs tests that reload keeps the port, config path and views, and
   picks up keys; that errors open no buffer; that a missing
   view is closed and retried. Neovim tests none.
+contains:
+- 0086d33d-5a60-45b7-863f-164a6ed9c427

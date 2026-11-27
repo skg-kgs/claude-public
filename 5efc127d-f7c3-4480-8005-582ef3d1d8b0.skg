@@ -1,4 +1,4 @@
-title: yes-or-no questions are dialogs
+title: MENDED yes-or-no questions are dialogs
 pid: 5efc127d-f7c3-4480-8005-582ef3d1d8b0
 body: |2-
   Emacs: 'yes-or-no-p' (type "yes") or 'y-or-n-p', one line.
@@ -8,3 +8,5 @@ body: |2-
   The wide-unmark question is typed, but "y" silently declines.
   Where: elisp/skg-save-confirmations.el:208-419, skg-processed.el:65-68; nvim/lua/skg/save/confirmations.lua:119-317, processed.lua:41-44, length_prefix.lua:56-62.
   Ran (wide-unmark). Size: small.
+contains:
+- f83f09c4-8612-4789-9c31-4a879370b075

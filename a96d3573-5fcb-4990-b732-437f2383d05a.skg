@@ -1,7 +1,9 @@
-title: folders are found by a word
+title: MENDED folders are found by a word
 pid: a96d3573-5fcb-4990-b732-437f2383d05a
 body: |2-
   Emacs: re-heralds the two nearest folder ancestors, read from metadata.
   Neovim: every ancestor, a folder being a line that holds "Folder".
   Where: elisp/skg-redraw-delta.el:322; nvim/lua/skg/redraw_delta.lua:215.
   Read. Size: small.
+contains:
+- e7112234-e91b-4190-a795-28d5830529da

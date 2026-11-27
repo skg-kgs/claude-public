@@ -1,0 +1,6 @@
+title: init waits, then says it is ready (87e88e0ed)
+pid: c7a33d5f-565f-4fba-8e46-fd033716201a
+body: |2-
+  ':SkgInit' clears the rule table, waits for the new one, and says
+  "skg ready on port N -- K herald rules loaded." or that it came back
+  empty (batch 1).

@@ -1,0 +1,7 @@
+title: a window of this tab page (07483a06c)
+pid: 6625dea8-6a5d-4dc9-ba3a-7c179fcf9abe
+body: |2-
+  Neovim selects a window of this tab page that shows the view, else
+  uses the current one. Emacs's 'pop-to-buffer' may split instead;
+  Neovim has no such policy. Recorded in
+  docs/nvim-client-deviations.org (batch 1).

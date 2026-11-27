@@ -1,7 +1,9 @@
-title: the repo list shows in this window
+title: MENDED the repo list shows in this window
 pid: b72d34d0-9633-4618-bf1b-79c9bf1246b3
 body: |2-
   Emacs: '*skg-repos*' in another window; no repos is a refusal.
   Neovim: 'skg://repos' in the current window; no repos is a notice.
   Where: elisp/skg-picker.el:112-128; nvim/lua/skg/picker.lua:166-179.
   Read. Size: small.
+contains:
+- 23c9813f-0b3d-4202-ae5f-cffee517c13f

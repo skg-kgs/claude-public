@@ -1,0 +1,5 @@
+title: '''wrap'' off in a view (a0a74c0da)'
+pid: 7285eddb-48b0-4d0a-b7d7-ae74914889a4
+body: |2-
+  View lines run off the window's edge, as org truncates them (batch
+  4).

@@ -1,0 +1,7 @@
+title: each handler says its own error
+pid: 10c962ae-04fc-4341-a249-b4693dc52737
+body: |2-
+  Server-warnings, repo-files-reloaded, stage-and-commit, extend and
+  the text release (56ba4a830, batch 1); rerender-done (b7dcff7d1,
+  batch 3); investigate, export and the skgrepo restriction
+  (ad38d40c3, batch 5).

@@ -1,0 +1,6 @@
+title: marks for a statusline (fc95e0978)
+pid: 58c73144-a464-4b22-8f53-50992091aa3d
+body: |2-
+  'skg.mode_line' gives a statusline Emacs's mode names and lighters,
+  " Zippy" among them (0db53b104). The client draws no statusline of
+  its own, which would override the user's (batches 4, 8).

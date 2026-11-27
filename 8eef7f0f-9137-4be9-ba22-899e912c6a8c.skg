@@ -1,0 +1,5 @@
+title: heralds, title, then '...' (fd6162913)
+pid: 8eef7f0f-9137-4be9-ba22-899e912c6a8c
+body: |2-
+  A closed body fold shows '...' alone on its own line, Neovim's
+  placeholder being a line: the nearest, recorded (batch 4).

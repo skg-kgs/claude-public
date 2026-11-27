@@ -1,4 +1,4 @@
-title: the fork confirmation takes the window
+title: MENDED the fork confirmation takes the window
 pid: 574124ca-eeaa-461f-aece-a984de6f4bb7
 body: |2-
   Emacs: shown beside the view, which stays selected; approving restores
@@ -7,3 +7,5 @@ body: |2-
   is left in it; a save there is a notice, not a refusal; no mode name.
   Where: elisp/skg-save-confirmations.el:111-117, 477-510; nvim/lua/skg/save/confirmations.lua:408-428.
   Read. Size: small.
+contains:
+- 7465607e-7126-4c41-a1bc-410c5100b88c

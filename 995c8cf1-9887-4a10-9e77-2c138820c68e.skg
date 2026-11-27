@@ -1,7 +1,9 @@
-title: no newline guard on streaming requests
+title: MENDED no newline guard on streaming requests
 pid: 995c8cf1-9887-4a10-9e77-2c138820c68e
 body: |2-
   Emacs: refuses a streaming request that holds a newline.
   Neovim: sends it; its printer writes raw newlines inside strings.
   Where: elisp/skg-request-rerender-all-views.el:108-111; nvim/lua/skg/rerender_all_views.lua:135-151.
   Read. Size: small.
+contains:
+- ff447673-e668-43a2-9d8a-d509fad7cf52

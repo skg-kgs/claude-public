@@ -1,4 +1,4 @@
-title: link marks during an edit
+title: MENDED link marks during an edit
 pid: 8b5e9968-602b-4fb1-8e6b-b81fb7edb240
 body: |2-
   Emacs: an edit wipes every annotation and repaints 0.15 s after typing
@@ -6,3 +6,5 @@ body: |2-
   Neovim: old marks stay and move with the text until repainted.
   Where: elisp/skg-link-annotations.el:302-315; nvim/lua/skg/link_annotations.lua:282-292.
   Read. Size: small.
+contains:
+- af3485f7-dca1-4613-8125-1a81e5d3d857

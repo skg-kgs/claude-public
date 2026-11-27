@@ -1,0 +1,5 @@
+title: the server reads them as a set
+pid: d9f25e3c-284a-4b5a-9b36-6bc67bf822a3
+body: |2-
+  It sorts the other views' IDs, so the order never reaches the user
+  (batch 3).

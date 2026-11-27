@@ -1,4 +1,4 @@
-title: editing a second dirty view is asked after
+title: SAME NOW, NEAREST editing a second dirty view is asked after
 pid: 3345b68b-4508-4bf5-97d1-c8c311522e07
 body: |2-
   Emacs: refuses the edit before it happens ("Edit paused"), asks, and
@@ -7,3 +7,5 @@ body: |2-
   buffer from its baseline; the approval lasts while the buffer is dirty.
   Where: elisp/skg-buffer.el:113-164; nvim/lua/skg/buffer.lua:329-401.
   Read. Size: medium.
+contains:
+- f6bacd2c-8f81-4dc8-a3e8-76b42785c4c3

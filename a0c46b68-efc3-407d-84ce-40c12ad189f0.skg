@@ -1,4 +1,4 @@
-title: 'search-make-link: Enter also picks'
+title: 'MENDED search-make-link: Enter also picks'
 pid: a0c46b68-efc3-407d-84ce-40c12ad189f0
 body: |2-
   Emacs: only 'C-c C-c' picks a hit.
@@ -6,3 +6,5 @@ body: |2-
   moving down a line.
   Where: elisp/skg-search-make-link.el:57-59; nvim/lua/skg/search_make_link.lua:54-60.
   Read. Size: small.
+contains:
+- f75b59d2-25fb-496a-a044-d6c9a4a26ede

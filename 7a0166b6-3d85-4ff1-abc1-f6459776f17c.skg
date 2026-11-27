@@ -1,0 +1,6 @@
+title: quit-window, played (2bfd62018, 4cfb90926)
+pid: 7a0166b6-3d85-4ff1-abc1-f6459776f17c
+body: |2-
+  The fork confirmation and the commit-message buffer give a borrowed
+  window back its earlier buffer, and close one made for them, as
+  quit-window does (batches 3, 7).

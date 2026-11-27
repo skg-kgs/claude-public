@@ -1,0 +1,7 @@
+title: both command lists (0ae046b21)
+pid: 3c4fea6e-d605-4f2f-a626-5ed6f6316bda
+body: |2-
+  Define offers the terms of COMMANDS.org, as Emacs's does, and those
+  of COMMANDS-nvim.org too, since server messages name Emacs keys. The
+  no-match message is Emacs's; a wrong pick asks again (batch 5).
+  Recorded.

@@ -1,4 +1,4 @@
-title: reload forgets the session
+title: MENDED reload forgets the session
 pid: fcc4bf12-0c3d-4a6c-a6f3-7ee4d232855a
 body: |2-
   Emacs: 'skg-reload' keeps the port, the config path and the log
@@ -9,3 +9,5 @@ body: |2-
   f1dd7aa55, 2026-11-27.
   Where: elisp/skg-reload.el:24-28, 88-115; nvim/lua/skg/reload.lua:29-60.
   Ran. Size: small.
+contains:
+- c5108044-1c86-4cb0-9b1f-2a8d4f78c18d

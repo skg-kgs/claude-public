@@ -1,4 +1,4 @@
-title: Esc at a prompt goes on
+title: MENDED Esc at a prompt goes on
 pid: 23f328ca-9192-4a35-93d6-6c59a1e6d23b
 body: |2-
   Emacs: 'C-g' at any prompt cancels the command.
@@ -9,3 +9,5 @@ body: |2-
   ID cannot be empty"; the clone-skgrepo prompt takes the default.
   Where: nvim/lua/skg/text_search.lua:64-67, export_org.lua:28-32, receipt.lua:128-129, modify_graph.lua:208-213, import_md_and_org.lua:31-40, metadata.lua:787-799, save/confirmations.lua:327-359.
   Read. Size: small.
+contains:
+- d4d9bc1c-aab1-45c5-bf4e-5442131897e8

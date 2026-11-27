@@ -1,0 +1,6 @@
+title: now tested, but fork-dedup's folds
+pid: 6d95c888-86bf-494e-84f0-f5b1330b382f
+body: |2-
+  The save leaves the buffer untouched, the whole redraw changes it
+  once, a folded top headline stays visible (batch 3). The fork-dedup
+  fold cases are still untested.

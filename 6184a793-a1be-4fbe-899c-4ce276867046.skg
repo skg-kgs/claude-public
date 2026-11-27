@@ -1,4 +1,4 @@
-title: no owned skgrepos
+title: EMACS MENDED no owned skgrepos
 pid: 6184a793-a1be-4fbe-899c-4ce276867046
 body: |2-
   Emacs: the owned-repo prompt runs over an empty list, and a blank
@@ -6,3 +6,5 @@ body: |2-
   Neovim: says "No owned skg repos found" and stops.
   Where: elisp/skg-picker.el:57-65; nvim/lua/skg/picker.lua:99-107.
   Read. Size: small.
+contains:
+- 4fd2ec25-1fff-4137-930d-1fe10c02ef04

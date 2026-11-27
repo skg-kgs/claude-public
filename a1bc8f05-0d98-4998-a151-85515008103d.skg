@@ -1,4 +1,4 @@
-title: a link repeated in one title
+title: MENDED a link repeated in one title
 pid: a1bc8f05-0d98-4998-a151-85515008103d
 body: |2-
   Emacs: replace-link-with-content refuses "expected exactly one link,
@@ -6,3 +6,5 @@ body: |2-
   Neovim: counts one, replaces and saves; checks the container first.
   Where: elisp/skg-modify-graph.el:258-267; nvim/lua/skg/modify_graph.lua:262-280.
   Ran. Size: small.
+contains:
+- 6e4b7f59-f12e-4fcc-8fe5-36b040227f2b

@@ -1,0 +1,6 @@
+title: Emacs keeps the edits (b0cc273e8)
+pid: fac8b1d9-e0b7-4894-8c3f-30667b438def
+body: |2-
+  C-c C-c after the source view closed refuses, "The buffer this
+  metadata came from is no longer open", and keeps the edit buffer, as
+  Neovim did (batch 10).

@@ -1,7 +1,9 @@
-title: iterate passes no prefix argument
+title: NOT A DIFFERENCE iterate passes no prefix argument
 pid: 19939073-4ccf-44a2-a27b-5270c437afe7
 body: |2-
   Emacs: 'C-u C-c i c' runs the next command with 'C-u' at each child.
   Neovim: no way to ask for the recursive form through iterate.
   Where: elisp/skg-iterate.el; nvim/lua/skg/iterate.lua.
   Read. Size: small.
+contains:
+- f8a6316c-ed30-43ce-bbf4-e41f3633cb7a

@@ -1,0 +1,4 @@
+title: '''concealcursor'' is ''nvic'' (a0a74c0da)'
+pid: b11c6f37-c381-4945-91de-058ead0c5dd8
+body: |2-
+  The metadata never shows, in insert or visual mode either (batch 4).

@@ -1,0 +1,6 @@
+title: some filled
+pid: d7e62d74-7c4f-4838-8769-0667d2a2ecee
+body: |2-
+  View faces (tests/nvim/view_faces_spec.lua, batch 4); the diff view,
+  extend, the commit message, processed and stage-and-commit cases
+  (batch 7). The rest stand: batch 11's.

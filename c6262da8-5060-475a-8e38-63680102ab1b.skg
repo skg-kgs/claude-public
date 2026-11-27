@@ -1,0 +1,6 @@
+title: netrw and oil, not dired (21cab7ffe)
+pid: c6262da8-5060-475a-8e38-63680102ab1b
+body: |2-
+  Neovim has no dired. In netrw's and oil's listings '<localleader>gg'
+  (':SkgDiredGoto') opens the node of the .skg file on the line, and
+  '<localleader>GG' also closes the listing (batch 8).

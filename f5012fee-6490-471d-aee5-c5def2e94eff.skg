@@ -1,7 +1,9 @@
-title: a search hook's error is swallowed
+title: MENDED a search hook's error is swallowed
 pid: f5012fee-6490-471d-aee5-c5def2e94eff
 body: |2-
   Emacs: an error in a search-buffer hook shows.
   Neovim: 'pcall' hides it.
   Where: elisp/skg-request-text-search.el:237-242; nvim/lua/skg/text_search.lua:221-224.
   Read. Size: small.
+contains:
+- af1525fe-6ab0-4a32-832f-dbccb05bae89

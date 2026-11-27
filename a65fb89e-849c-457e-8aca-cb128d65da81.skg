@@ -1,4 +1,4 @@
-title: fork-dedup reads trailing spaces differently
+title: MENDED fork-dedup reads trailing spaces differently
 pid: a65fb89e-849c-457e-8aca-cb128d65da81
 body: |2-
   Emacs: compares titles with their trailing spaces, bodies without.
@@ -6,3 +6,5 @@ body: |2-
   different cover, over the wrong columns.
   Where: elisp/skg-fork-dedup.el:152-181; nvim/lua/skg/fork_dedup.lua:67-88.
   Ran. Size: small.
+contains:
+- 4b088a40-c4e7-4973-9ba5-ad6ac84ea9a2

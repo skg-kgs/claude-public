@@ -1,7 +1,9 @@
-title: buffers named 'skg://'
+title: OPEN buffers named 'skg://'
 pid: c0e41664-bee1-420a-8181-a7ce14943cea
 body: |2-
   Emacs: '*TITLE*', '*SKG Save Warnings*' and the like.
   Neovim: 'skg://TITLE', 'skg://messages/...'. Known; the names reach
   messages and the recovery file.
   Read. Size: small.
+contains:
+- 6c724f9f-6913-48c3-a325-0123552964b1

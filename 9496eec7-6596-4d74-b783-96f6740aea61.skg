@@ -1,0 +1,5 @@
+title: dropped at apply, unchanged
+pid: 9496eec7-6596-4d74-b783-96f6740aea61
+body: |2-
+  Neovim cannot refuse an edit as it happens; title edits in the
+  metadata editor are discarded when it applies (batch 6).

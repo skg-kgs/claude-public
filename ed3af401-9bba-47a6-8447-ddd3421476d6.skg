@@ -1,0 +1,6 @@
+title: Emacs folds at once now (d31587110)
+pid: ed3af401-9bba-47a6-8447-ddd3421476d6
+body: |2-
+  A new Emacs view, search or diff view folds by the server's atoms
+  and starts on the focused headline (batch 10). Your
+  TODO/problems.org entry on it is removed.

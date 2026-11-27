@@ -1,0 +1,5 @@
+title: a view gets a buffer of its own (0fd994fe1)
+pid: 1f547aec-d866-459d-af73-af90e16013ca
+body: |2-
+  A taken name gets '<2>', or both views are named by their skgrepos,
+  as in Emacs (batch 2).

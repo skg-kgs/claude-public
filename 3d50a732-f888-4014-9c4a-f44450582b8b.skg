@@ -1,7 +1,9 @@
-title: view-ancestry twice on one headline fails
+title: MENDED view-ancestry twice on one headline fails
 pid: 3d50a732-f888-4014-9c4a-f44450582b8b
 body: |2-
   Emacs: a second ancestry buffer gets '<2>'.
   Neovim: "E95: Buffer with this name already exists".
   Where: elisp/skg-view-ancestry.el:77; nvim/lua/skg/view_ancestry.lua:33.
   Ran. Size: small.
+contains:
+- 4b87073b-1283-4bea-b174-8c2d374d6497

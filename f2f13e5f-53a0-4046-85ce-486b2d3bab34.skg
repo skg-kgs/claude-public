@@ -1,0 +1,8 @@
+title: Emacs refuses too (0d6fc16bb)
+pid: f2f13e5f-53a0-4046-85ce-486b2d3bab34
+body: |2-
+  C-c m f on a folder, or any headline that is no node's occurrence,
+  refuses: "Only a node's occurrence can be forked; this headline's
+  kind is folder" (batch 10). Neovim's refusal still says "... can
+  show a folder", wrong for a fork; the fix, one argument in
+  nvim/lua/skg/views.lua, is not made.

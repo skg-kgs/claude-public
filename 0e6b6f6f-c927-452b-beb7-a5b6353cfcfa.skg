@@ -1,5 +1,7 @@
-title: window layout memory
+title: SAME NOW, NEAREST window layout memory
 pid: 0e6b6f6f-c927-452b-beb7-a5b6353cfcfa
 body: |2-
   Emacs: 'quit-window' brings back the window's earlier buffer.
   Neovim: none; closing the split it opened is nearest.
+contains:
+- 7a0166b6-3d85-4ff1-abc1-f6459776f17c

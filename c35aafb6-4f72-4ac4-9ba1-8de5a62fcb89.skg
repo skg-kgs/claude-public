@@ -1,0 +1,5 @@
+title: shown as any refusal (a769b7946)
+pid: c35aafb6-4f72-4ac4-9ba1-8de5a62fcb89
+body: |2-
+  Emacs's "Error running timer:" prefix and curly apostrophes were not
+  copied (batch 6).

@@ -1,4 +1,4 @@
-title: server messages name Neovim's keys
+title: NOT A DIFFERENCE server messages name Neovim's keys
 pid: 5a47c39c-534f-48f7-bdeb-314845e16346
 body: |2-
   Emacs: shows the server's words, which name Emacs chords and commands.
@@ -6,3 +6,5 @@ body: |2-
   names, and leaves the rest. Known; the rest stay Emacs's.
   Where: nvim/lua/skg/messages.lua:23-118.
   Read. Size: small.
+contains:
+- ec12b068-3abd-4d2c-b183-1bacad32a974

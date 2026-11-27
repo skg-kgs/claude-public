@@ -1,0 +1,5 @@
+title: the loop on input exists (54ad80597)
+pid: fc9770fd-a308-453d-9754-810431f89e4a
+body: |2-
+  'picker.yes_or_no' wants "yes" or "no" typed: see 'yes-or-no
+  questions are dialogs' (batch 5).

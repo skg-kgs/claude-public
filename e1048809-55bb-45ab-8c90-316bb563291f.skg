@@ -1,0 +1,5 @@
+title: lines as org-get-heading gives them (03be13166)
+pid: e1048809-55bb-45ab-8c90-316bb563291f
+body: |2-
+  No tags and no TODO keyword; metadata that does not close no longer
+  fails (batch 2).

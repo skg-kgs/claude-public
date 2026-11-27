@@ -1,0 +1,9 @@
+title: read and printed as Emacs does (355c5897b)
+pid: 12214b2c-c2fa-446f-85d1-1bc77bda2dec
+body: |2-
+  A case file both clients pass,
+  tests/shared/sexp-reader-printer-cases.txt (batch 6). Not done:
+  Emacs's quote, backquote, comma, '#' and '[...]' syntaxes and the
+  '\M-' escape, which nothing on the wire holds; and '(leaves)'
+  without a count reading as 0, in change_facts.lua, which batch 7 did
+  not take.

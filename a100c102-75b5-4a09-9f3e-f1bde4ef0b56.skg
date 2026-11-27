@@ -1,0 +1,7 @@
+title: the whole redraw strips first (e1f78dfe7)
+pid: a100c102-75b5-4a09-9f3e-f1bde4ef0b56
+body: |2-
+  The whole redraw puts the stripped text in the buffer in one change
+  (batch 3). A view opened, not redrawn, with an atom on an untitled
+  headline can still get the space: the opening path strips by
+  rewriting metadata.

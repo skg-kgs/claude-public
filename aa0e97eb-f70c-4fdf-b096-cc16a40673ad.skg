@@ -1,4 +1,4 @@
-title: a relRepo answer lands on the next headline
+title: MENDED a relRepo answer lands on the next headline
 pid: aa0e97eb-f70c-4fdf-b096-cc16a40673ad
 body: |2-
   Emacs: a marker holds the headline while the server answers.
@@ -7,3 +7,5 @@ body: |2-
   command instead refuses "The headline changed".
   Where: elisp/skg-request-relRepo-info.el:73, 123; nvim/lua/skg/relRepo_info.lua:77-112, flag_state.lua:126-149.
   Ran. Size: small.
+contains:
+- 5abad3a5-fd9c-44dd-8617-e6d4322f6c1b

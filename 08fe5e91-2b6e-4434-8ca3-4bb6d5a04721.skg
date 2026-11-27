@@ -1,7 +1,9 @@
-title: investigating no ID is a warning
+title: MENDED investigating no ID is a warning
 pid: 08fe5e91-2b6e-4434-8ca3-4bb6d5a04721
 body: |2-
   Emacs: refuses "No ID to investigate".
   Neovim: a warning notification.
   Where: elisp/skg-request-investigate-unknown-node.el:30-31; nvim/lua/skg/investigate_unknown_node.lua:28-30.
   Read. Size: small.
+contains:
+- 454e2961-6eed-44a3-978b-285bc732f444

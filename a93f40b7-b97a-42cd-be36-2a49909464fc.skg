@@ -1,4 +1,4 @@
-title: '''~'' in a skgrepo path'
+title: EMACS MENDED '~' in a skgrepo path
 pid: a93f40b7-b97a-42cd-be36-2a49909464fc
 body: |2-
   Emacs: expands '~/x' to the home folder.
@@ -6,3 +6,5 @@ body: |2-
   odd one.
   Where: elisp/skg-config.el:177-215; nvim/lua/skg/config.lua:137-170.
   Ran. Size: small.
+contains:
+- 9214c2ee-495e-439f-ab1e-c2d8b39c1eaf

@@ -1,4 +1,4 @@
-title: the save snapshot edits the buffer
+title: MENDED the save snapshot edits the buffer
 pid: 82e024b8-6ac0-42e5-b79c-7147129081ac
 body: |2-
   Emacs: writes the 'folded' and 'focused' atoms into a copy; the buffer
@@ -7,3 +7,5 @@ body: |2-
   undo step that changes nothing and firing the dirty check.
   Where: elisp/skg-request-save.el:294-321; nvim/lua/skg/save.lua:182-201.
   Ran. Size: medium.
+contains:
+- 702291d6-18a7-4615-af90-a89a6722da91

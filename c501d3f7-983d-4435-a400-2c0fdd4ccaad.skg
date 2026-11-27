@@ -1,4 +1,4 @@
-title: file links followed anywhere, from the cwd
+title: MENDED file links followed anywhere, from the cwd
 pid: c501d3f7-983d-4435-a400-2c0fdd4ccaad
 body: |2-
   Emacs: follows file: and web links in Org buffers only, a relative
@@ -7,3 +7,5 @@ body: |2-
   refuses a .skg name followed by '-' or '_'.
   Where: elisp/skg-id-search.el:178, 203, 489; nvim/lua/skg/id_search.lua:101-104, 313-349.
   Read. Size: small.
+contains:
+- d347cd7d-6dbb-4fbe-9f47-4c0df6943064

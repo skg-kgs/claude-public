@@ -1,6 +1,8 @@
-title: folds and the save snapshot
+title: MENDED folds and the save snapshot
 pid: 349ccc0f-fd56-49ba-ae71-b221c202e4b6
 body: |2-
   Emacs tests that a save leaves the buffer untouched, that a whole
   redraw edits the buffer twice, that a folded top headline stays
   visible, and the fork-dedup fold cases. Neovim does not.
+contains:
+- 6d95c888-86bf-494e-84f0-f5b1330b382f

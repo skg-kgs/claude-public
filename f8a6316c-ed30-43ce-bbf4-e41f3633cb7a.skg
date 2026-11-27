@@ -1,0 +1,6 @@
+title: each prefix form has a key
+pid: f8a6316c-ed30-43ce-bbf4-e41f3633cb7a
+body: |2-
+  Each prefix form is a command with a key of its own, and iterate
+  runs it: '<localleader>ic<localleader>dR' is 'C-u C-c i c C-c
+  <backspace>' (batch 6). Nothing was changed.

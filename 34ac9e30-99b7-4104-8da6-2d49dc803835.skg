@@ -1,4 +1,4 @@
-title: readable IDs change the window
+title: MENDED readable IDs change the window
 pid: 34ac9e30-99b7-4104-8da6-2d49dc803835
 body: |2-
   Emacs: turns line truncation off and changes nothing else; magit
@@ -7,3 +7,5 @@ body: |2-
   colours, and a neogit refresh re-annotates every enabled buffer.
   Where: elisp/skg-readable-ids.el:259-264; nvim/lua/skg/readable_ids.lua:75, nvim/plugin/skg.lua:78-89.
   Ran. Size: small.
+contains:
+- 38a320f4-4590-4cd4-92bf-225bff4e84b9

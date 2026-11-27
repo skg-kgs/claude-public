@@ -1,0 +1,4 @@
+title: close-all closes it too (8ba6f7411)
+pid: 343efccc-7599-4e79-9412-cf2f2f7c5f0f
+body: |2-
+  The confirmation buffer is marked as skg's (batch 2).

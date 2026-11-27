@@ -1,0 +1,5 @@
+title: a command for it (556ef56f1)
+pid: 7e9f754d-253b-4847-9482-45e05df78d63
+body: |2-
+  ':SkgRequestSingleRootContentViewFromId' asks "Node ID: " and opens
+  the view; Esc sends nothing (batch 8).

@@ -1,0 +1,5 @@
+title: no more 'winhighlight' (a0a74c0da)
+pid: 0dea9c68-c72d-41c0-848c-da1745dece16
+body: |2-
+  Linkstack, ancestry and .skg buffers keep the user's colours (batch
+  4).

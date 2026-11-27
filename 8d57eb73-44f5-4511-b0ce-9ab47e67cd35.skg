@@ -1,0 +1,6 @@
+title: six global keys (21cab7ffe)
+pid: 8d57eb73-44f5-4511-b0ce-9ab47e67cd35
+body: |2-
+  '<localleader>ff', 'fi', 'fl', 'fd', 'gi' and 'vl' work in every
+  buffer (batch 8). Another plugin's buffer-local keys can shadow
+  them: recorded.

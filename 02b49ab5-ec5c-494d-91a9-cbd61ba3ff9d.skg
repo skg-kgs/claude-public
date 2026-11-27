@@ -1,4 +1,4 @@
-title: view colours spill into other buffers
+title: MENDED view colours spill into other buffers
 pid: 02b49ab5-ec5c-494d-91a9-cbd61ba3ff9d
 body: |2-
   Emacs: the linkstack, ancestry, .skg file and magit buffers keep the
@@ -7,3 +7,5 @@ body: |2-
   and colours.
   Where: nvim/lua/skg/heralds.lua:603, readable_ids.lua:75, linkstack.lua, view_ancestry.lua:37.
   Ran. Size: small.
+contains:
+- 0dea9c68-c72d-41c0-848c-da1745dece16

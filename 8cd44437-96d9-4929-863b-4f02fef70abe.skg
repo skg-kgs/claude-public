@@ -1,6 +1,8 @@
-title: no 'C-c C-o' twin
+title: MENDED no 'C-c C-o' twin
 pid: 8cd44437-96d9-4929-863b-4f02fef70abe
 body: |2-
   Emacs: 'C-c C-o' runs goto, in views and report buffers.
   Neovim: only '<localleader>gg'. Known.
   Read. Size: small.
+contains:
+- 6281c55a-8354-46ec-9fdd-6f445d0a7acf

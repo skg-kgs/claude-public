@@ -1,7 +1,9 @@
-title: a retried save takes the window
+title: MENDED a retried save takes the window
 pid: 919bcab9-9c0d-4a52-b866-ee7c5463056c
 body: |2-
   Emacs: retrying after a confirmation never changes windows.
   Neovim: puts the saved buffer in the current window.
   Where: elisp/skg-save-confirmations.el:233-371; nvim/lua/skg/save/confirmations.lua:120-219.
   Read. Size: small.
+contains:
+- 2e2b7140-2e2d-45b5-9fd5-fde479fb05a0

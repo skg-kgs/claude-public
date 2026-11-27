@@ -1,0 +1,6 @@
+title: a cursor colour while in zippy (0db53b104)
+pid: 16e91743-0504-412b-8671-f77d41bc1e06
+body: |2-
+  Neovim has one cursor: zippy adds a group to 'guicursor' while an
+  skg buffer is current, and restores it after; the colour is
+  'cursor_color', green by default (batch 8).

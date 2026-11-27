@@ -1,6 +1,24 @@
 title: what was compared, and how
 pid: d4206501-05ac-44b4-ad0b-d1aaf523b598
 body: |2-
+  State at 22:45 UTC on 2026-11-27. The catalog holds 157 difference
+  notes; the survey's own count was 184. Each note a builder's report
+  covered now begins with a mark, and has one child saying what stands
+  and the commit:
+  - MENDED, 106: Neovim does as Emacs does (a few keep a small nearest
+    part, said in the child).
+  - SAME NOW, NEAREST, 11: the nearest Neovim can do, recorded in
+    'docs/nvim-client-deviations.org'.
+  - NOT A DIFFERENCE, 7: the survey misread.
+  - EMACS MENDED, 6: Emacs was the one in the wrong, and changed.
+  - OPEN, 6: left undone, or yours to decide.
+  - 21 untouched, their titles unmarked: no report named them. Most
+    are under 'the editors differ here' and 'tests missing'.
+  Nine batches landed: 1 to 8, and 10 (Emacs). Batch 11 (tests, docs,
+  tidying) was still being built when this was written. Batch 9,
+  narrowing, was not started; whether to build it is yours, below.
+  'proposed batches', at the bottom, is history now.
+  How the survey was made:
   Surveyed on 2026-11-27, at commit 5c7df9d6c of main. Seven Opus
   agents compared 'elisp/' with 'nvim/lua/skg/' file pair by file pair,
   then the tests, the docs, the TODO files, and the commits since
@@ -11,3 +29,5 @@ body: |2-
   at the size of making Neovim the same. Differences of wording alone
   are grouped by area. A few notes find Emacs the side in the wrong;
   they say so.
+contains:
+- 8f5f08ea-0ccf-491b-a6c6-035772d43acf

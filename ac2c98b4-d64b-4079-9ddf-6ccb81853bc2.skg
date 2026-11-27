@@ -1,0 +1,7 @@
+title: the windows stay (8ba6f7411)
+pid: ac2c98b4-d64b-4079-9ddf-6ccb81853bc2
+body: |2-
+  Close-all, the -and-close-this gotos and search-make-link keep the
+  layout, as 'kill-buffer' does (batch 2). The fork confirmation
+  (2bfd62018) and the commit message (4cfb90926) give their window
+  back as 'quit-window' does.

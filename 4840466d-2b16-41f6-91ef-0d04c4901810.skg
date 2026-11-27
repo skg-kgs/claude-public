@@ -1,4 +1,4 @@
-title: init says less, and fetches rules late
+title: MENDED init says less, and fetches rules late
 pid: 4840466d-2b16-41f6-91ef-0d04c4901810
 body: |2-
   Emacs: init waits for the herald rule table (three tries) and says
@@ -8,3 +8,5 @@ body: |2-
   the answer, and says neither.
   Where: elisp/skg-client.el:81-102; nvim/lua/skg/init.lua:50-52.
   Read. Size: small.
+contains:
+- c7a33d5f-565f-4fba-8e46-fd033716201a

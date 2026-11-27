@@ -1,4 +1,4 @@
-title: reload misses new commands and keys
+title: MENDED reload misses new commands and keys
 pid: a7f187b5-6b98-4839-a46a-0f21ca1f622b
 body: |2-
   Emacs: reload re-reads the key file, so commands and keys added since
@@ -7,3 +7,5 @@ body: |2-
   keys wait for a restart.
   Where: elisp/skg-reload.el:222-224; nvim/plugin/skg.lua:12-13, 48.
   Read. Size: medium.
+contains:
+- e597d0e4-badf-4991-8a60-08146b394c92

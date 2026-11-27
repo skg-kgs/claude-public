@@ -1,0 +1,5 @@
+title: Emacs refuses (7fbc70dae)
+pid: 4fd2ec25-1fff-4137-930d-1fe10c02ef04
+body: |2-
+  "No owned skg repos found", for every caller of the owned-repo
+  prompt (batch 10).

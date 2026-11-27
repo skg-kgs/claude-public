@@ -1,0 +1,5 @@
+title: Emacs marks them too (881eccca0)
+pid: b35a3fe8-b0a0-46d1-b417-b37bdefc5ed3
+body: |2-
+  Broken links in a search buffer are underlined without C-c v L, as
+  in every other view (batch 10).

@@ -1,6 +1,8 @@
-title: IDs, links and headings
+title: OPEN IDs, links and headings
 pid: fce3c4f3-5ae5-4b46-b79e-da380d0eb7b1
 body: |2-
   Emacs tests the nearest ID in .skg files, dired, .pdf and '::search'
   links, and seven cases of the new-headline skgrepo prompt. Neovim
   does not.
+contains:
+- d6632802-be76-41d3-ac77-86069cc05a69

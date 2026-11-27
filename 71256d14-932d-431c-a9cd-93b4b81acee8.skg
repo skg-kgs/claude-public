@@ -1,4 +1,4 @@
-title: long headlines wrap at the hidden width
+title: MENDED long headlines wrap at the hidden width
 pid: 71256d14-932d-431c-a9cd-93b4b81acee8
 body: |2-
   Emacs: view lines are truncated at the window's edge.
@@ -6,3 +6,5 @@ body: |2-
   gap and an extra screen row.
   Where: elisp/skg-buffer.el:49; nvim/lua/skg/heralds.lua:599-604.
   Ran. Size: small.
+contains:
+- 7285eddb-48b0-4d0a-b7d7-ae74914889a4

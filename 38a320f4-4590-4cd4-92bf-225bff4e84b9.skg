@@ -1,0 +1,7 @@
+title: '''wrap'' on, no colours (a0a74c0da)'
+pid: 38a320f4-4590-4cd4-92bf-225bff4e84b9
+body: |2-
+  Emacs turns truncation off. They still need 'conceallevel', since
+  Neovim's conceal belongs to the window; a neogit refresh
+  re-annotates only neogit buffers. Both the nearest, recorded (batch
+  4).

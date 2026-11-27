@@ -1,0 +1,6 @@
+title: Emacs asks at once too
+pid: b566480a-9416-4767-be40-5a6bbc82cb79
+body: |2-
+  'skg--fork-confirmation-handler' asks with yes-or-no-p at once
+  (elisp/skg-request-save/skg-save-confirmations.el:192-202). The
+  deviations doc's claim otherwise is removed (batch 3).

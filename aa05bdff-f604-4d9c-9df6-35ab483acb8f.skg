@@ -1,7 +1,9 @@
-title: the search help option
+title: SAME NOW, NEAREST the search help option
 pid: aa05bdff-f604-4d9c-9df6-35ab483acb8f
 body: |2-
   Emacs: 'h' opens COMMANDS.org at 'skg-search-interactive'.
   Neovim: opens COMMANDS-nvim.org, searching from the cursor. Known.
   Where: elisp/skg-request-text-search.el:99-113; nvim/lua/skg/text_search.lua:109-123.
   Read. Size: small.
+contains:
+- 18401f37-e456-4fe2-9521-f8ab07fdaca5

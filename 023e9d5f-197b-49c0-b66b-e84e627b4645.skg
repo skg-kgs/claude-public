@@ -1,0 +1,5 @@
+title: rules before labels (066bbfdc9)
+pid: 023e9d5f-197b-49c0-b66b-e84e627b4645
+body: |2-
+  The rules are installed before the labels, and a table whose head is
+  not 'skg' is refused (batch 1).

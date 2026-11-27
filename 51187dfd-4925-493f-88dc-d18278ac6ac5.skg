@@ -1,0 +1,11 @@
+title: WAITING one relRepo table for both clients?
+pid: 51187dfd-4925-493f-88dc-d18278ac6ac5
+body: |2-
+  The relRepo policy tables (which folders' members can take a relRepo
+  request, and which cannot) are kept by hand twice, once per client.
+  Since ced768072 a Neovim spec reads Emacs's tables from
+  'elisp/skg-request-relRepo-info.el' and fails when Neovim's copies
+  differ. One shared file that both clients read, as
+  'shared/relations.json' is, would end the copying, but would change
+  how Emacs loads its tables. If you say nothing, the two copies would
+  stay, held together by the spec.

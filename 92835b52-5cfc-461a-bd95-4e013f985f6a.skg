@@ -1,0 +1,12 @@
+title: WAITING narrowing in Neovim?
+pid: 92835b52-5cfc-461a-bd95-4e013f985f6a
+body: |2-
+  Emacs has narrowing, and skg's Emacs client saves a narrowed view
+  whole and keeps the narrowing. Neovim has none: only folds hide part
+  of a buffer. The survey sized an equivalent as large, and batch 9,
+  which would have built it, was not started.
+  Two forms were seen:
+  - a "focus on this subtree" view, in a buffer of its own;
+  - folding everything outside the subtree, in the same buffer.
+  Would you want one built, and as which? If you say nothing, none
+  would be built.

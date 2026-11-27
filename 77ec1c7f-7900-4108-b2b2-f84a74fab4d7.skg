@@ -1,7 +1,9 @@
-title: no outward key for home-skgrepo moves
+title: MENDED no outward key for home-skgrepo moves
 pid: 77ec1c7f-7900-4108-b2b2-f84a74fab4d7
 body: |2-
   Emacs: 'C-u C-u C-c m h p' and 'm h u' work, as 'C-u' does.
   Neovim: 'mhP' and 'mhU' exist; 'Mhp' and 'Mhu' do not.
   Where: elisp/skg-processed.el:142-182; nvim/lua/skg/keymaps.lua:495-498.
   Read. Size: small.
+contains:
+- d0eb2350-01f7-422e-a6b3-7834188f7e04

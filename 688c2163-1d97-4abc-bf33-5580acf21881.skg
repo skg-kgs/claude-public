@@ -1,4 +1,4 @@
-title: no word on how a fork went
+title: MENDED no word on how a fork went
 pid: 688c2163-1d97-4abc-bf33-5580acf21881
 body: |2-
   Emacs: "Fork approved; saving N nodes into A...", then "Forked N nodes
@@ -7,3 +7,5 @@ body: |2-
   Neovim: none of it.
   Where: elisp/skg-save-confirmations.el:104-153; nvim/lua/skg/save/confirmations.lua:466-488.
   Read. Size: medium.
+contains:
+- 837e0d4c-5d60-418d-a473-a43495cb1498

@@ -1,0 +1,7 @@
+title: Esc cancels at each prompt named
+pid: d4d9bc1c-aab1-45c5-bf4e-5442131897e8
+body: |2-
+  The search options and threshold (ccb306c9e), export's folder
+  (ad38d40c3), import's host root (930b1d7c3), receipt and merge
+  (85f2161c9), the link label (bd68c4e2a), the clone's skgrepo
+  (2bfd62018): Esc does nothing, as C-g (batches 3, 5, 6).

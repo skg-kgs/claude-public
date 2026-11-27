@@ -1,7 +1,9 @@
-title: set-repo's warning wording
+title: MENDED set-repo's warning wording
 pid: 3c43279b-bd62-4035-b6dc-f7542e96ffd2
 body: |2-
   Emacs: "skg-set-repo: write-protected ..." and "See *Messages*".
   Neovim: "SkgSetRepo: ..." and "See :messages", as a warning.
   Where: elisp/skg-set-repo.el:95-103; nvim/lua/skg/set_repo.lua:84-100.
   Read. Size: small.
+contains:
+- af33ae7d-92b7-482d-a7f6-404df389d0fc

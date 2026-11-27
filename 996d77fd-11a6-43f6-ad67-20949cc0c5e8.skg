@@ -1,0 +1,6 @@
+title: most sections added (e40079326, c85594005)
+pid: 996d77fd-11a6-43f6-ad67-20949cc0c5e8
+body: |2-
+  Zippy, the dired keys and the single-root command are described;
+  ':SkgViewNewEmpty' no longer asks a skgrepo (batch 8). The org-roam
+  import and Obsidian export sections are still missing: batch 11's.

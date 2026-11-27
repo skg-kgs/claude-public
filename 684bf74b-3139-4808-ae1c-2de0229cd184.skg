@@ -1,4 +1,4 @@
-title: view-ancestry keeps tags and TODO words
+title: MENDED view-ancestry keeps tags and TODO words
 pid: 684bf74b-3139-4808-ae1c-2de0229cd184
 body: |2-
   Emacs: rebuilds each line from its bare title.
@@ -6,3 +6,5 @@ body: |2-
   close it fails where Emacs uses the whole line.
   Where: elisp/skg-view-ancestry.el:39, 67-75; nvim/lua/skg/view_ancestry.lua:21-29.
   Ran. Size: small.
+contains:
+- e1048809-55bb-45ab-8c90-316bb563291f

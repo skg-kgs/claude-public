@@ -1,4 +1,4 @@
-title: a taken name overwrites that buffer
+title: MENDED a taken name overwrites that buffer
 pid: 3a7111df-0f3a-4037-aa62-72f43e38e7cd
 body: |2-
   Emacs: a view, the diff view included, always gets a new buffer; a
@@ -7,3 +7,5 @@ body: |2-
   edits are lost, and its old view is never closed on the server.
   Where: elisp/skg-buffer.el:270-298, 342-363; nvim/lua/skg/buffer.lua:222-247.
   Ran. Size: medium.
+contains:
+- 1f547aec-d866-459d-af73-af90e16013ca

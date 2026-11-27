@@ -1,0 +1,5 @@
+title: Neovim's key names are wanted
+pid: ec12b068-3abd-4d2c-b183-1bacad32a974
+body: |2-
+  The builders were told to name Neovim's keys where a message names a
+  key, so this rewriting is the parity, not a fault (batch 1).

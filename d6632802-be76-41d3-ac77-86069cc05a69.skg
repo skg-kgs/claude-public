@@ -1,0 +1,6 @@
+title: the dired part only
+pid: d6632802-be76-41d3-ac77-86069cc05a69
+body: |2-
+  tests/nvim/dired_goto_spec.lua (21cab7ffe, batch 8). No report names
+  the nearest ID, the .pdf and '::search' links or the new-headline
+  prompt.

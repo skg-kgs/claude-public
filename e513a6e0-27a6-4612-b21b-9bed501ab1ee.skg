@@ -1,7 +1,9 @@
-title: delete on the last line
+title: MENDED delete on the last line
 pid: e513a6e0-27a6-4612-b21b-9bed501ab1ee
 body: |2-
   Emacs: point goes to the end of the line.
   Neovim: the cursor stays at column 0.
   Where: elisp/skg-metadata.el:115; nvim/lua/skg/metadata.lua:706-708.
   Ran. Size: small.
+contains:
+- 0bce7818-d940-4bee-94b3-85adfd935621

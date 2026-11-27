@@ -1,7 +1,9 @@
-title: applying after the source is gone
+title: EMACS MENDED applying after the source is gone
 pid: 787ebdab-fadd-441b-b4d7-c6a231208c64
 body: |2-
   Emacs: kills the edit buffer and then fails, losing the edits.
   Neovim: refuses and keeps the edit buffer. Emacs is the worse here.
   Where: elisp/skg-sexpr-edit.el:84-88; nvim/lua/skg/sexpr_edit.lua:300-301.
   Read. Size: small.
+contains:
+- fac8b1d9-e0b7-4894-8c3f-30667b438def

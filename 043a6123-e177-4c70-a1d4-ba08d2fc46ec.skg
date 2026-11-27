@@ -1,0 +1,5 @@
+title: keys in neogit's buffers (21cab7ffe)
+pid: 043a6123-e177-4c70-a1d4-ba08d2fc46ec
+body: |2-
+  'gg', 'GG', 'in' and 'ip' under the local leader, in every buffer
+  whose filetype begins 'Neogit', as in magit's (batch 8).

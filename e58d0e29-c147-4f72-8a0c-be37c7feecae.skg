@@ -1,7 +1,9 @@
-title: close-all spares the fork confirmation
+title: MENDED close-all spares the fork confirmation
 pid: e58d0e29-c147-4f72-8a0c-be37c7feecae
 body: |2-
   Emacs: close-all kills the fork-confirmation buffer with the views.
   Neovim: that buffer is not marked a view, so it stays open.
   Where: elisp/skg-buffer.el:385-412; nvim/lua/skg/buffer.lua:124-128, save/confirmations.lua:390.
   Ran (Neovim). Size: small.
+contains:
+- 343efccc-7599-4e79-9412-cf2f2f7c5f0f

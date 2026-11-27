@@ -1,4 +1,4 @@
-title: no mode-line marks
+title: SAME NOW, NEAREST no mode-line marks
 pid: 65330390-0b20-4c33-87d1-7cff22e048b4
 body: |2-
   Emacs: lighters say heralds " ⟪Y⟫", " skg-titles", " Zippy",
@@ -6,3 +6,5 @@ body: |2-
   "skg-fork-ask".
   Neovim: none; a statusline function exists for the perspective only.
   Read. Size: small.
+contains:
+- 58c73144-a464-4b22-8f53-50992091aa3d

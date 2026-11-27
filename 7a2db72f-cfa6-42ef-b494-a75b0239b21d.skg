@@ -1,4 +1,4 @@
-title: the relationship menu explains nothing
+title: MENDED the relationship menu explains nothing
 pid: 7a2db72f-cfa6-42ef-b494-a75b0239b21d
 body: |2-
   Emacs: an org buffer shows each role and what it means, and stays open
@@ -7,3 +7,5 @@ body: |2-
   Known in part.
   Where: elisp/skg-request-relRepo-info.el; nvim/lua/skg/relRepo_info.lua:490.
   Read. Size: small.
+contains:
+- 2aabd344-4450-4709-b7bc-3367913a33d7

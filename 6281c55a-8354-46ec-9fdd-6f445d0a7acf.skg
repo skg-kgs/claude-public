@@ -1,0 +1,5 @@
+title: '''<localleader><C-o>'' (e10fb9993, ebcdb8da2)'
+pid: 6281c55a-8354-46ec-9fdd-6f445d0a7acf
+body: |2-
+  It runs Goto in views and reports, and nvim-orgmode's open-at-point
+  key runs it there too, as C-c C-o shadows org's (batch 8).

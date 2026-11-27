@@ -1,4 +1,4 @@
-title: 'refusals begin ''skg: '''
+title: 'MENDED refusals begin ''skg: '''
 pid: ecacb9ff-303d-43a6-b679-8062b614563c
 body: |2-
   Emacs: a refusal is a 'user-error', most begin with a capital.
@@ -6,3 +6,5 @@ body: |2-
   begin "skg: " in lowercase. Known.
   Where: nvim/lua/skg/keymaps.lua:354-374.
   Read. Size: small.
+contains:
+- 52062214-5d8b-4fa0-a3be-17f0cd59b6b5

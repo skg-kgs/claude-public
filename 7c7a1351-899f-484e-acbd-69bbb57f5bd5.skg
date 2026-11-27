@@ -1,4 +1,4 @@
-title: define reads the Neovim command list
+title: SAME NOW, NEAREST define reads the Neovim command list
 pid: 7c7a1351-899f-484e-acbd-69bbb57f5bd5
 body: |2-
   Emacs: terms come from COMMANDS.org, chosen with require-match.
@@ -6,3 +6,5 @@ body: |2-
   no-match message still names COMMANDS.org; a wrong pick abandons.
   Where: elisp/skg-define.el:29-71; nvim/lua/skg/define.lua:39-80.
   Read. Size: small.
+contains:
+- 3c4fea6e-d605-4f2f-a626-5ed6f6316bda

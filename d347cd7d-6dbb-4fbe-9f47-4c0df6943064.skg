@@ -1,0 +1,5 @@
+title: Org buffers only, from the file's folder (7ee36b164)
+pid: d347cd7d-6dbb-4fbe-9f47-4c0df6943064
+body: |2-
+  A buffer visiting no file reads from the cwd, the nearest Neovim has
+  to a view's folder; 'a.skg-x' names a.skg (batch 5).

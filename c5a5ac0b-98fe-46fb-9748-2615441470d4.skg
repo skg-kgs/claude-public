@@ -1,0 +1,6 @@
+title: a broken module fails at reload (e9c901774)
+pid: c5a5ac0b-98fe-46fb-9748-2615441470d4
+body: |2-
+  Reload loads every module, so a broken one fails at once with its
+  own error; a command whose module cannot load shows that error
+  (batch 1).

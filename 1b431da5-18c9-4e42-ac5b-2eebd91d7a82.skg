@@ -1,5 +1,7 @@
-title: dialogs in place of typed answers
+title: MENDED dialogs in place of typed answers
 pid: 1b431da5-18c9-4e42-ac5b-2eebd91d7a82
 body: |2-
   Emacs: 'yes-or-no-p' wants "yes" typed.
   Neovim: 'confirm' dialogs; a loop on 'input' would match; missing.
+contains:
+- fc9770fd-a308-453d-9754-810431f89e4a

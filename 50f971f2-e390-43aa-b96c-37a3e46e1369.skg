@@ -1,0 +1,5 @@
+title: no Lua paths (56ba4a830, 5f941cfc5, 3efce9138)
+pid: 50f971f2-e390-43aa-b96c-37a3e46e1369
+body: |2-
+  A malformed header is one red line, and the herald-table failure
+  names no file (batches 1, 4).

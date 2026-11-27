@@ -1,0 +1,5 @@
+title: connect, then register (4bcd4eb16, 066bbfdc9, 07483a06c)
+pid: a03679ba-91c4-4019-9734-424d26c1fc3c
+body: |2-
+  Verify, rebuild, strip, the herald-rule fetch and single-root views
+  connect before they register a handler (batch 1).

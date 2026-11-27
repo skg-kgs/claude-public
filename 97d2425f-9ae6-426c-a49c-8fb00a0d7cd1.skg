@@ -1,7 +1,9 @@
-title: the colon rule is ASCII only
+title: MENDED the colon rule is ASCII only
 pid: 97d2425f-9ae6-426c-a49c-8fb00a0d7cd1
 body: |2-
   Emacs: '[[:alnum:]]' in the colon herald rule matches any letter.
   Neovim: ASCII letters only.
   Where: nvim/lua/skg/heralds.lua:164; TODO/team/Ed/progress.org:1370.
   Read. Size: small.
+contains:
+- 28f4f80e-0731-41ea-af58-d683ac17a15c

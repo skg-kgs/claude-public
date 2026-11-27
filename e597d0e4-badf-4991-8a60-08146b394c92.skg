@@ -1,0 +1,5 @@
+title: reload brings them in (e9c901774)
+pid: e597d0e4-badf-4991-8a60-08146b394c92
+body: |2-
+  Reload runs plugin/skg.lua again and binds the keys of open views
+  and .skg files again (batch 1).

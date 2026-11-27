@@ -1,0 +1,7 @@
+title: every route keeps the metadata (621536843)
+pid: c805cdb8-92bb-43b3-982f-af8905cf1d57
+body: |2-
+  In a view, nvim-orgmode's TODO commands had failed outright; every
+  route now runs skg's cycle (batch 6). Emacs's body-line fault is
+  mended too (803f9975c, batch 10). Tags stay as typed; Emacs
+  re-aligns them when 'org-auto-align-tags' is on.

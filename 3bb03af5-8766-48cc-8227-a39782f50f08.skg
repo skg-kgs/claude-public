@@ -1,4 +1,4 @@
-title: logging is set and named differently
+title: MENDED logging is set and named differently
 pid: 3bb03af5-8766-48cc-8227-a39782f50f08
 body: |2-
   Emacs: 'skg-log-file', 'skg-log-categories' (symbols); category 'view-id'.
@@ -6,3 +6,5 @@ body: |2-
   categories Emacs never writes; an unnamed caller logs as "file:nil".
   Where: elisp/skg-log.el:30-38; nvim/lua/skg/log.lua:23-33, 76.
   Read. Size: small.
+contains:
+- c2890999-8d0c-48e5-9e6d-4fe0c84ebca3

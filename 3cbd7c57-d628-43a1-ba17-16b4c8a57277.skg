@@ -1,6 +1,9 @@
 title: proposed batches
 pid: 3cbd7c57-d628-43a1-ba17-16b4c8a57277
 body: |2-
+  History now: batches 1 to 8 and 10 landed on 2026-11-27, 11 was
+  still being built, and 9 was not started. What came of each
+  difference is marked on its note.
   For the orchestrator: builder-sized batches, each touching files no
   other batch touches, so that they can run at once. Tests and the docs'
   own lines go with each batch.

@@ -1,0 +1,5 @@
+title: now tested
+pid: 0086d33d-5a60-45b7-863f-164a6ed9c427
+body: |2-
+  Reload keeping the session, loading every module, commands and keys,
+  and the missing-view retry (batch 1).

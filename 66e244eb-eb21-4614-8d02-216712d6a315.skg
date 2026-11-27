@@ -1,4 +1,4 @@
-title: raw metadata shows on the cursor line
+title: MENDED raw metadata shows on the cursor line
 pid: 66e244eb-eb21-4614-8d02-216712d6a315
 body: |2-
   Emacs: heralds always cover the metadata, and the ID tail stays hidden.
@@ -6,3 +6,5 @@ body: |2-
   '(skg ...)' and the whole ID. Insert mode is known; visual is not.
   Where: nvim/lua/skg/heralds.lua:602, readable_ids.lua:121-125.
   Ran. Size: small.
+contains:
+- b11c6f37-c381-4945-91de-058ead0c5dd8

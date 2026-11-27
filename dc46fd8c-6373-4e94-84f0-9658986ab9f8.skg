@@ -1,0 +1,7 @@
+title: both write '()' where it counts
+pid: dc46fd8c-6373-4e94-84f0-9658986ab9f8
+body: |2-
+  The catalog was wrong: the server reads 'nil' as a symbol where it
+  wants a list, so a save with 'nil' was refused, and Emacs's own save
+  envelope writes '()' there for that reason
+  (elisp/skg-request-save.el). Neovim keeps '()' (batch 6).

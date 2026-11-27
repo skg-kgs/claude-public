@@ -1,0 +1,8 @@
+title: a spec catches drift; sharing is your call
+pid: 3737154b-48ca-419a-bfce-cbf417018890
+body: |2-
+  A spec reads Emacs's two tables from
+  elisp/skg-request-relRepo-info.el and fails when Neovim's copies
+  differ (ced768072, batch 6). One shared file would need an Emacs
+  change: the second of the three choices in 'WAITING three choices
+  that are yours', near the top of this note.

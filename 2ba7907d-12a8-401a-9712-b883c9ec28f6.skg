@@ -1,0 +1,6 @@
+title: neogit is the nearest
+pid: 2ba7907d-12a8-401a-9712-b883c9ec28f6
+body: |2-
+  Neovim has no magit. Neogit and a plain diff buffer stay, as the
+  deviations doc records; nothing was built (batch 5). What the jumps
+  say was mended: the next note.

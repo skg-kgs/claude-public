@@ -1,4 +1,4 @@
-title: cycling a value drops its TODO and tags
+title: MENDED cycling a value drops its TODO and tags
 pid: dc6c6364-db30-4182-96ce-3e3b7425c556
 body: |2-
   Emacs: in the metadata editor, S-Left/S-Right keep a TODO keyword or
@@ -6,3 +6,5 @@ body: |2-
   Neovim: reads them as part of the value and drops them. Known.
   Where: elisp/skg-sexpr-edit/skg-sexpr-cycling.el; nvim/lua/skg/sexpr_edit/sexpr_cycling.lua.
   Read. Size: small.
+contains:
+- 4c63187d-5468-48a7-9e36-a7bf5f72f195

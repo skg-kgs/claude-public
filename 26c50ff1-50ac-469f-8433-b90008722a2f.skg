@@ -1,0 +1,5 @@
+title: asked as Emacs asks (7ee36b164)
+pid: 26c50ff1-50ac-469f-8433-b90008722a2f
+body: |2-
+  Only about a modified view or file; goto-by-id reads the ID first;
+  "Kept NAME" names a file by its name (batch 5).

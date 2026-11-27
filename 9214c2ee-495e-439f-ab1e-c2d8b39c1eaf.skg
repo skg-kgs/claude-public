@@ -1,0 +1,8 @@
+title: Emacs reads '~' as the server does (2732b9142)
+pid: 9214c2ee-495e-439f-ab1e-c2d8b39c1eaf
+body: |2-
+  Emacs no longer expands '~/x' to the home folder; it joins it to the
+  config's folder, as the server and Neovim do (batch 10). Found then,
+  not mended: Neovim does not resolve '..' in a skgrepo path, so its
+  repo list shows 'DIR/a/../b' where the server and Emacs show 'DIR/b'
+  ('config.repo_paths_from_toml').

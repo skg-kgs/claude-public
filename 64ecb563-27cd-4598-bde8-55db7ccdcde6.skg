@@ -1,4 +1,4 @@
-title: a commit answer without a summary breaks
+title: MENDED a commit answer without a summary breaks
 pid: 64ecb563-27cd-4598-bde8-55db7ccdcde6
 body: |2-
   Emacs: asks "Commit ready. All 0 of 0 changed nodes are processed.
@@ -6,3 +6,5 @@ body: |2-
   Neovim: Lua error when the summary is missing.
   Where: elisp/skg-request-stage-and-commit.el:221-229; nvim/lua/skg/stage_and_commit.lua:249-253.
   Ran. Size: small.
+contains:
+- a6a8b315-fc12-455e-b680-5be82db9aa6a

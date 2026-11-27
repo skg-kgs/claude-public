@@ -1,4 +1,4 @@
-title: closing a buffer closes its windows
+title: MENDED closing a buffer closes its windows
 pid: d272376b-852d-490c-a5a3-36a042efdb0c
 body: |2-
   Emacs: killing a buffer keeps the window layout.
@@ -7,3 +7,5 @@ body: |2-
   in search-make-link, cancelling a commit message, approving a fork.
   Where: nvim/lua/skg/buffer.lua:424, id_search.lua:455-459, search_make_link.lua:78, stage_and_commit.lua:142-164, save/confirmations.lua:484.
   Ran. Size: small.
+contains:
+- ac2c98b4-d64b-4079-9ddf-6ccb81853bc2

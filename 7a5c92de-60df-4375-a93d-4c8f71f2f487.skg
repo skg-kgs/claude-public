@@ -1,0 +1,9 @@
+title: zippy mode exists (0db53b104)
+pid: 7a5c92de-60df-4375-a93d-4c8f71f2f487
+body: |2-
+  '<localleader>z' (':SkgZippyMode') turns it on in every skg buffer,
+  where K runs what '<localleader>K' runs; 'z' leaves it; an unbound
+  key says so; the mode line says " Zippy" (batch 8). Nearest,
+  recorded: the digits stay Neovim's count, which the command reads as
+  Emacs's prefix argument; '-' is unbound; ':' and the leaders stay
+  Neovim's.

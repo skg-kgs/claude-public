@@ -1,0 +1,6 @@
+title: Emacs's messages, at once (befba6e96)
+pid: 84c60452-6769-4a16-b77e-71a33fbe9115
+body: |2-
+  Sections from 'git status', an untracked file among them; "neogit:"
+  where Emacs says "magit:"; a folder parent "has no node metadata"
+  (batch 5).

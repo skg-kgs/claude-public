@@ -1,4 +1,4 @@
-title: no narrowing
+title: OPEN no narrowing
 pid: 9ca30bad-b88b-47df-a460-5eb4a9390b59
 body: |2-
   Emacs: a narrowed view is saved whole and narrowed again after; a
@@ -6,3 +6,5 @@ body: |2-
   Neovim: has no narrowing; only folds hide part of a buffer, and the
   linkstack buffer's save reads it whole. Nearest for views: a buffer of
   one subtree, or folding the rest; missing. Size: large.
+contains:
+- bc2c185e-2868-4c98-8e60-53d5fafe2ec7

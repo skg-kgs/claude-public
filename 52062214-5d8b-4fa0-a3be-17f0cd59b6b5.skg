@@ -1,0 +1,7 @@
+title: Emacs's words now
+pid: 52062214-5d8b-4fa0-a3be-17f0cd59b6b5
+body: |2-
+  Batches 1 and 7 gave their refusals Emacs's words. On main the few
+  still beginning 'skg: ' read so in Emacs too ('not initialized',
+  'buffer vanished before ...'), but for 'skg: unknown command', an
+  internal check with no Emacs twin.

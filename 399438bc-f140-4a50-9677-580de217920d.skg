@@ -1,0 +1,5 @@
+title: empty terms are searched (ccb306c9e)
+pid: 399438bc-f140-4a50-9677-580de217920d
+body: |2-
+  The server answers "No matches found."; Esc at the prompt sends
+  nothing (batch 5).

@@ -1,4 +1,4 @@
-title: iterate reads fewer keys
+title: MENDED iterate reads fewer keys
 pid: 8252ef60-a82f-4485-a67d-d00e379f245a
 body: |2-
   Emacs: any key sequence of the buffer, and M-x; quitting is a quit.
@@ -7,3 +7,5 @@ body: |2-
   'skg-request-editable-view'.
   Where: elisp/skg-iterate.el; nvim/lua/skg/iterate.lua:157-233.
   Read. Size: medium.
+contains:
+- 35b78bf8-11c2-43cb-b5a1-fdb2977f9d09

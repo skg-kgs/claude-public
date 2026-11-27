@@ -1,7 +1,9 @@
-title: fork on a folder
+title: EMACS MENDED fork on a folder
 pid: 3b0841d6-b0c2-4288-9163-280160bc638e
 body: |2-
   Emacs: no check; on an alias folder it wrote a fork request and saved.
   Neovim: refuses, saying a folder cannot be shown. Emacs lacks the check.
   Where: elisp/skg-request-views.el:159-180; nvim/lua/skg/views.lua:124-129.
   Ran. Size: small.
+contains:
+- f2f13e5f-53a0-4046-85ce-486b2d3bab34

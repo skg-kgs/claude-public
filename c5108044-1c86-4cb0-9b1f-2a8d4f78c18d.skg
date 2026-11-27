@@ -1,0 +1,6 @@
+title: ''':SkgReload'' keeps the session (e9c901774)'
+pid: c5108044-1c86-4cb0-9b1f-2a8d4f78c18d
+body: |2-
+  It carries the port, the config path, the linkstack and the herald
+  tables across a reload, even a failed one, and keeps the log
+  settings (batch 1).

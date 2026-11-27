@@ -1,0 +1,9 @@
+title: each mended on one side or the other
+pid: d138a92b-951e-473a-be46-7d9a8bcb106e
+body: |2-
+  A missing config says "Opening input file: ..." (87e88e0ed); a
+  rebuild's answer is a message after a bell, which needs Neovim 0.12
+  (4bcd4eb16). The busy server was no difference: 'vim.notify' is
+  Neovim's echo area. Not initialized: Emacs was wrong, and now says
+  "skg: not initialized; run (skg-client-init \"<skgconfig.toml>\")"
+  (4787cd307, batch 10).

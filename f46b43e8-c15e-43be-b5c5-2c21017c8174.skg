@@ -1,0 +1,5 @@
+title: one reused help buffer (cc0412a46)
+pid: f46b43e8-c15e-43be-b5c5-2c21017c8174
+body: |2-
+  'skg://skg describe', filled to 70 columns; the cursor stays in the
+  view; an error is a plain message (batch 2).

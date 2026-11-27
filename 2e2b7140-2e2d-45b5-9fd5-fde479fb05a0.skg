@@ -1,0 +1,4 @@
+title: no window changes (2bfd62018)
+pid: 2e2b7140-2e2d-45b5-9fd5-fde479fb05a0
+body: |2-
+  Each retry runs in the saved buffer (batch 3).

@@ -1,0 +1,5 @@
+title: cursor at the end; '<localleader>cc' applies (ac506a062)
+pid: 7c0a27da-cd5f-4e18-86fd-16905f70bb3e
+body: |2-
+  ':w' refuses (E382: the buffer is no file), the nearest to C-x C-s
+  asking for a file name (batch 6).

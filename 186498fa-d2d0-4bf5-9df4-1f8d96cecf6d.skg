@@ -1,4 +1,4 @@
-title: no global keys
+title: MENDED no global keys
 pid: 186498fa-d2d0-4bf5-9df4-1f8d96cecf6d
 body: |2-
   Emacs: search, interactive search, make-link, define, goto-by-id and
@@ -7,3 +7,5 @@ body: |2-
   'docs/nvim-client-deviations.org'.
   Where: elisp/skg-keymaps-and-aliases.el:52-58; nvim/plugin/skg.lua.
   Read. Size: small.
+contains:
+- 8d57eb73-44f5-4511-b0ce-9ab47e67cd35

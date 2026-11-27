@@ -1,4 +1,4 @@
-title: message buffers open as splits
+title: MENDED message buffers open as splits
 pid: f6f97b97-7949-469f-a3d2-5c59e4a28717
 body: |2-
   Emacs: 'display-buffer', side by side on a wide frame; point at the
@@ -7,3 +7,5 @@ body: |2-
   warnings.
   Where: elisp/skg-messages.el:50-62, skg-request-server-warnings.el:61-82; nvim/lua/skg/messages.lua:126-162.
   Read. Size: small.
+contains:
+- 62f04717-3d96-404a-9408-d4d454b2ee63

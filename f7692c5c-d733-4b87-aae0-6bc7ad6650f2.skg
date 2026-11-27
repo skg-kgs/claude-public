@@ -1,4 +1,4 @@
-title: empty search terms send nothing
+title: MENDED empty search terms send nothing
 pid: f7692c5c-d733-4b87-aae0-6bc7ad6650f2
 body: |2-
   Emacs: 'skg-search' and search-make-link send a search for empty
@@ -6,3 +6,5 @@ body: |2-
   Neovim: returns silently.
   Where: elisp/skg-request-text-search.el:50-75; nvim/lua/skg/text_search.lua:46-63, search_make_link.lua:29-31.
   Ran (Neovim). Size: small.
+contains:
+- 399438bc-f140-4a50-9677-580de217920d

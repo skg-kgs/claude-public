@@ -1,4 +1,4 @@
-title: 'search buffers: link marks on'
+title: 'EMACS MENDED search buffers: link marks on'
 pid: 4cdd1369-90bd-4e19-aaca-de178e7d1318
 body: |2-
   Emacs: the search buffer does not turn on link annotations, so broken
@@ -6,3 +6,5 @@ body: |2-
   Neovim: they are on.
   Where: elisp/skg-request-text-search.el:226-228; nvim/lua/skg/buffer.lua:307.
   Ran. Size: small.
+contains:
+- b35a3fe8-b0a0-46d1-b417-b37bdefc5ed3

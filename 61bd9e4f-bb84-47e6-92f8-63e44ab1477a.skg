@@ -1,0 +1,6 @@
+title: one window, reused (4cfb90926)
+pid: 61bd9e4f-bb84-47e6-92f8-63e44ab1477a
+body: |2-
+  ':w' sends nothing (E382); sent or cancelled, it gives its window
+  back as quit-window does. A winbar plays the header line: the
+  nearest, recorded (batch 7).

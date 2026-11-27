@@ -1,7 +1,9 @@
-title: the flag from a body line
+title: MENDED the flag from a body line
 pid: b137649f-fa2d-4f74-ac31-21d638c28d85
 body: |2-
   Emacs: refuses "Not on a headline".
   Neovim: sets the flag on the headline above.
   Where: elisp/skg-request-flag-state.el; nvim/lua/skg/flag_state.lua.
   Ran. Size: small.
+contains:
+- 8c7b9f3d-ac46-4bae-8518-b061ea57c1c2

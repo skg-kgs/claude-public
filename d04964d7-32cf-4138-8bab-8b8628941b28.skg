@@ -1,4 +1,4 @@
-title: a wrong answer closes the prompt
+title: MENDED a wrong answer closes the prompt
 pid: d04964d7-32cf-4138-8bab-8b8628941b28
 body: |2-
   Emacs: a prompt that needs a match says "[No match]" and stays open.
@@ -7,3 +7,5 @@ body: |2-
   a relationship role that cannot be set.
   Where: nvim/lua/skg/picker.lua:83-91, sexpr_edit/sexpr_cycling.lua:78-88, relRepo_info.lua:490.
   Read. Size: small.
+contains:
+- a2e82619-a2b0-443f-aec4-8d39f36b32b5

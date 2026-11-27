@@ -1,7 +1,9 @@
-title: 'marking an unmarked headline: wording'
+title: 'MENDED marking an unmarked headline: wording'
 pid: e60168a5-596b-4ed6-ad95-fcd0fa980404
 body: |2-
   Emacs: "Headline has no skg metadata".
   Neovim: "Its node has no change to mark here".
   Where: elisp/skg-processed.el:298; nvim/lua/skg/processed.lua:295-297.
   Ran. Size: small.
+contains:
+- e03d52ca-a815-4d7d-b610-f053e1af3efc

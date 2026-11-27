@@ -1,0 +1,6 @@
+title: the current window (f53140317)
+pid: 6b7044c1-ad83-4329-a0ac-0b0d001f6776
+body: |2-
+  A view redrawn while hidden gets its cursor and folds when next
+  shown; its folds are then the server's, where Emacs keeps the
+  buffer's: the nearest, recorded (batch 3).

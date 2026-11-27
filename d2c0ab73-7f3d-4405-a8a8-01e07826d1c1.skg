@@ -1,4 +1,4 @@
-title: Esc at the fork question declines it
+title: MENDED Esc at the fork question declines it
 pid: d2c0ab73-7f3d-4405-a8a8-01e07826d1c1
 body: |2-
   Emacs: 'C-g' at the fork question leaves the confirmation open;
@@ -7,3 +7,5 @@ body: |2-
   the source's fork atom.
   Where: elisp/skg-save-confirmations.el:192-202; nvim/lua/skg/save/confirmations.lua:77-89.
   Read. Size: small.
+contains:
+- 38e0cbd3-2854-422b-9e6c-4eba7e1b1222

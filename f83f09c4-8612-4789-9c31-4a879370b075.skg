@@ -1,0 +1,7 @@
+title: typed, as in Emacs (54ad80597)
+pid: f83f09c4-8612-4789-9c31-4a879370b075
+body: |2-
+  Yes-or-no questions want "yes" or "no" typed and ask again; y-or-n
+  questions take one key (batch 5). Delete-from and the strandeds'
+  choices, Emacs's 'read-multiple-choice', stay 'confirm', which reads
+  the same one key: the nearest, recorded.

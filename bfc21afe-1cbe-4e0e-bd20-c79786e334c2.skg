@@ -1,4 +1,4 @@
-title: zippy mode
+title: MENDED zippy mode
 pid: bfc21afe-1cbe-4e0e-bd20-c79786e334c2
 body: |2-
   Emacs: 'C-c z' turns on a mode for every skg buffer in which typing K
@@ -8,3 +8,5 @@ body: |2-
   Neovim: nothing like it.
   Where: elisp/skg-zippy-mode.el; elisp/skg-keymaps-and-aliases.el:124, 245, 290.
   Read. Size: medium.
+contains:
+- 7a5c92de-60df-4375-a93d-4c8f71f2f487

@@ -1,0 +1,5 @@
+title: refused before it is sent (c7ffbfb9f)
+pid: ff447673-e668-43a2-9d8a-d509fad7cf52
+body: |2-
+  "skg: LABEL: the request holds a newline, so it was not sent" (batch
+  3).

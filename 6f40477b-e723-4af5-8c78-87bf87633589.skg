@@ -1,0 +1,5 @@
+title: Esc is C-g there
+pid: 6f40477b-e723-4af5-8c78-87bf87633589
+body: |2-
+  Escape at Neovim's selection menu is Emacs's C-g, which sends
+  nothing either; a menu has no blank answer to resend (batch 6).

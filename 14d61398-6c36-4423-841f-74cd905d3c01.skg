@@ -1,4 +1,4 @@
-title: the recovery diff has no header
+title: MENDED the recovery diff has no header
 pid: 14d61398-6c36-4423-841f-74cd905d3c01
 body: |2-
   Emacs: 'diff -u' with "--- clean baseline" and "+++ current text"; the
@@ -6,3 +6,5 @@ body: |2-
   Neovim: hunks only; an empty file name silently aborts.
   Where: elisp/skg-recovery.el:22-110; nvim/lua/skg/recovery.lua:15-100.
   Ran. Size: small.
+contains:
+- 014f37ce-b975-4c63-8c23-b72c8a9f9c01
