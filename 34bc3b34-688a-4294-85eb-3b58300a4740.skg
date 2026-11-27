@@ -1,0 +1,22 @@
+title: choices made where your words left room
+pid: 34bc3b34-688a-4294-85eb-3b58300a4740
+body: |2-
+  - Siblings include the headline at point. Otherwise 'C-c i s
+    C-c s e' would leave the one you stand on write-protected.
+  - A child is a direct child headline that stands for a note.
+    Folders among the children are skipped, not looked through. On
+    a folder, its members are its children.
+  - The order is the buffer's, top to bottom, and point returns to
+    where it started.
+  - Only commands on a list are accepted: those that edit the buffer
+    at point ('C-c s e', delete, detach, set-repo and the like) and
+    those that save ('C-c l' folder requests, 'C-c m' marks). Fork,
+    receipt, goto, search and view commands are refused with a
+    message, before anything runs.
+  - A command that asks something asks once for each child.
+  - After a command that saves, the next child waits for the save.
+  - A child pasted since the last save makes the whole run refuse
+    and ask for a save first, since it has no viewnode ID yet.
+  - A failing run, or 'C-g', stops there and says how many ran.
+  - skg-for-ai got no such command: there an agent writes the word
+    into each child's handle and saves once.

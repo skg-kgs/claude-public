@@ -1,0 +1,13 @@
+title: built on 2026-11-27
+pid: ae6aa6db-3b83-4f27-a146-a346e62e198b
+body: |2-
+  Both keys were built in Emacs and Neovim (commits 9280e7158 and
+  88e13832d on main). 'C-c i c' read the next key and ran its
+  command at each child of the headline at point; 'C-c i s' did so
+  at each sibling. 'M-x' after either read a command by name. At
+  the end it said, for example, "Ran skg-set-editable on 7
+  children".
+  For the flat fork view: skg's word for your "pruned" has been
+  write-protected, and the command that makes one editable has been
+  'C-c s e'. So 'C-c i c C-c s e', then a save, opened them all.
+  To get it: 'skg-reload' in Emacs. The server did not change.

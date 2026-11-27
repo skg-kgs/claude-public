@@ -1,0 +1,18 @@
+title: a 'do the following to every child / every sibling' modifier command
+pid: a526574f-c9d8-4ca0-b847-c83cc63d3cb0
+body: |2-
+  This way the [[id:1a424a04-538c-4d22-8e25-ccbfa40bca2e][flat fork view]] can start with each element pruned (write-protected),
+  and the user can easily unfold them all into editable views.
+  Let's use C-c i c for 'iterate it over all this node's children'
+  and C-c i s for 'iterate it over all this node's siblings'.
+contains:
+- ae6aa6db-3b83-4f27-a146-a346e62e198b
+- 34bc3b34-688a-4294-85eb-3b58300a4740
+forks:
+- 12042d2b-88cc-422b-af1d-8bebceef02cf
+attribution:
+  original: 12042d2b-88cc-422b-af1d-8bebceef02cf
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

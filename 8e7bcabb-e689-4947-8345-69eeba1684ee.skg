@@ -8,4 +8,4 @@ body: |2-
     name = "skg-system"
     path = "../../skg-system"
   Then restart your server, or run 'skg-rebuild-session-lifetime-stores'.
-  Checked today: still absent.
+  Still absent when checked on 2026-11-24.
