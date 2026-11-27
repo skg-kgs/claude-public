@@ -2,10 +2,11 @@ title: section moves, once unmarked
 pid: 8b143fdf-1fa9-41b0-b600-296509e8d733
 body: |2-
   A move between sections recorded no leaf, so it went in unmarked: private text could reach a
-  public skgrepo unreviewed. Mended on 2026-11-20 (99563577): such a node is never processed,
-  so a commit of the processed leaves it out ("Changes no mark covers" in
-  'docs/diff-view.org'), and the fingerprint of a new or removed membership or alias holds
-  its skgrepo. What follows is the finding as it stood.
+  public skgrepo unreviewed. Mended on 2026-11-20: a text or alias moved between sections is
+  now among the node's other changes, a leaf drawn and marked like any other (29ddb7e8;
+  'docs/diff-view.org', "Other changes to a node's file"), and the fingerprint of a new or
+  removed membership or alias holds its skgrepo (99563577). What follows is the finding as
+  it stood.
   Found by the review of the door (the commit of the processed nodes), 2026-11-14; not built, not a
   regression, since the commit of everything took such moves too. An
   alias is compared by text alone, and a title or body moving from one

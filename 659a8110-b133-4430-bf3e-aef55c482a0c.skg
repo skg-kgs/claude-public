@@ -1,9 +1,17 @@
-title: 'Search: what little is known. A query''s reserved characters are escaped before Tantivy parses it, the apostrophe and the backtick among them since b9f25c00.'
+title: search
 pid: 659a8110-b133-4430-bf3e-aef55c482a0c
 body: |2-
-  True as of commit db470627 of the code repo, '/home/ubuntu/host'. No mind has surveyed
-  this part; this note holds one build's finding and should grow when one does.
-  'server/dbs/tantivy/escape.rs' escapes each character the query parser reserves. Until
-  2026-11-15 the apostrophe and the backtick were not among them, and 'search "Jeff's
-  taste"' ended in "Syntax Error". The test is 'test_search_finds_titles_with_apostrophes'
-  in 'tests/tantivy.rs'.
+  Thin: no mind has surveyed this part, so this note is pointers and one build's finding.
+  Start with 'docs/api-and-formats.org', "Text search" (the request, its modes, the
+  title-length threshold, the overPrivateText question) and 'docs/COMMANDS.org', "how
+  search works". The code: 'server/serve/handlers/text_search.rs' and its folder
+  'text_search/' ('long_titles.rs', 'coverage.rs'); 'server/dbs/tantivy/' ('search.rs',
+  'escape.rs', 'query_words.rs'). The clients' default search sends regex and operators
+  "true" (regex plus Tantivy's operator syntax), ignores case, and leaves out hits whose
+  titles are long, all since 2026-11-27; a regex query bypasses Tantivy's query parser.
+  'TODO/problems.org' holds what is left (what a punctuation-only pattern says).
+  A query's reserved characters are escaped before Tantivy parses it, where it does ('regex'
+  false): 'server/dbs/tantivy/escape.rs' escapes each character the query parser reserves.
+  Until b9f25c00 (2026-11-15) the apostrophe and the backtick were not among them, and
+  'search "Jeff's taste"' ended in "Syntax Error". The test is
+  'test_search_finds_titles_with_apostrophes' in 'tests/tantivy.rs'.

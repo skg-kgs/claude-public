@@ -9,6 +9,18 @@ body: |2-
   note here, whatever name it is launched under, and what it learns is
   moved here when its mission ends. A part's note says, at its top,
   which commit of the code it was true at.
+  Its reader is someone about to change a part of the code, who needs
+  what the code and 'docs/' do not say: where to start reading, which
+  invariant is easy to break, which incident taught what, which name
+  lies. Each part's note gives, in order, what it is, its code and its
+  neighbours', what to read first, its tests (how any test is built and
+  run is the part "the tests"), its docs, then its traps and history.
+  A title is a few words; the note's claim is its body's first line.
+  Dreamed on 2026-11-27: every path and name was checked against commit
+  88e13832 and corrected where it had moved; "following" was rewritten at
+  its head for forks and mirrors, which replaced subscriptions and
+  overrides on 2026-11-16. Thin: search, the Neovim client's files and
+  the AI reader's, which no map here covers.
 contains:
 - ed4518ab-211d-4e0a-9f14-e550fb965dd0
 - 6eb98089-7241-43af-a445-81f6573ea692
