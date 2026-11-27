@@ -1,0 +1,8 @@
+title: built on 2026-11-27
+pid: c904548c-4b21-4e33-a0d8-962811188e7d
+body: |2-
+  It was built as you wrote it (commits 02865b4ae to 81b65acb7 on
+  main). 'C-c f RET' searched by regex and Tantivy syntax, without
+  bodies, and left out a title of at least 8 words more than the
+  words searched for. 'C-c f i' gained the option 'n'.
+  To get it: rebuild and restart your server, then 'skg-reload'.

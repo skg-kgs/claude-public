@@ -1,0 +1,16 @@
+title: tweaks to the design
+pid: 8bf01db6-ad4a-43ee-b458-9fff33d9f94f
+body: |2-
+  - The interactive search started from 8 as well; 'n' changed it.
+  - In the interactive search, 'r', 'b' and 't' stayed off unless
+    typed. So an empty answer there became a literal search, and
+    'rt' gave the default's options.
+  - Each title and alias was judged alone. A note with a long title
+    was still found through a short alias that matched.
+  - A note found only by its body was left out when its title was
+    long.
+  - A negated word counted as a word searched for: 'cat NOT dog'
+    counted 2.
+  - A notice said how many hits were left out, and that 'n' changes
+    the 8. Nothing had reported omissions before.
+  - In skg-for-ai the option became '--title-length-threshold N'.

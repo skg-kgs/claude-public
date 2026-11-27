@@ -1,0 +1,23 @@
+title: Let's redefine the default search.
+pid: 646c8080-2235-4f10-b9b9-003a06065af1
+body: |2-
+  The default is regex + tantivy but no body,
+  and it excludes long titles, where long = at least 8 words more than
+  the number of words searched for
+  (so exclude tantivy terms like AND from that count).
+
+  The complex search should include an option 'n' to redefine the threshold,
+  which prompts the user for the number. They can type 9999999 or whatever
+  to mean no threshold.
+contains:
+- c904548c-4b21-4e33-a0d8-962811188e7d
+- 8bf01db6-ad4a-43ee-b458-9fff33d9f94f
+- 4c761f6c-fac7-4a63-987d-1f2f89a4e8e2
+forks:
+- 9a3d123e-9903-49aa-87df-ba2c7b3217ae
+attribution:
+  original: 9a3d123e-9903-49aa-87df-ba2c7b3217ae
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
