@@ -1,6 +1,7 @@
-title: Whatever compares Git with the live graph must read the worktree as the graph reads it.
+title: Git must be read as the graph reads
 pid: fc26f622-e6f4-4aa6-bf0b-05bbccafc1af
 body: |2-
+  Whatever compares Git with the live graph must read the worktree as the graph reads it.
   The live graph reads a skgrepo's own folder only, not its subfolders;
   reads a file Git ignores; follows symlinks; and Git compares contents
   after its filters (line endings). On 2026-11-14 each difference between

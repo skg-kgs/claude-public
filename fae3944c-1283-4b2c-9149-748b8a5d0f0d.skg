@@ -1,13 +1,16 @@
-title: 'Version control and the diff view: how a change to the graph is seen against the last commit, marked processed and committed; and where to start reading it.'
+title: version control and the diff view
 pid: fae3944c-1283-4b2c-9149-748b8a5d0f0d
 body: |2-
+  How a change to the graph is seen against the last commit, marked processed and
+  committed. Start with 'docs/diff-view.org', then 'the diff view's internals', below;
+  the code is 'server/diff_view/' over 'server/graph_straddle/', and 'server/git_ops/'.
+  The two plans and the design are behind links, and both plans are built.
+  Each note under it carries its own date, from 2026-11-12 to 2026-11-14; their names
+  were checked against 88e13832 on 2026-11-27 and corrected where they had moved, and
+  two notes found superseded say so. 'git log 88e13832.. -- server/diff_view
+  server/graph_straddle server/git_ops' shows what may have changed since.
   Moved here on 2026-11-15 from the skgrepo of Vic, the name a mind is
-  launched under for this part. Each note under it carries its own
-  date, from 2026-11-12 to 2026-11-14, and none is checked against a
-  later commit of the code: 'git log --since=2026-11-12 --
-  server/diff_view server/graph_straddle' shows what may have changed.
-  Start with 'the diff view, as built'. The two plans and the design
-  are behind links, and both plans are built. The notes here were
+  launched under for this part. The notes here were
   reworded on 2026-11-15 to name nobody as "I"; the plans and the
   design behind the links were not, and there "I" is the mind that
   wrote them, launched as Vic.

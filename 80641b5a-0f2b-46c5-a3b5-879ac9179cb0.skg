@@ -1,6 +1,7 @@
-title: Foreign skgrepos are left out by one choice in the reader.
+title: foreign skgrepos left out
 pid: 80641b5a-0f2b-46c5-a3b5-879ac9179cb0
 body: |2-
+  Foreign skgrepos are left out by one choice in the reader.
   'read_owned_head_graph_snapshot_maybe_cached' reads a foreign
   skgrepo at its worktree, so both sides hold the same sections and it
   never changes. Nothing else in 'server/diff_view/' or

@@ -1,11 +1,13 @@
-title: A mark rides on a save; there is no request to mark.
+title: a mark rides on a save
 pid: 98369e7d-9072-4ad1-a964-79988835b1a7
 body: |2-
+  There is no request to mark.
   The client writes '(editRequest (processed OBJ...))' or '(unprocessed ...)'
   into a headline's metadata and saves the buffer; the save handler
   applies it ('server/serve/handlers/save_buffer.rs') and redraws only
   that buffer. So a mark costs a save, needs an unrestricted connection,
-  and leaves the other diff buffers' checks stale ('TODO/problems.org').
+  and leaves the other diff buffers' checks stale ('TODO/problems.org', "A readiness mark leaves
+  the other diff buffers' marks stale"; on 2026-11-22 it could not be confirmed that it still holds).
   Since part 3 of the plan (2026-11-13) a mark names 'node', 'rel' or
   both, and a mark marks what its headline shows: 'rel' the existence of
   the relationship by which the headline stands, 'node' every leaf its

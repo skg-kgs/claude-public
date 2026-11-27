@@ -1,6 +1,9 @@
-title: A node's changes are drawn only at its one editable occurrence; any other occurrence shows a bare M.
+title: the bare M
 pid: 193c6781-d8b7-4036-9848-d740f0a2279f
 body: |2-
+  A node's changes are drawn only at its one editable occurrence; any other occurrence shows a
+  bare M. Still so on 2026-11-27 ('docs/diff-view.org', "Change viewnodes and tags": "A
+  write-protected occurrence holds none"); none of the remedies below is built.
   The old text, the body diff, the home move, the changed property and
   partner folders and the changeset markers hang only under the editable
   occurrence of a node in the buffer's C ('expected_change_viewnodes',

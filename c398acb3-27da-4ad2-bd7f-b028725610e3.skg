@@ -1,9 +1,15 @@
-title: Every leaf's files are one node's, so a whole node never splits a change; but an alias leaf names the wrong file, and an alias moved between sections is no leaf.
+title: a leaf's files
 pid: c398acb3-27da-4ad2-bd7f-b028725610e3
 body: |2-
-  Read in the code on 2026-11-14; the alias move is tested since
-  ('an_alias_moved_between_sections_goes_in_with_both_files',
-  'tests/pruned_change_view/commit_processed.rs'). A relationship is recorded
+  Every leaf's files are one node's, so a whole node never splits a change; but an alias leaf
+  named the wrong file, and an alias moved between sections was no leaf.
+  Superseded on 2026-11-20 (99563577): a node whose files changed in a way no mark covers,
+  an alias moved to another skgrepo among them, is never processed, and a commit of the
+  processed leaves it out and names it under 'unmarkable' ('docs/diff-view.org', "Changes no
+  mark covers"; 'server/diff_view/unmarkable_changes.rs'). What follows is how it stood.
+  Read in the code on 2026-11-14; the alias move is tested
+  ('an_alias_moved_between_sections_goes_in_once_marked' in
+  'tests/pruned_change_view/commit_processed.rs', named '..._goes_in_with_both_files' then). A relationship is recorded
   only in its recorder's section, so even a home skgrepo move and a
   relRepo move, the leaves with two files, are two files of one node
   ('leaves_recorded_by', 'server/diff_view/change_leaves.rs'). But an

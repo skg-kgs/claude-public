@@ -1,6 +1,7 @@
-title: A changed partner folder is the ordinary folder; its "changed" label is the client's choice.
+title: the changed partner folder
 pid: debec421-473b-4501-a4cc-85a7aa0b12d7
 body: |2-
+  A changed partner folder is the ordinary folder; its "changed" label is the client's choice.
   "its other containers changed (other files)" is a 'containerFolder', drawn
   on an editable node of C when some container gained or lost it
   ('changed_partner_folder_kinds', 'server/diff_view/changes.rs'). Its

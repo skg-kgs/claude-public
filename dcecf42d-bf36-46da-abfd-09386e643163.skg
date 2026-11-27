@@ -1,6 +1,7 @@
-title: The straddle is rebuilt more often than it looks.
+title: straddle rebuilds
 pid: dcecf42d-bf36-46da-abfd-09386e643163
 body: |2-
+  The straddle is rebuilt more often than it looks.
   One per connection, keyed by the owned skgrepos' HEAD commits.
   A save makes a new straddle around the new live graph, so C and the
   change-forest are recomputed, comparing every node. One process-wide

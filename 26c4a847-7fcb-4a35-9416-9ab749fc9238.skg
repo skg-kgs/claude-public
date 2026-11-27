@@ -1,7 +1,7 @@
-title: the diff view, as built
+title: the diff view's internals
 pid: 26c4a847-7fcb-4a35-9416-9ab749fc9238
 body: |2-
-  As of 2026-11-12. The user's and implementer's account is
+  As built by 2026-11-12. The user's and implementer's account is
   'docs/diff-view.org'; the code is 'server/diff_view/' over
   'server/graph_straddle/'. This says what they cannot say cheaply.
 contains:

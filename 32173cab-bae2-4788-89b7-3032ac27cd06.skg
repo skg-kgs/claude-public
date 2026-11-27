@@ -1,11 +1,12 @@
-title: The diff view's marks and its containers folder were rebuilt on 2026-11-13, to a plan that is finished.
+title: the marks plan of 2026-11-13
 pid: 32173cab-bae2-4788-89b7-3032ac27cd06
 body: |2-
+  The diff view's marks and its containers folder were rebuilt on 2026-11-13, to a plan that is finished.
   [[id:f50a9d64-4d8d-45f9-ae97-d855853876d5][Plan: leave a node's view-ancestors out of its containers folder, mark changes by direct commands, and call readiness "processed" everywhere, in four missions.]]
   Read it when a decision about marks, the word "processed", the marks
   file's name or the containers folder is questioned: each decision
   there says whose it was, what was rejected, and what building it
   changed. What is true now is in 'docs/diff-view.org' and in "the diff
-  view, as built", above. One duty is left from it: the fallback to
+  view's internals", above. One duty is left from it: the fallback to
   the old marks file has an end, written in its decision on the marks
   file, and whoever next works on the store carries it out.
