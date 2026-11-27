@@ -1,0 +1,13 @@
+title: built on 2026-11-27
+pid: 5210a553-be96-4bc5-89df-f8bfac46a444
+body: |2-
+  Both points were built (commits f9f52cd76 and 4cd316879 on main).
+  - A pasted chain showed 'N / M ~/ O' where it had shown
+    'N / M ~ M' / O'. The stack kept both notes.
+  - Each element of the stack buffer became a headline with ordinary
+    metadata: the ID, 'writeProtected', and its one relation to the
+    headline above. The herald mode drew it ('aC', 'aK'). The ID left
+    the body. The special parser and its '(aC)' syntax were removed.
+  - Every paste and pop refused a chain that was not connected or
+    not a line, named what was wrong, and changed nothing.
+  To get it: 'skg-reload' in Emacs. The server did not change.

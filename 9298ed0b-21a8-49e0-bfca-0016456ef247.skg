@@ -1,0 +1,16 @@
+title: org ancestries in skg
+pid: 9298ed0b-21a8-49e0-bfca-0016456ef247
+contains:
+- 5210a553-be96-4bc5-89df-f8bfac46a444
+- a89b6e94-0b91-4465-ac04-79cdcd97def7
+- ab13ac04-5c7f-47d2-951a-39dba7decac1
+- 7fe54761-2ed4-46b2-b118-ff05625e0792
+- 496eb56d-65c2-4f50-ba82-c4849a759063
+forks:
+- 455c537c-8be9-4d3a-b667-341867ac8f28
+attribution:
+  original: 455c537c-8be9-4d3a-b667-341867ac8f28
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

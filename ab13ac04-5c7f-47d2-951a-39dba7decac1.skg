@@ -1,0 +1,9 @@
+title: 'WAITING one loss: a chain that meets a note twice'
+pid: ab13ac04-5c7f-47d2-951a-39dba7decac1
+body: |2-
+  A push from N inside the forks folder of its mirror N2 used to
+  give 'R / P / N ~ N2 ~ N'. That chain meets N twice, so it is not
+  a line, and the push is now refused. It worked before, and a test
+  covered it.
+  Would you want that path allowed again? If you say nothing, it
+  stays refused.

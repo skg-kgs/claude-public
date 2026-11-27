@@ -1,0 +1,14 @@
+title: choices made where your words left room
+pid: a89b6e94-0b91-4465-ac04-79cdcd97def7
+body: |2-
+  - The one link shown for a fork is the near side, M, with M's ID.
+    The pasted text no longer links to M'.
+  - A fork at the end of a chain is shown in full: 'N / M ~ M''.
+  - Forks whose titles differ are shortened too.
+  - A chain of forks, 'M ~ M' ~ M'' / O', is shown as 'M ~~/ O'.
+  - Paste checks the shape of the stack, not the graph: the stack
+    has recorded the graph as it was when pushed.
+  - Saving the stack buffer keeps a malformed chain; pasting it is
+    what is refused.
+  - Neovim's stack has held single notes only, so it got the new
+    headline form and no relations.
