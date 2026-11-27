@@ -1,0 +1,8 @@
+title: C-c l a skg-show-folderOf-aliases
+pid: ab062ba3-4fdf-4ee0-a678-883071582224
+body: |2-
+  Wrote '(viewRequests (folder aliases))' into the headline's
+  metadata, then saved. The aliases folder appeared only in the save's
+  redraw; before it the headline showed only the herald
+  'req:folder:aliases'. Edit-only, the user would press C-x C-s once
+  after one or many such requests.

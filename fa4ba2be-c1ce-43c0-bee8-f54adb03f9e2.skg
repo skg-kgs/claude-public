@@ -1,0 +1,6 @@
+title: C-c l p skg-show-folderOf-flags
+pid: fa4ba2be-c1ce-43c0-bee8-f54adb03f9e2
+body: |2-
+  Wrote '(viewRequests flags)', then saved. The flags folder appeared
+  only in the save's redraw. Edit-only, the user would press C-x C-s
+  once after.

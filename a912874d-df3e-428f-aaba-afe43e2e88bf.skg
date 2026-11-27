@@ -1,0 +1,13 @@
+title: 'C-c m n p, C-c m n u: mark the node processed or not'
+pid: a912874d-df3e-428f-aaba-afe43e2e88bf
+body: |2-
+  skg-mark-node-processed and skg-mark-node-unprocessed wrote
+  '(processed node)' or '(unprocessed node)' into the headline's
+  '(editRequest ...)', then saved. Before the save the headline showed
+  a 'request:' herald, but not the mark itself, and C-c r n u still
+  stopped there. With C-u on a new node the server chose what it
+  marked, which showed only after the save. Edit-only, the user would
+  mark many and save once; C-c r c refused to commit until every view
+  was saved in any case.
+  In Neovim the recursive forms were separate commands
+  (':SkgMarkNodeProcessedContentward', '...Outward'), not C-u.

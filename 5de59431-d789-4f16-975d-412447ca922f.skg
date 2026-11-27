@@ -1,0 +1,7 @@
+title: C-c l u skg-show-folderOf-mirroredContent
+pid: 5de59431-d789-4f16-975d-412447ca922f
+body: |2-
+  Wrote '(viewRequests (folder mirroredContent))', then saved. The save
+  redrew the forks folder afresh and put the mirrored-content folder
+  after it; in the diff view it drew nothing. Edit-only, the user would
+  press C-x C-s once after.

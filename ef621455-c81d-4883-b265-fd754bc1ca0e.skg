@@ -1,0 +1,15 @@
+title: those that only edited, for comparison
+pid: ef621455-c81d-4883-b265-fd754bc1ca0e
+body: |2-
+  Each edited the metadata, most with a herald to show it, and left
+  the buffer dirty for the user's C-x C-s:
+  - C-c s e (editable view), C-c s w and C-c s W (write-protect)
+  - C-c <backspace> (delete; with C-u, the subtree)
+  - C-c s n and C-c s l (restore a deleted node or a removed
+    membership, in the diff view)
+  - C-c s m (merge), M-x skg-strip-attribution
+  - C-c s s and C-c s S (the node's skgrepo)
+  - C-c s r and C-c s R (a relationship's skgrepo), C-c s x (search
+    matching): these asked the server first, then only edited
+  - C-c s t and C-c s a (detach, attach)
+  - C-c o n and C-c O n (paste a node from the linkstack)

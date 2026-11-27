@@ -1,0 +1,7 @@
+title: 'C-c m h p, C-c m h u: mark a home-skgrepo move processed or not'
+pid: de4f263b-9c31-4878-aa83-fe35072b3e8b
+body: |2-
+  skg-mark-homeSkgrepo-move-processed and its unprocessed twin wrote a
+  bare '(processed)' or '(unprocessed)' on the move's headline, then
+  saved; with C-u, on every move below between the same two skgrepos.
+  Edit-only, the user would save once after.

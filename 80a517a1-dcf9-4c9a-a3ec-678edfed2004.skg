@@ -1,0 +1,17 @@
+title: Waiting to save each child is problematic.
+pid: 80a517a1-dcf9-4c9a-a3ec-678edfed2004
+body: |2-
+  In fact, most of those commands that include the save
+  probably shouldn't. Please list them, and I'll decide
+  which should instead just edit the metadata
+  and leave the buffer dirty.
+contains:
+- b0ed7819-711f-420c-b107-9d6a74462a4a
+forks:
+- 6f5021da-070b-46cf-9a50-ebf369d1d85c
+attribution:
+  original: 6f5021da-070b-46cf-9a50-ebf369d1d85c
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

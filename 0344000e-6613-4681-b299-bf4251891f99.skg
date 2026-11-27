@@ -1,0 +1,6 @@
+title: 'Proposal: these would keep their save.'
+pid: 0344000e-6613-4681-b299-bf4251891f99
+body: |2-
+  One exception has stood already: C-c s e, whose result also showed
+  only after a save, has only edited. If you would rather these match
+  it, each would need one C-x C-s after.

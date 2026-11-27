@@ -1,4 +1,4 @@
-title: 'WAITING the default was changed: literal first'
+title: SETTLED literal first stays; quotes for literal only
 pid: 71a17f60-2f7f-4705-b14d-a771c0e01374
 body: |2-
   A review the same night found that the pure regex default lost
@@ -19,3 +19,5 @@ body: |2-
   before 'skg-reload'.
   Would you rather have the pure regex default back, with those
   losses? If you say nothing, it stays as it is now.
+contains:
+- afb0bb73-b256-4a19-bb83-8e5a950150f1

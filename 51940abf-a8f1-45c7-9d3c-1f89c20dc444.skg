@@ -1,0 +1,6 @@
+title: C-c l m skg-show-folderOf-mentioners
+pid: 51940abf-a8f1-45c7-9d3c-1f89c20dc444
+body: |2-
+  Wrote '(viewRequests (folder mentioners))', then saved. The folder of
+  what linked to the note appeared only in the save's redraw.
+  Edit-only, the user would press C-x C-s once after.

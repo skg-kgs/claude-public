@@ -1,0 +1,6 @@
+title: 'C-c m b p, C-c m b u: mark both processed or not'
+pid: aca24687-3ae7-4f22-b92c-7b3ffd2ba912
+body: |2-
+  skg-mark-both-processed and skg-mark-both-unprocessed wrote
+  '(processed node rel)' or '(unprocessed node rel)', then saved;
+  otherwise as C-c m n p above.

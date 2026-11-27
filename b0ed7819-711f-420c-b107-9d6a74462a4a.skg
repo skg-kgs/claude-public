@@ -1,0 +1,17 @@
+title: WAITING the commands that save
+pid: b0ed7819-711f-420c-b107-9d6a74462a4a
+body: |2-
+  Your list, read in the code on 2026-11-27: each Emacs command that
+  edited a headline and then saved the view. They stand in two groups,
+  by whether the save looked essential. Each group's first child is
+  our proposal, for you to overrule. Two short lists follow for
+  comparison: the commands that only edited, and those that wrote
+  through the server with no save of the view.
+  The Neovim client had the same commands with the same saves; a note
+  says where it differed.
+contains:
+- 8098ad94-c3fd-4e84-a710-5f25068a836a
+- c43593e2-264e-4c0d-ab5e-9e41a8c01252
+- 5709a34a-1ef2-455a-b2cf-c2552590cba8
+- ef621455-c81d-4883-b265-fd754bc1ca0e
+- 5630dca7-bdc7-4dbb-be2c-60340de99c14

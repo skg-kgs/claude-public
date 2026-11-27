@@ -1,0 +1,10 @@
+title: those that wrote through the server, with no save of the view
+pid: 5630dca7-bdc7-4dbb-be2c-60340de99c14
+body: |2-
+  These sent their own request, refused while the buffer (or any view)
+  had unsaved edits, and redrew afterward: C-c v p (perspective),
+  C-c v l (skgrepo restriction), C-c m a (receipt), C-c m e (empty
+  fork), C-c r u (extend the diff view), C-c d a (references to an
+  absent node). The "and close this" commands (C-c G RET, C-c G i,
+  C-c G m, C-c G M) saved nothing either: on a view with unsaved edits they
+  asked whether to close it anyway.

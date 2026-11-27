@@ -1,0 +1,9 @@
+title: C-c m c skg-replace-link-with-content
+pid: 73a1d0c0-4b59-4ce2-87d6-8744f1821b34
+body: |2-
+  Replaced a leaf holding one id link with a write-protected headline
+  of the linked node, carrying '(viewRequests editableView)', then
+  saved. Until the save the headline showed only the link's label; the
+  node's own title, body and content came with the redraw. Of this
+  group it was the nearest to C-c s e, and could wait for the user's
+  C-x C-s as that does. C-c i c did not accept it.

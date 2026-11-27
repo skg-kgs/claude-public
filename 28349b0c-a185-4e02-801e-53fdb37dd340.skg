@@ -1,0 +1,10 @@
+title: 'Read so: the default stays; quotes make it literal only'
+pid: 28349b0c-a185-4e02-801e-53fdb37dd340
+body: |2-
+  I read it so. The default that was built would stand: literal hits
+  first, then the other hits of the words read as patterns. A search
+  typed wholly inside double quotes, as "love and happiness", would
+  be a pure literal search: the literal hits alone, with no pattern
+  part. If I read you wrong, say so under this.
+  A builder was started on it on 2026-11-27, together with your
+  count of the words in each title.

@@ -1,0 +1,6 @@
+title: C-c l h skg-show-folderOf-hides
+pid: 53394e08-6979-429d-bb30-83f56d88ef55
+body: |2-
+  Wrote '(viewRequests (folder hides))', then saved. The two folders,
+  what the note hid and what hid it, appeared only in the save's
+  redraw. Edit-only, the user would press C-x C-s once after.

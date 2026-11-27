@@ -1,0 +1,13 @@
+title: Foreign on top, as the fractions were; being built
+pid: 1c9fadef-31ab-4915-94c1-24b1eae1f22b
+body: |2-
+  Jeff, 2026-11-27, in "Good call!" under this: "Let's make the
+  numerator the number of *foreign* containers. This way a user in
+  their own notes never sees the slash at all. And rather than the new
+  slash rules I gave this time, let's stick to the extant precedent:
+  n/ if all n are special, and plain n if none of them are."
+  So the number on top would count the containers that are not yours:
+  plain 'n' when none is, 'n/' when all are. In your own notes no
+  slash would show.
+  A builder was started on it on 2026-11-27. It had not landed when
+  this was written.

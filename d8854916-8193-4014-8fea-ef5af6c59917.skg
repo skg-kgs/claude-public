@@ -1,4 +1,4 @@
-title: WAITING Yes. Which number would go on top?
+title: SETTLED the number on top counts foreign containers
 pid: d8854916-8193-4014-8fea-ef5af6c59917
 body: |2-
   Yes to the split. It would say more than the dot did: a count,
@@ -27,3 +27,5 @@ body: |2-
   the fractions skg has had.
 
   Which would you want on top? An agent would build it on your word.
+contains:
+- 1c9fadef-31ab-4915-94c1-24b1eae1f22b

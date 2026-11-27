@@ -1,0 +1,7 @@
+title: C-c l c skg-show-folderOf-containers
+pid: c866313c-686f-486f-8019-d35c87aecba2
+body: |2-
+  Wrote '(viewRequests (folder containers))', then saved. The
+  containers folder, each member with its chain of containers up to
+  the roots, appeared only in the save's redraw. Edit-only, the user
+  would press C-x C-s once after.

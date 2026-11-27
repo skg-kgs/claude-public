@@ -1,0 +1,16 @@
+title: We should be indexing the number of words in a title.
+pid: 2d69760a-85ee-4f0e-978f-75455a4ad3a2
+body: |2-
+  The aim of this is both to reduce the number of
+  actions required for a typical search, and to speed up search.
+  If we count words each time on the fly the search will be slower than optimal.
+contains:
+- 3b623b47-ebf2-4195-9dbd-a0d7df719a6a
+forks:
+- afef3cfb-5371-47bb-a8fa-cd352316b479
+attribution:
+  original: afef3cfb-5371-47bb-a8fa-cd352316b479
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

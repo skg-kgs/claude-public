@@ -1,0 +1,14 @@
+title: what waiting to save each child cost C-c i c
+pid: 8098ad94-c3fd-4e84-a710-5f25068a836a
+body: |2-
+  After a saving command ran at one child, C-c i c waited, polling
+  every 0.05 seconds, until that save's stream ended. Only then did it
+  find the next child again by its viewnode ID, since the redraw had
+  replaced the buffer. So ten children meant ten saves and ten redraws,
+  one after another, with Emacs busy throughout. It refused to start
+  while another view had unsaved edits, and it stopped at the first
+  save that was refused or ended in a confirmation.
+  With edit-only commands the iteration would write its requests at
+  once and end with one save by the user. The server has fulfilled
+  every headline's view requests in one save, so one redraw would show
+  them all.

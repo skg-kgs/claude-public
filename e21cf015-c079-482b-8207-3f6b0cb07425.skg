@@ -1,0 +1,8 @@
+title: C-c m l skg-replace-content-with-link
+pid: e21cf015-c079-482b-8207-3f6b0cb07425
+body: |2-
+  Asked for a label, replaced the branch at point with one headline
+  whose title linked to the branch's root, then saved. The link showed
+  at once; the save only recorded that the parent no longer contained
+  the node. Edit-only, the user would see the same and press C-x C-s.
+  C-c i c did not accept it, since it asked.

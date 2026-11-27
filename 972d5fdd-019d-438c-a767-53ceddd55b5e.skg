@@ -1,0 +1,6 @@
+title: 'C-c m r p, C-c m r u: mark the relationship processed or not'
+pid: 972d5fdd-019d-438c-a767-53ceddd55b5e
+body: |2-
+  skg-mark-rel-processed and skg-mark-rel-unprocessed wrote
+  '(processed rel)' or '(unprocessed rel)', then saved; otherwise as
+  C-c m n p above.

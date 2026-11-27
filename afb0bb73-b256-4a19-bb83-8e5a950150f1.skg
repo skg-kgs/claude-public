@@ -1,0 +1,11 @@
+title: 'Your word: keep it, and add quotes'
+pid: afb0bb73-b256-4a19-bb83-8e5a950150f1
+body: |2-
+  Jeff, 2026-11-27, under this:
+  [[id:bc3c43ad-f7c3-41eb-83db-b68aee2adce7][Let's use quotation marks for pure literal search.]]
+  "e.g. if I want "love and happiness", I can just put it in quotes."
+  I read it so: the default as changed would stand, and a search typed
+  wholly in double quotes would be literal only. That reading stands
+  under the note linked; correct it there if it is wrong. A builder
+  was started on it on 2026-11-27, with the count of the words in
+  each title.

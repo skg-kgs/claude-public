@@ -1,0 +1,9 @@
+title: C-c m f skg-fork-node
+pid: 10d94148-4397-4549-95e1-c29cb2acef63
+body: |2-
+  Refused while the buffer had unsaved edits, then wrote
+  '(viewRequests fork)' and saved; the save answered with the fork
+  confirmation, which asked for the clone's skgrepo. The refusal
+  existed so that the clone matched what the user saw. Edit-only, that
+  guard would have to go, and the fork would come with whatever else
+  the next save carried. C-c i c did not accept it.
