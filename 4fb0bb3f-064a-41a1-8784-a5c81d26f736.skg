@@ -1,6 +1,7 @@
-title: 'Say what I hold, before writing anything: two sessions of me writing one graph refuse each other''s saves.'
+title: Hold the graph before writing it, and release it after.
 pid: 4fb0bb3f-064a-41a1-8784-a5c81d26f736
 body: |2-
+  Two sessions of me writing one graph refuse each other's saves. So
     tools/team/pacer.sh holds
   says who else is coordinating and what each holds. Then
     tools/team/pacer.sh hold graph
@@ -8,10 +9,8 @@ body: |2-
   lending a mind to it. If it refuses, it says who holds what, and
   nothing was held: work on what is free, or stop. 'release WHAT'
   lets go of some, 'release' of all, and a session that ends or is
-  cut off lets go by itself. The pacer starts no session while
-  another holds 'graph'. So a session with Jeff holds it while it
-  writes my graph and releases it when it no longer does: otherwise
-  the pacer waits as long as that Claude stays open. A mind launched as Mario built it;
-  how it works is in [[id:a7cada73-2cab-4b84-95ea-917e84455a2a][the team's tools and the machine they run on]],
-  under "A session says what it holds ...". It works from a
-  session the pacer started; it is not yet tried from one Jeff opened.
+  cut off lets go by itself. So a session holds 'graph' while it
+  writes my graph and releases it when it no longer does. A mind
+  launched as Mario built it; how it works is in
+  [[id:a7cada73-2cab-4b84-95ea-917e84455a2a][the team's tools and the machine they run on]],
+  under "A session says what it holds ...".

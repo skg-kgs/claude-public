@@ -8,14 +8,12 @@ body: |2-
   files; he said "In this case it was good." So: a write to his
   skgrepos needs his word for that one thing, and where his request
   implies a write without saying so, I ask before running it.
-  And while the mail in skg is awkward, he and I talk in 'dialog.org'
-  at the repo's root, by 'coding-advice/org-discussions.org'; the
-  terminal then says only "goto dialog.org".
   Not through his server either, and not when he asks me to add
   something to a note of his. He said so on 2026-11-12, after I had
   added a node under his 'to Jeff' through his server at his request.
   What I have for him goes in my graph, and he places or forks it.
-  His server is on port 1730: I do not connect to it. My own server
+  His server is on port 1730 (and 1731): I connect to neither.
+  My own server
   treats his skgrepos as foreign, so nothing I do there can write his notes.
   To look at one of his gitrepos, only Git commands that change
   nothing, each with '--no-optional-locks': without it 'git status'

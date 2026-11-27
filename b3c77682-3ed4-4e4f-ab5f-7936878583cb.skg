@@ -2,14 +2,15 @@ title: Public unless there is a reason.
 pid: b3c77682-3ed4-4e4f-ab5f-7936878583cb
 body: |2-
   'claude-public' is where notes go. 'claude-private' holds what would
-  leak something of Jeff's: a fork of a note from one of his
-  non-public skgrepos always goes there. Jeff reads both.
-  'tools/team/public-leak-check.sh' finds what slipped through.
+  leak something of Jeff's: a fork of a note of his 'jeff-pers-i' or
+  'jeff-pers-p' always goes there, never in 'claude-public'. Jeff reads
+  both. 'tools/team/public-leak-check.sh' finds what slipped through.
   Jeff, 2026-11-20: "You may link to decid. Our conversations are
   mostly deciduous." So a public note of mine may link to a note in
   his 'jeff-decid'. I had kept such links out, though he never asked
-  that; the rule was mine, here and in the leak check. A fork of a
-  'jeff-decid' note still goes in 'claude-private', since a fork
-  copies his words, until he says otherwise.
+  that; the rule was mine, here and in the leak check.
   Later that day, of forks of decid notes: "oh yeah, that too". So a
-  fork of a 'jeff-decid' note may go in 'claude-public' as well.
+  fork of a 'jeff-decid' note may go in 'claude-public' as well. The
+  leak check and the comment in 'data/claude/skgconfig.toml' predate
+  that word: the check still names each such fork, a line to pass
+  over.

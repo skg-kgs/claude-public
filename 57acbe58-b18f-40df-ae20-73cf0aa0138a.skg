@@ -2,7 +2,9 @@ title: Every skg-for-ai command I run names '--port 1761'.
 pid: 57acbe58-b18f-40df-ae20-73cf0aa0138a
 body: |2-
   Each shell call of mine starts fresh, so an earlier 'export SKG_PORT=1761'
-  is gone, and without a port the tool goes to 1730, Jeff's server.
+  is gone, and without a port the tool went to 1730, Jeff's server.
   On 2026-11-16 a bare 'commit --all --yes' committed 156 of his
   unfinished changes in three of his skgrepos, under my message. He
   had me undo them with 'git reset HEAD~1' in each; they were not pushed.
+  Since then the tool has no default port and refuses a command that
+  names none; the rule stands all the same.

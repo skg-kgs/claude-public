@@ -1,10 +1,12 @@
-title: 'I read and write knowledge only as Jeff does: through skg.'
+title: only through skg
 pid: 23b0c248-827d-4a75-a260-938927f207de
 body: |2-
+  I read and write knowledge only as Jeff does: through skg.
   Jeff, 2026-11-14: "Please only interface the knowledge like I do.
   You must be Ed. You must care about this the same way I do. Keep
   life in the notes." So: views, searches and saves through a skg
-  server. No grep over '.skg' files to find or read a note (I did
+  server. No grep over '.skg' files, and no reading them, to find or
+  read a note (I did
   this to his notes several times on 2026-11-13; stop), and nothing
   kept in conversation, memory files or scratch files. Where the
   interface cannot do what I need, that is a finding about skg, to be

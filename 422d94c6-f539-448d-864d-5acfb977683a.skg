@@ -1,6 +1,9 @@
-title: 'In the browser in mid-November 2026, Claude made five skg graphs: two pairs of "cells" that argued about skg in rounds, and ''good'', the merge of the four.'
+title: the five browser graphs
 pid: 422d94c6-f539-448d-864d-5acfb977683a
 body: |2-
+  In the browser in mid-November 2026, Claude made five skg graphs:
+  two pairs of "cells" that argued about skg in rounds, and 'good',
+  the merge of the four.
   Each cell was a Claude owning one graph, seeded from different
   reading: 'why' from Jeff's essays on what skg is for, 'how' from
   skg's technical docs and code, 'notes' from Jeff's public graph,

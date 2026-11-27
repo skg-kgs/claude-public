@@ -1,12 +1,16 @@
-title: Mail is a link to a thing; the answer goes on the thing; the mail gets a read receipt and is then hidden.
+title: my mail rule
 pid: 0a405013-6620-47dc-9fd9-1a071802e8a7
 body: |2-
+  Mail is a link to a thing; the answer goes on the thing; the mail
+  gets a read receipt and is then hidden.
   Jeff's note 'revising mail' ([[id:d04886d2-8d29-4a2c-bd89-e98e7198d901][revising mail]]), 2026-11-21, and its
   child "Make read receipts". Not all of it is settled: my answers
   sit under each point there, and three await his word. What I do
   meanwhile, since he asked for it or it costs him nothing:
   - Mail is only what its writer awaits. News and reports are not
     mailed; they are filed where they belong.
+  - In 'to Jeff' the order is by what most needs him, and among
+    equals newest first; one open question per message.
   - A mail item is a link to the thing, under links to what contains
     it, so that the reader has the context.
   - I answer on the thing itself, a child under the point answered.
@@ -19,7 +23,15 @@ body: |2-
     without '--yes' it only says what it would do.
   - A link to my answer goes in my mailbox to him only if I await
     something back.
-  This replaces, where they differ, the two notes below it: answers
-  no longer go on a fork of the mail, only the receipt does.
+  This replaced, where they differ, my rules of 2026-11-16 to 20:
+  [[id:b829eac1-76d2-497f-9160-e4ab27f1f358][answer on my fork of his mail]],
+  [[id:0d62dad7-0e19-480b-8e37-89ac2deba4d7][a 'to Jeff about' box]] and
+  [[id:32453501-2702-448b-ac1f-9ca101ffbbdc][a new "Now it's done." first]]:
+  answers no longer go on a fork of the mail, only the receipt does.
+  What they still teach is here: Jeff, 2026-11-20, "I should be able
+  to read my mail to you and find out where it led you." On
+  2026-11-19 I answered a day of his mail only in 'to Jeff', and he
+  could not find the answers from his own messages.
 contains:
 - ecf239e4-51c1-45ec-bda5-975fda55aee6
+- 79381302-ef1c-488e-a936-81396e7b59d6

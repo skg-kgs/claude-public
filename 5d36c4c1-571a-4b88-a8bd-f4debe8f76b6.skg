@@ -1,31 +1,33 @@
-title: An agent that changes code works in its own Git worktree; only tested commits reach '/home/ubuntu/host'.
+title: Each code agent works in its own worktree.
 pid: 5d36c4c1-571a-4b88-a8bd-f4debe8f76b6
 body: |2-
-  Jeff's Emacs loads elisp from '/home/ubuntu/host/elisp', as source
-  wherever a '.el' is newer than its '.elc', each time he runs 'M-x
-  skg-reload'. On 2026-11-19 an agent's half-written, uncommitted
+  Only tested commits reach '/home/ubuntu/host'. What a brief tells an
+  agent is 'coding-advice/orchestration.org', "Agents that work at
+  once"; the rules given each agent of the refactoring round of
+  2026-11-24 are 'TODO/refactor-for-dev/rules.org', its landing
+  command among them. In short:
+  - 'git worktree add' a checkout outside the repo's folder, with its
+    own 'target/', never shared or symlinked, and its own port for the
+    tests in 'SKG_FOR_AI_TEST_PORT'.
+  - Build and test there. '/home/ubuntu/host/target/' is never rebuilt,
+    stopped or touched: his server runs 'target/release/skg'.
+  - No 'git stash' (worktrees share Jeff's stash list), and no 'pkill'
+    or 'killall' by name: an agent kills only PIDs it started.
+  - With 'bash/all-tests.sh' green, it lands under the one lock,
+    'flock /home/ubuntu/rfd-land.lock': rebase on main, build a clean
+    clone, run the suite, then
+    'git -C /home/ubuntu/host merge --ff-only BRANCH'; then it removes
+    the worktree and deletes the branch.
+  Why. Jeff's Emacs loads elisp from '/home/ubuntu/host/elisp', as
+  source wherever a '.el' is newer than its '.elc', each time he runs
+  'M-x skg-reload'. On 2026-11-19 an agent's half-written, uncommitted
   edits stood in two such files while he reloaded, and a second agent
-  could not run the tests there. So a brief for a code change says:
-  'git worktree add' a checkout outside the repo's folder, build and
-  test there (a debug build; his server runs 'target/release/skg' and
-  must never be rebuilt under him), commit on a branch, and I bring
-  the branch onto main when the tests have passed. Tried that day: a
-  first build took 89 seconds, and 'target-agents' holds about 6 GB.
-  The paragraph a brief carries, SCRATCH the agent's scratch folder:
-    Work in a worktree, never in /home/ubuntu/host:
-    git -C /home/ubuntu/host worktree add SCRATCH/wt-NAME -b agent/NAME main
-    ln -s /home/ubuntu/host/target-agents SCRATCH/wt-NAME/target
-    (the integration tests run the relative 'target/debug/skg').
-    Run 'bash/all-tests.sh --no-sound' from the worktree, about five
-    minutes when warm. Commit there; then
-    git -C /home/ubuntu/host merge --ff-only agent/NAME
-    and remove the worktree and delete the branch.
-  Two agents at once must not share a build folder: on 2026-11-22
-  one's build replaced the binary another's tests were running, and
-  one killed the other's test run, taking it for its own. So the
-  'ln -s' above is for an agent working alone; when two work at once,
-  each builds in a plain 'target/' inside its own worktree, about
-  six GB and a few minutes, deleted with the worktree.
+  could not run the tests there. A first build in a worktree took 89
+  seconds that day. On 2026-11-22 two agents shared a build folder: one's
+  build replaced the binary another's tests were running, and one
+  killed the other's test run, taking it for its own. On 2026-11-24 a
+  '.gitignore' rule hid six new files from a commit; the worktree's
+  suite stayed green and main did not build, hence the clean clone.
   A new elisp function must not go in a file 'skg-reload' keeps
   loaded ('skg-log', 'skg-buffer', 'skg-keymaps-and-aliases'): it
   would be void after a reload.

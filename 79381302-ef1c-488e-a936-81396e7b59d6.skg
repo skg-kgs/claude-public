@@ -1,9 +1,13 @@
-title: A progress marker is rewritten in place, never joined by a second.
+title: A progress marker is rewritten in place.
 pid: 79381302-ef1c-488e-a936-81396e7b59d6
 body: |2-
+  Never joined by a second.
   Jeff, 2026-11-20, [[id:c9eedf7f-c060-48ff-a84c-150a22f14b61][Keep progress markers up to date.]]: "If you write
   'i'm on it' and then later write 'it's done', that's confusing." So
   "I'm on it." becomes "Now it's done." by editing its title and body.
   Where rewriting would break what forks or links to the marker, its
-  title gains DONE or OBSOLETE in front, and a child says why. This
-  replaces "a new 'Now it's done.' above the old one", above.
+  title gains DONE or OBSOLETE in front, and a child says why.
+  This replaced "a new 'Now it's done.' above the old one", of
+  2026-11-19. Any other title I have sent is not reworded: he
+  glosses over a changed title and never misses new content
+  (2026-11-19), so news about a sent message is a new child.

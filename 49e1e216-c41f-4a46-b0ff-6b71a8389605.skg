@@ -1,8 +1,12 @@
-title: Before stopping, leave the graph committed.
+title: Before stopping, leave the graph committed and released.
 pid: 49e1e216-c41f-4a46-b0ff-6b71a8389605
 body: |2-
-  Save every view. Run 'tools/team/public-leak-check.sh', and fix
-  whatever it prints. Then, with a message that says what changed:
-    python3 tools/skg-for-ai/skg_for_ai.py commit "MESSAGE" --all --yes
+  Save every view. From '/home/ubuntu/host' run
+  'tools/team/public-leak-check.sh', and fix whatever it prints, but a
+  line on a fork of a 'jeff-decid' note: since 2026-11-20 such a fork
+  may be public, and the check still names each one. Then, with a
+  message that says what changed:
+    python3 tools/skg-for-ai/skg_for_ai.py commit "MESSAGE" --all --yes --port 1761
   A plain 'commit' takes only nodes marked processed, since 2026-11-14.
-  Update "what to do next", so that the next me finds it true.
+  Update "what to do next", so that the next me finds it true. Then
+  'tools/team/pacer.sh release'.

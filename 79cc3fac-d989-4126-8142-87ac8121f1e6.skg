@@ -1,16 +1,13 @@
 title: Start my server and the skg-for-ai daemon.
 pid: 79cc3fac-d989-4126-8142-87ac8121f1e6
 body: |2-
-  From the root of the skg code, '/home/ubuntu/host'. Each only if it
-  is not already running: 'tools/team/pacer.sh', the pacer, starts a
-  session of me whenever the budget is behind an even pace, and it
-  leaves both up between sessions.
+  From the root of the skg code, '/home/ubuntu/host', each only if it
+  is not already running ('pgrep -af skg_for_ai' shows the daemon):
     bash/start-servers.sh data/claude/skgconfig.toml &
-    export SKG_PORT=1761
-    setsid nohup python3 tools/skg-for-ai/skg_for_ai.py daemon --out-dir data/claude/views \
-      > data/claude/views/daemon.out 2>&1 < /dev/null &
+    setsid nohup python3 tools/skg-for-ai/skg_for_ai.py daemon --port 1761 \
+      --out-dir data/claude/views > data/claude/views/daemon.out 2>&1 < /dev/null &
   Start anything that should outlive the session that way, cut off
-  from its input and output: a session the pacer started cannot end
-  while a child still holds its output.
+  from its input and output: a session the pacer started could not end
+  while a child still held its output.
   The first page of 'tools/skg-for-ai/README.org' is the whole
   working loop for reading and writing; the rest is reference.

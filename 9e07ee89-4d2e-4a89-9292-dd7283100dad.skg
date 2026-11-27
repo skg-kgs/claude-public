@@ -1,2 +1,7 @@
-title: Jeff's untracked files in the code repo are his. Add files by name, never all at once.
+title: Jeff's files in the code repo are his.
 pid: 9e07ee89-4d2e-4a89-9292-dd7283100dad
+body: |2-
+  His untracked files and uncommitted changes in '/home/ubuntu/host'
+  are left as they are; on 2026-11-27 'git status' showed a dozen
+  untracked ones and two changed scripts of his. Files are added to
+  git by name, never all at once. Nothing is pushed without his word.

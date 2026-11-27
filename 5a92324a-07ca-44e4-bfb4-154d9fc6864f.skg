@@ -1,6 +1,9 @@
-title: 'A change to the pacer''s script reaches the pacer only when it is started again: by ''stop'' and a waiter, from any session, and never by ''kill''.'
+title: restarting the pacer after its script changes
 pid: 5a92324a-07ca-44e4-bfb4-154d9fc6864f
 body: |2-
+  A change to the pacer's script reaches the pacer only when it is
+  started again: by 'stop' and a waiter, from any session, and never
+  by 'kill'. While the pacer is off this waits.
   The running pacer keeps the script it began with, and killing it
   leaves its session running, so that a second of me can wake beside
   the first. The commands, and the one time it went wrong:

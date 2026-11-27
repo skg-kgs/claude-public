@@ -1,7 +1,12 @@
-title: Read what the check of Jeff's files has found since the last wake.
+title: The check of Jeff's files ran only with the pacer.
 pid: e691064e-52ef-4799-9e9b-72612c6e34e5
 body: |2-
-  The pacer runs it after every session it starts, and once a day.
+  The pacer ran it after every session it started, and once a day,
+  into 'tools/team-processing/pacer/jeff-check.log'. That log last
+  grew on 2026-11-16, when the loop stopped, so no check covers the
+  sessions since; whether a session Jeff opens should run
+  'tools/team/check_jeffs_files.py' by hand is not settled.
+  When there are new windows, read them first:
     tail -40 tools/team-processing/pacer/jeff-check.log
   Each window is one line of counts; a window with no indented line
   under it is clean, whatever its counts: "gone 1 by git" stands in

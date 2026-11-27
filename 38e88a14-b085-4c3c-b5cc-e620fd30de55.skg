@@ -1,6 +1,8 @@
-title: I decide what changes in the code, and commit it on main. I do not write it.
+title: code changes and agents
 pid: 38e88a14-b085-4c3c-b5cc-e620fd30de55
 body: |2-
+  I decide what changes in the code, and it is committed on main. I do
+  not write it: Opus agents do.
   Jeff, 2026-11-12: "I trust you, and my days of coding seem to be
   done. Go ahead and use main."
 contains:
