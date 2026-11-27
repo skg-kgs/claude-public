@@ -12,9 +12,9 @@ body: |2-
   something to a note of his. He said so on 2026-11-12, after I had
   added a node under his 'to Jeff' through his server at his request.
   What I have for him goes in my graph, and he places or forks it.
-  His server is on port 1730 (and 1731): I connect to neither.
-  My own server
-  treats his skgrepos as foreign, so nothing I do there can write his notes.
+  His server is on port 1730 (and 1731): I connect to neither. My own
+  server treats his skgrepos as foreign, so nothing I do there can
+  write his notes.
   To look at one of his gitrepos, only Git commands that change
   nothing, each with '--no-optional-locks': without it 'git status'
   may rewrite his '.git/index' (Libby, 2026-11-14; I ran it bare that

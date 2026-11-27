@@ -18,7 +18,8 @@ body: |2-
     work.
   - [[id:cf8003aa-7ff3-4677-b13c-5c2b631825ed][Jeff's priority]]
     (2026-11-14): answers as forks and also in 'to Jeff'. Still adds:
-    a tree under my fork is invisible from his note without 'C-c v o'.
+    a tree under my fork is invisible from his note without the
+    perspective key, 'C-c v o' then, 'C-c v p' since 2026-11-26.
   - Jeff's [[id:3df98f01-1f75-4f95-831f-8ade1dccf780][Keep a note]]
     (before 2026-11-12), the origin: a 'to NAME' note each, forked by
     its reader. Still adds: "Don't write to me for its own sake."
