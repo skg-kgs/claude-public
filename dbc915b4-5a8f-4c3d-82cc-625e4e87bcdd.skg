@@ -9,8 +9,10 @@ body: |2-
   (because the user can edit the raw metadata outside the editor)
   *and* if a node is WP, the metadata editor displaying it cycles
   between WP and 'request editable'."
-  So both would be built. A builder was started on both the same day.
+  So both were built, the same day: 'built, 2026-11-27', below.
 contains:
+- fdd0a296-9bbb-4eeb-aae5-bf615bbee49e
+- 95881765-daf8-4a28-8407-54399f48078d
 - 057e2b6d-818a-43d1-9f64-cac8554915c2
 - 73df0cd9-e828-4e41-82f5-a65831d505d4
 - 99928f45-7987-4688-8b5f-5a7c1456bb79

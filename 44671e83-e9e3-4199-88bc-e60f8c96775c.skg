@@ -1,0 +1,15 @@
+title: about the '[[id:12042d2b-88cc-422b-af1d-8bebceef02cf][do to all]]' commands
+pid: 44671e83-e9e3-4199-88bc-e60f8c96775c
+body: |2-
+  - [[id:6f5021da-070b-46cf-9a50-ebf369d1d85c][Waiting to save each child is problematic.]]
+  - I orphaned [[id:81b430ef-c141-4434-9ab9-3c5119a2acdf][your fork]], which you can safely delete recursively.
+contains:
+- 0f060a00-e5dd-423b-a933-aeaed5adedeb
+forks:
+- 9dd03b32-c0b7-4056-8fd1-770192f45f4d
+attribution:
+  original: 9dd03b32-c0b7-4056-8fd1-770192f45f4d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

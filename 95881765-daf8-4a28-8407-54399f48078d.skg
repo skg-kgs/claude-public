@@ -1,0 +1,22 @@
+title: WAITING after an undo past a redraw, saves are refused
+pid: 95881765-daf8-4a28-8407-54399f48078d
+body: |2-
+  An undo past a save or a redraw brings back older text, while the
+  client keeps the newer baseline. Where the redraw changed which
+  occurrence is write-protected (after 'C-c l u', 'C-c s e' or
+  'C-c s w'), every save of that view has then been refused until you
+  redo or reopen it. The refusal was right, since the buffer was
+  stale, and since 3118dde94 it has said so.
+  Three ways were seen; none has been built.
+  - Leave it. If you say nothing, this would stay.
+  - The clients would cut the undo history at each redraw: one line
+    in Emacs. You would lose "undo a saved edit and save again", which
+    has worked.
+  - The clients would remember the undo position at each redraw, and
+    warn before sending a save from a buffer behind it: small in
+    Neovim, harder in Emacs.
+  Your notes pull both ways.
+  [[id:b1700fbe-5417-4602-b73d-18995910a5a7][Don't let undo cross a save boundary.]]
+  asks for the second, and your advice "Don't reload a buffer without
+  checking." uses undo across a redraw to recover. Which would you
+  want?

@@ -1,0 +1,22 @@
+title: built, 2026-11-27
+pid: 40bfa79b-385a-4333-ad4a-bc042e726958
+body: |2-
+  Commit b591440ea on main, not pushed; every suite passed.
+  - The count before C reads foreign over total: 'f/n' when f of the
+    n containers are foreign, plain 'n' when none is, 'n/' when all
+    are, with ancestor letters as in the other fractions.
+  - Every container counts, the one the headline stands under too,
+    and at a root too.
+  - The dot is gone everywhere. In your own notes nothing changes on
+    screen.
+  - Before and after: '2a•C' became '2aC' (your own notes only);
+    '2•C' became '1/2C'; '1C 1•H' became '1/C 1H'. A child whose only
+    container is a foreign parent shows 'a/C'.
+  - One thing you may trip on: a C can now carry a fraction on each
+    side, as 'a/2C2/8'. Before the C: the foreign parent among two
+    containers. After it: 2 of 8 contents not yet taken in.
+  To see it: rebuild and restart your server, reload Emacs and
+  Neovim, and redraw open views; they keep the old heralds until then.
+  Nobody has looked at it yet in a running Emacs on real data.
+contains:
+- 7f6f06d1-730a-49f0-930b-b10506b23b83

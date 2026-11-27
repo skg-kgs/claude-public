@@ -1,0 +1,26 @@
+title: built, 2026-11-27
+pid: fdd0a296-9bbb-4eeb-aae5-bf615bbee49e
+body: |2-
+  Commits 2e7b7033c, 3118dde94 and 83dccafa6 on main, not pushed;
+  every suite passed.
+  - Every save refuses an occurrence that was drawn write-protected
+    and is saved editable. One error names every such headline, and
+    nothing is written. The message says: if you undid past a save or
+    a redraw, redo or reopen the view; if you removed the mark,
+    restore it and use 'C-c s e'.
+  - In the metadata editor ('C-c v m'; Neovim '<localleader>vm') a
+    write-protected note's field cycles between 'true' and
+    'editableView'. Applying it writes the request 'C-c s e' writes,
+    and keeps the mark. It never removes the mark.
+  - The three fork tests had not relied on the fault after all: the
+    note was drawn editable there. They now also check that the clone
+    keeps the note's content.
+  - What stays open, by your own reason that raw metadata can be
+    typed, is in 'TODO/problems.org': a bare editable line typed by
+    hand for an existing note; a write-protected line copied from
+    another view, or into an empty view, then unmarked. Neither
+    carries a viewnode ID the view gave that note, so the save cannot
+    tell it from a new line.
+  - Nobody has tried it by hand. The editor's cycle and the refusal's
+    words were checked by unit tests and at the server, not in your
+    Emacs.
