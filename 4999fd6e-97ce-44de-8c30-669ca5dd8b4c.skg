@@ -1,0 +1,15 @@
+title: the Neovim copy of the command reference
+pid: 4999fd6e-97ce-44de-8c30-669ca5dd8b4c
+body: |2-
+  docs/COMMANDS-nvim.org (1,864 lines) has been a hand-kept copy of
+  COMMANDS.org with the keys translated. Of the 198 commits that
+  touched it, 188 also touched COMMANDS.org.
+  It would go. Each headline of COMMANDS.org would name both keys,
+  and the few Neovim-only paragraphs would move to
+  nvim-client-deviations.org: about 1,800 doc lines, and every later
+  doc change made once. The change would be made in the graph, where
+  the docs have come from.
+  A Neovim reader would meet Emacs words (minibuffer, M-x, magit)
+  and would need the deviations file. Has anyone but you read the
+  Neovim docs?
+  Evidence: clients, candidate 1.

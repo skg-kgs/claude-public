@@ -1,0 +1,14 @@
+title: skg-alias and its global M-x filter
+pid: 411c39cc-f251-4989-b9db-75a41a2a8161
+body: |2-
+  To hide four internal names from M-x, skg has set
+  read-extended-command-predicate for all of Emacs, which has also
+  hidden built-in commands whose mode did not match, in every
+  buffer. The names drifted anyway: the docs have named
+  skg-fork-node, which M-x has not offered.
+  The four functions would take their user names, and the macro and
+  the setting would go: about 15 lines, with a mechanical rename
+  across about 45 files.
+  If you liked M-x filtered by mode, you would set it in your own
+  config. Has your init set this variable already?
+  Evidence: clients, candidate 12.

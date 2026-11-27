@@ -1,0 +1,14 @@
+title: four rules for an empty folder
+pid: f17a7715-0e54-4f0d-ac88-09381dea78a2
+body: |2-
+  An empty folder has been treated four ways: hiders and mentioners
+  folders vanished silently, a containers folder vanished with a
+  warning, and a flags folder stayed, empty, keeping any title and
+  body typed on it.
+  One rule would replace them: every write-protected folder would go
+  when empty, and each request that found nothing would say so.
+  About 30 lines of code net and 10 of docs.
+  C-c l p on a node with no true flag would show nothing and say so;
+  C-c l h and C-c l m would say when they found nothing. Text typed
+  on a flags folder would be dropped with a warning, not refused.
+  Evidence: server-views, candidate 1.

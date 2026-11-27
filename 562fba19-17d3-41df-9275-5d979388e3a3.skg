@@ -1,0 +1,14 @@
+title: the editable fork confirmation buffer
+pid: 562fba19-17d3-41df-9275-5d979388e3a3
+body: |2-
+  When a save would fork, the client has shown "SKG Fork
+  Confirmation", a buffer with its own keys, and since July has also
+  asked at once for each clone's skgrepo and a yes or no. The
+  buffer's keys have served only after C-g on those questions.
+  The list would be shown read-only, the questions asked, and the
+  answers passed straight to the re-save; C-g would decline. About
+  190 client lines and 40 of tests.
+  You could no longer resume a half-answered fork after C-g; you
+  would save again and be asked again. Have you quit the questions
+  to look at the buffer first?
+  Evidence: clients, candidate 5.

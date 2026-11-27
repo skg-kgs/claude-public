@@ -1,0 +1,15 @@
+title: simplifications that would cost something
+pid: aaf2cca0-12f6-4318-9596-6d09ddf3ffa8
+body: |2-
+  Sixty-two ways the code could be simpler, each at some cost to
+  you, from five surveys of 2026-11-27. The ten I would do first
+  lead; the rest are grouped by what they would cost you. Write yes,
+  no or a question under any item. The evidence, with file and line
+  numbers, has been written to TODO/simplify/ in the code repo.
+contains:
+- 0086301f-ac55-45c4-a894-748da5b0a475
+- 89d57edc-a642-4e79-b33a-6c7737aa59f4
+- 9ea8c606-3c43-4dcb-9cec-7a90f81b51d2
+- f508a9e5-a581-4622-b8c3-5e0ad3eea798
+- 1ac68a53-5b69-4b1a-bf95-dea665805128
+- a2c5b715-16b9-412d-b26f-b857ae1aa1d7

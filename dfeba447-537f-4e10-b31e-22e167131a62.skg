@@ -1,0 +1,13 @@
+title: skg-for-ai's small tolerances
+pid: dfeba447-537f-4e10-b31e-22e167131a62
+body: |2-
+  skg-for-ai has carried a sidecar 'closed' flag that only tests
+  read, old perspective names from before a rename, '--port' on four
+  commands where it had to match the sidecar anyway, and three
+  options no test used ('raw --saved-buffer --baseline', 'import
+  --preview-only --host-root', 'receipt --no-hide').
+  Each would go: about 80 lines and their README sentences.
+  Old sidecars would need viewing again, a save crafted by hand
+  through 'raw' would be gone, and a mistyped port would be refused
+  as an unknown option.
+  Evidence: tools-and-tests, candidate 13.

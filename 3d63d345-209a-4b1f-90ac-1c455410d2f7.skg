@@ -1,0 +1,12 @@
+title: three small dead checks in the server
+pid: 3d63d345-209a-4b1f-90ac-1c455410d2f7
+body: |2-
+  The server has checked at every start a herald-styles file built
+  into it, which a test already checked; one match has carried an
+  Option that was always Some; and the merge validation has
+  re-checked a case its collector never yielded.
+  All three would go: about 20 lines, and one sentence in
+  docs/heralds.org.
+  Nothing. Beside the third, the survey found a real bug: two IDs of
+  one node have escaped the merge's monogamy check.
+  Evidence: server-views, candidate 11.

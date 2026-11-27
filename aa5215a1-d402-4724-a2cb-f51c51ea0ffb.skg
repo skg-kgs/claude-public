@@ -1,0 +1,14 @@
+title: the index self-check on every save
+pid: aa5215a1-d402-4724-a2cb-f51c51ea0ffb
+body: |2-
+  Since the TypeDB removal in September, every save, merge, import
+  and reload has recomputed the in-memory graph's indexes and
+  compared them, and every graph build has done so for the whole
+  graph. No record shows that it ever fired.
+  The per-save check and its error path would go, and the
+  whole-graph check would stay as a test helper: about 200 lines of
+  server code, with the tests moved.
+  A save that would have been refused with "internal index mismatch"
+  would go through, leaving a wrong index in memory until the next
+  restart: an alarm lost, against a bug not yet seen.
+  Evidence: server-core, candidate 3.

@@ -1,0 +1,12 @@
+title: the 'supports save preview' answer
+pid: 3be4ecd2-fc8d-49d6-bfd0-386c42ba339e
+body: |2-
+  'verify connection' has answered that the server supported save
+  previews, and skg-for-ai has checked that before each save,
+  against a server older than mid-November that would have saved for
+  real when asked to preview.
+  The answer and the check would go: a line of server code, about 40
+  lines in skg-for-ai and three doc paragraphs.
+  A server binary weeks old, still running, would save for real
+  where a preview was asked. Nothing else I could find.
+  Evidence: server-core, candidate 12.

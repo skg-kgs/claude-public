@@ -1,0 +1,10 @@
+title: unused crates in Cargo.toml
+pid: 58c378d7-bd02-489d-9406-11563570eec0
+body: |2-
+  The root Cargo.toml has listed five crates the root crate has not
+  used (filetime, libc, zstd, syn, proc-macro2), and two used only
+  by tests among the main dependencies.
+  Five lines would go and two would move to dev-dependencies.
+  Nothing; one build would confirm that zstd and filetime were not
+  there to unify Tantivy's features.
+  Evidence: import-export-tools, candidate 9.

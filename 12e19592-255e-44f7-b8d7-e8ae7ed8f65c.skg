@@ -1,0 +1,14 @@
+title: org export from inside the editor
+pid: 12e19592-255e-44f7-b8d7-e8ae7ed8f65c
+body: |2-
+  The org export has run two ways: 'skg export-org' on the command
+  line, which the docs build used, and M-x skg-export-some-to-org
+  with its Neovim twin, which asked for a folder as the server saw
+  it, without completion, and about overPrivateText one ID at a
+  time.
+  The request and both client commands would go: about 300 lines and
+  30 of docs.
+  You would lose exporting from the editor, and approving
+  overPrivateText per ID; the command line has had only all or
+  nothing. Have you run M-x skg-export-some-to-org yourself?
+  Evidence: import-export-tools, candidate 7.

@@ -1,0 +1,22 @@
+title: WAITING changes only an agent or developer would notice
+pid: 9ea8c606-3c43-4dcb-9cec-7a90f81b51d2
+body: |2-
+  Each would change what skg-for-ai, the logs, the tests or the
+  protocol did, and nothing you would see in Emacs. Nothing here
+  would be removed without your word.
+contains:
+- aa5215a1-d402-4724-a2cb-f51c51ea0ffb
+- 27fc6479-92fd-4736-b39e-8485f7feae24
+- d8234188-767f-4d00-b7d2-9c24ab8c2c05
+- f519f39d-bf5d-48b1-b240-97cf6a4ac855
+- 50736660-0c40-484a-874e-cb4a59713031
+- 3be4ecd2-fc8d-49d6-bfd0-386c42ba339e
+- dcb413d1-0f90-42da-b8ad-35d337c10362
+- e336ea4a-f37a-4b24-b875-6c0b4051ea2e
+- 1d622521-af44-4c0f-9ef6-f5a225a8b02a
+- 3ee13227-8e9d-4fa0-a52e-6b5226d4a9fd
+- 87886a6b-2ff8-4b5d-b0aa-287f4c209482
+- ca35e17f-12c5-4408-bbd4-9e393a8f3351
+- 01896841-6b2b-42e0-b53a-acaa7cdab6bd
+- dfeba447-537f-4e10-b31e-22e167131a62
+- a1e80341-461d-4a81-907a-999c15993b8b

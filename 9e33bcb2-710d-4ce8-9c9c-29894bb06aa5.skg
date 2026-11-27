@@ -1,0 +1,13 @@
+title: the quiet test wrapper
+pid: 9e33bcb2-710d-4ce8-9c9c-29894bb06aa5
+body: |2-
+  bash/quiet-test.sh ran a command and printed one line, keeping the
+  output in a log. No suite has run it since September, the advice
+  has said to use it only after asking you, and its default scope
+  has hashed files under data/, against the agents' rules.
+  It, its self-test and its section of the advice would go: about
+  300 lines.
+  An agent would send a long run's output to a file and grep it, in
+  two steps instead of one. Have you still allowed this workflow for
+  anyone?
+  Evidence: tools-and-tests, candidate 6.

@@ -1,0 +1,15 @@
+title: the spending account
+pid: 761275cd-c768-4157-96bc-4b18550b7287
+body: |2-
+  spending_account.py has turned Claude Code's transcripts into a
+  table of what each session and subagent cost, by specialist and
+  mission. Only the pacer ran it, and its tables were last written
+  on 2026-11-16.
+  Either both files would go (about 976 lines), or the account would
+  stay without its specialist and mission columns (about 60 lines
+  less).
+  Deleting it would lose the dollar cost of each session. Claude
+  Code has deleted transcripts after 30 days, so the rows from
+  mid-November would be lost in mid-December unless it ran. Have
+  you, or an agent's note, still used it?
+  Evidence: tools-and-tests, candidate 2.

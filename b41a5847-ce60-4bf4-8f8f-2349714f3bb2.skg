@@ -1,0 +1,13 @@
+title: the save path's leftover async
+pid: b41a5847-ce60-4bf4-8f8f-2349714f3bb2
+body: |2-
+  The lock that let one write happen at a time has been a tokio
+  Mutex since the TypeDB days, so seven functions have been 'async'
+  only to take it, and fourteen places have wrapped it in block_on.
+  Five of those functions have been called only by tests.
+  A plain Mutex would replace it. 'async', block_on and the
+  'futures' crate would leave the server, and the test-only wrappers
+  would move to test code: about 120 lines of server code, with a
+  wide but mechanical edit of about 40 test files.
+  Nothing I could find.
+  Evidence: server-core, candidate 1.

@@ -1,0 +1,13 @@
+title: refusals of retired config keys
+pid: d8234188-767f-4d00-b7d2-9c24ab8c2c05
+body: |2-
+  The server has refused configs holding any of six retired keys,
+  hinted at a renamed one, and refused about 17 retired metadata
+  spellings. A warning for any unknown key came later and has
+  covered most of them.
+  All but the 'owned_folder' and 'user_owns_it' refusals would go,
+  leaving the plain unknown-key messages: about 120 lines.
+  An old config would start with a warning instead of refusing; an
+  old '[[repo_sets]]' would start unrestricted. Have your configs,
+  or the team's, still carried any of these?
+  Evidence: server-core, candidate 7.

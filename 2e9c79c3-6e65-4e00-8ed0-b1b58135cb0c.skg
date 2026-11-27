@@ -1,0 +1,13 @@
+title: the clients' own reading of skgconfig.toml
+pid: 2e9c79c3-6e65-4e00-8ed0-b1b58135cb0c
+body: |2-
+  Each client has read skgconfig.toml itself for the skgrepos'
+  names, ownership, order and paths, though the server's "repos"
+  request has given all of it since 11-01. The two could disagree,
+  so the pickers have offered skgrepos the server did not know.
+  The clients would ask "repos"; two server requests would go, and
+  the three show commands would become one: about 550 lines.
+  You would lose M-x skg-list-repo-sets and
+  skg-show-skgrepo-restriction, folded into one command. Have you
+  called or bound either?
+  Evidence: clients 2; server-core 8.

@@ -1,0 +1,13 @@
+title: remotes in the dependency manifest
+pid: e336ea4a-f37a-4b24-b875-6c0b4051ea2e
+body: |2-
+  Each OTHER_SKGREPO_DEPENDENCIES.toml has recorded every
+  dependency's git remote, which nothing in skg has read, and its
+  reader has accepted a bare-string form from before July.
+  Entries would be paths again, read in one form: about 25 lines of
+  code, 70 of tests and a doc paragraph.
+  A friend reading your published manifest would no longer see your
+  remotes' URLs there. Have a teammate's habits or tools used those
+  URLs? Has any foreign skgrepo you load still held a manifest from
+  before July?
+  Evidence: server-views, candidate 9.

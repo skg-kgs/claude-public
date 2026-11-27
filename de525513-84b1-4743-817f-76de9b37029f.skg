@@ -1,0 +1,9 @@
+title: server/abandoned/mod.rs
+pid: de525513-84b1-4743-817f-76de9b37029f
+body: |2-
+  A five-line file declaring a module whose folder is gone has been
+  tracked since January; nothing has compiled it.
+  It would go: 5 lines.
+  Nothing.
+  Evidence: import-export-tools 11; server-core, "Looked at and
+  left".

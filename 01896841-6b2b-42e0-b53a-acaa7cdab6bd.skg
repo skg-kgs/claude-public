@@ -1,0 +1,11 @@
+title: three names for one folder view
+pid: 01896841-6b2b-42e0-b53a-acaa7cdab6bd
+body: |2-
+  In skg-for-ai, 'contains ID', 'forest containers ID' and 'view ID'
+  have drawn the same view into differently named files, and
+  'links-here ID' has been 'forest mentioners ID'.
+  'contains' and 'links-here' would go, and 'forest' would take only
+  the kinds that needed a save: about 70 lines.
+  Agents' notes using the short names would need the long ones, and
+  a file's name would no longer say which question it answered.
+  Evidence: tools-and-tests, candidate 12.

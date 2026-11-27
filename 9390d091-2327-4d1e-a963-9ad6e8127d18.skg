@@ -1,0 +1,11 @@
+title: 40 generated manifests in the test fixtures
+pid: 9390d091-2327-4d1e-a963-9ad6e8127d18
+body: |2-
+  The integration fixtures have tracked 40 copies of
+  OTHER_SKGREPO_DEPENDENCIES.toml, which the server has rewritten at
+  every start; when its wording changed, one commit touched 32 of
+  them.
+  They would be untracked and ignored: about 640 tracked lines.
+  Nothing visible. The tests that commit fixture data to a new git
+  repo would be run in both clients first, to be sure.
+  Evidence: tools-and-tests, candidate 4.

@@ -1,0 +1,14 @@
+title: the git diff behind deleted nodes' titles
+pid: a28bcd4f-822e-4f36-b71b-9d46745b38cd
+body: |2-
+  When the search index lacked a title (a node deleted, or only
+  staged), the "titles by ids" request has run a git diff of every
+  skgrepo to find it, for magit's readable IDs.
+  The titles would come instead from the cached snapshot of each
+  owned skgrepo's last commit; diff.rs and four git readers would
+  go: about 300 lines, for 20 new.
+  In magit, a node deleted in a foreign skgrepo, or present only in
+  the git index, would show as a bare ID, and an owned skgrepo with
+  no commit yet would give no deleted titles. The snapshot's
+  first-read cost was not measured.
+  Evidence: server-core, candidate 4.

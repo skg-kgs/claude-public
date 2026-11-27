@@ -1,0 +1,13 @@
+title: the owned_folder config migration
+pid: 037273be-b8f3-4a8f-b43c-25d772454458
+body: |2-
+  bash/migrate-to-foreign-flag.sh rewrote a config from ownership by
+  folder to the per-entry 'foreign' flag, on 11-01. Your server and
+  Claude's have run since on configs the server would have refused
+  unmigrated.
+  The script and its three mentions would go: about 135 lines. The
+  server's refusal of 'owned_folder' would keep its own advice.
+  Someone with a config from before 11-01 would edit it by hand.
+  Would you bring back a config from another machine or an old
+  backup?
+  Evidence: tools-and-tests, candidate 10.

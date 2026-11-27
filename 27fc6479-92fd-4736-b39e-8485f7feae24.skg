@@ -1,0 +1,12 @@
+title: log targets pinned by hand
+pid: 27fc6479-92fd-4736-b39e-8485f7feae24
+body: |2-
+  Nine log lines have named a module other than their own, so that
+  log filters would keep matching after the code moved, and tests
+  have pinned them.
+  The pins and their tests would go: about 20 lines of code and 170
+  of tests.
+  In server.jsonl and under RUST_LOG those lines would appear under
+  their real modules. Have you kept a log filter naming 'skg::save'
+  or a handler's module?
+  Evidence: server-core, candidate 6.

@@ -1,0 +1,13 @@
+title: the org-roam re-check and transplant tools
+pid: cef92fef-0907-4d80-8ebb-32ef33e21e1e
+body: |2-
+  skg has kept two tools from the org-roam migration of the spring:
+  one re-checked the import against the org-roam files, the other
+  ported edits across a re-import. Neither has had a test in the
+  suite, and the transplant tool's own README has called it stale
+  since November, since the keys it wrote have been retired.
+  Both folders would go: about 3,350 lines, with no tests or docs.
+  You would lose a way to re-check that old import, and the recipe
+  for porting edits across another one. Would you ever re-import
+  from org-roam?
+  Evidence: import-export-tools, candidate 1.

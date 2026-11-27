@@ -1,0 +1,12 @@
+title: INTERC, the lens's join directive
+pid: 1d6408c9-ee20-4cfa-9c2d-6b3cf47b8130
+body: |2-
+  The herald grammar has had INTERC, which joined several parts into
+  one token with a separator, in both clients' lens engines. Since
+  the old git diff view went in October, one rule has used it: a
+  node's other changes, joined with "; ".
+  INTERC would leave the grammar, both engines and their tests:
+  about 140 client lines and 40 of tests.
+  "its content was reordered; its attribution changed" would become
+  two boxes side by side, with no semicolon.
+  Evidence: server-views, candidate 3.

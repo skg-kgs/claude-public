@@ -1,0 +1,11 @@
+title: the 'shutdown' request
+pid: f519f39d-bf5d-48b1-b240-97cf6a4ac855
+body: |2-
+  A TCP request to stop the server came in 2025, to drop the TypeDB
+  database on quit. No client has sent it, and SIGINT and SIGTERM
+  have stopped the server cleanly.
+  It would go, with its docs section: about 25 lines.
+  You would lose stopping the server over TCP, with nc say. The
+  server has listened on every address, so anyone who could reach
+  the port could stop it; that would go too.
+  Evidence: server-core, candidate 9.

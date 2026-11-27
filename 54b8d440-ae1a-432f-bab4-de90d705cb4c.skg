@@ -1,0 +1,12 @@
+title: C-c v R, the title-cache refresh
+pid: 54b8d440-ae1a-432f-bab4-de90d705cb4c
+body: |2-
+  magit's readable IDs have kept a cache of titles that only C-c v R
+  emptied; the docs have told you to press it after a retitle. The
+  link-annotation cache beside it has emptied itself after each
+  save, rerender and rebuild.
+  The title cache would be emptied at those same events, and the
+  command and its key would go: about 35 lines.
+  A magit refresh after a save would ask the server for its titles
+  once more. Have you pressed C-c v R, or known of it?
+  Evidence: clients, candidate 10.

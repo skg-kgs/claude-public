@@ -1,0 +1,13 @@
+title: editing forks from the diff view
+pid: e07eac8b-00fd-4355-8cc5-9c4c913167cf
+body: |2-
+  The diff view's "its forks changed" folder has been the one
+  editable folder among its changed folders, drawn in its own shape,
+  so the save has carried a diff-view flag through six functions to
+  read it.
+  That folder would become write-protected like the others, and the
+  flag would leave the save: about 40 lines.
+  You could no longer end, add or detach a fork from that folder;
+  you would do it in the note's own view, or restore a removed one
+  with C-c s l. The folder's label would gain a ☮.
+  Evidence: server-views, candidate 6.

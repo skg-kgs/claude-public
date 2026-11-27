@@ -1,0 +1,10 @@
+title: the unused 'stop' herald style
+pid: 2b38762b-cfba-4194-b860-7f797b755dad
+body: |2-
+  The herald style "stop", white on red, has been defined and
+  documented, and nothing has used it since the old git diff view
+  went in October.
+  It would go: about 3 lines and a row of the legend.
+  Nothing on screen; a customization of heralds-stop-face would go
+  inert.
+  Evidence: server-views, candidate 8.

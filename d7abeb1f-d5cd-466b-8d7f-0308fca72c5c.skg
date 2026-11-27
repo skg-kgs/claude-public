@@ -1,0 +1,15 @@
+title: the Obsidian import and vault check
+pid: d7abeb1f-d5cd-466b-8d7f-0308fca72c5c
+body: |2-
+  Since 11-21 skg has had 'skg import-obsidian', which read back
+  only what export-obsidian wrote, and 'skg check-obsidian-vault'.
+  No client or script has run either; tests have called their code
+  directly. The plan's questions to you have stayed unanswered.
+  In three steps: (a) the two subcommands would go, their code kept
+  for tests, about 60 lines; (b) the importer too, about 750; (c)
+  all of server/obsidian/, about 4,000 with tests.
+  (a) would cost running them by hand; (b) the proof that the export
+  loses nothing, and the start of a reply path; (c) Obsidian
+  readers. Would reaching Obsidian users, and letting them answer,
+  still be the plan?
+  Evidence: import-export-tools, candidate 6.

@@ -1,0 +1,13 @@
+title: floors and carriers in relationship heralds
+pid: d5bf3af6-971f-4f0f-b1bc-683985d9d041
+body: |2-
+  Each side of a relationship herald has had a tier, its shade, with
+  four modifiers on top (floors, a "carrier" glyph, and two low
+  tiers), written three times: in each client and in the server's
+  descriptions.
+  Every glyph of a side would show that side's tier, and the
+  modifiers would go: about 75 lines of code and 20 of docs.
+  In '2aK' the 'a' would be bright like the 2, and a write-protected
+  node's 'C5' would be normal, not dim. It was your design of
+  October; would fewer shades suit you?
+  Evidence: server-views, candidate 5.

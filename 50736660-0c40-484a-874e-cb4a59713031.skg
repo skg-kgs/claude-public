@@ -1,0 +1,12 @@
+title: three ways to rebuild the skgrepo order
+pid: 50736660-0c40-484a-874e-cb4a59713031
+body: |2-
+  The config has held its skgrepos in an unordered map, so their
+  order, the privacy order, has been re-read from the raw TOML, with
+  two fallbacks kept only for test configs.
+  The skgrepos would be read as an ordered list; the re-read and
+  both fallbacks would go (about 40 lines), and the test
+  constructors would take an ordered list.
+  Nothing I could find. Some tests may have relied on alphabetical
+  order; which ones was not found.
+  Evidence: server-core, candidate 10.

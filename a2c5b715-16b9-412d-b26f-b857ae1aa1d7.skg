@@ -1,0 +1,15 @@
+title: LATER the rest
+pid: a2c5b715-16b9-412d-b26f-b857ae1aa1d7
+body: |2-
+  Too small or too doubtful to spend your attention on now. Nothing
+  here would be removed without your word.
+  - SaveError: the never-built IoError would go and "Database error"
+    would read "Internal error"; about 15 lines (server-core 11).
+  - Restriction fallbacks for configs the loader has already
+    refused would go; about 15 to 25 lines (server-core 13).
+  - The busy-initializing signal would be framed like every other
+    answer; a few lines net (server-core 14).
+  - One printer would print the server's answers, not three; few
+    lines, uniformity only (server-core 15).
+  - C-c v l would switch without its second question; one line per
+    client and two tests (clients 11).

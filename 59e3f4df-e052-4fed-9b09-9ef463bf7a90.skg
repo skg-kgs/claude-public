@@ -1,0 +1,13 @@
+title: the second drawing of a home move
+pid: 59e3f4df-e052-4fed-9b09-9ef463bf7a90
+body: |2-
+  In the diff view's skgrepo-changes buffer, a node whose home
+  skgrepo moved has shown the move twice: in its "⌂ -OLD +NEW" line,
+  and again in its own heralds, with "Δ⌂=a" when its parent moved
+  the same way.
+  The heralds' copy and "Δ⌂=a" would go: about 90 server lines, 30
+  of tests and a paragraph in six docs.
+  You would lose "Δ⌂=a", the one-glance sign that a subtree moved
+  with its parent; each moved node would keep its own "⌂ -OLD +NEW"
+  line. Have you scanned big moves by "Δ⌂=a"?
+  Evidence: server-views, candidate 4.

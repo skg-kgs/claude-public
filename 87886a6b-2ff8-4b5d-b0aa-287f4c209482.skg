@@ -1,0 +1,12 @@
+title: two integration-test runners
+pid: 87886a6b-2ff8-4b5d-b0aa-287f4c209482
+body: |2-
+  bash/integration-tests.sh has run the integration tests in
+  parallel, for Emacs only; bash/all-tests.sh has run the same ones
+  in sequence for both clients, and could not be told to run only
+  them. The coding advice has sent agents to the first.
+  all-tests.sh would gain '--only integration', and the older runner
+  would go or call it: about 150 lines.
+  You would lose the parallel run's speed and its single tests.log.
+  Its log was written on 11-17; have you run it yourself?
+  Evidence: tools-and-tests, candidate 8.

@@ -1,0 +1,13 @@
+title: the November .skg migrations and their guard
+pid: 922425e9-b1c4-4200-9f4f-99052ac9baab
+body: |2-
+  Three one-time tools rewrote the .skg relation keys in October and
+  November and backfilled attributions; the server has refused any
+  file still holding a retired key, lest a save erase it.
+  The tools would go (about 2,300 lines), with the October half of
+  the refusal. Later the refusal itself (about 390 lines) could go.
+  Without the refusal an unmigrated file would lose its forks at its
+  next save, silently. Has every skgrepo you load been migrated,
+  foreign ones included, and have you run migrate-attributions on
+  all of yours?
+  Evidence: server-core 2; import-export-tools 2.

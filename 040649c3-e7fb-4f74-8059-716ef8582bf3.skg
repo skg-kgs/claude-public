@@ -1,0 +1,14 @@
+title: the host path question on import
+pid: 040649c3-e7fb-4f74-8059-716ef8582bf3
+body: |2-
+  When imported files held absolute links to .md or .org files, the
+  import has stopped to ask for the host path of its input folder,
+  since the server has run in Docker, and rewritten those links. A
+  blank answer has kept the links as they were, with warnings.
+  The blank answer would always be taken: the extra round trip, the
+  prompt in both clients and 'host_root' would go, about 150 lines
+  and 20 of docs, with skg-for-ai's untested '--host-root'.
+  Absolute links to imported documents would stay broken from inside
+  Docker. Have your notes held absolute links to your own files, and
+  have you used this in a real import?
+  Evidence: import-export-tools 8; tools-and-tests 13.

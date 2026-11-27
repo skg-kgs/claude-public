@@ -1,0 +1,15 @@
+title: the pacer's loop, keeping only the holds
+pid: cc71df6a-22e8-476b-b499-d06c6f4b2770
+body: |2-
+  The team tools have had a pacer: a loop that started Claude
+  sessions one at a time on a budget, and beside it the holds that
+  kept two sessions from writing the graph at once. The loop last
+  ran on 2026-11-16.
+  The holds would move to a small holds.sh; the rest of pacer.sh,
+  three of its tests and 104 MB of old session files would go: about
+  470 lines.
+  You would lose unattended sessions on a budget. Only the loop has
+  run the check of your files, so that check has not run since
+  11-16. Would you want the loop back, or that check run daily from
+  cron?
+  Evidence: tools-and-tests, candidate 1.

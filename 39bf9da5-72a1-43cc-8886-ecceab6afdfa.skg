@@ -1,0 +1,15 @@
+title: strip body whitespace
+pid: 39bf9da5-72a1-43cc-8886-ecceab6afdfa
+body: |2-
+  In July a request came to strip trailing whitespace from every
+  owned body, with an M-x command and a Neovim command; two days
+  earlier every save had begun trimming, and the imports have
+  trimmed too. It has been one of the few writes that ignored the
+  skgrepo restriction.
+  It would go, with both client commands and its docs: about 280
+  lines. Or it would become a 'skg' subcommand with no client code.
+  You would lose a way to clean bodies written outside skg; such a
+  body would be cleaned anyway at its next save. Have untrimmed
+  bodies remained in your data? If so it would run once before
+  going.
+  Evidence: server-core 5; clients 13.

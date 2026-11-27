@@ -1,0 +1,14 @@
+title: three ways to ask for the recursive form
+pid: 0fe54305-de4d-4288-83e8-d6b71750f2a0
+body: |2-
+  Emacs has reached a recursive variant three ways: C-u alone
+  (delete, flag), both C-u and a capital key (C-c s S, C-c s R), or
+  the capital alone (C-c s W). Neovim, with no prefix argument, has
+  given each depth its own key, 24 for the marks alone.
+  One convention would replace them, C-u everywhere or the capital
+  everywhere; Neovim would read a count, so its 24 mark commands
+  would become 8. About 80 lines, mostly docs and Lua.
+  You would lose whichever key you have not used for set-repo and
+  set-relRepo. Which have you pressed, C-u C-c s s or C-c s S? Has
+  the C-u C-u outward mark walk been in use?
+  Evidence: clients, candidate 7.

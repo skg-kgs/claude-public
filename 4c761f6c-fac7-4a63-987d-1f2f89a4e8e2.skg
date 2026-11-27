@@ -1,9 +1,13 @@
-title: capitals found nothing; being mended
+title: capitals found nothing; mended
 pid: 4c761f6c-fac7-4a63-987d-1f2f89a4e8e2
 body: |2-
   With regex as the default, each typed word was matched against
   the index's words, which are lowercase. 'Heron' found nothing
-  where 'heron' found "Grey Heron", and gave no error. An agent
-  began on 2026-11-27 to make the patterns ignore case.
-  'C++' found nothing either: the index has split words at every
-  character that is neither letter nor digit. That was left alone.
+  where 'heron' found "Grey Heron", and gave no error.
+  It was mended the same night (commits 75434c8e2 to da36ba3c5):
+  every regex search has ignored case since, so 'Heron' and 'heron'
+  find the same notes. A pattern that begins '(?-i)' keeps case.
+  'C++' is still poor: as a regex it has meant "one or more c", and
+  the index has split words at every character that is neither
+  letter nor digit. That was left alone, and logged in
+  TODO/problems.org.

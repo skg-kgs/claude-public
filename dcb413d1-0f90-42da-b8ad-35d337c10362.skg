@@ -1,0 +1,14 @@
+title: three renderers of relationship heralds
+pid: dcb413d1-0f90-42da-b8ad-35d337c10362
+body: |2-
+  Since July the server has sent facts, and Emacs, Neovim and
+  skg-for-ai have each drawn the relationship heralds from them
+  (about 230 lines, 280, and a third of heralds.py), so that a
+  client could draw them differently. None has.
+  The server would send each headline's herald text with its style
+  names, and the clients would only paint it: about 450 client lines
+  and 300 of tests.
+  Nothing on screen. You would give up the freedom per client that
+  you chose in July; would it be worth three renderers? The floors
+  and carriers item in the Emacs group would shrink the same code.
+  Evidence: clients, candidate 3.

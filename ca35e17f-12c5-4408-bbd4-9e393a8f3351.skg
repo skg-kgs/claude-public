@@ -1,0 +1,13 @@
+title: skg-for-ai commit's typed yes
+pid: ca35e17f-12c5-4408-bbd4-9e393a8f3351
+body: |2-
+  skg-for-ai's 'commit MSG --all' has asked for a typed "yes", which
+  an agent's shell could never give, so that form alone has bypassed
+  the daemon; and '--yes' alone has meant '--all --yes', kept for an
+  older habit.
+  It would print what was unprocessed and stop, like every other
+  writing command, and commit everything only with '--yes', through
+  the daemon: about 50 lines, two tests and 15 README lines.
+  A person at a terminal would rerun with '--yes' instead of typing
+  yes, and 'commit MSG --yes' would need '--all' too.
+  Evidence: tools-and-tests, candidate 9.

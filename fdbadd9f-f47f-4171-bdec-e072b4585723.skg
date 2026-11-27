@@ -1,0 +1,14 @@
+title: the specialists' machinery
+pid: fdbadd9f-f47f-4171-bdec-e072b4585723
+body: |2-
+  specialist.sh has given a session a persona with its own skgrepo,
+  server and port, and written a foreign entry for each into your
+  config and Claude's. No specialist has been born since 11-16, and
+  none has been listening.
+  The script, the ports file, and the specialist parts of the file
+  check, the account and the GitHub push would go: about 500 to 700
+  lines.
+  You would lose 'specialist.sh up NAME' and its prompts. Have the
+  19 foreign entries stayed in your skgconfig.toml, loaded at each
+  start? Would the 19 GitHub repos stay?
+  Evidence: tools-and-tests, candidate 3.

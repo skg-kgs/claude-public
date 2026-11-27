@@ -1,0 +1,12 @@
+title: the org-roam importer
+pid: 20e62e65-c625-498c-b79d-c8a3179f7256
+body: |2-
+  'skg import-org-roam' carried you out of org-roam in March. The
+  general importer, skg-import-md-and-org, has read the same files
+  the org-roam way (drawer IDs, ROAM_ALIASES, id links). The old one
+  has had a known panic, and has wiped its destination first.
+  It would go, with its test, wrapper and docs: about 1,540 lines.
+  You would lose a serverless import, the "super-indentation"
+  convention, and merging of duplicate IDs within one input. Would
+  you want new users pointed at the general importer instead?
+  Evidence: import-export-tools, candidate 3.

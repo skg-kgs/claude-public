@@ -1,0 +1,10 @@
+title: tools/team/compact_view.py
+pid: f0220fd1-df31-4b06-9ab5-6dd4e7bb535a
+body: |2-
+  An 82-line module to move subtrees of a compact view by handle was
+  written on 11-12; nothing in the repo has imported it, and it has
+  had no test.
+  It would go: 82 lines.
+  Nothing in the repo; a script in data/ that imported it would
+  break. Has any note or script of yours used it?
+  Evidence: tools-and-tests, candidate 11.

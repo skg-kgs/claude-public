@@ -1,0 +1,13 @@
+title: the goto variants
+pid: cc568942-f38d-4c52-95c2-3ac037d81713
+body: |2-
+  In April you added four "and close this" gotos (C-c G RET, G i, G
+  m, G M) and a pair that opened the parent's file in magit at this
+  ID (C-c g M, C-c G M). The diff view, with its marks, came later
+  and has done the review that pair served.
+  "And close this" would become C-u on C-c g, with no G map, and the
+  magit-parent pair would go: about 240 client lines and 25 of docs.
+  C-c G RET would become C-u C-c g RET, and going to the parent's
+  file in magit at this ID would be gone (C-c g m on the parent
+  would still open it). Which of these have you still pressed?
+  Evidence: clients, candidate 9.

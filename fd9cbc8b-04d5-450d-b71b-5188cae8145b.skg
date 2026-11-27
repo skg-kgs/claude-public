@@ -1,0 +1,14 @@
+title: the three smaller diff-view buffers
+pid: fd9cbc8b-04d5-450d-b71b-5188cae8145b
+body: |2-
+  The diff view has opened four buffers: all changes, merges,
+  skgrepo changes and order-only changes. The last three have shown
+  parts of the first, where every change could be reached and
+  marked.
+  One buffer would remain, or one plus the order-only list: about 80
+  server lines, the multi-buffer opening in both clients, the second
+  home-move drawing above, and many tests.
+  You would lose the focused lists of just the merges and just the
+  moves, so a big move or a merge among many edits would be harder
+  to review. How often have you opened the three smaller buffers?
+  Evidence: server-views, candidate 10.

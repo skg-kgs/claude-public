@@ -1,0 +1,12 @@
+title: twelve diff-view motions
+pid: 50f44690-4782-4e5f-a590-cc3fac83ec31
+body: |2-
+  Since mid-November C-c r n and C-c r p have come in twelve forms:
+  next or previous, by any, unprocessed or processed change, each
+  with a capital twin that also visited members of "(other files)"
+  folders.
+  Four would stay: next or previous, any or unprocessed, with C-u to
+  reach everywhere. About 150 lines with docs and tests.
+  You would lose jumping between processed changes, and C-c r n C
+  would become C-u C-c r n c. Which of the twelve have you used?
+  Evidence: clients, candidate 6.

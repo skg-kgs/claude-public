@@ -1,0 +1,11 @@
+title: skg-for-ai's tests told three times
+pid: 1d622521-af44-4c0f-9ef6-f5a225a8b02a
+body: |2-
+  skg-for-ai's tests have been described in its README (247 lines),
+  again in the test entry's docstring (123 lines), and in each
+  check's own docstring; most test commits have edited all three.
+  The README section would shrink to about ten lines and the
+  docstring to its index of groups: about 350 lines of prose.
+  An agent could no longer read in one place what was tested; it
+  would read the group modules.
+  Evidence: tools-and-tests, candidate 5.

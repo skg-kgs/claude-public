@@ -1,0 +1,15 @@
+title: two ways to show a member's containers
+pid: d18e78c7-0712-4a76-9317-6fc62a5d373b
+body: |2-
+  Under a member of most partner folders its chain of containers has
+  hung directly; under a member of a forks folder or an
+  integrated-elsewhere folder it has sat in a folded "These also
+  contain it." folder. A bug in TODO/problems.org came from having
+  the two rules.
+  Every partner-folder member would carry its chain in a folded
+  containers folder: about 30 lines of code and 30 of docs, and many
+  test expectations rewritten.
+  Under each member of a hiders, hidden, containers or mentioners
+  folder you would see one more line, "☮ These also contain it.",
+  and one more fold to open.
+  Evidence: server-views, candidate 7.

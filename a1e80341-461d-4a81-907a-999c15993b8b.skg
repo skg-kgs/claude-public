@@ -1,0 +1,14 @@
+title: title anchors in exported links
+pid: a1e80341-461d-4a81-907a-999c15993b8b
+body: |2-
+  The org export has linked a deep headline as '::*Heading' where it
+  could, and as '::#ID' only when the title held a link or repeated
+  another; TODO/problems.org has a bug from that, a bracket in a
+  title breaking a link.
+  Every deep link would use '::#ID', each target carrying a
+  CUSTOM_ID drawer: about 60 lines.
+  Links in docs/*.org would read '::#3f1e…' instead of '::*Heading',
+  more headlines would carry a drawer, and every generated doc would
+  change once. How GitHub would show the drawers was not checked;
+  would that matter to you?
+  Evidence: import-export-tools, candidate 10.

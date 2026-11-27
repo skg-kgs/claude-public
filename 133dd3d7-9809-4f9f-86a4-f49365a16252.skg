@@ -1,0 +1,13 @@
+title: a dozen buffers for messages
+pid: 133dd3d7-9809-4f9f-86a4-f49365a16252
+body: |2-
+  The server's errors and warnings have landed in about twelve
+  buffers named by their source, in mixed capitals. Most have been
+  replaced, not appended, so one save's errors could stay on screen
+  beside the next save's warnings.
+  One "skg messages" buffer would hold them all, appended, each
+  entry naming its source and time: about 80 lines with docs.
+  One buffer name instead of twelve; an old report would stay above
+  the new one, to scroll past or clear. Have you kept any of these
+  buffers in a fixed window?
+  Evidence: clients, candidate 4.

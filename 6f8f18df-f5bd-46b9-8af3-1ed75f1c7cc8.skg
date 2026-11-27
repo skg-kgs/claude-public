@@ -1,0 +1,14 @@
+title: six Cargo binaries nothing runs
+pid: 6f8f18df-f5bd-46b9-8af3-1ed75f1c7cc8
+body: |2-
+  Cargo.toml has listed six binaries that nothing names: two read
+  inputs no longer on disk, one checked what the server has checked
+  on every read, a benchmark pointed at an old config, and two were
+  analysis one-offs from April. Every test run has built each of
+  them twice, and four have relinked the skg library on each change.
+  They would go, with a script from the same old refactor: about 900
+  lines, and up to 12 fewer build products per test run.
+  You would lose top-contents, top-contentward-descendants and the
+  prominence benchmark. Have you run any of them by hand? If so they
+  could stay, out of the test build.
+  Evidence: import-export-tools, candidate 4.

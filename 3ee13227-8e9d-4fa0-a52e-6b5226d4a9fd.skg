@@ -1,0 +1,13 @@
+title: skg-for-ai's linkstack command
+pid: 3ee13227-8e9d-4fa0-a52e-6b5226d4a9fd
+body: |2-
+  skg-for-ai has kept a copy of the clients' linkstack, with push,
+  paste and pop, for parity with COMMANDS.org. An agent has had no
+  cursor, and of its pastes only 'paste link' added anything, the
+  title. Today's linkstack rewrite cost it about 240 lines of edits.
+  The command, its file and its tests would go: about 200 lines.
+  'chain' would stay.
+  An agent wanting a link with its title would read the title from
+  a view. Would the goal that skg-for-ai cover all of COMMANDS.org
+  still bind?
+  Evidence: tools-and-tests, candidate 7.

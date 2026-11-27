@@ -1,0 +1,13 @@
+title: the 'not landed' and fboundp guards
+pid: 4716ae4b-f736-4706-9979-ea2e7ff05dba
+body: |2-
+  Neovim's key dispatcher has caught any failure to load a module
+  and said "X is not available yet (M has not landed)", a message
+  from the port in July; a test has made that case impossible, so it
+  has only hidden real load errors. Emacs has wrapped five calls to
+  skg's own always-loaded functions in fboundp.
+  The guards would go: about 22 lines.
+  Nothing; a broken module would show its real error. The Emacs
+  guards would first be checked against skg-reload, which unloads
+  features.
+  Evidence: clients, candidate 14.

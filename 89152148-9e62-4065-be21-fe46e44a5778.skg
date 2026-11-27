@@ -1,0 +1,14 @@
+title: the clients' guess at a pending detachment
+pid: 89152148-9e62-4065-be21-fe46e44a5778
+body: |2-
+  'C-c s t' has written 'noClaim', the atom the server also writes
+  elsewhere, so each client has guessed from a headline, its parent
+  and its grandparent whether to draw "detach". TODO/problems.org
+  has listed three cases where the guess was wrong.
+  C-c s t would write its own atom, 'detach', which the save would
+  read as it reads noClaim. About 130 client lines, 25 of tests and
+  20 of docs would go; about 10 server lines would come.
+  "detach" would show exactly where you ran C-c s t, and nowhere
+  else; a 'noClaim' typed by hand would no longer show it. The three
+  bugs would vanish rather than be fixed one by one.
+  Evidence: server-views, candidate 2.

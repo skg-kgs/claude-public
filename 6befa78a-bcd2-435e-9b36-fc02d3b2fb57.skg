@@ -1,0 +1,10 @@
+title: the Claude usage poller
+pid: 6befa78a-bcd2-435e-9b36-fc02d3b2fb57
+body: |2-
+  bash/claude-usage-poller.sh wrote a shared snapshot of usage every
+  three minutes. It has not been running, its output file has not
+  existed, and only a 'maybe-obsolete' advice note has named it.
+  It and that paragraph would go: about 45 lines. claude-usage.sh
+  would stay.
+  Each agent would make its own usage call.
+  Evidence: tools-and-tests, candidate 14.
