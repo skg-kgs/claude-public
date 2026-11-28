@@ -1,4 +1,4 @@
-title: '! A privacy leak in hiding from a mirror: found; the mend is paused'
+title: '! A privacy leak in hiding from a mirror: found, being mended'
 pid: 626d969d-23e4-4c9f-b0cc-39abc54338c4
 body: |2-
   Found on 2026-11-27, 23:05 UTC, by a review of the newest fork-view slice.
@@ -11,12 +11,11 @@ body: |2-
   tied to only by a private record.
   The privacy floor counted the homes of the notes, and not the skgrepos of
   the fork records that joined them to x.
-  A fixer was started the same hour, for both gestures. At 23:20 UTC you
-  said to pause it, and it was stopped. It had only pasted the review's
-  failing tests into its worktree, /home/ubuntu/wt-s3-fix (branch s3-fix);
-  nothing was mended and nothing landed. Say the word and it resumes.
-  Still unknown: since when the older gesture leaked, and how you could
-  search your own skgrepos for such records. I have not read them.
+  A fixer was started the same hour, for both gestures. You paused it at
+  23:20 UTC and resumed it at about 00:10 UTC on 2026-11-28; nothing had
+  landed by then. Its report will say since when the older gesture leaked,
+  and how you could search your own skgrepos for such records. I have not
+  read them.
   The review stands in TODO/flat-fork-view/9_review_of_plan_2_slice_3.org
   (commit cae8a55c3), finding H1. It found five lesser faults too; none
   wrote more than the hide.
