@@ -1,5 +1,11 @@
-title: 'not yet pinned: the entirely absent case'
+title: the entirely absent case is pinned too
 pid: 378a73e7-04e9-4ca3-a630-4f8497dc56d5
 body: |2-
-  A test of a note changed from another view was being added on
-  2026-11-28.
+  Added on 2026-11-28 (commit cf54c1327); it passed at once, so the
+  server already handled it.
+  A note the buffer did not show was changed in two ways: from another
+  view, and on disk with a repo reload. The buffer was redrawn in two
+  ways: a rerender, and an unchanged save. In all four cases the note
+  became the last root, editable, exactly once.
+  Not covered: a note newly created through another view. Its container
+  would be the root appended, not the new note.
