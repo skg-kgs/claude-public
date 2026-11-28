@@ -1,4 +1,8 @@
-title: Read.
+title: Done, with choices you may overrule.
 pid: 1ed5201e-20c3-4f15-87ef-34acd401e232
 body: |2-
-  Read; working on it: one agent is measuring the slow marks and saves on a made-up diff of about 500 changed notes, another is on C-c r n u skipping the last line.
+  All three were built on 2026-11-28 and are on main, not pushed: the
+  slow marks, the skipping motion (settled by your amendment), and the
+  traversal through forks. Rebuild and restart the server, then reload
+  Emacs. My answers stand point by point under your own notes; the list
+  is [[id:53b75bb1-8c04-42c9-8aaa-d4d8442b0e9a][at the top of 'to Jeff']].
