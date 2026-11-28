@@ -1,23 +1,33 @@
-title: '! A privacy leak in hiding from a mirror: found, being mended'
+title: '? A privacy leak in hiding from a mirror: mended; two things are yours'
 pid: 626d969d-23e4-4c9f-b0cc-39abc54338c4
 body: |2-
-  Found on 2026-11-27, 23:05 UTC, by a review of the newest fork-view slice.
-  It is also in the older gesture that your running build has: cutting a
-  line under a mirror in 'its mirrors'.
-  The case: your note x forks K by a record kept only in a private skgrepo.
-  A teammate's note J forks K and contains q. Hiding q from x wrote
-  'x hides q' into x's file in the public skgrepo. The older gesture also
-  wrote 'x forks J' there. So a public file could name a node that x was
-  tied to only by a private record.
-  The privacy floor counted the homes of the notes, and not the skgrepos of
-  the fork records that joined them to x.
-  A fixer was started the same hour, for both gestures. You paused it at
-  23:20 UTC and resumed it at about 00:10 UTC on 2026-11-28; nothing had
-  landed by then. Its report will say since when the older gesture leaked,
-  and how you could search your own skgrepos for such records. I have not
-  read them.
-  The review stands in TODO/flat-fork-view/9_review_of_plan_2_slice_3.org
-  (commit cae8a55c3), finding H1. It found five lesser faults too; none
-  wrote more than the hide.
-  Until it is mended: hide from a mirror only where your fork of that
-  note stands in the skgrepo you would hide in.
+  Found on 2026-11-27 by a review of the newest fork-view slice; mended on
+  2026-11-28 (commits 9af626155, b1304f7fe, 8698714eb, 686de20db; the whole
+  suite passed). Your running build still has it until you rebuild.
+  - What leaked. Your note x forks a teammate's note K, by a record kept
+    only in a private skgrepo. Another note J forks K and contains q. Then
+    x's file in the public skgrepo was given 'forks: J' or 'hides: q'.
+    Anyone reading your public skgrepo and the teammate's could see that x
+    is tied to K, which only your private record said.
+  - By which actions. In 'its mirrors': opening J (C-c s e) and cutting q
+    from under it, or deleting J from the folder. Since 2026-11-16
+    (commits e63028eff, 112b7cc0f). In the mirrored-content folder:
+    deleting q. Since 2026-11-27 (1e457fe71); never in a build you ran.
+  - Now. Such a record lands in the private part of x. Where every tie is
+    public, nothing changed.
+  - First thing that is yours: your history. I have not read your skgrepos.
+    The search would be: for each note with a 'forks:' list in a private
+    skgrepo, 'git log -p --since=2026-11-16' on its file in each more
+    public skgrepo; an entry added under 'forks:' or 'hides:' is suspect if
+    its note cannot be reached from x's public 'forks:' list by fork
+    records outside the private skgrepo. Say the word and an agent would
+    do it and report only what it found.
+  - Second thing that is yours: one case was left as it was. A child
+    removed from x's own content, which only a privately tied mirror still
+    contains, is still hidden by a record in the public skgrepo. Giving it
+    the same floor would, in rare cases, make hides more private that had
+    a public reason already. Default: left. The case is described in
+    docs/sharing-model.org.
+  The review found five lesser faults too; all were mended in the same
+  commits. The record stands in TODO/flat-fork-view/progress.org,
+  'Repairs after the review of slice 3 (plan 2)'.
