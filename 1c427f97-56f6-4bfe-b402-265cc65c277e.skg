@@ -1,0 +1,5 @@
+title: if it is still slow after you rebuild
+pid: 1c427f97-56f6-4bfe-b402-265cc65c277e
+body: |2-
+  'M-x profiler-start', one recursive mark, 'M-x profiler-report'.
+  Paste the top lines here.

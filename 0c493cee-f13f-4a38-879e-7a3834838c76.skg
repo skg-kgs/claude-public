@@ -1,0 +1,5 @@
+title: which redraws
+pid: 0c493cee-f13f-4a38-879e-7a3834838c76
+body: |2-
+  A save of the buffer or of another view; an empty fork; a commit; any
+  rerender.

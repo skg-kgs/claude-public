@@ -1,0 +1,7 @@
+title: the rule, from docs/diff-view.org
+pid: f50f978f-1779-438e-a1aa-69727c13763f
+body: |2-
+  Each changed note the commit counts has exactly one definitive
+  occurrence in the buffer. A redraw that would leave one held
+  definitively nowhere extends the buffer as 'C-c r u' does. The roots
+  the buffer lacks are appended after the standing ones.

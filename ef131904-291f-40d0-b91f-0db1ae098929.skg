@@ -1,0 +1,8 @@
+title: delete and source change say their count
+pid: ef131904-291f-40d0-b91f-0db1ae098929
+body: |2-
+  Both now say how many notes they will touch.
+  They ask yes or no only when a surprising case is counted, and name it.
+  Neither asked anything before.
+contains:
+- 0de67a30-7c33-4241-b585-0361c0f06cba

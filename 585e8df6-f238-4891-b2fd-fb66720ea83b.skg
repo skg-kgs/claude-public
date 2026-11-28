@@ -1,0 +1,5 @@
+title: which root wins
+pid: 585e8df6-f238-4891-b2fd-fb66720ea83b
+body: |2-
+  Of your notes with no container: the one the fewest fork steps away,
+  then the lowest ID.

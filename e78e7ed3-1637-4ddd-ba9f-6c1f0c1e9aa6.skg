@@ -1,0 +1,5 @@
+title: cost
+pid: e78e7ed3-1637-4ddd-ba9f-6c1f0c1e9aa6
+body: |2-
+  Opening the diff view took 145 ms before and 160 ms after, on a made-up
+  graph of 4,300 notes with 670 changed.

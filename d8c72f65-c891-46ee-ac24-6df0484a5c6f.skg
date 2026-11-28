@@ -1,0 +1,11 @@
+title: 'Claude: contains follows the same rule'
+pid: d8c72f65-c891-46ee-ac24-6df0484a5c6f
+body: |2-
+  Found in the code and on a scratch server, 2026-11-28.
+contains:
+- d1d1efa5-d43a-4cc5-bef7-d9f706f08a1b
+- 1828f90d-0bf5-496e-bece-b287a00e7e64
+- 8495ebe0-d61f-4251-a315-9d0c504ced39
+- af13633d-837b-4df4-b21f-d0a856fbbd20
+- b3f4a85c-cc17-48eb-81fc-07f4f495cfdd
+- 6f467f11-55ab-4fdc-b908-2e95be69f0b2

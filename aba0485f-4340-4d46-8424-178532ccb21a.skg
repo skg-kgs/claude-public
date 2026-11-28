@@ -1,0 +1,5 @@
+title: was the cost related to the size of the diff view? Yes.
+pid: aba0485f-4340-4d46-8424-178532ccb21a
+body: |2-
+  Each headline the mark edited made Emacs scan the whole buffer again.
+  So the cost grew with the subtree times the view.

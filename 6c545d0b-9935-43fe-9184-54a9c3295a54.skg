@@ -1,0 +1,5 @@
+title: cycles
+pid: 6c545d0b-9935-43fe-9184-54a9c3295a54
+body: |2-
+  Each node is visited once. So the walk ends, and gives the same result
+  every time. This is tested.

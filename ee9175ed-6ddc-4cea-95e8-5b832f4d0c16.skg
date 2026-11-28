@@ -1,0 +1,14 @@
+title: your example, before and after
+pid: ee9175ed-6ddc-4cea-95e8-5b832f4d0c16
+body: |2-
+  x is yours. x' is mine; it forks x and contains my y.
+  y' is your new fork of y.
+  #+begin_example
+  before                          after
+  - x'   (my note, as a root)     - x
+  -- y                            -- its mirrors
+  --- its mirrors (☮ y')          --- x'   (editable, shows what it adds)
+  - y'   (its own root)           ---- y
+                                  ----- its mirrors
+                                  ------ y'  (editable, its only occurrence)
+  #+end_example

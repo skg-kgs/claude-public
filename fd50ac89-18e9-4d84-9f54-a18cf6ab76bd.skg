@@ -1,0 +1,14 @@
+title: 'Claude: built, 2026-11-28'
+pid: fd50ac89-18e9-4d84-9f54-a18cf6ab76bd
+body: |2-
+  It is on main and not pushed. The commits are 4f0002c68 to 7478299dc
+  (the recursive operations) and 07e4c2788 to 747d0c566 (the roots).
+  The whole suite passed at the last landing.
+contains:
+- c9e9f0d2-a75b-4f60-95da-1bb87e2d8d6a
+- ee9175ed-6ddc-4cea-95e8-5b832f4d0c16
+- 61b5c478-ded4-4dd3-a130-8c1be64a87a9
+- 86a6a0ec-0003-4939-bfd9-dabb6e542d6d
+- 60b7b6b2-93ff-4c08-9884-5838ac1d87f7
+- e78e7ed3-1637-4ddd-ba9f-6c1f0c1e9aa6
+- 956c7173-dbff-4090-bdd6-09cd1ca41af0

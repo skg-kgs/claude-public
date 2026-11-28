@@ -1,0 +1,5 @@
+title: delete warns only about what the buffer shows
+pid: 1da6ef42-e5c8-4d63-8136-f51ae2b7073f
+body: |2-
+  A note of yours that the graph holds elsewhere, and that the buffer
+  does not show, is deleted without a mention.

@@ -1,0 +1,7 @@
+title: the cause
+pid: 6df92446-ed90-497d-b1e3-d28c1967acad
+body: |2-
+  On every edit, Emacs wiped the broken-link and repo-suffix overlays of
+  the whole buffer, and counted lines from the buffer's start.
+  Your old elisp had the same cause. Reloading alone would not have
+  mended it.

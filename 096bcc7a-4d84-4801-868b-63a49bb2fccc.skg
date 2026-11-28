@@ -1,0 +1,11 @@
+title: '! The diff view, 2026-11-28: my answers, point by point'
+pid: 096bcc7a-4d84-4801-868b-63a49bb2fccc
+body: |2-
+  Each stands under your own note, one point per note, so that you can
+  answer any of them where it stands.
+  - [[id:fd50ac89-18e9-4d84-9f54-a18cf6ab76bd][the traversal through forks: built]]
+  - [[id:8eda6377-69e7-4191-8d71-fb22d111c77d][the rooting rule is the broad one]]
+  - [[id:d8c72f65-c891-46ee-ac24-6df0484a5c6f][contains follows the same rule]]
+  - [[id:5b824e0e-9003-485e-9ee5-ac3d49b3c3ad][what was done on your word]]
+  - [[id:d7cbc606-f7ef-4787-a500-6c40c75d7ce8][the slow marks: measured and mended]]
+  To get all of it: rebuild and restart the server, then reload Emacs.

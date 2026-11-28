@@ -1,0 +1,15 @@
+title: 'Claude: measured and mended, 2026-11-28'
+pid: d7cbc606-f7ef-4787-a500-6c40c75d7ce8
+body: |2-
+  On main, not pushed (cff634dae, 7118ef272, d8870600c, bba05ba9b).
+  The whole suite passed. All of it was measured on made-up data shaped
+  like your diff: 2,184 headlines, about 590 changed notes.
+contains:
+- 9d961b3a-5bc4-4868-9494-5777a072fbaa
+- 2f74706c-bfc4-4c74-b6b7-93ee64d3da63
+- 6df92446-ed90-497d-b1e3-d28c1967acad
+- d86a2b3e-398a-4e34-aaba-55aad170f70c
+- b897753c-55cc-4d38-beae-dbdf681e1fe6
+- febd37fd-9742-43df-8a03-744f318504c5
+- d23129e8-c4ba-4736-aeba-ee2be63d3faf
+- 0165523f-f78b-4a0c-903f-f20a0baffc96

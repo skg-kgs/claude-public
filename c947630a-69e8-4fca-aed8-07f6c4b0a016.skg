@@ -1,0 +1,6 @@
+title: under a skgrepo restriction a redraw cannot extend
+pid: c947630a-69e8-4fca-aed8-07f6c4b0a016
+body: |2-
+  'C-c r u' is refused there. So in a restricted diff view a changed
+  note can still stand only as a mention. It is reached by 'C-c r n U',
+  or by lifting the restriction.

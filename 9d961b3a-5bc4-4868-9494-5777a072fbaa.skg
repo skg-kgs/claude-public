@@ -1,0 +1,5 @@
+title: to get it
+pid: 9d961b3a-5bc4-4868-9494-5777a072fbaa
+body: |2-
+  Rebuild and restart the server ('bash/start-servers.sh').
+  Then 'M-x skg-reload', or restart Emacs.

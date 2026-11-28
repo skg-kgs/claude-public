@@ -1,0 +1,32 @@
+title: 'amendment : I''m guessing it should be skipped in one direction and not the other'
+pid: 446c9c84-d108-476e-b4a1-e3af18e2d533
+body: |2-
+  And maybe that's how it was. Is that how containment was/is?
+  The question of whether there is a definitive instance in the buffer
+  seems immaterial; the question is whether we're looking at this:
+  #+begin_example
+    - x
+    -- its forks
+    --- (bF) x'
+  #+end_example
+  where it would make sense to mark the x' relationships processed, or this:
+  #+begin_example
+    - x
+    -- its forks
+    --- (Fb) x'
+  #+end_example
+  where it would not.
+
+  But all that is predicated on the idea that we do the same for the contains relation. Do we?
+contains:
+- d8c72f65-c891-46ee-ac24-6df0484a5c6f
+- 8eda6377-69e7-4191-8d71-fb22d111c77d
+- 5b824e0e-9003-485e-9ee5-ac3d49b3c3ad
+forks:
+- ea6c6a24-9e1d-40ce-b49f-b7b24f4cbdac
+attribution:
+  original: ea6c6a24-9e1d-40ce-b49f-b7b24f4cbdac
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

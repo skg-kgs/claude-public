@@ -1,0 +1,7 @@
+title: the test
+pid: 26190ab2-fda4-4f1c-89e4-612b574a095a
+body: |2-
+  A server test checks that every changed note stands definitively
+  exactly once: after opening, after a save, and after the empty fork.
+contains:
+- 378a73e7-04e9-4ca3-a630-4f8497dc56d5

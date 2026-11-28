@@ -1,0 +1,9 @@
+title: how it could arise at all
+pid: 8540a3a0-3eb9-42ed-a69c-a318b85d6cdc
+body: |2-
+  The pruned change view roots every changed note when the view is
+  opened. The gap came afterwards.
+contains:
+- e2fc030f-d127-43ae-af8f-9a01de685123
+- 228a1b7e-144c-4e7b-8a76-cb49b2f989b3
+- d80341f1-f5a1-479d-ad2c-8eaf73e528d0

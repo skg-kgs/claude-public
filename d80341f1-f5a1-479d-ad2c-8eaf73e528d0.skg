@@ -1,0 +1,4 @@
+title: 'another case: a note changed in another view'
+pid: d80341f1-f5a1-479d-ad2c-8eaf73e528d0
+body: |2-
+  While the diff view stayed open, it could be entirely absent.

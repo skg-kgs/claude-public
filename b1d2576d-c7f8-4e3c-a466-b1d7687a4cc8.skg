@@ -1,0 +1,15 @@
+title: diff view stuff
+pid: b1d2576d-c7f8-4e3c-a466-b1d7687a4cc8
+body: |2-
+  - [[id:723c33df-315c-4271-aa79-b10650f018fc][bug : diffview ops are slow]]
+  - [[id:25cf66bd-5f70-4552-8d1f-597a08dbc81c][bug : changes getting skipped in the diff view]]
+contains:
+- 1ed5201e-20c3-4f15-87ef-34acd401e232
+forks:
+- ac4f09a4-1aff-45b3-87ca-056d54cdc654
+attribution:
+  original: ac4f09a4-1aff-45b3-87ca-056d54cdc654
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

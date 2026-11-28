@@ -1,0 +1,5 @@
+title: a buffer kept the roots it was opened with
+pid: e2fc030f-d127-43ae-af8f-9a01de685123
+body: |2-
+  A later redraw recomputed the sets. It appended missing roots only on
+  'C-c r u', or after a reload.

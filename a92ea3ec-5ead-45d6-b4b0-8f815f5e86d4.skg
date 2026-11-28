@@ -1,0 +1,23 @@
+title: 'bug : diffview ops are slow'
+pid: a92ea3ec-5ead-45d6-b4b0-8f815f5e86d4
+body: |2-
+  I just did a recursive 'mark both processed' from the top of this tree:
+  and it took too long. Was it making separate saves?
+  Was the time cost related to how huge my diffview is?
+  If Emacs is laboriously traversing the tree,
+  it would be legitimate to instead do that work on the server.
+
+  Actually maybe any kind of save at all is taking too long in that view.
+  Maybe in any view.
+  The server might be doing work that is not necessary because
+  most spots in the tree are unchanged.
+contains:
+- d7cbc606-f7ef-4787-a500-6c40c75d7ce8
+forks:
+- 723c33df-315c-4271-aa79-b10650f018fc
+attribution:
+  original: 723c33df-315c-4271-aa79-b10650f018fc
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

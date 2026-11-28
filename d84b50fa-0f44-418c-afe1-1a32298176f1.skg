@@ -1,0 +1,6 @@
+title: does the server repeat work? Some.
+pid: d84b50fa-0f44-418c-afe1-1a32298176f1
+body: |2-
+  Each save parses the whole buffer and its baseline again, and redraws
+  the whole view: about 0.1 s together. After every mark it also rebuilt
+  its comparison of HEAD with the worktree. That one is now avoided.

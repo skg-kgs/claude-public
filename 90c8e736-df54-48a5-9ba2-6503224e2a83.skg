@@ -1,0 +1,7 @@
+title: the motions' exception of 2026-11-27 was removed
+pid: 90c8e736-df54-48a5-9ba2-6503224e2a83
+body: |2-
+  The rule went back to skipping by what the occurrence is. What else
+  the buffer holds plays no part. This was being landed on 2026-11-28,
+  after the roots change, so that the stranded case could not return in
+  between.
