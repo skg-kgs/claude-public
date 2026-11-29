@@ -1,0 +1,11 @@
+title: To put text before a file's own, read the file first, then write.
+pid: d6f0146f-1c3b-415f-92fc-0121ceed2262
+body: |2-
+  On 2026-11-29 I moved two entries into 'TODO/DONE/problems.org'
+  with "open(path, 'w').write(entry + open(path).read())". Python
+  opens for writing, and so empties the file, before it reads it: the
+  first move left the moved entry alone in the file, 37 older entries
+  gone, and I committed that; the second lost the first. I saw it only
+  because a diff's count of deleted lines was too large. Both were in
+  git and are restored (6141b2cf0). Read into a variable, then open
+  for writing; and read a commit's '--stat' before going on.

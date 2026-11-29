@@ -13,5 +13,7 @@ body: |2-
   forks the item and files it in my fork, so it leaves the unread
   ones; it is then content of my fork, where the command used to
   hide it. Later, edit that status note in place, as before.
-  Not yet done once when this was written: check the save's report
-  says it forks the item and files it, before '--yes'.
+  Done so first on 2026-11-29, for "This fork-induced error message
+  is now a lie.": the report read "New: 'On it.', under ..." and
+  "Fork: ..., whose children changed", and after '--yes' the item
+  stood as content of my fork with the status note under it.
