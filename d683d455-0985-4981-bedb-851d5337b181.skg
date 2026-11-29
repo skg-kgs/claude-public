@@ -1,0 +1,5 @@
+title: So a handled item will be content of my fork, not hidden by it.
+pid: d683d455-0985-4981-bedb-851d5337b181
+body: |2-
+  The command hid the item; a reply typed under it files it instead.
+  The items handled before stay hidden.

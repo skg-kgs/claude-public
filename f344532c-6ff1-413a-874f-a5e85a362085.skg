@@ -1,0 +1,17 @@
+title: 'Since 2026-11-29 there is no ''receipt'' command: I mark his mail by hand.'
+pid: f344532c-6ff1-413a-874f-a5e85a362085
+body: |2-
+  Jeff had it removed from the editors, the server and skg-for-ai
+  (0fc304e30 to 0dc083c2b): "I want your experience to resemble mine
+  as closely as possible." Wherever this rule or "waking up" says to
+  run 'receipt', do this instead.
+  View my fork of his mailbox, 'to (Top) Claude'
+  (a4555e5b-9d20-4141-8470-06cefcad2ed4). Under "Its mirrors are
+  these." stands his note, and under it the items I have neither
+  filed nor hidden. Type the status note as a new headline under the
+  item, and save with '--yes --fork-into claude-public'. The save
+  forks the item and files it in my fork, so it leaves the unread
+  ones; it is then content of my fork, where the command used to
+  hide it. Later, edit that status note in place, as before.
+  Not yet done once when this was written: check the save's report
+  says it forks the item and files it, before '--yes'.

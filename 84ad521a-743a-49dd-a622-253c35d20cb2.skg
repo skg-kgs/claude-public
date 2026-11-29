@@ -1,0 +1,5 @@
+title: Their tests, and what the docs said of them.
+pid: 84ad521a-743a-49dd-a622-253c35d20cb2
+body: |2-
+  "Read receipts" in 'docs/forks.org', "Receipt" in
+  'docs/api-and-formats.org', and the entry in each COMMANDS file.

@@ -1,0 +1,6 @@
+title: The word "receipt", where it means a note written by hand.
+pid: 43b0cb65-98ac-4962-8d55-58cc8c2ce20d
+body: |2-
+  'docs/COMMANDS.org' on the recursive delete still says "every
+  receipt of yours the view draws under the items", and one test's
+  data still has notes titled "Read.".

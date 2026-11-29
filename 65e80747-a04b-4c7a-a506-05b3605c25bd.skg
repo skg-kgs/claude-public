@@ -1,0 +1,18 @@
+title: 'Let''s get rid of (C-c m a : skg-receipt)'
+pid: 65e80747-a04b-4c7a-a506-05b3605c25bd
+body: |2-
+  I'm just doing mail by hand. Want to have a good feel for it
+  before streamlining the workflow.
+contains:
+- 72d6ebc9-7fcc-4bb2-b849-cd889f0c0eaf
+- 5efcee20-0157-4b55-b07d-6a994f725196
+- 353f2008-75e7-4759-b5e5-34945237403e
+- 5eb06184-eff5-43c4-9c17-69d805554c04
+forks:
+- e8e15455-d87d-463a-9a80-9a491b6f1cb8
+attribution:
+  original: e8e15455-d87d-463a-9a80-9a491b6f1cb8
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

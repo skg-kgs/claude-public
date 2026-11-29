@@ -1,0 +1,4 @@
+title: The command and its key, in Emacs and in Neovim.
+pid: e2c9e7ec-50fa-4688-b036-87f1c66d3f04
+body: |2-
+  'C-c m a', 'skg-receipt'; '<localleader>ma', ':SkgReceipt'.

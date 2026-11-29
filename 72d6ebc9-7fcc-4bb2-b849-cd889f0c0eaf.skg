@@ -1,0 +1,7 @@
+title: 'Claude: gone, from the editors, the server and skg-for-ai'
+pid: 72d6ebc9-7fcc-4bb2-b849-cd889f0c0eaf
+body: |2-
+  On main, not pushed: four commits, 0fc304e30 to 0dc083c2b, the
+  whole suite green on them. Your Emacs still has the key until you
+  reload it ('M-x skg-reload'), and your server still answers the
+  request until you rebuild and restart it.
