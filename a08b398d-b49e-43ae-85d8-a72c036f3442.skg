@@ -1,0 +1,5 @@
+title: Until the save, a mark shows only as a 'request:' herald.
+pid: a08b398d-b49e-43ae-85d8-a72c036f3442
+body: |2-
+  C-c r n and C-c r u still stop at a headline you have marked and not
+  yet saved.

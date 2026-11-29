@@ -1,0 +1,9 @@
+title: 'Claude: reworded; rebuild and restart the server to see it'
+pid: eb19f885-1c3b-472c-a5ec-eb53fe8445a7
+body: |2-
+  On main, not pushed: a128acbe7, the whole suite green. It now reads:
+  "Your edit of 'X' forked it into your skgrepo 'decid'. This view is
+  drawn there from the perspective of claude-public, so the original
+  still stands there; your fork, with your edit, stands in the forks
+  folder under it. To see your fork in that place, switch the view's
+  perspective (C-c v p)."

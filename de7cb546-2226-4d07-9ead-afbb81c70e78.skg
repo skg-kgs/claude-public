@@ -1,0 +1,6 @@
+title: Each of the eighteen writes its request and leaves the buffer modified.
+pid: de7cb546-2226-4d07-9ead-afbb81c70e78
+body: |2-
+  The folder requests (C-c l a, h, f, p, c, m, u), the fork (C-c m f),
+  the two link commands (C-c m c, C-c m l) and the processed marks
+  (C-c m n, r, b, h, then p or u). Neovim the same.

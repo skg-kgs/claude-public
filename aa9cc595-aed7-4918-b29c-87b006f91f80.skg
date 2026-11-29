@@ -1,0 +1,5 @@
+title: C-c i c no longer waits for anything.
+pid: aa9cc595-aed7-4918-b29c-87b006f91f80
+body: |2-
+  Every command it runs only edits, so it ends with the buffer
+  modified, and one save draws what it asked for at every child.

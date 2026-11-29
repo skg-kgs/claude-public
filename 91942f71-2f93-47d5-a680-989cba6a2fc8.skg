@@ -1,0 +1,6 @@
+title: A fork asked for beside an edit of the same note clones the note as last saved.
+pid: 91942f71-2f93-47d5-a680-989cba6a2fc8
+body: |2-
+  The edit goes to the note, and the clone has none of it. So if you
+  retitle a note and press C-c m f before saving, the clone keeps the
+  old title. A server test pins this.

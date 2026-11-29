@@ -1,0 +1,6 @@
+title: 'Claude: done; none of the eighteen saves'
+pid: f7b9bb69-f023-433d-aae5-bf622b6a1a89
+body: |2-
+  On main, not pushed: five commits, 24d88c930 to d753eff96, the
+  whole suite green. Reload Emacs ('M-x skg-reload'). The server needs
+  no rebuild for this: only its comments and one test changed.

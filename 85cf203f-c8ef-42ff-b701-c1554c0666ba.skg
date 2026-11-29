@@ -1,0 +1,17 @@
+title: let's have none of the commands listed [[id:b0ed7819-711f-420c-b107-9d6a74462a4a][here]] save
+pid: 85cf203f-c8ef-42ff-b701-c1554c0666ba
+body: |2-
+  They should all just leave the buffer dirty.
+contains:
+- f7b9bb69-f023-433d-aae5-bf622b6a1a89
+- 8ed94cb9-01d7-415a-95de-56d0f63b9f17
+- ab51f4c2-c1a7-4ab8-9197-7b262dcc3cc7
+- 89aed792-4f17-44d1-a41d-bfa042d6f05e
+forks:
+- ea1c30a4-76e9-4cb9-b462-28974c753c7c
+attribution:
+  original: ea1c30a4-76e9-4cb9-b462-28974c753c7c
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

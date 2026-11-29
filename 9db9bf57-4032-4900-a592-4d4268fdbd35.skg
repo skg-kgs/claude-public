@@ -1,0 +1,6 @@
+title: '"it goes on showing the original there, without your edit"'
+pid: 9db9bf57-4032-4900-a592-4d4268fdbd35
+body: |2-
+  Since 2026-11-28 the save draws the original's forks folder there,
+  and your fork, with the edit, stands in it. So the edit was not
+  missing, and the message said it was.

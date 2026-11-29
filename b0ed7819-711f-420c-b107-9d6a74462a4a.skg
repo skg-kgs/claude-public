@@ -1,6 +1,8 @@
-title: WAITING the commands that save
+title: DONE the commands that saved
 pid: b0ed7819-711f-420c-b107-9d6a74462a4a
 body: |2-
+  Since 2026-11-29 none of them saves: [[id:85cf203f-c8ef-42ff-b701-c1554c0666ba][Jeff's decision, and what was built]].
+  What follows is the list as it stood on 2026-11-27, in the past tense.
   Your list, read in the code on 2026-11-27: each Emacs command that
   edited a headline and then saved the view. They stand in two groups,
   by whether the save looked essential. Each group's first child is

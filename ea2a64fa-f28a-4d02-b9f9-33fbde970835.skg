@@ -1,0 +1,6 @@
+title: C-c i c still refuses the fork and the two link commands.
+pid: ea2a64fa-f28a-4d02-b9f9-33fbde970835
+body: |2-
+  It refused the fork because its save ended in a confirmation, and
+  C-c m l because it asks. Now that they only edit, C-c m f and
+  C-c m c could run at each child; I left the list as it was.

@@ -1,0 +1,4 @@
+title: Until the save, C-c m c shows only the link's label.
+pid: d9937ac9-ece9-4aab-b70b-105e0d247392
+body: |2-
+  The save draws the linked note's own title, body and content.

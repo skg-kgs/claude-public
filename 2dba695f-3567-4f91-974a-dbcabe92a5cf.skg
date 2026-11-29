@@ -1,0 +1,5 @@
+title: skg-for-ai's 'fork' word no longer refuses beside other edits.
+pid: 2dba695f-3567-4f91-974a-dbcabe92a5cf
+body: |2-
+  It refused "as a client forks only from a saved buffer", which is no
+  longer so.

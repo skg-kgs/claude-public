@@ -1,0 +1,18 @@
+title: This fork-induced error message is now a lie.
+pid: c969052d-7ea7-4694-80bd-665ec0d37531
+body: |2-
+    * warnings
+    ** Your edit of 'when the walk goes through mirrors' forked it into your skgrepo 'decid', but this view is drawn there from the perspective of claude-public, so it goes on showing the original there, without your edit. Your fork stands in the forks folder drawn there; to see it in the original's place, switch the view's perspective (C-c v p).
+contains:
+- eb19f885-1c3b-472c-a5ec-eb53fe8445a7
+- 92b8a6e9-fb59-47fd-b10f-3ab82c795e22
+- 4d4cf717-2bfa-47f0-a49c-736275d1db3f
+- 9da6dad4-ce46-443e-9486-0c9a4b977daf
+forks:
+- 57141f34-06d3-4539-a88f-cb33578afbcd
+attribution:
+  original: 57141f34-06d3-4539-a88f-cb33578afbcd
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
