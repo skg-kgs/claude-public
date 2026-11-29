@@ -1,0 +1,17 @@
+title: Since 2026-11-28 one session does the piece, and the worktree rule is mine too.
+pid: 9b1ebf07-33cb-4928-9d9a-e47755a2f26a
+body: |2-
+  Jeff, 2026-11-28: "recently I had an elaborate protocol where I
+  would talk to a Fable Claude who used lots of subagents, some of
+  them persistent, with names like Tracy. I think it went off the
+  rails; I can't afford to give Fable enough context to manage them
+  well, and without contact with me they did weird stuff. Let's skip
+  that whole protocol." So no specialists, no lent minds, no pacer: I
+  read the code and write it. What is said below of an agent's
+  worktree, its own 'target/', the suite before a commit and the
+  fast-forward under the lock is then said of me; the docs' notes are
+  edited there too ('coding-advice/generated-docs.org').
+  That day I began in '/home/ubuntu/host' before reading this: I
+  built 'target/release/skg' there and ran tests with unfinished
+  edits in three files, then moved to a worktree and rebuilt the
+  binary from main. Make the worktree before the first edit.

@@ -1,0 +1,5 @@
+title: Only a save does it; a receipt and an empty fork add none.
+pid: d2e15ece-c4aa-4778-8e6f-b5f46b58b46c
+body: |2-
+  'C-c m a' and 'C-c m e' fork through other requests. Your note
+  says "after the save", so I left them.

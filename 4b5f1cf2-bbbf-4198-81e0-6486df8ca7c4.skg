@@ -1,0 +1,8 @@
+title: After 'C-c m f' on a note that was no root, the buffer refused every later save.
+pid: 4b5f1cf2-bbbf-4198-81e0-6486df8ca7c4
+body: |2-
+  The fork request stayed on the headline where the note kept
+  standing, so each later save asked to fork it again: "Cannot fork a
+  node you already fork". Seen through skg-for-ai on a scratch server;
+  I did not try it in Emacs, which receives the same redrawn buffer.
+  The save now drops the request wherever it stands.

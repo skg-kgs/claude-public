@@ -1,0 +1,5 @@
+title: Where another mirror than the clone stands in the note's place, that mirror gains the folder.
+pid: 93ddf8e9-ebf9-417e-9f45-3222bf398bd9
+body: |2-
+  The same rule covers it, but no test does: the tests cover the note
+  itself standing, in the saved buffer and in another.

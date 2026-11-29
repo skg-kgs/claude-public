@@ -1,0 +1,12 @@
+title: '[[id:b44f3aae-6a35-4d5e-ab87-5c90ddac1984][each view of a new forkee should gain a forks folder]]'
+pid: fe343d29-cfe0-4065-9377-3faa82f2e591
+contains:
+- 27ea6676-8790-4f35-8de1-711c195b4933
+forks:
+- 0666b232-219e-44b1-a851-49a002120d6b
+attribution:
+  original: 0666b232-219e-44b1-a851-49a002120d6b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

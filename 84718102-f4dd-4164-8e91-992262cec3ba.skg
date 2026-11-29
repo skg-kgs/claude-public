@@ -1,0 +1,9 @@
+title: Where the clone itself stands, no folder is added.
+pid: 84718102-f4dd-4164-8e91-992262cec3ba
+body: |2-
+  In the note's place under a note of yours, or as the root after you
+  fork a root, you already see what you made. A folder there would
+  show the original, not the clone, and one would appear under every
+  reply you type under a note of mine. A fresh view does draw it
+  there; making the saved buffer agree with a fresh one would be a
+  small change.

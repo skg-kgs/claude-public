@@ -1,0 +1,6 @@
+title: '''target/release/skg'' is now built from main as of cf54c1327.'
+pid: b7d9c822-e640-4044-adb9-970cfcc7092a
+body: |2-
+  I restored the three files and rebuilt it from them. So if your
+  server restarts before you rebuild, it runs yesterday's diff-view
+  commits, and not yet today's.

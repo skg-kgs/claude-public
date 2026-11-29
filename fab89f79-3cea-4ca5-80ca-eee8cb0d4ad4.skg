@@ -1,0 +1,7 @@
+title: A view that gains a folder is redrawn twice.
+pid: fab89f79-3cea-4ca5-80ca-eee8cb0d4ad4
+body: |2-
+  Which headlines keep the note is known only once mirrors are
+  substituted, so the folder is asked for after the first redraw.
+  Only such a view pays, and only after a fork. Filed in
+  'TODO/problems.org' with the alternative.

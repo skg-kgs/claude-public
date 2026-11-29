@@ -1,0 +1,7 @@
+title: I built and tested in your checkout before moving to a worktree.
+pid: 1ac84fd4-15c7-4742-ab54-08b78a22b5d0
+body: |2-
+  Until 23:25 UTC on 2026-11-28, for some ten minutes, three files in
+  '/home/ubuntu/host' held my unfinished edits, and I ran 'cargo build
+  --release' there. Your running server kept the binary it started
+  with.

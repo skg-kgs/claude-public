@@ -1,0 +1,6 @@
+title: So does a foreign note edited where its own skgrepo draws the view.
+pid: 552c5503-07f3-49d9-a3cf-137f248478fb
+body: |2-
+  A child of a foreign root, say. The save's warning there now ends:
+  "Your fork stands in the forks folder drawn there; to see it in the
+  original's place, switch the view's perspective (C-c v p)."

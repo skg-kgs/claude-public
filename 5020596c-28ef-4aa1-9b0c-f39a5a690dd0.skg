@@ -1,0 +1,21 @@
+title: each view of a new forkee should gain a forks folder
+pid: 5020596c-28ef-4aa1-9b0c-f39a5a690dd0
+body: |2-
+  after the save in which a user forks a note,
+  to show the user what they just made,
+  because they surely want to see it.
+contains:
+- ec8d00e2-e7d5-4b50-8c80-c4c919c94ea9
+- c356f1da-7c15-4ef1-b247-2b8df2958ab2
+- bcad5cac-d833-47fa-bcdf-023421dff463
+- eb933664-344c-42e1-a854-ec5ac6eec930
+- 458aa195-fe57-4056-98ba-8caab2340b1c
+- 8aa1c4c5-1a1b-4775-99fc-3e34691eaa0c
+forks:
+- b44f3aae-6a35-4d5e-ab87-5c90ddac1984
+attribution:
+  original: b44f3aae-6a35-4d5e-ab87-5c90ddac1984
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
