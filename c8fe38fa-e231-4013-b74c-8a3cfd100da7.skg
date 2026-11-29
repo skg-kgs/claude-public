@@ -12,3 +12,10 @@ body: |2-
   data/claude/views', then start it again. 'close SIDECAR' releases one
   view. A search is the costly kind to leave held: it is large, and
   a save of any note it lists redraws it.
+  Since later that day the daemon also lets go by itself: of a view
+  whose owner is gone (the Claude Code process its commands ran
+  under, which outlives '/clear'), and of one no command has named
+  for twelve hours. Each save says how long it took and how many
+  views are held; 'describe-views' lists them. The README says how,
+  under "Which views it goes on holding". A fresh start is still the
+  cheap habit, since my owner seldom goes.
