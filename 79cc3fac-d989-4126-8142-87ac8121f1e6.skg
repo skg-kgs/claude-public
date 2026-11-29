@@ -1,8 +1,11 @@
 title: Start my server and the skg-for-ai daemon.
 pid: 79cc3fac-d989-4126-8142-87ac8121f1e6
 body: |2-
-  From the root of the skg code, '/home/ubuntu/host', each only if it
-  is not already running ('pgrep -af skg_for_ai' shows the daemon):
+  From the root of the skg code, '/home/ubuntu/host': the server only
+  if it is not already running; the daemon stopped first if it is
+  ('daemon --stop --out-dir data/claude/views'), so that it holds no
+  view of an earlier session (why is under "reading and writing my
+  graph"):
     bash/start-servers.sh data/claude/skgconfig.toml &
     setsid nohup python3 tools/skg-for-ai/skg_for_ai.py daemon --port 1761 \
       --out-dir data/claude/views > data/claude/views/daemon.out 2>&1 < /dev/null &

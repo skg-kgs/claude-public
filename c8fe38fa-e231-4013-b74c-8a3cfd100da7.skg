@@ -1,0 +1,14 @@
+title: 'A daemon that holds old views makes every save slow: start it fresh.'
+pid: c8fe38fa-e231-4013-b74c-8a3cfd100da7
+body: |2-
+  On 2026-11-29 a save of this note took over two minutes, and Jeff
+  called it intolerable. The server did the save in 1.4 seconds
+  ('update_from_and_rerender_buffer' in its log). The rest was the
+  daemon: it held 217 views, left by earlier sessions, read each
+  before the save to say whether it had unsaved edits, and afterwards
+  rewrote the 22 the save touched, search results of a megabyte among
+  them, three to five seconds apiece.
+  So at the start of a session: 'daemon --stop --out-dir
+  data/claude/views', then start it again. 'close SIDECAR' releases one
+  view. A search is the costly kind to leave held: it is large, and
+  a save of any note it lists redraws it.
