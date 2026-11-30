@@ -1,0 +1,9 @@
+title: tried on a scratch graph
+pid: 080a49f2-15b5-43d1-90a4-7f4af72537df
+body: |2-
+  Your f forks their n and contains x. In a view of n, f stands in
+  n's forks folder with x under it.
+  - delete marks on f and x: refused, in the words you got
+  - a delete mark on x alone: refused the same way
+  - x's line cut, with no mark: refused the same way
+  - a delete mark on f alone: saved; see "two faults" below

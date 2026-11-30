@@ -1,0 +1,35 @@
+title: suspicion
+pid: 036ebbdb-9d3d-4974-a394-fcf4b9489232
+body: |2-
+    It seems like Skg is judging from the raw buffer,
+    rather than interpreting it as instructions.
+    Cutting something from another's mirrors folder
+    could be legitimate or not, and testing it at that phase
+    seems difficult. If there is a test of the form
+    'Does this delete a relationship from a foreign node's folder?'
+    I think I would skip the test for the special case
+    of mirror folders. If the user were in fact asking for changes
+    to foreign data, I believe that would get caught later anyway,
+    once the save instructions were generated and validated.
+
+    Please check my logic. If we don't test that save instructions
+    refuse changes to foreign data, we definitely should,
+    and I'm pretty sure that will allow us to drop the
+    rougher check of the tree shape, if it exists.
+    But don't act on this yet; just tell me what you see.
+    Why was it refused? Is the reasoning for the refusal good?
+contains:
+- 9f943171-b8d7-4ed4-89e5-65ef6b04277e
+- 1277858f-531b-478f-8253-7b06b8464d4c
+- 505953ea-9d5c-46eb-88f7-525ad65cf2b1
+- 1acafde0-aac0-4967-a2c5-4e846c18505b
+- 319847dc-1b7b-4fa9-8e9b-1e8382091b98
+- c10b5800-bed4-43e3-bed6-8e31ae1fb161
+forks:
+- 10d0bd6f-3b7c-4e58-81ed-0df09997c5c2
+attribution:
+  original: 10d0bd6f-3b7c-4e58-81ed-0df09997c5c2
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

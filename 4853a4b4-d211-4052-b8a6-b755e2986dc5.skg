@@ -1,0 +1,7 @@
+title: The delete mark on your fork itself is not read as a deletion there.
+pid: 4853a4b4-d211-4052-b8a6-b755e2986dc5
+body: |2-
+  With a mark on f alone, under their n: "saved, 0 errors, 0
+  warnings", and f is still in the graph. Nothing says the mark was
+  dropped. Under a note of your own the same mark makes your note hide
+  f, and says so; f is not deleted.

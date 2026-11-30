@@ -1,0 +1,7 @@
+title: So dropping this refusal would not leave the case to be caught later.
+pid: 1b93f371-8479-4291-8dc0-a3690979da06
+body: |2-
+  By my reading, not tried: "n forks f and hides x" would reach that
+  check as a change to n, and become a new fork of n, yours, that
+  forks f and hides x. That is worse than the refusal. The cure is
+  before it: a deletion would not be read as a cut.

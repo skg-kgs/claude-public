@@ -1,0 +1,5 @@
+title: A child marked for deletion under a mirror would be deleted, and read as no cut.
+pid: a3299fb1-13ef-4a48-804e-dda81798e215
+body: |2-
+  The note that owns the folder would fork nothing and hide nothing
+  for it. That alone would let your save through.

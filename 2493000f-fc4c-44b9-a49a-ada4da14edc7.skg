@@ -1,0 +1,7 @@
+title: A general check of the finished instructions exists.
+pid: 2493000f-fc4c-44b9-a49a-ada4da14edc7
+body: |2-
+  'validate_and_filter_foreign_instructions' runs later in every save.
+  It refuses a delete of a foreign note, and a new note in a foreign
+  skgrepo. A changed foreign note it does not refuse: it turns the
+  change into a fork of that note, which the save asks you to confirm.

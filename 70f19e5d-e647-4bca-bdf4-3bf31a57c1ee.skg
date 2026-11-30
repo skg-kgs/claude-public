@@ -1,0 +1,7 @@
+title: No test of the tree's shape is involved.
+pid: 70f19e5d-e647-4bca-bdf4-3bf31a57c1ee
+body: |2-
+  The refusal is raised while the buffer is turned into instructions,
+  at the step that would write "n forks f, and n hides x"
+  ('resolve_forker_visibility'). So it is already a refusal of an
+  instruction, raised where that instruction would be made.

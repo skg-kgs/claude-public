@@ -1,0 +1,7 @@
+title: Under a note of your own, deleting a child of a mirror writes a fork nobody asked for.
+pid: c145375b-ec95-4461-99ee-8daeb255206e
+body: |2-
+  m is yours; your g forks m and contains y. In a view of m, a delete
+  mark on y under g: y is deleted, and m now forks g. The save reports
+  no fork. With marks on g and y both: y is deleted, g is not, and m
+  forks g.

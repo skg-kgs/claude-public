@@ -1,0 +1,11 @@
+title: 'Claude: why it was refused'
+pid: 9f943171-b8d7-4ed4-89e5-65ef6b04277e
+body: |2-
+  The delete mark on 'testing' did it; the one on your fork played no
+  part. Under a mirror in a forks folder, a child that is gone from
+  under the mirror is read as a cut, and a child marked for deletion
+  counts as gone. A cut there is a message to the note that owns the
+  folder: "fork this mirror, and hide this child". That note is mine,
+  so foreign to you, and can record neither.
+contains:
+- 080a49f2-15b5-43d1-90a4-7f4af72537df

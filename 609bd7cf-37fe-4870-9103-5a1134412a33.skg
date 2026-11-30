@@ -1,0 +1,12 @@
+title: this ([[id:9d76dce4-23b6-4b5b-a15c-fa6b012b3559][bug? misfeature? confusing feature?]])
+pid: 609bd7cf-37fe-4870-9103-5a1134412a33
+contains:
+- ce9e6278-3ae0-45e9-9f1b-73f5521dfb99
+forks:
+- 9c14c41a-cf6c-4117-a273-94818421f5ae
+attribution:
+  original: 9c14c41a-cf6c-4117-a273-94818421f5ae
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
