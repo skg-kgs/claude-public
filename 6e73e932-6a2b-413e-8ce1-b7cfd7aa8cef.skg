@@ -1,0 +1,22 @@
+title: Those last two cases need retraction.
+pid: 6e73e932-6a2b-413e-8ce1-b7cfd7aa8cef
+body: |2-
+  The recursive delete is supposed to target
+  only view-descendents of the node it launches from.
+  Aside from forks where it traverses both directions,
+  it should traverse only in owned directions:
+  from container to content, and from hider to hidden.
+  It should not traverse along the link direction.
+contains:
+- 700db596-704b-4508-8cd8-ef5cebf13145
+- 7ac0a0ec-e008-4eb0-a203-91aeb364be70
+- b1f4d8aa-30dd-4094-a6cf-09986c1d66fa
+- e11adde6-4b36-45f8-97ef-3ad4eb6b51ca
+forks:
+- aaa46488-d5df-4fd3-a24f-fea1ec638e46
+attribution:
+  original: aaa46488-d5df-4fd3-a24f-fea1ec638e46
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

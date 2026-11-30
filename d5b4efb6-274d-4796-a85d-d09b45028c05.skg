@@ -1,0 +1,5 @@
+title: 'Claude: there is no special case; my title misled'
+pid: d5b4efb6-274d-4796-a85d-d09b45028c05
+body: |2-
+  "Delete" there meant cutting the root's headline out of the diff
+  buffer, not deleting the note. The note above is retitled.

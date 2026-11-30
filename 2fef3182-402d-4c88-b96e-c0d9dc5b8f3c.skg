@@ -1,0 +1,18 @@
+title: in [[id:e330aac7-ec2b-4cd1-ac0b-fd34952a8865][include forkward in more traversals]]
+pid: 2fef3182-402d-4c88-b96e-c0d9dc5b8f3c
+body: |2-
+  - [[id:aaa46488-d5df-4fd3-a24f-fea1ec638e46][Those two traversal cases need to be undone.]]
+    Once that's done, don't tack on an amendment;
+    rather, fix what you wrote to reflect reality,
+    and classify my response as now stale.
+  - [[id:bad52c39-66a5-4d41-85c5-7d554cb92cfc][How would I be deleting a node not shown in the buffer?]]
+contains:
+- af439f9d-5b44-4fb2-825e-c218cf97e260
+forks:
+- 72cfca23-6d49-4847-836d-0794d3f580af
+attribution:
+  original: 72cfca23-6d49-4847-836d-0794d3f580af
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

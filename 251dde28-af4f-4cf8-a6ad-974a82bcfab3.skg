@@ -1,6 +1,9 @@
 title: when the walk goes through mirrors
 pid: 251dde28-af4f-4cf8-a6ad-974a82bcfab3
 body: |2-
-  Only when a changed note's ordinary containerward climb ends at nothing
-  settled of yours. A note of yours whose fork partners are all yours
-  stays its own root, as before.
+  Whenever a changed note's containerward climb ends at a note of
+  yours with no container that forks something, or at someone else's
+  note. A fork of your own note is treated like a fork of someone
+  else's: it is drawn in the forks folder of what it forks. The climb
+  ends without mirrors only at a note of yours that has a container, or
+  that forks nothing.

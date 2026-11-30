@@ -1,0 +1,19 @@
+title: in [[id:e330aac7-ec2b-4cd1-ac0b-fd34952a8865][include forkward in more traversals]]
+pid: 643f9b80-17a8-4682-a207-18f9f87e0827
+body: |2-
+  I responded granularly.
+  If any of what I wrote requires followup,
+  please append dialog to it granularly, and mail me
+  a single node with links to each branch you started.
+  Execute what you know I would not reverse,
+  even if other things require followup.
+contains:
+- 23e65178-7dfb-442a-962b-9accf69f01c6
+forks:
+- 0ead7c05-07a9-4649-a94d-4db0e51f27bc
+attribution:
+  original: 0ead7c05-07a9-4649-a94d-4db0e51f27bc
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

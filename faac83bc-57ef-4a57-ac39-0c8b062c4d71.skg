@@ -1,0 +1,7 @@
+title: A root that forks nothing wins.
+pid: faac83bc-57ef-4a57-ac39-0c8b062c4d71
+body: |2-
+  Without it a note could be the root for one change and stand under
+  another root for its own. Take n, which forks e, and f, which forks
+  n, none with a container: f's nearest root would be n, and n's would
+  be e. Now both go to e, f through n.

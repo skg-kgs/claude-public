@@ -1,5 +1,6 @@
-title: delete warns only about what the buffer shows
+title: delete counts only where this buffer draws a note
 pid: 1da6ef42-e5c8-4d63-8136-f51ae2b7073f
 body: |2-
-  A note of yours that the graph holds elsewhere, and that the buffer
-  does not show, is deleted without a mention.
+  Every note it marks stands below point. Of those, the question
+  counts the ones this buffer also draws somewhere else. It does not
+  look in the graph for other notes of yours that contain them.

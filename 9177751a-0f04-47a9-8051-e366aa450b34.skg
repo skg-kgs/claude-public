@@ -1,0 +1,14 @@
+title: How would I be deleting a node not shown in the buffer?
+pid: 9177751a-0f04-47a9-8051-e366aa450b34
+body: |2-
+  That sounds like a misfeature, if not a bug.
+contains:
+- 6db55429-df75-41f7-9fc8-da432ad6168a
+forks:
+- bad52c39-66a5-4d41-85c5-7d554cb92cfc
+attribution:
+  original: bad52c39-66a5-4d41-85c5-7d554cb92cfc
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

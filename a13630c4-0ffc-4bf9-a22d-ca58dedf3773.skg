@@ -1,0 +1,15 @@
+title: Do you mean in the diff view?
+pid: a13630c4-0ffc-4bf9-a22d-ca58dedf3773
+body: |2-
+  Because unless I'm crazy that was already true
+  in an ordinary contentward view.
+contains:
+- 2aa72c3b-c4a0-4abe-a88b-a864bdb90391
+forks:
+- feb8f7ec-dc4e-4988-bd06-421490a359cb
+attribution:
+  original: feb8f7ec-dc4e-4988-bd06-421490a359cb
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

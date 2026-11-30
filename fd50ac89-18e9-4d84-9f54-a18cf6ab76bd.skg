@@ -4,6 +4,9 @@ body: |2-
   It is on main and not pushed. The commits are 4f0002c68 to 7478299dc
   (the recursive operations) and 07e4c2788 to 747d0c566 (the roots).
   The whole suite passed at the last landing.
+  On 2026-11-29 and 30 your responses below were acted on: the commits
+  are 018a52737 to 46a1eb7bb, on main, not pushed, the whole suite
+  green. This note and those under it say what is so now.
 contains:
 - c9e9f0d2-a75b-4f60-95da-1bb87e2d8d6a
 - ee9175ed-6ddc-4cea-95e8-5b832f4d0c16

@@ -1,0 +1,6 @@
+title: Of forks that only fork each other, the lowest ID is the root.
+pid: ded2300b-6fa9-4ebf-885a-6b90adbede41
+body: |2-
+  Two notes of yours that fork each other have no root that forks
+  nothing. The one with the lower ID stands as the root, the other in
+  its forks folder.

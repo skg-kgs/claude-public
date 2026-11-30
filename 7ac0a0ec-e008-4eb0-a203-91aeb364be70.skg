@@ -1,0 +1,7 @@
+title: 'Claude: "also shown outside the subtree" was never a walk'
+pid: 7ac0a0ec-e008-4eb0-a203-91aeb364be70
+body: |2-
+  The delete does not go there. Every note it marks stands below
+  point. That case only counts those of them that the buffer also
+  draws somewhere else, since deleting a note removes it there too. I
+  kept the count. Say so if you want it gone as well.

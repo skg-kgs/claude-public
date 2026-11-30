@@ -1,2 +1,6 @@
 title: a recursive delete from x reaches y'
 pid: 345eee98-e879-4abf-9e5a-06b0d759d08f
+body: |2-
+  It goes only from a note to what it contains or hides, and through
+  forks. It enters no containers folder, containerward chain,
+  mentioners folder or hiders folder.

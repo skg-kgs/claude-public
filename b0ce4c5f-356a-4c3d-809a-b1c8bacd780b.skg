@@ -1,0 +1,8 @@
+title: 'Claude: a save does not run the algorithm you describe'
+pid: b0ce4c5f-356a-4c3d-809a-b1c8bacd780b
+body: |2-
+  That algorithm (list the changes, climb to the roots, draw) runs
+  when the diff view opens. A save of the buffer refreshes what the
+  buffer holds; it does not build it again from the roots. So before
+  2026-11-28 a root you cut out stayed out until 'C-c r u' or until you
+  opened the diff view again.

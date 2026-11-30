@@ -1,0 +1,13 @@
+title: Mostly? In what sense not?
+pid: 597eec38-d392-4b5a-8080-79376447ec0b
+contains:
+- bd95892d-e956-462d-8363-abac61e061cc
+- 5ab0441f-89b9-4e8a-9e6f-ba0e0c4273f7
+forks:
+- c5463478-cf3e-435b-82d5-07f0018eaac0
+attribution:
+  original: c5463478-cf3e-435b-82d5-07f0018eaac0
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

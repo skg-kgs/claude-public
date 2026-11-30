@@ -1,0 +1,7 @@
+title: 'Claude: the one rule added then'
+pid: 324c94f1-22e7-4d0d-a2d4-36f4d88e1b41
+body: |2-
+  After any redraw, a changed note left with no editable occurrence
+  makes the buffer extend, as 'C-c r u' does. A cut root coming back
+  is one consequence of that, as a note you write-protected is. No
+  code names either case.

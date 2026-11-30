@@ -1,0 +1,7 @@
+title: 'Claude: done for the containers folder; that part of this is stale'
+pid: 700db596-704b-4508-8cd8-ef5cebf13145
+body: |2-
+  The recursive delete now goes only from a note to what it contains
+  or hides, and through forks. It enters no containers folder,
+  containerward chain, mentioners folder or hiders folder. So it is in
+  Emacs, Neovim and skg-for-ai; my note above says what is so now.

@@ -1,0 +1,25 @@
+title: This sounds bonnkers.
+pid: 40122e97-e0c8-4f3b-92bc-9a688a12fb66
+body: |2-
+  If there's a change left out,
+  wasn't the extant algorithm already sufficient
+  to ensure it is shown again? That algorithm was
+  something like 'list the changes, climb upward to
+  roots, draw a pruned contentward view of those roots'.
+  Something whose root was deleted needs no special case
+  for that algorithm to find it a new home.
+
+  If I have misunderstood please push back.
+contains:
+- d5b4efb6-274d-4796-a85d-d09b45028c05
+- b0ce4c5f-356a-4c3d-809a-b1c8bacd780b
+- 324c94f1-22e7-4d0d-a2d4-36f4d88e1b41
+- ada723ca-af96-4822-93ad-e56f07e95584
+forks:
+- 52aebd16-b515-4b5e-9b78-c094efe16fa9
+attribution:
+  original: 52aebd16-b515-4b5e-9b78-c094efe16fa9
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

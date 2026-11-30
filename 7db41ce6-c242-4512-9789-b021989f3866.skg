@@ -1,2 +1,6 @@
 title: '''C-c r u'' is mostly redundant now'
 pid: 7db41ce6-c242-4512-9789-b021989f3866
+body: |2-
+  A redraw extends by itself whenever a changed note has no editable
+  occurrence. 'C-c r u' still makes editable an unchanged note you
+  write-protected on the way to a change, which a redraw leaves alone.

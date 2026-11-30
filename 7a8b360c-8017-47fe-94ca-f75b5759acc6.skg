@@ -1,0 +1,14 @@
+title: no, let's treat those the same too
+pid: 7a8b360c-8017-47fe-94ca-f75b5759acc6
+contains:
+- c93c348c-e3cf-4c34-b806-b482d45ada80
+- 2775632b-5705-4ecb-afc7-66f72949c3a7
+- 46607e68-82a0-4907-8212-3aceaa27f2f6
+forks:
+- 0288c564-55c0-4b5c-9ffe-ed2d9355d574
+attribution:
+  original: 0288c564-55c0-4b5c-9ffe-ed2d9355d574
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

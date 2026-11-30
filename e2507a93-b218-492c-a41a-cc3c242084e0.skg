@@ -1,6 +1,7 @@
-title: a root you delete comes back
+title: a root you cut from the diff buffer comes back
 pid: e2507a93-b218-492c-a41a-cc3c242084e0
 body: |2-
-  If it holds a change you must commit, the next save draws it again.
-  This follows from the rule that every such note keeps one definitive
-  occurrence.
+  Cutting its headline out of the buffer does not delete the note. If
+  it holds a change you must commit, the next save draws it again. No
+  code names this case: after any redraw, a changed note left with no
+  editable occurrence makes the buffer extend, as 'C-c r u' does.

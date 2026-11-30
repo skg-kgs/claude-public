@@ -1,0 +1,5 @@
+title: 'Claude: the recursive source change never entered those folders'
+pid: b1f4d8aa-30dd-4094-a6cf-09986c1d66fa
+body: |2-
+  'C-c s S' already went only through content and forks, so
+  nothing changed there.

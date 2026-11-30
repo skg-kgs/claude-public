@@ -1,6 +1,6 @@
 title: a mailbox fork gathers its read receipts
 pid: fbb30967-7c40-458f-a2ac-e1f87922b4ce
 body: |2-
-  They stand under one root, with the mailbox's whole content list.
-  On the builder's made-up graph there were 31 roots where there had
-  been 181.
+  In the diff view. They stand under one root, with the mailbox's
+  whole content list. On the builder's made-up graph there were 31
+  roots where there had been 181.
