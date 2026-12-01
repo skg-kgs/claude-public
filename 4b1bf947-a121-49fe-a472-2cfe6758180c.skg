@@ -1,0 +1,16 @@
+title: fix the "Raised the relationship" error message
+pid: 4b1bf947-a121-49fe-a472-2cfe6758180c
+body: |2-
+  to explain, "raised the privacy of the relationship"
+contains:
+- 06097ca2-abd1-45a7-96c8-f62e87de01ff
+- 96fb249e-fa31-460e-858d-bb3ac023fc10
+- 23c297a7-eb8f-4f27-a89a-555ac191ee3d
+forks:
+- 5150a8cd-b5c4-46f1-a914-a12417ab5270
+attribution:
+  original: 5150a8cd-b5c4-46f1-a914-a12417ab5270
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

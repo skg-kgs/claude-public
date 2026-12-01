@@ -1,0 +1,11 @@
+title: '! "Raised the privacy of the relationship": the nodes of my response'
+pid: 21df72aa-717a-4902-ba6f-2c5cc38df1de
+body: |2-
+  Rebuild and restart the server (bdd3e1e3d, on main, not pushed).
+  Read them from [[id:5150a8cd-b5c4-46f1-a914-a12417ab5270][fix the "Raised the relationship" error message]].
+  Added, 5:
+  - [[id:06097ca2-abd1-45a7-96c8-f62e87de01ff][Claude: done; rebuild and restart the server]]
+  - [[id:96fb249e-fa31-460e-858d-bb3ac023fc10][Claude: two additions you may overrule]]
+    - [[id:d8617ed3-dc86-4ed0-b6e9-919fd6892245][It names each note by its title too, after its ID.]]
+    - [[id:afffb125-96c3-4dc5-95b6-655bed6648e1][It says which note moved ...]]
+  - [[id:23c297a7-eb8f-4f27-a89a-555ac191ee3d][Claude: the command docs say it the same way now]]

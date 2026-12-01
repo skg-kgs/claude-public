@@ -1,0 +1,5 @@
+title: 'Claude: the command docs say it the same way now'
+pid: 23c297a7-eb8f-4f27-a89a-555ac191ee3d
+body: |2-
+  Under C-c s s, in both editors' command docs: such a relationship
+  "has its privacy raised: it is recorded in that home instead".
