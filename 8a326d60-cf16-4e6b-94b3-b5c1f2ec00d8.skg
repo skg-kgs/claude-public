@@ -1,0 +1,13 @@
+title: The warning should go. Nothing bad happened.
+pid: 8a326d60-cf16-4e6b-94b3-b5c1f2ec00d8
+contains:
+- 329ede8d-0948-41d0-9be7-959f68df46f6
+- 119369d2-0215-44ff-9156-133d075ab847
+forks:
+- 57925e40-3b1f-477e-b04c-4c9fc2200204
+attribution:
+  original: 57925e40-3b1f-477e-b04c-4c9fc2200204
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

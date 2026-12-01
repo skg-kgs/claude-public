@@ -1,5 +1,5 @@
-title: It is still a warning.
+title: It was still a warning; it is gone.
 pid: ffaca7bf-14d3-4faf-a723-530358697070
 body: |2-
-  It no longer warns of anything lost; it says where your edit went.
-  It could go, or shrink to its first sentence.
+  It warned of nothing lost; it said where your edit went. The forks
+  folder under the original says that now.
