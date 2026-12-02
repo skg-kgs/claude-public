@@ -1,0 +1,5 @@
+title: '[[id:4d38efb4-d523-4fde-85f2-6153f132426f][cool-tech-in-skg]]'
+pid: 5509e663-1f4c-4539-b131-d82deae41326
+body: |2-
+  'Skg is built on cool technologies.': Rust, Tantivy,
+  Emacs Lisp and Lua.

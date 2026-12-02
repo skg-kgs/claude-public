@@ -1,0 +1,5 @@
+title: '[[id:6202c84c-6b73-4233-9349-5a22d300583a][setup]]'
+pid: dbc7d52e-60cd-4d55-a4f9-4e7e05c77a15
+body: |2-
+  'Setting up Skg': from the Docker container to a running
+  client, with a data folder; how to import from org-roam.

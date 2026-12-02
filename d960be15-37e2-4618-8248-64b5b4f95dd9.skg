@@ -1,0 +1,5 @@
+title: '[[id:386905d2-5a43-49ff-ae28-a3b7d305d127][networking-and-scale]]'
+pid: d960be15-37e2-4618-8248-64b5b4f95dd9
+body: |2-
+  Two ways sharing could scale: fetch single notes often,
+  or whole collections seldom.

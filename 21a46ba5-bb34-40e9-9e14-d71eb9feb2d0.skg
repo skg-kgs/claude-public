@@ -1,0 +1,5 @@
+title: '[[id:b26b1f67-29b9-406e-ae7b-143703c567ec][moving-nodes-across-repos]]'
+pid: 21a46ba5-bb34-40e9-9e14-d71eb9feb2d0
+body: |2-
+  'moving nodes across skgrepos': what it means, how,
+  the pitfalls, and what skg does internally.

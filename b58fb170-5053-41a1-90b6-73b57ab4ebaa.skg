@@ -1,0 +1,5 @@
+title: '[[id:57fa0186-c4bc-485c-b543-ce22c0970b2b][usage]]'
+pid: b58fb170-5053-41a1-90b6-73b57ab4ebaa
+body: |2-
+  'Usage: How to run Skg': in the container, or with Rust
+  already installed. Older and shorter than setup.

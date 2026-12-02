@@ -1,0 +1,5 @@
+title: '[[id:b381cc19-4ec1-4784-858c-bfb0c514b14a][troubleshooting/build-artifacts-corrupted-by-power-loss]]'
+pid: 4441779d-5538-40ed-878e-ade035271c31
+body: |2-
+  What a power cut does to the build folder, why the usual
+  checks miss it, and the fix.

@@ -1,0 +1,45 @@
+title: '! docs/, categorized: the nodes of my response'
+pid: bc0e0853-7826-4dea-9c71-2003656e7e00
+body: |2-
+  Read them from your [[id:81352d23-bc65-44d9-bc20-0f48c0469838][Claude, please add a subtree here]]:
+  they stand under my fork of it, in its forks folder.
+  Added, 80: 31 categories and 49 leaves.
+  The categories, 31:
+  - [[id:9b2f3025-a2c9-421e-9c6e-dee9680d27e8][docs/, categorized]]
+    - [[id:f99c7b7d-68ff-41eb-be80-fafc40f7d47f][start here]] (5 leaves)
+    - [[id:d6a65ff1-b076-4932-9ce6-05b09aa8db45][why: the case for skg]]
+      - [[id:8c61c45e-4357-40d6-83ab-7f76f89a0a43][the pitch]] (3 leaves)
+      - [[id:79923bfb-283a-496e-84c6-8600368ea8c2][writing is worth it]] (5 leaves)
+      - [[id:a930ea6f-9aa3-41d4-8c6b-ea20ae7fd6b8][sharing is worth it]] (4 leaves)
+      - [[id:da4d466b-5eaa-4a85-bcb0-a227d59dcece][what the design buys]] (5 leaves)
+      - [[id:c2e2fd60-df28-48d3-8d2b-98b82cb3b704][the field skg joins]] (2 leaves)
+      - [[id:1b8f9fb4-0035-484f-a7f0-65756a48b2d3][doubts answered]] (5 leaves)
+    - [[id:83d6001c-6a29-49c4-b592-6c4dd3e18128][what: the ideas]]
+      - [[id:4d4fcb12-cc39-47f5-be84-0312ce28144b][trees and links]] (4 leaves)
+      - [[id:93fc48cd-7c16-4286-9834-0ba0510cb6ae][the skg data model]] (4 leaves)
+      - [[id:148620e2-28ef-49eb-ba7a-f5074594008b][sharing]] (2 leaves)
+        - [[id:ca64b9e1-bc0c-4f46-a114-df9add129ce2][forks and mirrors]] (3 leaves)
+      - [[id:5fc95cb3-9f02-42d5-8996-ad8c1af8e322][privacy]] (7 leaves)
+      - [[id:56588380-36c7-4a08-996a-db2d755c3184][the words]] (2 leaves)
+    - [[id:b8ac5655-1e89-409f-a659-34303b23fa37][how: using skg]]
+      - [[id:c53b0a0e-c086-438e-a5f9-d51d11e3dbfe][get it running]] (3 leaves)
+      - [[id:bdd53ea0-f78a-44ce-96c5-1a8ba49764d3][commands]] (2 leaves)
+      - [[id:4adf6cef-ad71-4b10-b861-be8c61d8c808][reading a view]] (3 leaves)
+      - [[id:2ff7d49f-d4f7-447e-95f4-b3161a5e1f90][tasks]] (3 leaves)
+      - [[id:5e8f6ba9-9186-4adc-a701-e1b40ed77619][import and export]] (3 leaves)
+      - [[id:a43c45ac-b851-4fd3-9c5b-c0af9e61ff55][the Neovim client]] (2 leaves)
+    - [[id:71ce34dd-857e-491f-908d-e56ab3848b80][under the hood: for work on the code]] (11 leaves)
+      - [[id:ca64b9e1-bc0c-4f46-a114-df9add129ce2][forks and mirrors]] (again)
+      - [[id:a43c45ac-b851-4fd3-9c5b-c0af9e61ff55][the Neovim client]] (again)
+    - [[id:6878de1a-6e47-46a6-af3f-763bd4875985][where each stands]]
+      - [[id:38100b7b-4905-4f8a-bd21-44064f779b0f][superseded]] (2 leaves)
+      - [[id:4317d3b3-bd24-4bad-9784-3c5d43708a0b][exported to docs/orphaned/]] (4 leaves)
+      - [[id:7512faa1-e12a-4051-a0cf-e84d9d8d8eed][by whether README's links lead to it]]
+        - [[id:c6a72e2e-f347-4c38-a8c8-1100f15d79ff][README's links lead to it]] (19 leaves)
+        - [[id:6dfaad4f-fc69-49db-9e61-b592180c27b3][only README-old's links lead to it]] (21 leaves)
+        - [[id:2174b070-e47d-4f73-9ae0-54e3ab064c9b][no document links to it]] (9 leaves)
+  The leaves, 49: one for each document under docs/. A leaf's
+  title is a link to the generating note; each stands under 2
+  to 4 categories, 133 places in all.
+  What the last category shows: README's links lead to 19 of
+  the 49 documents.

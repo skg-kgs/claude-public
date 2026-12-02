@@ -1,0 +1,5 @@
+title: '[[id:c1f70dcb-38a7-4ac2-9c13-f49fdd975bb8][nvim-client-deviations]]'
+pid: 34c99250-5c7f-4d10-aa96-5a6bae5d2a8b
+body: |2-
+  'The Neovim client's deviations from the Emacs client',
+  each with the reason it is necessary.

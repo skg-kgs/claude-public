@@ -1,0 +1,5 @@
+title: '[[id:f6b72e10-5d7e-49e6-b044-a06bfe752329][diffs-are-clearer-in-skg]]'
+pid: f5c7dc36-e584-49d8-b787-9db3a757cd83
+body: |2-
+  'Skg clarifies diffs': with a file per node, swapping two
+  big branches is a two-line diff.

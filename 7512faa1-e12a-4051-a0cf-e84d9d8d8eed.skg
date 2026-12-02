@@ -1,0 +1,8 @@
+title: by whether README's links lead to it
+pid: 7512faa1-e12a-4051-a0cf-e84d9d8d8eed
+body: |2-
+  Following links from docs/README.org, document to document.
+contains:
+- c6a72e2e-f347-4c38-a8c8-1100f15d79ff
+- 6dfaad4f-fc69-49db-9e61-b592180c27b3
+- 2174b070-e47d-4f73-9ae0-54e3ab064c9b

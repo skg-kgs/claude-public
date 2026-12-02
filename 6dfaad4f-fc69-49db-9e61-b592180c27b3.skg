@@ -1,0 +1,27 @@
+title: only README-old's links lead to it
+pid: 6dfaad4f-fc69-49db-9e61-b592180c27b3
+body: |2-
+  21. Nothing links to README-old, so a reader who starts
+  at README meets none of these.
+contains:
+- b58dbbb6-3550-40e7-ac81-3618a3749f10
+- 5509e663-1f4c-4539-b131-d82deae41326
+- 05fb8bef-e605-4bc0-93e7-a136a7a44711
+- 517e27e4-e291-4ecd-87de-488b69ed5e51
+- f5c7dc36-e584-49d8-b787-9db3a757cd83
+- 2bca1403-cd30-4a1b-830c-19263effb8bc
+- c69ba265-563c-4b38-8646-ef6743e33a1a
+- ef2cbf83-edfb-4466-9ebd-38567d1e01b1
+- ad38a492-d85c-439a-ba29-46ff50cfcde9
+- 21a46ba5-bb34-40e9-9e14-d71eb9feb2d0
+- d960be15-37e2-4618-8248-64b5b4f95dd9
+- 312a9b5f-039f-4e5f-97f2-b3777a7a1672
+- c31363e5-bd9e-4217-9381-0445791a0ec6
+- 712dbda7-46a6-424d-8ae4-4fb1ef2f388b
+- 8520e180-8055-40a8-a46b-3346801a79cf
+- 0a039593-30ea-4a27-8e6d-723691d9ca74
+- ed5ac595-fce7-4792-bf93-9d53df7c9234
+- b58fb170-5053-41a1-90b6-73b57ab4ebaa
+- 15e2c622-a829-4d7f-8753-5fff3a9b85d5
+- ef742972-6214-427e-9009-d5523ae5c8fc
+- c5067af4-b6b1-4250-b596-8e0bcec043af

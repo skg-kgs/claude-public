@@ -1,0 +1,5 @@
+title: '[[id:6d6b101e-6d78-4901-9de1-e9c533873992][diff-view]]'
+pid: 91836f28-fbdc-4433-80e7-41cb3c4d5604
+body: |2-
+  'The diff view': every change in the owned skgrepos since
+  their last commits, to review, restore, stage and commit.

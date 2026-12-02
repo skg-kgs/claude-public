@@ -1,0 +1,15 @@
+title: docs/, categorized
+pid: 9b2f3025-a2c9-421e-9c6e-dee9680d27e8
+body: |2-
+  49 documents. Each has one leaf here: a link to the note that
+  generates it, labelled with its file name under docs/, and a
+  line on what it holds. A leaf under several categories is one
+  node. The first five categories ask what a reader wants; the
+  sixth, where each document stands. Drawn 2026-12-02.
+contains:
+- f99c7b7d-68ff-41eb-be80-fafc40f7d47f
+- d6a65ff1-b076-4932-9ce6-05b09aa8db45
+- 83d6001c-6a29-49c4-b592-6c4dd3e18128
+- b8ac5655-1e89-409f-a659-34303b23fa37
+- 71ce34dd-857e-491f-908d-e56ab3848b80
+- 6878de1a-6e47-46a6-af3f-763bd4875985
