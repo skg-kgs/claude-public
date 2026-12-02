@@ -1,0 +1,5 @@
+title: tests/integration/goto-focus tests it in both clients
+pid: 4afa6f24-9fb3-452f-a8e9-ee2c1b86e4f4
+body: |2-
+  Against a real server: each goto, the message at a node's own
+  headline, a container's line, and close-this.

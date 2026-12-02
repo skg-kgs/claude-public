@@ -1,0 +1,10 @@
+title: two kinds of appearance do not count
+pid: c31939f8-53a5-4c99-b039-570603c54ac3
+body: |2-
+  - A line among a node's containers (a member of a "These also
+    contain it." folder, or a container drawn under one). It
+    shows nothing of the node. When they counted, C-c g RET on
+    such a line went nowhere, or to another such line.
+  - A buffer of the diff view, as before; and search results.
+  The first departs from "all buffers in which the node
+  appears". If you want those lines to count, say so.

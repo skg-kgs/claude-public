@@ -1,0 +1,13 @@
+title: '[Claude] built: C-c g RET goes to the most focused occurrence'
+pid: 9bb634cc-f6e4-40ea-a434-13374ed713c5
+body: |2-
+  It is on main, not pushed. To use it: rebuild the server and
+  restart it, then reload Emacs.
+contains:
+- 4a6b0ac4-d0cc-4d52-a369-7e618f8e228d
+- 757fd71f-7998-4559-ae44-9c044e55e626
+- c31939f8-53a5-4c99-b039-570603c54ac3
+- 899bb4bb-ce75-434c-8909-46a7f6e1cddd
+- bd606634-8d7a-447b-a23d-e0ceb597ca2b
+- a7fffcc5-5f75-43c2-83cd-bf4c95f84c38
+- 4afa6f24-9fb3-452f-a8e9-ee2c1b86e4f4

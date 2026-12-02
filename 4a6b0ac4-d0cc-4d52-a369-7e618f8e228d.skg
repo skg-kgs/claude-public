@@ -1,0 +1,14 @@
+title: the keys
+pid: 4a6b0ac4-d0cc-4d52-a369-7e618f8e228d
+body: |2-
+  - C-c g RET, C-c C-o : skg-goto-most-focused
+  - C-c g l : skg-goto-least-focused
+  - C-c g r : skg-goto-as-root
+  - C-c G RET, C-c G r : the same, closing this buffer
+  - C-c g i (a typed ID) goes to the most focused occurrence.
+  - dired: C-c g RET most focused, C-c g r as root; G closes.
+  - Neovim: <localleader>gg, gl, gr, GG, Gr.
+  Each puts point on the headline it goes to, C-c g r on the
+  root. Where no open view has the occurrence a goto wants, a
+  view of the node opens. They are documented at
+  [[id:ed68d134-08d3-43ca-b684-0b52eed9d581][C-c g : going to a node]].

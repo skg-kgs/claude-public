@@ -1,0 +1,7 @@
+title: opening a view of the node at point now takes C-c g r
+pid: 757fd71f-7998-4559-ae44-9c044e55e626
+body: |2-
+  C-c g RET on a node's own headline used to open a view of it.
+  Now, unless another view shows the node nearer a root, it does
+  nothing, and says "Already at its most focused open
+  occurrence. C-c g r opens it as a root."

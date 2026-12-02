@@ -1,0 +1,21 @@
+title: goto should not open duplicate views
+pid: 8c86051f-08e7-4bef-a1a2-4bede82845e9
+body: |2-
+  It should find all buffers in which the node appears,
+  and pick the one where it appears nearest the root,
+  breaking ties however is convenient.
+  Call it goto-most-focused.
+  There could also be goto-least-focused.
+
+  And 'C-c g r' should open a new buffer with that node as one of its roots,
+  if no such buffer exists, and otherwise go to it.
+contains:
+- 9bb634cc-f6e4-40ea-a434-13374ed713c5
+forks:
+- d0815792-91b1-457c-8aad-fb68c55bf7f6
+attribution:
+  original: d0815792-91b1-457c-8aad-fb68c55bf7f6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

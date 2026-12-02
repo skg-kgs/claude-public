@@ -1,0 +1,9 @@
+title: the server chooses, from the views as it last drew them
+pid: bd606634-8d7a-447b-a23d-e0ceb597ca2b
+body: |2-
+  It is in the server so that both clients share it, and so that
+  a node is found under any of its IDs. An unsaved edit can
+  remove the headline the server names; the client then shows
+  the buffer and says the headline is gone. The request and its
+  answer are at
+  [[id:a85ddf73-e425-4928-8089-89272426f931][Single-root content view from ID]].

@@ -1,0 +1,4 @@
+title: six server messages that said C-c g RET now say C-c g r
+pid: a7fffcc5-5f75-43c2-83cd-bf4c95f84c38
+body: |2-
+  Those that meant "open the view of X", in refusals of saves.
