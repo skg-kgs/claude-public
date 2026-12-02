@@ -1,0 +1,21 @@
+title: where a mark applies
+pid: eeb0b350-1303-4859-a96f-2ffa27fd2dca
+body: |2-
+  Yours: [[id:7085e070-e21b-4d5c-9a3a-821eb2a5b6ba][Content should inherit hides from visible* containers.]], [[id:b550767b-946e-4cc6-a506-796ef5dde251][Process markers will forget the origin of the processed content.]], [[id:f7dc59ca-b610-4f40-8d33-514b553450e2][hide from context = has been processed in context]]; and "the context within which it was processed", in [[id:84c70f12-7d43-4816-977d-fd0d5e7896df][use git commits]].
+  The context would be a note of mine, N, and the mark would be
+  written in N's file. Then:
+  - the context costs nothing to write: it is the file;
+  - "a branch, not a node" is how a mark is read, and nothing
+    more is stored for it;
+  - promoting a mark is moving one line to the container's
+    file;
+  - deleting N takes its marks with it.
+  The origin, the mirror that showed H, would not be stored, as
+  you say. I found no experience that needs it: where H stands
+  now is in the graph. And what answers your doubt there ("an
+  edit that leads O's author to want to see H again") is the
+  commit: a changed H returns as "processed an earlier
+  version", whoever shows it.
+  One choice here changes behaviour and not storage: the child.
+contains:
+- 52028e5a-044c-4aec-8101-f5353a8b8054

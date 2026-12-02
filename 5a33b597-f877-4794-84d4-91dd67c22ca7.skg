@@ -1,0 +1,19 @@
+title: what the author learns
+pid: 5a33b597-f877-4794-84d4-91dd67c22ca7
+body: |2-
+  Yours: [[id:0ec807a8-543c-488b-94ce-8e958469f9d1][Hides need processing by the hidden author.]]
+  Two things would be needed.
+  - The reader's marks would have to be readable by the author:
+    graph data, in a skgrepo the reader shares. A reader who
+    wants privacy would record them in a private skgrepo, as
+    with any relationship, and the author would be told
+    nothing.
+  - The author's "I have seen that suggestion" is a mark on a
+    mark. It would be the same record with one more field: "in
+    my F, I processed H as set aside by your N'". So 'by:N''.
+  "Without retention" would be worked out. To see the mark at
+  all, the author has loaded the reader's skgrepo, and that
+  shows whether the reader keeps H.
+  The herald's number would then be: marks by followers of F,
+  on what F contains, not kept, that no 'by' mark of mine
+  answers.

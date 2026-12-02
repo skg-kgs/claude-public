@@ -1,0 +1,19 @@
+title: 'quiet links: not built'
+pid: 759273b5-f616-46df-8762-1a0ecde2f5a8
+body: |2-
+  No. Nothing reads a label in a link: the server's pattern is
+  two brackets, 'id:', the ID and a label, no more
+  ('server/types/links.rs'), and no client or tool knows 'quiet'
+  or 'skgid:'. Labels on relationships are not built either.
+  The idea stands in three notes of yours:
+  - [[id:3943d101-f283-4097-a81b-64845c4fdb47][format extension: labels for relationshps]], the syntax;
+  - [[id:87512577-a309-46d5-b2c2-f4028ae511f8][specify the data structure]]: "Links can be quiet.";
+  - [[id:a5a1cd10-74b1-4692-a4be-4888961d3e0c][herald common back-roots like authors]]: "Will want to be able to quiet some of those backlinks."
+  Two neighbours, not built either: [[id:8fd78133-c774-43ee-9297-d5fe10a5fcc1][Rename hide -> suppress; expand its duties to include backlinks.]] and [[id:8749e14e-1a57-45f8-ae40-165e31adcd93][If a link source is in its target's content, bury it in the target's backlinks]].
+  What it would take: [[id:5e8e7a19-4953-4b3f-ab32-6a3532ea4d1d][backlinks that need no notice]].
+  On the syntax: plain Org would read a link to 'id:X,quiet' as
+  a link to the ID "X,quiet". Your 'skgid:' avoids that, since
+  Org would see a link type it does not know. But two link
+  types would then exist, and about forty source files name the
+  'id:' link form today, across the server, both clients and
+  skg-for-ai.

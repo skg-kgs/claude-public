@@ -1,0 +1,24 @@
+title: '[Claude] following and mail: what would need recording'
+pid: 8aca616e-f10b-4f3a-bfb5-5a89edb31933
+body: |2-
+  Answers [[id:9f73e9e9-e714-436d-9820-016185567603][following and mail]], in one branch, as you asked; each
+  part links to the notes of yours it answers. Nothing here is
+  built, and no code was changed.
+  In short, one record and three labels would carry all of it.
+  - The record: "in the branch of my note N, I processed your H
+    as it stood at commit C", with optional reasons.
+  - The labels: 'dependent' and 'seen:COMMIT' on a follow;
+    'quiet' on a link.
+  What is hidden, what is kept, what changed since, and what
+  awaits the author would all be worked out from those and the
+  graph. The record would live in N's file, not beside the
+  config.
+  The first part derives what is needed, the second writes it
+  out, and the rest are smaller.
+contains:
+- 6bca60f5-5c87-405a-a4a3-b70dde7c1695
+- 3121f804-224a-4aa0-9a3a-eee6628dcafb
+- 284dfceb-9369-4caa-b3d7-88633f898086
+- 759273b5-f616-46df-8762-1a0ecde2f5a8
+- 0575c88e-cf91-4f4c-bd81-43945d8a1905
+- 261c6dd8-d9d0-4de8-b3d5-d3be99e8de9b

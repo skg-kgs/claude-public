@@ -1,0 +1,23 @@
+title: 'mail: a status with no receipt'
+pid: a29dbe4d-dd30-4ce5-82cd-b6a6b87e3b60
+body: |2-
+  Yours: [[id:11310765-654c-4525-b0d4-0f2efc1046ac]['processing status responses' > 'read receipts']], [[id:c5668242-c202-470e-ab4d-151d9ed1e295][How to clean up mail?]], [[id:d261d5e0-df97-4d6a-8c16-6f74379ba4fa][dependent fork ? solves the read receipt proliferation problem]].
+  By the table in [[id:6484784f-0f69-4019-bf97-81c5f10ee2e9][what is new, what I kept, what I set aside]],
+  each mailed item would have a state its sender can see, with
+  no note written:
+  - untouched;
+  - taken: I keep it (I replied under it, or filed it) and have
+    not marked it;
+  - processed and kept;
+  - processed and not kept: "delete this from the mailbox when
+    you like".
+  That is your "tell me once you've read it and are working on
+  it; edit that thing in place once it's done", read off the
+  graph. A note would be written only when there was something
+  to say. With no receipt, no fork is made for one, and there
+  is nothing of that kind to orphan.
+  What would still be left over is a fork made to hold a real
+  reply, once you delete the item. That is the dependent fork:
+  the child.
+contains:
+- c9afb240-44c3-4654-b55c-6c10cc3d5fb8

@@ -1,0 +1,16 @@
+title: backlinks that need no notice
+pid: 5e8e7a19-4953-4b3f-ab32-6a3532ea4d1d
+body: |2-
+  Yours: [[id:3943d101-f283-4097-a81b-64845c4fdb47][format extension: labels for relationshps]]; "Links can be quiet. Hide applies to mentioners, content of mirrors, ..." in [[id:87512577-a309-46d5-b2c2-f4028ae511f8][specify the data structure]]; [[id:8fd78133-c774-43ee-9297-d5fe10a5fcc1][Rename hide -> suppress; expand its duties to include backlinks.]]
+  A backlink could be silenced from either end, and the two
+  ends need different things.
+  - By its writer: 'quiet' in the link. For a link its writer
+    knows to be bookkeeping: a mail item, or the list of nodes
+    I mail you.
+  - By the owner of the target: "in N, I processed its
+    mentioner M". That is the record above, unchanged; that M
+    is a mentioner and not mirrored content is in the graph. So
+    "hide applies to mentioners" would need no new syntax.
+  The nearest thing today is worked out, not declared: the L
+  herald counts "substantive" mentioners apart
+  (docs/heralds.org, "Fractions").

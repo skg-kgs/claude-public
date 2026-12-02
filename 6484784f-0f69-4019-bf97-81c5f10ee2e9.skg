@@ -1,0 +1,25 @@
+title: what is new, what I kept, what I set aside
+pid: 6484784f-0f69-4019-bf97-81c5f10ee2e9
+body: |2-
+  Yours: [[id:c5c6e364-4f3a-4ecb-a43d-260b1c872315]['Have processed' and 'don't need' are separate]], [[id:b058fdb4-57c7-4e45-99aa-e225ef3c6ab0][Integrating a node from a fork should not immediately hide it]], [[id:46c36173-0093-4f38-8ab6-2385520cfc1e][To hide is to have processed without integrating.]]
+  Of the two axes only one would need storing: processed.
+  Integrated is already worked out from the graph, as "what you
+  keep elsewhere" is today (docs/forks.org). So:
+  | processed | kept | a view would show it as       |
+  |-----------+------+-------------------------------|
+  | no        | no   | new                           |
+  | no        | yes  | new, and marked as kept       |
+  | yes       | yes  | processed and integrated      |
+  | yes       | no   | processed without integrating |
+  The last row is today's "hidden". So 'hides' would not be
+  stored: the relation would become 'processed', and a hide
+  would be something a view works out.
+  Two things your notes leave open:
+  - A fresh clone contains all that its original contains.
+    Under this rule it would show every child as new and kept.
+    It would need a starting point: the 'seen' label, in
+    [[id:699b7363-794a-4ecb-b1c1-4643c059d02f][its form]].
+  - "Kept" where: anywhere among my notes (today's rule), or
+    within N's branch ("integrated into that context", your
+    words)? Both can be worked out. They differ in what the
+    author is told. It is [[id:22b53463-f162-4dac-9182-b4af9489a2c9][a question]].

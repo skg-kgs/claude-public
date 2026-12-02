@@ -1,0 +1,9 @@
+title: how long the lists would get
+pid: 594000f7-3505-44ef-84ea-9cf35d856b1a
+body: |2-
+  Every item read would be a line, where today only an item
+  dismissed is one. (My graph holds 53 hides today, in 3
+  notes.) 'seen' bounds it: "all of F is processed" would move
+  F's 'seen' to the present commit and drop every line it
+  covers, but those with a reason, a label or a 'by'. A mailbox
+  read to its end would cost one label.

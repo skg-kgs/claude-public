@@ -1,0 +1,19 @@
+title: exact only if the author committed what I read
+pid: c7f5c998-2a58-47de-826d-f68e6aaa9765
+body: |2-
+  Between two machines a reader pulls commits, so it always
+  holds. Here it does not: I read your worktree. Today
+  'jeff-public' has 476 files changed or new since its last
+  commit, of 2026-11-19, and 141 of the 284 attributions in my
+  graph record 'uncommitted: true'.
+  A mark made over such a file would name a state older than
+  the one read. At your next commit, everything processed
+  meanwhile would show as changed. That errs toward showing
+  again, never toward hiding, but it would be a flood.
+  Three ways out, any one of which would do:
+  - you commit before I read: a commit is what sends;
+  - my server reads foreign skgrepos at their HEAD, not their
+    worktree, which is all a reader on another machine has;
+  - a mark made over a changed file also stores the git hash of
+    that one file. The note itself would then be settled
+    exactly, and only what is under it over-reported.

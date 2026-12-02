@@ -1,0 +1,9 @@
+title: one commit names one skgrepo's state
+pid: b5b9b5c7-1806-4dfc-b17e-1f0fa5a76374
+body: |2-
+  What stands under H may be homed in a third author's skgrepo,
+  and of that part the commit says nothing. Either a mark lists
+  one commit for each foreign skgrepo its branch reached
+  (usually one), or the walk stops at a third author's notes,
+  as it would stop at mine. I would stop the walk: such a note
+  is followed, if at all, by a follow of its own.

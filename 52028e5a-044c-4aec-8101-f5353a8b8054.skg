@@ -1,0 +1,13 @@
+title: a branch by the view, or by the graph
+pid: 52028e5a-044c-4aec-8101-f5353a8b8054
+body: |2-
+  You say view-ancestry. Then whether H counts as processed
+  would depend on the root I opened. Marked in N, H would be
+  new again in a view rooted at N's child M; a count on M's
+  headline would differ between the two views; and "next
+  unprocessed" would stop at things already processed.
+  The other reading: M is in N's branch whenever a chain of my
+  own notes leads containerward from M to N, shown or not. That
+  would cost one containerward walk through my notes for each
+  flock drawn, and would give one answer in every view.
+  I would take the second. The record is the same either way.

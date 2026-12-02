@@ -1,0 +1,25 @@
+title: in the note's file, not beside the config
+pid: a18913be-5704-45e3-b823-8db4674932a4
+body: |2-
+  Yours: [[id:c37f8e12-417b-40d9-af9e-1b3a63420669][not sure about this]].
+  Against a 'skg-processed.org' beside the config:
+  - It would be outside every skgrepo, so the author could
+    never read it, and [[id:0ec807a8-543c-488b-94ce-8e958469f9d1][telling the author]] could not be built on it.
+  - It has no place for the context, which [[id:84c70f12-7d43-4816-977d-fd0d5e7896df][use git commits]]
+    lists as needed.
+  - It would hold marks of every privacy together. In a note's
+    file a mark takes a section's privacy, as any relationship
+    does.
+  For it: the notes' files would stay free of bookkeeping, and
+  my diff view would not list each mark as a change of mine to
+  process. In the note's file that would have to be handled:
+  marks would be a kind of change the diff view counts and
+  commits, and does not ask about.
+  A middle form, one such file inside each owned skgrepo, could
+  be shared and would keep the notes clean. It would need the
+  context on every line, and a sweep for marks whose context
+  was deleted. I would still choose the note's file.
+  These marks would stay a store apart from the diff view's, as
+  you say in [[id:b058fdb4-57c7-4e45-99aa-e225ef3c6ab0][your pitfall]]: those are mine alone and die at a
+  commit; these would last and be shared. The gestures could be
+  the same.

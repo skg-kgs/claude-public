@@ -1,0 +1,36 @@
+title: its form
+pid: 699b7363-794a-4ecb-b1c1-4643c059d02f
+body: |2-
+  #+begin_example
+    title: N
+    contains:
+    - X
+    follows:
+    - F
+    - G dependent
+    - K seen:9f8e7d6c5b4a
+    processed:
+    - H at:9f8e7d6c5b4a
+    - I at:9f8e7d6c5b4a, because:J, read thoroughly
+    - P at:4c2a1b09d8e7, by:Q
+  #+end_example
+  Each letter stands for an ID. Line by line:
+  - F: N follows F.
+  - G: N follows G only to answer it.
+  - K: all that K contained at that commit counts as processed
+    at it. A clone would be born with this, and "all of K is
+    processed" would move it forward.
+  - H: processed in N's branch, as it stood at that commit.
+  - I: the same, with a reason, the note J, and a label.
+  - P: Q, a note that follows N, set P aside, and I have seen
+    that.
+  Each line would be an ID, then a [[id:124c5461-3648-4bcd-81fc-7340373d4071][v-kv list]]. That is your
+  [[id:3943d101-f283-4097-a81b-64845c4fdb47][labels for relationships]], with the labels on the ID's own line,
+  so that one relationship is one line of a diff. A bare ID
+  would stay valid, so 'contains' and today's files would read
+  unchanged; and the line stays YAML while no space follows a
+  colon.
+  Today's 'hides: - H' would read as 'processed: - H' with no
+  commit: processed, state unknown.
+  A mark at any depth would be the same line: H need not be a
+  child of what N follows, only something under it.

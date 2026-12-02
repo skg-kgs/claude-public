@@ -1,0 +1,5 @@
+title: rewritten history loses it
+pid: 1c404130-6d5e-423a-a1c1-4a31820ff732
+body: |2-
+  A commit that can no longer be found would read as
+  "processed, state unknown", and be shown among the changed.

@@ -1,0 +1,18 @@
+title: what 'dependent' would need
+pid: c9afb240-44c3-4654-b55c-6c10cc3d5fb8
+body: |2-
+  - The label, on the follow record, written by the follower.
+  - A way to tell "its followee was deleted" from "its followee
+    cannot be read here" (a skgrepo not loaded, or kept out by
+    a restriction). The second must never collect anything. The
+    server already searches the history of the loaded skgrepos
+    for an ID that vanished ("Investigate unknown node"); a
+    followee found there as deleted is deleted. Nothing more
+    would be stored.
+  - Your exception, to leave what is contained elsewhere too,
+    is in the graph.
+  - Whether collection asks first would be a setting in the
+    config, not part of the record.
+  One cost to know: links to a collected reply would dangle,
+  and my mail to you lists links to reply notes. The collection
+  could name them before it acts.

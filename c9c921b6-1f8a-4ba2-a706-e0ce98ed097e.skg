@@ -1,0 +1,4 @@
+title: marks in the context note's file, or in a file of their own?
+pid: c9c921b6-1f8a-4ba2-a706-e0ce98ed097e
+body: |2-
+  Default: the note's file. The reasons: [[id:a18913be-5704-45e3-b823-8db4674932a4][in the note's file, not beside the config]].

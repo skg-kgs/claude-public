@@ -1,0 +1,16 @@
+title: '''follow'' is taken'
+pid: 284dfceb-9369-4caa-b3d7-88633f898086
+body: |2-
+  Yours: [[id:f66cffaa-c3f9-436a-a367-58d5d3c32fdf][say follow, not fork]].
+  It reads better, mutual following above all. One collision:
+  the format and the docs already say that a fork "follows" its
+  forkee's title or body: the key 'follows: [title, body]',
+  "followed field", "following fork" (docs/forks.org, "A fork
+  that has not changed its text"). That sense would need
+  another word first. 'echoes' would do: "N echoes F's title".
+  The size of it: 'fork' and its forms stand on about 3,900
+  lines of the code and the docs, tests not counted, and every
+  '.skg' file with the key would migrate, the third migration
+  of this relation's key since October. I would do the rename
+  together with the format change above, so that files migrate
+  once.

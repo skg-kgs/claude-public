@@ -1,0 +1,20 @@
+title: whether it changed since I processed it
+pid: ab2cabaf-efac-4e3b-a344-a9bc938b5601
+body: |2-
+  Yours: [[id:d8865e31-b395-44a8-b966-66f9c6ace3c0][view of (followed + followers)]], [[id:84c70f12-7d43-4816-977d-fd0d5e7896df][use git commits]].
+  A mark would have to name the state it saw. A commit of the
+  author's skgrepo does, in twelve characters, and does two
+  things a fingerprint of the note would not:
+  - It covers the recursive content, as you ask, at no extra
+    size. 'git diff C..HEAD' names the notes changed since;
+    each is walked containerward until it meets a marked note
+    or leaves the branch. Changes are few, so that is cheap.
+  - It lets a view show what changed, not only that something
+    did, since the old text can be read back at C. The folder
+    "these, which you processed earlier versions of" could draw
+    each member's changes as the diff view draws mine.
+  It has three limits, one per child.
+contains:
+- c7f5c998-2a58-47de-826d-f68e6aaa9765
+- b5b9b5c7-1806-4dfc-b17e-1f0fa5a76374
+- 1c404130-6d5e-423a-a1c1-4a31820ff732
