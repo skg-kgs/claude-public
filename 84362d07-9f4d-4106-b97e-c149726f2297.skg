@@ -1,0 +1,5 @@
+title: it is the buffer's text, and a save would write it
+pid: 84362d07-9f4d-4106-b97e-c149726f2297
+body: |2-
+  I did not save it. If you saved a view in that state, the notes
+  above the headline have capital titles and bodies in the graph now.

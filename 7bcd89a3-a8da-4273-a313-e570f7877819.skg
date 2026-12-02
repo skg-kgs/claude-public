@@ -1,0 +1,6 @@
+title: 'Claude: the fix'
+pid: 7bcd89a3-a8da-4273-a313-e570f7877819
+body: |2-
+  The heralds, and the link marks, now keep the match data when they
+  react to an edit, as Emacs asks of such functions. A test cycles a
+  child past a keyword with the heralds on; it fails without the fix.

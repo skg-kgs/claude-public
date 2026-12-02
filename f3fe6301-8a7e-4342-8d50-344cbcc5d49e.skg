@@ -1,0 +1,15 @@
+title: '! The TODO-cycling bug, reproduced and fixed: the nodes of my response'
+pid: f3fe6301-8a7e-4342-8d50-344cbcc5d49e
+body: |2-
+  Reload Emacs (377cc3987, on main, not pushed).
+  Read them from [[id:bb515fa0-7fb7-419a-813e-df14ff7a6465][BUG : Cycling todo puts the whole node in allcaps]].
+  Added, 9:
+  - [[id:5c01c5c4-fb4d-41f3-8c81-9218d205b705][Claude: reproduced, and fixed; reload Emacs]]
+    - [[id:bb908a47-0ce5-442d-8679-5a61972c886e][what I saw]]
+    - [[id:84362d07-9f4d-4106-b97e-c149726f2297][it is the buffer's text, and a save would write it]]
+  - [[id:3fba7f69-53ef-498c-a95c-2cf6fe3ef21c][Claude: the cause]]
+    - [[id:e1eee3e8-2728-43f6-b59b-73f7e5990b28][Org replaces the old keyword in a way that copies its case.]]
+    - [[id:39ce672b-f104-4167-906d-5e3f3b97ca00][skg's heralds moved "where the old keyword began" ...]]
+    - [[id:0e65c691-702d-40e7-bbda-68d7a5f78127][From no keyword nothing shows.]]
+  - [[id:7bcd89a3-a8da-4273-a313-e570f7877819][Claude: the fix]]
+  - [[id:905535af-22ec-4e25-abe8-607986cd7360][Claude: Neovim is not affected]]

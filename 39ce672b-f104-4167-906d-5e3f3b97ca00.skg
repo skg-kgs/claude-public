@@ -1,0 +1,5 @@
+title: skg's heralds moved "where the old keyword began" to the buffer's start.
+pid: 39ce672b-f104-4167-906d-5e3f3b97ca00
+body: |2-
+  They redraw at every edit, and matched other text while Org's
+  replacement was still under way, without putting Org's match back.

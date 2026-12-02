@@ -1,0 +1,5 @@
+title: Org replaces the old keyword in a way that copies its case.
+pid: e1eee3e8-2728-43f6-b59b-73f7e5990b28
+body: |2-
+  The old keyword is all capitals, so Emacs then upcases what it took
+  for the replacement: from where the old keyword began to point.

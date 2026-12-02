@@ -1,0 +1,7 @@
+title: what I saw
+pid: bb908a47-0ce5-442d-8679-5a61972c886e
+body: |2-
+  In a view of a note with one child: S-left on the child (it becomes
+  DONE), S-left again (AWAITS). Everything above the child went to
+  capitals: the root's metadata, its title and its body. The child's
+  own line did not.
