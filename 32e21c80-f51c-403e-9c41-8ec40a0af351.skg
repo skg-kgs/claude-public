@@ -1,0 +1,8 @@
+title: never 'git stash', not even with a pathspec
+pid: 32e21c80-f51c-403e-9c41-8ec40a0af351
+body: |2-
+  I ran 'git stash -- FILES' in the worktree on 2026-12-02 to see a
+  test fail without a fix. It worked, and I popped my own entry, but
+  the stash list is shared with Jeff's five entries. To see a test
+  fail without a fix, 'git diff > FILE; git checkout -- PATHS', then
+  'git apply FILE'.
