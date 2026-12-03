@@ -1,4 +1,4 @@
-title: 'Claude: reproduced, and fixed; reload Emacs'
+title: reproduced, and fixed; reload Emacs
 pid: 5c01c5c4-fb4d-41f3-8c81-9218d205b705
 body: |2-
   On main, not pushed: 377cc3987, the whole suite green. The bug needs

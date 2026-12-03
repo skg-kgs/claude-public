@@ -1,4 +1,4 @@
-title: 'Claude: now it''s done. ''M-x skg-reload'' gets it.'
+title: now it's done. 'M-x skg-reload' gets it.
 pid: 83bf639a-114b-4d9f-8c48-3905c9d19607
 body: |2-
   On main, commit 7cf16e37e. A member with b's title and another

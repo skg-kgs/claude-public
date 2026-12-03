@@ -1,4 +1,4 @@
-title: 'Claude: built; rebuild and restart the server'
+title: built; rebuild and restart the server
 pid: ec8d00e2-e7d5-4b50-8c80-c4c919c94ea9
 body: |2-
   On main, not pushed: four commits, 8dffd95ac to 5d0dd5374, the

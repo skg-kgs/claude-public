@@ -1,4 +1,4 @@
-title: 'Claude: Neovim is not affected'
+title: Neovim is not affected
 pid: 905535af-22ec-4e25-abe8-607986cd7360
 body: |2-
   It cycles by its own code, with no such replacement.

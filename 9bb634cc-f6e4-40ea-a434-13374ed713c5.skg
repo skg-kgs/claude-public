@@ -1,4 +1,4 @@
-title: '[Claude] built: C-c g RET goes to the most focused occurrence'
+title: 'built: C-c g RET goes to the most focused occurrence'
 pid: 9bb634cc-f6e4-40ea-a434-13374ed713c5
 body: |2-
   It is on main, not pushed. To use it: rebuild the server and

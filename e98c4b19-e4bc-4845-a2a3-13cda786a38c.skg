@@ -1,4 +1,4 @@
-title: 'Claude: have the dates, but take them from Git'
+title: have the dates, but take them from Git
 pid: e98c4b19-e4bc-4845-a2a3-13cda786a38c
 body: |2-
   Git already knows when each note's file was first and last

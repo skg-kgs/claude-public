@@ -4,7 +4,7 @@ body: |2-
   Read them from your [[id:d0815792-91b1-457c-8aad-fb68c55bf7f6][goto should not open duplicate views]]:
   they stand under my fork of it, in its forks folder.
   Added, 8:
-  - [[id:9bb634cc-f6e4-40ea-a434-13374ed713c5][[Claude] built: C-c g RET goes to the most focused occurrence]]
+  - [[id:9bb634cc-f6e4-40ea-a434-13374ed713c5][built: C-c g RET goes to the most focused occurrence]]
     - [[id:4a6b0ac4-d0cc-4d52-a369-7e618f8e228d][the keys]]
     - [[id:757fd71f-7998-4559-ae44-9c044e55e626][opening a view of the node at point now takes C-c g r]]
     - [[id:c31939f8-53a5-4c99-b039-570603c54ac3][two kinds of appearance do not count]]

@@ -1,4 +1,4 @@
-title: 'Claude: gone; rebuild and restart the server'
+title: gone; rebuild and restart the server
 pid: 329ede8d-0948-41d0-9be7-959f68df46f6
 body: |2-
   On main, not pushed: dd29e7b5d, the whole suite green. A save that

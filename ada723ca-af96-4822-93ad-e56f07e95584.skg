@@ -1,4 +1,4 @@
-title: 'Claude: if you would rather every save rebuilt the buffer from the roots, say so'
+title: if you would rather every save rebuilt the buffer from the roots, say so
 pid: ada723ca-af96-4822-93ad-e56f07e95584
 body: |2-
   That would be your algorithm at every save. It would also undo what

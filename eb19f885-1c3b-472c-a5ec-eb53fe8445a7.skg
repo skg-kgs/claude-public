@@ -1,4 +1,4 @@
-title: 'Claude: reworded on 2026-11-29, removed on 2026-12-01'
+title: reworded on 2026-11-29, removed on 2026-12-01
 pid: eb19f885-1c3b-472c-a5ec-eb53fe8445a7
 body: |2-
   The warning no longer exists (dd29e7b5d, on main, not pushed). For

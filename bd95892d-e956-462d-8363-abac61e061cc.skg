@@ -1,4 +1,4 @@
-title: 'Claude: it still reopens what you write-protected on the way to a change'
+title: it still reopens what you write-protected on the way to a change
 pid: bd95892d-e956-462d-8363-abac61e061cc
 body: |2-
   A redraw extends by itself only when a changed note has no editable

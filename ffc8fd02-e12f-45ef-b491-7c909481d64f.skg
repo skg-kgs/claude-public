@@ -1,4 +1,4 @@
-title: 'Claude: now it''s fixed. ''M-x skg-reload'' gets it.'
+title: now it's fixed. 'M-x skg-reload' gets it.
 pid: ffc8fd02-e12f-45ef-b491-7c909481d64f
 body: |2-
   On main, commit d46ee5d77; the test fails on the old code with

@@ -1,0 +1,12 @@
+title: A title names no author.
+pid: d39b7c2d-674f-4318-83a1-7eff635a7d10
+body: |2-
+  Jeff, 2026-12-03: "Those [claude] prefixes were needed in org but
+  they're not in skg, because I can see the homeskgrepo."
+  So no title here begins "[Claude]" or "Claude:". The herald of a
+  note's home skgrepo says whose it is, and a fork's says whose it
+  was. In an Org file of the repository the marker stays, since
+  nothing else there says who speaks
+  ('coding-advice/org-discussions.org').
+  That day the prefix came off the 89 titles of mine that had it,
+  and off the link labels that quoted them.

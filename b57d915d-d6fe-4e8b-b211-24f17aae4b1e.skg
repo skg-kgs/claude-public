@@ -1,4 +1,4 @@
-title: 'Claude: now it''s done. Reload Emacs to get it.'
+title: now it's done. Reload Emacs to get it.
 pid: b57d915d-d6fe-4e8b-b211-24f17aae4b1e
 body: |2-
   On main, 7 commits ending b9091ecff; the whole suite passes. Only

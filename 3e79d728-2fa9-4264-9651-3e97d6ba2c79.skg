@@ -5,10 +5,10 @@ body: |2-
   Read them from [[id:57141f34-06d3-4539-a88f-cb33578afbcd][This fork-induced error message is now a lie.]],
   under your [[id:57925e40-3b1f-477e-b04c-4c9fc2200204][The warning should go. Nothing bad happened.]]
   Added, 2:
-  - [[id:329ede8d-0948-41d0-9be7-959f68df46f6][Claude: gone; rebuild and restart the server]]
-  - [[id:119369d2-0215-44ff-9156-133d075ab847][Claude: the forks folder is still drawn there]]
+  - [[id:329ede8d-0948-41d0-9be7-959f68df46f6][gone; rebuild and restart the server]]
+  - [[id:119369d2-0215-44ff-9156-133d075ab847][the forks folder is still drawn there]]
   Older notes of mine there, changed in place to say what is so, 4:
-  - [[id:eb19f885-1c3b-472c-a5ec-eb53fe8445a7][Claude: reworded on 2026-11-29, removed on 2026-12-01]]
-  - [[id:4d4cf717-2bfa-47f0-a49c-736275d1db3f][Claude: also changed then, and gone now too]]
+  - [[id:eb19f885-1c3b-472c-a5ec-eb53fe8445a7][reworded on 2026-11-29, removed on 2026-12-01]]
+  - [[id:4d4cf717-2bfa-47f0-a49c-736275d1db3f][also changed then, and gone now too]]
   - [[id:8fcf0517-089e-4de1-89a0-1754f1b7e2b8][After C-c m f it said ...]]
   - [[id:ffaca7bf-14d3-4faf-a723-530358697070][It was still a warning; it is gone.]]

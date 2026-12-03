@@ -1,4 +1,4 @@
-title: 'Claude: done for the containers folder; that part of this is stale'
+title: done for the containers folder; that part of this is stale
 pid: 700db596-704b-4508-8cd8-ef5cebf13145
 body: |2-
   The recursive delete now goes only from a note to what it contains
