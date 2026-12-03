@@ -1,0 +1,9 @@
+title: pruning
+pid: a51f3664-d5b6-4262-81db-80cc15dcc8fd
+body: |2-
+  Yours: [[id:3ad00415-86c4-40ee-af27-c90cf7fe0038][would probably help : pruning and editability]], and in it [[id:61a94477-375c-404b-93b3-0a8a6c05cb58][Forks should be pruned by default.]]
+  It would help, and it asks one thing of this design. A pruned
+  flock draws no member, so it must still say "3 new, 1
+  changed, 2 await you". Each is a count the server could make
+  with nothing drawn: from the marks, the graph, and "the
+  newest time under me".

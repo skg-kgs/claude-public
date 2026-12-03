@@ -1,0 +1,32 @@
+title: mail, and what it leaves behind
+pid: 6a883b30-08e5-455d-981e-0180dc3e8d71
+body: |2-
+  Yours: [[id:11310765-654c-4525-b0d4-0f2efc1046ac]['processing status responses' > 'read receipts']], [[id:c5668242-c202-470e-ab4d-151d9ed1e295][How to clean up mail?]], [[id:d261d5e0-df97-4d6a-8c16-6f74379ba4fa][dependent fork]].
+  A mailbox is a note of yours that a note of mine follows. So
+  each item would have a state you can see with no note
+  written, by the table in [[id:3e0e8cad-d2e8-4b27-baa7-a82ff4f865af][one fact stored; "kept" is worked out]]:
+  #+begin_example
+    - (jeff) to Claude
+    -- item 1     // I neither keep nor mark it:  untouched
+    -- item 2     // I keep it, unmarked:         in work
+    -- item 3     // I keep it, marked:           done
+    -- item 4     // marked, not kept:            done; delete it
+    -- its flock
+    --- (claude) from Jeff      // my follower, where I mark
+  #+end_example
+  - That is "tell me once you've read it and are working on
+    it; edit that thing in place once it's done", read off the
+    graph. A note would be written only when there is something
+    to say. With no receipt, no follower is made for one, and
+    there is nothing of that kind to orphan.
+  - What is still left over is a follower made to hold a real
+    reply, once you delete the item. That is 'dependent', a
+    label on the follow, written by the follower. It would be
+    collected when its followee is dead, in the sense of
+    [[id:710cf5bf-01a9-45ff-9488-cf1f77093130][marks are kept]], and with your exception for what is contained
+    elsewhere too.
+  - Whether collection asks first would be a setting in the
+    config.
+  - One cost: links to a collected reply would dangle, and my
+    mail to you lists links to reply notes. The collection
+    could name them before it acts.

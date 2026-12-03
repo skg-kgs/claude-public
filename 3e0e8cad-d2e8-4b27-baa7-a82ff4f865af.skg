@@ -1,0 +1,30 @@
+title: one fact stored; "kept" is worked out
+pid: 3e0e8cad-d2e8-4b27-baa7-a82ff4f865af
+body: |2-
+  Yours: [[id:c5c6e364-4f3a-4ecb-a43d-260b1c872315]['Have processed' and 'don't need' are separate]], [[id:46c36173-0093-4f38-8ab6-2385520cfc1e][To hide is to have processed without integrating.]], [[id:9948cc03-7c8e-48dd-89bf-75cf72ef1c25][yes, anywhere]].
+  Of your two axes only "processed" would be stored. Whether a
+  thing is kept is already in the graph:
+  | processed | kept | a view would show it as                |
+  |-----------+------+----------------------------------------|
+  | no        | no   | new                                    |
+  | no        | yes  | new, and marked as kept                |
+  | yes       | yes  | processed                              |
+  | yes       | no   | processed, "without integration"       |
+  Kept anywhere, as in your picture:
+  #+begin_example
+    - (claude) N
+    -- its flock
+    --- (jeff) F
+    ---- H          // I mark this processed, from N
+    - (claude) Z
+    -- H            // so H is kept, though nowhere under N
+  #+end_example
+  What follows from it:
+  - Keeping H and marking H would be two acts, as you ask in
+    [[id:b058fdb4-57c7-4e45-99aa-e225ef3c6ab0][Integrating a node from a fork should not immediately hide it]].
+  - Moving a kept thing into "and these without integration"
+    could only be refused, as you say: the folder a thing
+    stands in is a fact.
+  - 'hides' would no longer be stored. Today's 'hides: - H'
+    would become a mark of H with no time, which never reads as
+    changed until it is marked again.

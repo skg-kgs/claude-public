@@ -1,0 +1,17 @@
+title: names
+pid: a8d3875c-1988-4176-a694-24488a6cf057
+body: |2-
+  Yours: [[id:f66cffaa-c3f9-436a-a367-58d5d3c32fdf][say follow, not fork]], [[id:4061ed7f-9e02-48b2-8016-1e284c9b2794][actually, let's use a longer phrase: "echoes its text"]].
+  | today                         | would be                    |
+  |-------------------------------+-----------------------------|
+  | N forks F                     | N follows F                 |
+  | the forks folder              | its flock                   |
+  | N follows F's title, or body  | N echoes F's title, or body |
+  | N hides H                     | N marks H processed         |
+  - The third row is what frees the word. The key in a file
+    today, 'follows: [title, body]', would become 'echoes'.
+  - The size of it: 'fork' and its forms stand on about 3,900
+    lines of the code and the docs, tests not counted, and
+    every file with these keys would migrate. I would do the
+    rename together with the 'processed' field, so that files
+    migrate once.

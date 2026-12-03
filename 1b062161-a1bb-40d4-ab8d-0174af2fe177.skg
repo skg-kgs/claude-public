@@ -1,0 +1,30 @@
+title: counting it without walking
+pid: 1b062161-a1bb-40d4-ab8d-0174af2fe177
+body: |2-
+  Yours: [[id:c8fce6b3-f6da-4f4b-8833-ebacd1773e24][please amend the recursive part to use a picture]], and the fear in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]: "A recursive traversal will be needed, and might be expensive".
+  To say at H "something under here is newer than your mark",
+  nothing under H need be walked, if every note carries "the
+  newest time under me". The server would keep that number up
+  as files change:
+  #+begin_example
+    before                      you save B2 at 12:30
+    - F     newest 11:00        - F     newest 12:30   ^
+    -- H    newest 11:00        -- H    newest 12:30   ^ pushed
+    --- A   newest 10:00        --- A   newest 10:00
+    --- B   newest 10:30        --- B   newest 12:30   ^
+    ---- B1 newest 09:00        ---- B1 newest 09:00
+                                ---- B2 newest 12:30   < the change
+  #+end_example
+  - The server already reloads a file when it changes on disk
+    ('server/repo_watch/'). The push would start there and go
+    containerward, a step per container, stopping where the
+    number does not rise.
+  - At H the test is one lookup: unchanged if "newest under H"
+    is no later than the mark's time.
+  - A pruned flock could count its changed members the same
+    way, with nothing drawn.
+  - One wart. A note of mine that your H contains would push
+    my own edit up to H, and H would tell me my own news. The
+    judgement node by node would still be right; only the
+    summary at H errs, and toward showing. I would accept that
+    at first.

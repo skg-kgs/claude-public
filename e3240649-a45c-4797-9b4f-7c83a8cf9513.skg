@@ -1,0 +1,21 @@
+title: backlinks and quiet links
+pid: e3240649-a45c-4797-9b4f-7c83a8cf9513
+body: |2-
+  Yours: [[id:3943d101-f283-4097-a81b-64845c4fdb47][format extension: labels for relationshps]], [[id:87512577-a309-46d5-b2c2-f4028ae511f8][specify the data structure]] ("Links can be quiet."), [[id:a5a1cd10-74b1-4692-a4be-4888961d3e0c][herald common back-roots like authors]].
+  Quiet links are not built, nor is any label on a relationship
+  or a link. A backlink could be silenced from either end:
+  #+begin_example
+    - (jeff) T
+    -- its mentioners
+    --- (claude) M1    // my link in M1 says 'quiet'
+    --- (claude) M2    // you marked M2 processed, from T
+  #+end_example
+  - M1, by its writer: for a link I know to be bookkeeping,
+    like the list of nodes I mail you.
+  - M2, by the target's owner: the same mark as everywhere
+    above. That M2 is a mentioner and not content is in the
+    graph, so it would need no new syntax.
+  - On the syntax of 'quiet': plain Org would read a link to
+    'id:X,quiet' as a link to the ID "X,quiet". Your 'skgid:'
+    avoids that, but two link types would then exist, and about
+    forty source files name the 'id:' form today.

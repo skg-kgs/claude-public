@@ -1,0 +1,43 @@
+title: which marks apply
+pid: 3b1c722c-500b-4fea-988a-5d213dbaf040
+body: |2-
+  Yours: [[id:134561f8-7498-452c-8632-34b6797d4ffd][Multicontainment complicates processed marks.]], [[id:7085e070-e21b-4d5c-9a3a-821eb2a5b6ba][Content should inherit hides from visible* containers.]], [[id:f7dc59ca-b610-4f40-8d33-514b553450e2][hide from context = has been processed in context]], [[id:120bf6bf-9bde-458c-bc6f-7d42ec2c3d7e][agreed]] (only my own containers count).
+  #+begin_example
+    in the graph, above the view's root:
+    - (claude) U        // not asked: the chain stopped at X
+    - (claude) U2       // not asked
+    -- (claude) X       // 3. asked: N's one container.
+                        //    X has two, so the chain ends here.
+    --- (claude) N
+
+    the view:
+    - (claude) N        // 2. asked: above H in the view
+    -- its flock
+    --- (jeff) F
+    ---- its flock
+    ----- (claude) Z    // 1. asked: above H in the view
+    ------ its flock
+    ------- (jeff) G
+    -------- H          // is H processed here?
+  #+end_example
+  H is processed here if a mark that covers it stands in the
+  file of Z, of N or of X.
+  - Up the view, every note of mine above H is asked, through
+    flocks and contents alike, and even through a note with
+    several containers: the view has chosen its path.
+  - Past the root the graph is followed only while there is no
+    choice: from a note to its container while it has exactly
+    one among my notes. A container of yours does not count;
+    otherwise you could switch my marks off by containing my
+    note.
+  - A mark would first be written in the file of the nearest
+    note of mine above H: Z here. Whether it should be yours
+    (G) is [[id:99f68910-e373-4b8d-bf57-ad08bb44cc2e][a question]].
+  - To widen a mark is to move it up: its line and the text
+    under it, cut from Z's file and pasted into N's or X's.
+    That is the promotion you ask for in [[id:f7dc59ca-b610-4f40-8d33-514b553450e2][hide from context = has been processed in context]].
+  - With no note of mine above H (I mark a child in a plain
+    view of your note), the gesture would make an empty
+    follower of your note and write the mark there.
+contains:
+- 0bce46f5-e82d-47ac-ba1e-25a59e3fb8f6

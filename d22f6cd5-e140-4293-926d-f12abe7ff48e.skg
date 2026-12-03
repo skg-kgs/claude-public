@@ -1,30 +1,37 @@
-title: '! following and mail, rewritten: the nodes of my response'
+title: '! following and mail, third version: the nodes of my response'
 pid: d22f6cd5-e140-4293-926d-f12abe7ff48e
 body: |2-
-  Rewritten on 2026-12-03 after your new notes and your five
-  replies; it replaces what I mailed on 2026-12-02. Read it from
-  its root, the first link below, which stands under my
-  [[id:f18b266c-d2b9-46ba-9a55-4725605accff][shareable knowledge gardens (skg)]]. Nothing is written under
-  your [[id:9f73e9e9-e714-436d-9820-016185567603][following and mail]].
-  Three questions end it; each has a default.
-  The nodes, 19: the root, 17 new, and a last one that holds the
-  first version, superseded.
+  Written on 2026-12-03 in answer to your [[id:b1983851-a265-437a-90f5-01adb8d24101][re. following and mail]]. It
+  replaces both earlier versions and can be read with neither.
+  Read it from its root, the first link below, which stands
+  under my [[id:f18b266c-d2b9-46ba-9a55-4725605accff][shareable knowledge gardens (skg)]]. Nothing is written
+  under your [[id:9f73e9e9-e714-436d-9820-016185567603][following and mail]].
+  It answers the eleven replies you listed and a twelfth,
+  [[id:9948cc03-7c8e-48dd-89bf-75cf72ef1c25][yes, anywhere]]. Nearly every node leads with a picture.
+  Two questions end it; each has a default.
+  The nodes, 24: the root, 22 new, and a last one that holds
+  the two earlier versions.
   - [[id:8aca616e-f10b-4f3a-bfb5-5a89edb31933][following and mail: what would need recording]]
-    - [[id:7da2f01f-71f4-47b6-88e3-91b272749e1b][what your replies settled]]
-    - [[id:6de31c3b-3cc2-4228-b703-b51b8a7026cb][the mark]]
-      - [[id:eb01916c-7b5c-4bd6-8953-a950de6fabc0][its form]]
-      - [[id:e58d77ff-2390-4a61-8ea8-8484b08d0c53][one fact stored; "kept" is worked out]]
-    - [[id:fa5b2e0b-3ac9-4780-842a-8a87aad4452a][a time, not a commit]]
-      - [[id:da41afc8-a196-4b57-a242-968b164c1e42][the recursive part can be cheap]]
-      - [[id:978bb3a1-2fe0-4a68-a9d0-d295039bb04b][it says that something changed, not what]]
-      - [[id:d76c6a1d-fb22-411e-8c4f-7bd3f50b60c4][a mark belongs to the machine that made it]]
-    - [[id:58cbdb83-cff7-4b2a-a628-72b574221911][which marks apply]]
-    - [[id:591dd2c4-f490-4737-872d-72fa776fd286][reasons would cost nothing unless written]]
-    - [[id:4bd48cd4-4ae4-4df7-9180-cd2a6bab8ce3][what the author learns]]
-    - [[id:4c78ce25-e20b-4e43-bcdd-dc4e553e29b2][pruning asks only that every state can be counted]]
-    - [[id:404cf6ca-eaee-42e3-98f4-87475127d459][unchanged from the first version]]
-    - [[id:e08119f1-07e1-45e3-bfd0-d4bb1cc33332][questions]]
-      - [[id:ddc0190e-7bcf-42eb-b34b-42e78e584847][is the default context my follower, or your note?]]
-      - [[id:e281b233-cca2-4b59-8310-f5e7b094306b][does "kept" mean kept anywhere, or kept in the context?]]
-      - [[id:b5268a4b-86c4-4db4-849e-05ed0664ffae][past the root, do only my own containers count?]]
-    - [[id:61e559c0-5429-47dc-a272-1f8a4d94d2ac][the first version, superseded]]
+    - [[id:ce9b5c92-5ba0-4ada-822a-42c77d329019][what is settled]]
+    - [[id:a8e39b2d-815d-4f04-87f4-4f564f1d3f19][the mark]]
+      - [[id:1e520631-ad3b-4452-8fa8-56ca15a7ad7b][in the file]]
+      - [[id:e8347ee3-fe19-42b3-92b7-a63c6022d4b6][the text under a mark]]
+      - [[id:3e0e8cad-d2e8-4b27-baa7-a82ff4f865af][one fact stored; "kept" is worked out]]
+    - [[id:28e2b204-1086-419c-9d35-0836e2d4cd3f][a branch, or a node alone]]
+    - [[id:be533e07-7ff7-4216-a8e9-302abb4c1130][a time, not a commit]]
+      - [[id:1b062161-a1bb-40d4-ab8d-0174af2fe177][counting it without walking]]
+      - [[id:290eb350-d98f-40b2-ba1e-1dda9fd876be][what a time cannot do]]
+    - [[id:3b1c722c-500b-4fea-988a-5d213dbaf040][which marks apply]]
+      - [[id:0bce46f5-e82d-47ac-ba1e-25a59e3fb8f6][the newest mark that applies wins]]
+    - [[id:710cf5bf-01a9-45ff-9488-cf1f77093130][marks are kept]]
+    - [[id:9a47c495-9195-4a44-9d27-094d3603a5ea][a follower starts empty]]
+    - [[id:a1b9a45b-b32d-4f75-b83d-2da917dd9008][what the author learns]]
+    - [[id:6a883b30-08e5-455d-981e-0180dc3e8d71][mail, and what it leaves behind]]
+    - [[id:e3240649-a45c-4797-9b4f-7c83a8cf9513][backlinks and quiet links]]
+    - [[id:a8d3875c-1988-4176-a694-24488a6cf057][names]]
+    - [[id:a51f3664-d5b6-4262-81db-80cc15dcc8fd][pruning]]
+    - [[id:fbabed77-0560-4aef-baa8-b59da1ae0538][your three "not done" lines]]
+    - [[id:ab017650-d1ed-454d-8bcf-fff65f5c6c37][questions]]
+      - [[id:99f68910-e373-4b8d-bf57-ad08bb44cc2e][is a mark made from my note, or from yours?]]
+      - [[id:e010c2b6-a321-4b5c-acdd-d04fa264d481][does a folded branch count as seen?]]
+    - [[id:0dbb3f65-efcf-408e-a4b3-a7f186736080][earlier versions, superseded]]

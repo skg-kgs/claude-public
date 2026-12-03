@@ -1,0 +1,15 @@
+title: A picture comes before the paragraph it would replace.
+pid: 02bb97e7-536c-4fc4-bce0-8bfc9986fcdb
+body: |2-
+  Jeff, 2026-12-03, in [[id:a23e863a-2ec2-4c1b-9c6e-052b0b72e5ad][a picture often dominates a long text passage]]: an outline
+  of who contains or follows what "is much easier to grok than
+  the equivalent verbal description". He had redrawn one of my
+  questions as six lines, and asked for a picture in two other
+  notes the same day.
+  So where a note says which notes contain, follow or mark
+  which, I draw it first: an outline in an example block, one
+  dash per level, the owner in parentheses before each note,
+  and a '//' comment where a line needs a word. Prose then says
+  only what the picture cannot.
+  Its limit: a picture shows one case. A rule that holds beyond
+  the case drawn still needs its sentence.

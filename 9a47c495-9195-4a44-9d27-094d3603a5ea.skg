@@ -1,0 +1,24 @@
+title: a follower starts empty
+pid: 9a47c495-9195-4a44-9d27-094d3603a5ea
+body: |2-
+  Yours: [[id:549c283b-e12a-4be3-8a2d-3dcd1939bb55][I don't want the 'copy all initial content' gesture any more.]]
+  #+begin_example
+    - (claude) N        // new: follows F, contains nothing
+    -- its flock
+    --- (jeff) F
+    ---- H              // new
+    ---- I              // new
+  #+end_example
+  - That is what 'C-c m e' (skg-fork-empty) makes today. As I
+    read you, the other two ways to make a follower would make
+    the same: 'C-c m f' (skg-fork-node), and the edit of
+    someone else's note. After such an edit my follower would
+    hold my edit and nothing else of yours. Say so if you meant
+    'C-c m f' only.
+  - I withdraw what my last version built on the copy: marks
+    written by the gesture, and the 'seen' label before that.
+  - Followers that exist today hold copies. Each copied child
+    would show as "new, and marked as kept" until I mark it. I
+    would write no marks for them at the migration: that would
+    be the same assumption you reject. A gesture "mark all in
+    this folder" would do it where I choose.

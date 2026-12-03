@@ -1,0 +1,25 @@
+title: a time, not a commit
+pid: be533e07-7ff7-4216-a8e9-302abb4c1130
+body: |2-
+  Yours: the end of [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]], and [[id:825ae8c3-7c2d-4708-80bb-119fec5e6963][What if we record the file's last-modified time?]]
+  The time in a mark: the newest last-modified time among the
+  files it covers, as the view I marked from saw them. Not the
+  moment of marking, since a file can change between the
+  drawing and the mark. Not my clock at all.
+  Each node under a marked H would then be judged by itself:
+  #+begin_example
+    in N's file:   * H 12:00
+
+    - (jeff) F                last modified
+    -- H                      11:00   // processed
+    --- A                     10:00   // processed
+    --- B                     12:30   // changed: its text or list
+    ---- B1                   09:00   // processed
+    ---- B2                   12:30   // newer than the mark
+  #+end_example
+  So a view could show where under H the change is, and not
+  only that there is one. It needs no git and nothing from you,
+  and it covers uncommitted work and a third author's notes.
+contains:
+- 1b062161-a1bb-40d4-ab8d-0174af2fe177
+- 290eb350-d98f-40b2-ba1e-1dda9fd876be

@@ -1,0 +1,31 @@
+title: the text under a mark
+pid: e8347ee3-fe19-42b3-92b7-a63c6022d4b6
+body: |2-
+  Yours: [[id:feadf180-b9ea-42a8-9be9-eefa2864255d]["skg would keep it and read none of it": Why not?]]
+  I wrote that badly. skg would show the text wherever it shows
+  the mark, and you would edit it there. What it would not do
+  is treat the text as notes.
+  #+begin_example
+    - (claude) N
+    -- its flock
+    --- (jeff) F
+    ---- N marks these processed
+    ----- and these without integration
+    ------ I
+    ------- it duplicates my J      // text, from N's file
+    -------- and J is the newer     // text, from N's file
+    ------- (I's own contents, folded)
+  #+end_example
+  - The two lines under I would be headlines with no ID. A
+    herald would mark them as text, so that a save can tell
+    them from I's contents.
+  - Edited there and saved, they would be written back to N's
+    file, under I's mark.
+  - A link in them could be followed. I would have it make no
+    backlink at its target: a reason for setting I aside should
+    not announce itself on the note it mentions. If you want
+    the backlink, it is not hard.
+  - A mark with no text costs one line. For a thing I kept,
+    where I put it says why, as you say in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]. Only a
+    thing set aside ever wants words, and then they are typed
+    under it and nothing else is built for them.

@@ -1,0 +1,37 @@
+title: is a mark made from my note, or from yours?
+pid: 99f68910-e373-4b8d-bf57-ad08bb44cc2e
+body: |2-
+  Yours: [[id:33e9db6d-2af2-47ae-8d6e-998809e8111e][please amend that to include a picture]]
+  You wrote, in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]: "By default, marking the data processed
+  should record such a rel, where the fork is the context". If
+  "the fork" is your note F, the default differs from mine in
+  two cases.
+  One of yours in two flocks of mine:
+  #+begin_example
+    - (claude) N
+    -- its flock
+    --- (jeff) F
+    ---- H       // I mark H here
+    - (claude) N2
+    -- its flock
+    --- (jeff) F
+    ---- H       // from F: processed here too
+                 // from N: still new here
+  #+end_example
+  Two of yours in one flock of mine:
+  #+begin_example
+    - (claude) N
+    -- its flock
+    --- (jeff) F
+    ---- H       // I mark H here
+    --- (jeff) G
+    ---- H       // from F: still new here
+                 // from N: processed here too
+  #+end_example
+  "From F" would also need a field in the mark naming F, and a
+  mark in N's file would then act outside N's branch.
+  Default: from N, my note. Your later picture in [[id:99e6e8bb-9737-473a-8a0d-6c21776c36d4][Over-aggressive garbage collection seems dangerous.]] reads
+  that way too: "I might mark h processed from my z". If you
+  would want to know afterwards which of yours showed me H,
+  that could be recorded as a fact ('via:F') that changes
+  nothing about where the mark applies.

@@ -1,0 +1,20 @@
+title: what is settled
+pid: ce9b5c92-5ba0-4ada-822a-42c77d329019
+body: |2-
+  Each line is a point we agree on, with your word for it.
+  - Marks would go in the file of the note they are made from:
+    [[id:c13c93bc-733b-4c84-98ed-4454705a8674][agreed]].
+  - As Org text in that file: [[id:96e6a4b6-6ca7-4266-a9d1-523fb848c020][Would folders saved like org text be simpler?]]
+  - With a time, not a commit: [[id:825ae8c3-7c2d-4708-80bb-119fec5e6963][What if we record the file's last-modified time?]]
+  - A mark would apply along the view, then up through single
+    containers: [[id:134561f8-7498-452c-8632-34b6797d4ffd][Multicontainment complicates processed marks.]] Only my own containers would
+    count there: [[id:120bf6bf-9bde-458c-bc6f-7d42ec2c3d7e][agreed]].
+  - "Kept" would mean kept anywhere among my notes: [[id:9948cc03-7c8e-48dd-89bf-75cf72ef1c25][yes, anywhere]].
+    This reply was not in your list of eleven; I found no
+    other.
+  - A follower that takes its text from its followee "echoes
+    its text": [[id:4061ed7f-9e02-48b2-8016-1e284c9b2794][actually, let's use a longer phrase: "echoes its text"]].
+  - A new follower would copy nothing: [[id:549c283b-e12a-4be3-8a2d-3dcd1939bb55][I don't want the 'copy all initial content' gesture any more.]]
+  - A mark would outlive the thing's disappearance from where
+    I saw it: [[id:99e6e8bb-9737-473a-8a0d-6c21776c36d4][Over-aggressive garbage collection seems dangerous.]] A dead ID's mark would not: [[id:ef3fd123-f8c4-49ae-8b4e-2602ea835076][But* dead IDs could be safely removed from processed lists.]]
+  - Pictures first: [[id:a23e863a-2ec2-4c1b-9c6e-052b0b72e5ad][a picture often dominates a long text passage]].

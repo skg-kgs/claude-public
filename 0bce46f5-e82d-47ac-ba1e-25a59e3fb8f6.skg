@@ -1,0 +1,25 @@
+title: the newest mark that applies wins
+pid: 0bce46f5-e82d-47ac-ba1e-25a59e3fb8f6
+body: |2-
+  Yours: [[id:1297e0c0-83e4-4e0f-84f5-b7800b300e40][to compute the modification time]]
+  #+begin_example
+    - (claude) N       * H 12:00     // in N's file
+    -- (claude) C      * H 11:00     // in C's file. N is C's
+                                     // one container.
+  #+end_example
+  Your rule is right. Read from C, H is judged by 12:00: N's
+  mark applies wherever C's does, and it is the newer. So C's
+  mark says nothing more, and could be dropped.
+  - The condition you give is the one needed: an unbroken chain
+    of single containers from C up to N. A path through a view
+    would not do, since another view can reach C without N.
+  - It is wider in two ways. Equal times count too. And a mark
+    of a branch covers a mark of a node inside it: 'H 12:00' in
+    N makes 'A 11:00' in C say nothing, where A is under H.
+  - It is narrower in one: a mark with text under it should
+    stay, or its text move up with it.
+  - I would not drop automatically. Reading needs only "the
+    newest that applies wins". If C later left N, or gained a
+    second container, C's own mark would matter again, which is
+    your worry in [[id:99e6e8bb-9737-473a-8a0d-6c21776c36d4][Over-aggressive garbage collection seems dangerous.]] A kept line is cheap. A tidying command
+    could apply your rule where you ask.

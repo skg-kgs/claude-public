@@ -1,0 +1,25 @@
+title: a branch, or a node alone
+pid: 28e2b204-1086-419c-9d35-0836e2d4cd3f
+body: |2-
+  Yours: [[id:f4f180d1-78ea-4660-a880-206328531648][What if the view is incomplete?]]
+  A mark would say no more than the view showed. So it would
+  come in two strengths, and one gesture would choose between
+  them node by node:
+  #+begin_example
+    what the view drew            what "mark H" would write
+    - (jeff) F
+    -- H                          * H time alone
+    --- A      // drawn whole     * A time
+    ---- A1
+    --- B      // contents cut    * B time alone
+    --- C      // not drawn       (nothing: C stays new)
+  #+end_example
+  - Where the view drew all of H, the gesture would write one
+    line: 'H time'.
+  - The server knows what it drew. It is the server that cuts a
+    view short: the node budget ('initial_node_limit'), a
+    skgrepo it may not show, a branch left for a later request.
+  - A node drawn twice has its contents drawn once. That
+    counts as drawn.
+  - What the server cannot know is what you read. A branch you
+    folded was drawn. Whether it counts is [[id:e010c2b6-a321-4b5c-acdd-d04fa264d481][a question]].

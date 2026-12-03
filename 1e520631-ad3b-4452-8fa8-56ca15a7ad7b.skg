@@ -1,0 +1,30 @@
+title: in the file
+pid: 1e520631-ad3b-4452-8fa8-56ca15a7ad7b
+body: |2-
+  Yours: [[id:96e6a4b6-6ca7-4266-a9d1-523fb848c020][Would folders saved like org text be simpler?]]
+  #+begin_example
+    title: N
+    contains:
+    - X
+    follows:
+    - F
+    - G dependent
+    processed: |
+      * H 2026-12-03T14:05Z
+      * I 2026-12-03T14:05Z alone
+      ** it duplicates my J
+      * P by:Q#3fa9c1
+  #+end_example
+  Each letter stands for an ID.
+  - 'H time': from N, I processed H and all under it, and
+    nothing there was newer than that time.
+  - 'I time alone': I processed I itself, its text and its list
+    of contents, and say nothing of what is under it. Why there
+    are two: [[id:28e2b204-1086-419c-9d35-0836e2d4cd3f][a branch, or a node alone]].
+  - The line under I is my own Org text: [[id:e8347ee3-fe19-42b3-92b7-a63c6022d4b6][the text under a mark]].
+  - 'P by:Q#3fa9c1' is not about something I read. It answers a
+    mark that Q, a follower of N, made on my P: [[id:a1b9a45b-b32d-4f75-b83d-2da917dd9008][what the author learns]].
+  - 'G dependent': N follows G only to answer it: [[id:6a883b30-08e5-455d-981e-0180dc3e8d71][mail, and what it leaves behind]].
+  What skg lacks for it: a field kept as text, of which it
+  would read the first-level headlines only (the ID, the time,
+  'alone', 'by').

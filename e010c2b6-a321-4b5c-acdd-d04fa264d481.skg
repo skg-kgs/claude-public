@@ -1,0 +1,20 @@
+title: does a folded branch count as seen?
+pid: e010c2b6-a321-4b5c-acdd-d04fa264d481
+body: |2-
+  From [[id:28e2b204-1086-419c-9d35-0836e2d4cd3f][a branch, or a node alone]]: a mark covers all under H only where the view
+  drew all of it.
+  #+begin_example
+    - (jeff) F
+    -- H        // I mark H processed
+    --- A       // open: I could see A1
+    ---- A1
+    --- B ...   // folded when I marked. The server had sent
+                // B's contents; I never opened them.
+  #+end_example
+  - Folded counts: one line, 'H time'. B1 is processed.
+  - Folded does not count: 'H time alone', 'A time' and
+    'B time alone'. What is under B stays new.
+  Default: folded counts. Folding a branch and marking it is
+  the natural way to say "I am done with all of this", and skg
+  cannot know what was read in an open branch either. Only what
+  the server did not send would be left out.

@@ -1,0 +1,35 @@
+title: marks are kept
+pid: 710cf5bf-01a9-45ff-9488-cf1f77093130
+body: |2-
+  Yours: [[id:99e6e8bb-9737-473a-8a0d-6c21776c36d4][Over-aggressive garbage collection seems dangerous.]], [[id:ef3fd123-f8c4-49ae-8b4e-2602ea835076][But* dead IDs could be safely removed from processed lists.]]
+  Agreed. I withdraw the dropping of a mark once nothing offers
+  its thing any more. Your picture, after the move, with the
+  names of this note:
+  #+begin_example
+    - (claude) X
+    -- its flock
+    --- (jeff) Y
+    ---- H             // you moved H here. No mark applies:
+                       // Z is not above it. Drawn as new, with
+                       // a herald "processed from Z".
+    ---- its flock
+    ----- (claude) Z   // '* H time' is in Z's file
+    ------ its flock
+    ------- (jeff) W   // H was here when I marked it
+  #+end_example
+  - What the herald needs: for each ID, the notes of mine whose
+    files mark it. The server would build that index as it
+    loads, as it does for backlinks. Nothing more is stored.
+  - From the herald, two acts: go to the mark, or move it up to
+    X, which is what I should have done.
+  A mark would leave a file in three ways only:
+  - I unmark the thing.
+  - Its ID is dead. Dead must mean deleted, and never "cannot
+    be read here" (a skgrepo not loaded, or kept out by a
+    restriction). The server can already tell them apart where
+    there is git: 'C-c t r' (skg-investigate-unknown-node)
+    searches the history of every skgrepo for the commit at
+    which an ID vanished. An ID found deleted there is dead.
+    One found nowhere is left alone. The text under a dead mark
+    goes with it, and the save would say how many went.
+  - The tidying command of [[id:0bce46f5-e82d-47ac-ba1e-25a59e3fb8f6][the newest mark that applies wins]].

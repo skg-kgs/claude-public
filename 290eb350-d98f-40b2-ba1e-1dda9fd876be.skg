@@ -1,0 +1,17 @@
+title: what a time cannot do
+pid: 290eb350-d98f-40b2-ba1e-1dda9fd876be
+body: |2-
+  - It says that something changed, not what: no old text.
+    Where the source skgrepo has git, the old text could be
+    looked up there as a best effort. The mark would not depend
+    on it.
+  - It belongs to the machine that made it. Git stamps a file
+    when it writes it, so after a fresh clone, or on a second
+    machine, what arrived after the mark reads as changed. That
+    errs toward showing a thing again, never toward hiding it.
+    The cure, if it comes to matter: a stamp your skg writes in
+    the note at each save, which travels with the file. It
+    costs a line in every note. I would not start with it.
+  - A note you move under H keeps its old time, and so reads as
+    processed though I never saw it. Its new container is newer
+    than the mark, so the change shows one level up.
