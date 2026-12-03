@@ -1,0 +1,23 @@
+title: a time, not a commit
+pid: fa5b2e0b-3ac9-4780-842a-8a87aad4452a
+body: |2-
+  Yours: the end of [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]], and [[id:825ae8c3-7c2d-4708-80bb-119fec5e6963][What if we record the file's last-modified time?]]
+  Yes. It needs no git and nothing from the author, and it
+  covers uncommitted work and a third author's notes, which a
+  commit could not.
+  What a mark would record: the newest last-modified time among
+  H and all under it, as the view I marked from saw them. H
+  would count as changed when something under it is newer.
+  Two details in that sentence matter:
+  - Not the moment of marking. A file can change between the
+    drawing of the view and my mark.
+  - Not my clock at all. A copy that keeps the author's times
+    ('rsync -a') can bring a change dated before my mark; a
+    comparison of file time with file time still catches it.
+  Here it would be exact: I read your worktree, so a file's
+  time is your save of it.
+  Three things to know, one per child.
+contains:
+- da41afc8-a196-4b57-a242-968b164c1e42
+- 978bb3a1-2fe0-4a68-a9d0-d295039bb04b
+- d76c6a1d-fb22-411e-8c4f-7bd3f50b60c4

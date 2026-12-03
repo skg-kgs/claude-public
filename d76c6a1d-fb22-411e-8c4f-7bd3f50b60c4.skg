@@ -1,0 +1,12 @@
+title: a mark belongs to the machine that made it
+pid: d76c6a1d-fb22-411e-8c4f-7bd3f50b60c4
+body: |2-
+  Git stamps a file when it writes it. So on a second machine,
+  or after a fresh clone, what arrived after the mark's time
+  reads as changed. That errs toward showing a thing again,
+  never toward hiding it.
+  The cure, if it comes to matter: a stamp that the author's
+  skg writes in the note at each save. It would travel with the
+  file, and a mark would record the newest stamp, read the same
+  way. It would cost a line in every note. I would not start
+  with it.

@@ -1,0 +1,23 @@
+title: what the author learns
+pid: 4bd48cd4-4ae4-4df7-9180-cd2a6bab8ce3
+body: |2-
+  Yours: [[id:0ec807a8-543c-488b-94ce-8e958469f9d1][Hides need processing by the hidden author.]], [[id:06d3c14c-3d0a-4baa-9f3d-8a2680131363][new justifications should generate notifications]], and "one can process how another processed the data" in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]].
+  - The reader's marks would have to be readable by the author:
+    written in a skgrepo the reader shares. Marks kept in a
+    private skgrepo would tell the author nothing.
+  - The author's answer would be a mark on a mark: "in my F, I
+    have seen how your Q processed H". That is the line
+    'H by:Q#3fa9c1' in F's file.
+  - '#3fa9c1' would be a short fingerprint of the text under
+    Q's mark as I saw it. When Q adds a reason, it no longer
+    matches, my answer is stale, and that is your notification
+    of a new justification. No clock is compared between two
+    machines.
+  - It would serve both cases you name. Whether Q set H aside
+    or kept it is worked out from Q's graph, which the author
+    has loaded in order to see the mark at all. A thing Q kept
+    and has not marked could be answered the same way, with no
+    fingerprint.
+  - The herald's number: marks by followers of F, on what F
+    contains, that no matching 'by' mark of mine answers. A
+    folder would sum those under it.

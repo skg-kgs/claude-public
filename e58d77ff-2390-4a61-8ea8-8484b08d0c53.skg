@@ -1,0 +1,31 @@
+title: one fact stored; "kept" is worked out
+pid: e58d77ff-2390-4a61-8ea8-8484b08d0c53
+body: |2-
+  Yours: [[id:c5c6e364-4f3a-4ecb-a43d-260b1c872315]['Have processed' and 'don't need' are separate]], [[id:b058fdb4-57c7-4e45-99aa-e225ef3c6ab0][Integrating a node from a fork should not immediately hide it]], [[id:46c36173-0093-4f38-8ab6-2385520cfc1e][To hide is to have processed without integrating.]]
+  Of your two axes only "processed" would be stored. Whether a
+  thing is integrated is already in the graph:
+  | processed | kept | a view would show it as       |
+  |-----------+------+-------------------------------|
+  | no        | no   | new                           |
+  | no        | yes  | new, and marked as kept       |
+  | yes       | yes  | processed                     |
+  | yes       | no   | processed without integration |
+  The last two rows are your two folders in [[id:96e6a4b6-6ca7-4266-a9d1-523fb848c020][the org-text sketch]]. That
+  is why moving a kept thing into "and some without
+  integration" can only be refused, as you say: the folder a
+  thing stands in is a fact, and a move between the two would
+  write nothing.
+  What follows from it:
+  - 'hides' would no longer be stored. Today's 'hides: - H'
+    would read as a mark of H with no time.
+  - A fresh clone contains all its original contains, so every
+    child would show as new and kept. The fork operation would
+    have to write one mark for each child it copies.
+  - The 'seen' label of my first version is withdrawn. It
+    stood for "all that F held at that commit", and a time
+    cannot say what a list held then.
+  - So a note's marks would be about as many as what it
+    processed, like 'contains'. They would shrink again: a mark
+    of something no mirror in N's branch offers any more would
+    be dropped at a save, where the note that offered it can
+    still be read. For a mailbox that is how an item ends.

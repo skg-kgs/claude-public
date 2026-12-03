@@ -1,0 +1,21 @@
+title: does "kept" mean kept anywhere, or kept in the context?
+pid: e281b233-cca2-4b59-8310-f5e7b094306b
+body: |2-
+  A mark would say only "processed". Whether the thing was also
+  integrated is worked out, and it decides two things: which of
+  your two folders it stands in ([[id:96e6a4b6-6ca7-4266-a9d1-523fb848c020][the org-text sketch]]), and whether its
+  author is told that I do not need it ([[id:0ec807a8-543c-488b-94ce-8e958469f9d1][Hides need processing by the hidden author.]]).
+  An example. You contain H in your F. My N follows F. My note
+  Z, elsewhere in my graph, contains H. In N, I mark H
+  processed.
+  - Kept anywhere: H is integrated, because Z holds it. It
+    stands in the folder of the processed, and you are told
+    nothing.
+  - Kept in the context: nothing in N's branch holds H. It
+    stands in "and some without integration", and you are told
+    that I do not need it there.
+  You have written both, in [[id:46c36173-0093-4f38-8ab6-2385520cfc1e][To hide is to have processed without integrating.]]: "without having integrated it
+  anywhere (even into N)", and "without having integrated into
+  that context".
+  Default: anywhere. That is today's rule for what a forkee
+  shows (docs/forks.org, "What you keep elsewhere").

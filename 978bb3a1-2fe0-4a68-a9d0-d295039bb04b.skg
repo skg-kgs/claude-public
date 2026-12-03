@@ -1,0 +1,6 @@
+title: it says that something changed, not what
+pid: 978bb3a1-2fe0-4a68-a9d0-d295039bb04b
+body: |2-
+  A commit could show the old text; a time cannot. Where the
+  source skgrepo has git, the old text could still be looked up
+  there, as a best effort. The record would not depend on it.

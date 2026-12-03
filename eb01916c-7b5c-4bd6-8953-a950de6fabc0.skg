@@ -1,0 +1,43 @@
+title: its form
+pid: eb01916c-7b5c-4bd6-8953-a950de6fabc0
+body: |2-
+  Yours: [[id:96e6a4b6-6ca7-4266-a9d1-523fb848c020][Would folders saved like org text be simpler?]]
+  Yes, and I would take it over the one-line list of my first
+  version. With a time added:
+  #+begin_example
+    title: N
+    contains:
+    - X
+    follows:
+    - F
+    - G dependent
+    processed: |
+      * H 2026-12-03T14:05Z
+      * I 2026-12-03T14:05Z
+      ** it duplicates [[id:J][my J]]
+      * P by:Q#3fa9c1
+  #+end_example
+  Each letter stands for an ID. Line by line:
+  - F: N follows F.
+  - G: N follows G only to answer it, as in [[id:d261d5e0-df97-4d6a-8c16-6f74379ba4fa][dependent fork]].
+  - H: H is processed in N's branch, and nothing under H was
+    newer than that time when I saw it.
+  - I: the same, with a reason. Any Org text could stand under
+    a mark; skg would keep it and read none of it.
+  - P: Q, a note that follows N, processed P, and I have seen
+    how. It carries no time: it answers Q's mark, not P's
+    state. See [[id:4bd48cd4-4ae4-4df7-9180-cd2a6bab8ce3][what the author learns]].
+  Against my first form it costs nothing for a mark with no
+  reason, and a reason needs no note of its own. The labels I
+  proposed for marks ("read thoroughly, filed:badly") would not
+  be needed: a label is a line of text under the mark.
+  'dependent' would stay a label on a follow, as in [[id:3943d101-f283-4097-a81b-64845c4fdb47][format extension: labels for relationshps]].
+  What it would ask of skg:
+  - A field kept as text. Only a first-level headline would be
+    read: the ID, the time, the 'by'.
+  - A kind of headline that is text and no node, under the
+    members of your two folders. It would be the first such in
+    skg, as you say.
+  - Links in that text. I would not index them: one could be
+    followed from a view, and would make no backlink. They
+    would be quiet by construction.

@@ -1,0 +1,10 @@
+title: pruning asks only that every state can be counted
+pid: 4c78ce25-e20b-4e43-bcdd-dc4e553e29b2
+body: |2-
+  Yours: [[id:3ad00415-86c4-40ee-af27-c90cf7fe0038][would probably help : pruning and editability]], and in it [[id:61a94477-375c-404b-93b3-0a8a6c05cb58][Forks should be pruned by default.]]
+  It would help, and it asks one thing of this design. A pruned
+  flock draws no member, so it must still be able to say "some
+  are new, some changed, some await you". Each of those is a
+  count the server could make with nothing drawn: from the
+  marks, the graph, and "the newest under me". Nothing more
+  would be stored for it.

@@ -1,0 +1,27 @@
+title: which marks apply
+pid: 58cbdb83-cff7-4b2a-a628-72b574221911
+body: |2-
+  Yours: [[id:134561f8-7498-452c-8632-34b6797d4ffd][Multicontainment complicates processed marks.]], [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]; and earlier, [[id:7085e070-e21b-4d5c-9a3a-821eb2a5b6ba][Content should inherit hides from visible* containers.]] and [[id:f7dc59ca-b610-4f40-8d33-514b553450e2][hide from context = has been processed in context]].
+  Your rule, as I read it. H is drawn under a mirror in the
+  flock of my note M. H is processed if a mark of H stands in
+  M's file, or in the file of a note above M: first up the view
+  to its root, then containerward from the root for as long as
+  a note has exactly one container, stopping at the first that
+  has several, at a cycle, or at the top.
+  I agree, and it is better than either answer I offered. Where
+  the view has chosen a path, the view decides; past the root,
+  the graph goes on only while there is no choice to make.
+  Four things it leaves open, with what I would do:
+  - Inside the view, the path is followed even through a note
+    with several containers: the view has taken x and not y.
+  - Past the root, only containers among my own notes would
+    count: [[id:b5268a4b-86c4-4db4-849e-05ed0664ffae][past the root, do only my own containers count?]]
+  - A mark is first written in the file of my follower, the
+    note in whose flock I saw H. To "change the context to
+    something containerward" is then to move the mark up that
+    chain: one subtree of text, cut and pasted. Whether the
+    default should be your note instead: [[id:ddc0190e-7bcf-42eb-b34b-42e78e584847][is the default context my follower, or your note?]]
+  - With no follower of mine in sight (I mark a child in a
+    plain view of your note), no file of mine could hold the
+    mark. The gesture would make an empty follower of your
+    note, as 'fork-empty' does, and write the mark there.

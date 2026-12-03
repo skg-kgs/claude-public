@@ -1,0 +1,22 @@
+title: is the default context my follower, or your note?
+pid: ddc0190e-7bcf-42eb-b34b-42e78e584847
+body: |2-
+  You wrote, in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]: "By default, marking the data processed
+  should record such a rel, where the fork is the context",
+  which the user could change "to their own fork, or to
+  something containerward of it".
+  So by default the context would be your note F, not my note N
+  that follows it. The two differ in two cases only:
+  - F stands in the flocks of two notes of mine. With F as the
+    context, H is processed in both; with N, only in N's
+    branch.
+  - Two mirrors in N's flock, F and G, both contain H. With F
+    as the context, H stays new under G; with N, it is
+    processed under both.
+  With F as the context, a mark would need a field naming F,
+  and a mark in N's file would act outside N's branch.
+  Default: my follower N. It is "the fork's content in the
+  context of the fork", seen from my side, and it needs no
+  field. If you would want to know afterwards which mirror
+  showed me H, that could be recorded as a fact ('from:F')
+  that changes nothing about where the mark applies.

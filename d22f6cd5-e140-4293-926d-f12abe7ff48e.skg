@@ -1,36 +1,30 @@
-title: '! following and mail: the nodes of my response'
+title: '! following and mail, rewritten: the nodes of my response'
 pid: d22f6cd5-e140-4293-926d-f12abe7ff48e
 body: |2-
-  One new branch, as you asked, with nothing written under
-  your [[id:9f73e9e9-e714-436d-9820-016185567603][following and mail]]. Read it from its root, the first
-  link below; it stands under my [[id:f18b266c-d2b9-46ba-9a55-4725605accff][shareable knowledge gardens (skg)]].
-  Whether quiet links are built (no) is the node of that name.
-  Five questions end it; each has a default.
-  Added, 27:
+  Rewritten on 2026-12-03 after your new notes and your five
+  replies; it replaces what I mailed on 2026-12-02. Read it from
+  its root, the first link below, which stands under my
+  [[id:f18b266c-d2b9-46ba-9a55-4725605accff][shareable knowledge gardens (skg)]]. Nothing is written under
+  your [[id:9f73e9e9-e714-436d-9820-016185567603][following and mail]].
+  Three questions end it; each has a default.
+  The nodes, 19: the root, 17 new, and a last one that holds the
+  first version, superseded.
   - [[id:8aca616e-f10b-4f3a-bfb5-5a89edb31933][following and mail: what would need recording]]
-    - [[id:6bca60f5-5c87-405a-a4a3-b70dde7c1695][what each experience would need]]
-      - [[id:6484784f-0f69-4019-bf97-81c5f10ee2e9][what is new, what I kept, what I set aside]]
-      - [[id:ab2cabaf-efac-4e3b-a344-a9bc938b5601][whether it changed since I processed it]]
-        - [[id:c7f5c998-2a58-47de-826d-f68e6aaa9765][exact only if the author committed what I read]]
-        - [[id:b5b9b5c7-1806-4dfc-b17e-1f0fa5a76374][one commit names one skgrepo's state]]
-        - [[id:1c404130-6d5e-423a-a1c1-4a31820ff732][rewritten history loses it]]
-      - [[id:9b78b6b6-4bc8-4fa6-bbb3-5fcc319320ca][why I set it aside]]
-      - [[id:eeb0b350-1303-4859-a96f-2ffa27fd2dca][where a mark applies]]
-        - [[id:52028e5a-044c-4aec-8101-f5353a8b8054][a branch by the view, or by the graph]]
-      - [[id:5a33b597-f877-4794-84d4-91dd67c22ca7][what the author learns]]
-      - [[id:a29dbe4d-dd30-4ce5-82cd-b6a6b87e3b60][mail: a status with no receipt]]
-        - [[id:c9afb240-44c3-4654-b55c-6c10cc3d5fb8][what 'dependent' would need]]
-      - [[id:5e8e7a19-4953-4b3f-ab32-6a3532ea4d1d][backlinks that need no notice]]
-    - [[id:3121f804-224a-4aa0-9a3a-eee6628dcafb][the record, written out]]
-      - [[id:699b7363-794a-4ecb-b1c1-4643c059d02f][its form]]
-      - [[id:a18913be-5704-45e3-b823-8db4674932a4][in the note's file, not beside the config]]
-      - [[id:594000f7-3505-44ef-84ea-9cf35d856b1a][how long the lists would get]]
-    - [[id:284dfceb-9369-4caa-b3d7-88633f898086]['follow' is taken]]
-    - [[id:759273b5-f616-46df-8762-1a0ecde2f5a8][quiet links: not built]]
-    - [[id:0575c88e-cf91-4f4c-bd81-43945d8a1905][your three "not done" lines]]
-    - [[id:261c6dd8-d9d0-4de8-b3d5-d3be99e8de9b][questions]]
-      - [[id:c9c921b6-1f8a-4ba2-a706-e0ce98ed097e][marks in the context note's file, or in a file of their own?]]
-      - [[id:63404cf4-1ce7-4586-9b47-7ebe6a5084e1][what would make a commit name what I read?]]
-      - [[id:05367365-f31a-42ee-b923-c376b95ca7ef][is a branch read by the view, or by the graph?]]
-      - [[id:22b53463-f162-4dac-9182-b4af9489a2c9][kept: anywhere among my notes, or within the context's branch?]]
-      - [[id:55b96951-9281-422a-b57f-c63ec6a13bc2][what word for a fork that takes its text from its forkee?]]
+    - [[id:7da2f01f-71f4-47b6-88e3-91b272749e1b][what your replies settled]]
+    - [[id:6de31c3b-3cc2-4228-b703-b51b8a7026cb][the mark]]
+      - [[id:eb01916c-7b5c-4bd6-8953-a950de6fabc0][its form]]
+      - [[id:e58d77ff-2390-4a61-8ea8-8484b08d0c53][one fact stored; "kept" is worked out]]
+    - [[id:fa5b2e0b-3ac9-4780-842a-8a87aad4452a][a time, not a commit]]
+      - [[id:da41afc8-a196-4b57-a242-968b164c1e42][the recursive part can be cheap]]
+      - [[id:978bb3a1-2fe0-4a68-a9d0-d295039bb04b][it says that something changed, not what]]
+      - [[id:d76c6a1d-fb22-411e-8c4f-7bd3f50b60c4][a mark belongs to the machine that made it]]
+    - [[id:58cbdb83-cff7-4b2a-a628-72b574221911][which marks apply]]
+    - [[id:591dd2c4-f490-4737-872d-72fa776fd286][reasons would cost nothing unless written]]
+    - [[id:4bd48cd4-4ae4-4df7-9180-cd2a6bab8ce3][what the author learns]]
+    - [[id:4c78ce25-e20b-4e43-bcdd-dc4e553e29b2][pruning asks only that every state can be counted]]
+    - [[id:404cf6ca-eaee-42e3-98f4-87475127d459][unchanged from the first version]]
+    - [[id:e08119f1-07e1-45e3-bfd0-d4bb1cc33332][questions]]
+      - [[id:ddc0190e-7bcf-42eb-b34b-42e78e584847][is the default context my follower, or your note?]]
+      - [[id:e281b233-cca2-4b59-8310-f5e7b094306b][does "kept" mean kept anywhere, or kept in the context?]]
+      - [[id:b5268a4b-86c4-4db4-849e-05ed0664ffae][past the root, do only my own containers count?]]
+    - [[id:61e559c0-5429-47dc-a272-1f8a4d94d2ac][the first version, superseded]]

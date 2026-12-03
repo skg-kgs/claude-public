@@ -1,0 +1,12 @@
+title: the recursive part can be cheap
+pid: da41afc8-a196-4b57-a242-968b164c1e42
+body: |2-
+  Your fear, in [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]: "A recursive traversal will be needed, and might be expensive".
+  It can run from the change upward, not from H downward. The
+  server already reloads a file when it changes on disk
+  ('server/repo_watch/'). At each reload it would push the
+  file's time containerward, each note keeping "the newest
+  under me". Reading that for H is then one lookup, and a view
+  walks nothing.
+  A note of mine would stop the push, so that my own edit under
+  your H is not your news to me.

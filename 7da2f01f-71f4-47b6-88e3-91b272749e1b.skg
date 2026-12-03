@@ -1,0 +1,11 @@
+title: what your replies settled
+pid: 7da2f01f-71f4-47b6-88e3-91b272749e1b
+body: |2-
+  - Marks would go in the context note's file, not beside the
+    config: [[id:c13c93bc-733b-4c84-98ed-4454705a8674][agreed]].
+  - A fork that takes its text from its forkee would "echo" it,
+    which frees "follow" for what "fork" means now: [[id:0464ff5d-39fe-4fe2-8b04-a5a610f57122][agreed]].
+  - A time would take the place of the commit: [[id:825ae8c3-7c2d-4708-80bb-119fec5e6963][What if we record the file's last-modified time?]], and the end of [[id:c439ad4e-f722-4131-bbde-3c2b3da222ce][rethinking it]]. See [[id:fa5b2e0b-3ac9-4780-842a-8a87aad4452a][a time, not a commit]].
+  - A branch would be read by the view and then by the graph:
+    [[id:134561f8-7498-452c-8632-34b6797d4ffd][Multicontainment complicates processed marks.]] See [[id:58cbdb83-cff7-4b2a-a628-72b574221911][which marks apply]].
+  - My fourth question could not be read: [[id:3c06b25e-1eb5-4315-8048-a437573be833][This is unintelligible.]] It is asked again, whole: [[id:e281b233-cca2-4b59-8310-f5e7b094306b][does "kept" mean kept anywhere, or kept in the context?]]

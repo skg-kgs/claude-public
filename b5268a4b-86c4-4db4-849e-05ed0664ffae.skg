@@ -1,0 +1,10 @@
+title: past the root, do only my own containers count?
+pid: b5268a4b-86c4-4db4-849e-05ed0664ffae
+body: |2-
+  Your rule in [[id:134561f8-7498-452c-8632-34b6797d4ffd][Multicontainment complicates processed marks.]] follows the chain of containers past the
+  view's root "until the first multicontainment". Say my M is
+  contained by my N and by your Z. Is that a multicontainment?
+  Default: no. Only containers among my own notes would count.
+  Otherwise you could switch my marks off by containing my
+  note, which is the worry of your [[id:f7dc59ca-b610-4f40-8d33-514b553450e2][hide from context = has been processed in context]]: "Hide rels can be broken by the
+  hidden's author."
