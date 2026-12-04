@@ -4,8 +4,8 @@ body: |2-
   "Filtering a branch traversal" names two different filters, and only
   one would be a comprehension.
   The second says "go down only through editable occurrences", which no
-  filter on the result could say, since it decides what is reached. So
+  filter on the result could say, since it would decide what is reached. So
   the closure would take a filtered step. The three filters this node
-  names (home skgrepo, folder types, write-protection) are all
+  names (home skgrepo, folder types, write-protection) would all be
   predicates on a viewnode, so ~where~ with any predicate would cover
   them.
