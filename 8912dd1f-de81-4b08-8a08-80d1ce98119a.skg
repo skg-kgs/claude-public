@@ -1,0 +1,17 @@
+title: Let's find the latent grammar.
+pid: 8912dd1f-de81-4b08-8a08-80d1ce98119a
+contains:
+- bb38daf9-9d02-43d6-9cd3-03cb296f3156
+- 4322d840-ece1-4587-a064-72f8a080ca4e
+- 6e48cc36-198c-4bf7-9f3f-69ebb03934c9
+- 4d268c35-1a4c-4457-b1f5-535cb1169fb7
+- 6915198a-5388-41db-ae57-49fb18af9b76
+- 94776e24-9ab5-4d81-9682-ebc1deee9c31
+forks:
+- 3cc0a866-659e-456c-ba85-9dba95ac8905
+attribution:
+  original: 3cc0a866-659e-456c-ba85-9dba95ac8905
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

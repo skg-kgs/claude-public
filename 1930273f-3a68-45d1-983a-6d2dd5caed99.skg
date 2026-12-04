@@ -1,0 +1,9 @@
+title: 'the rule table: a DSL to subsume'
+pid: 1930273f-3a68-45d1-983a-6d2dd5caed99
+body: |2-
+  The existing rule table was a herald DSL, and the new one would have
+  to say what it said. Its grammar, from server/heralds.rs:
+  ~WHEN~ would be the sketch's ~case v of~ on the kind, ~INTERC~ its
+  ~intercalate~, and the directive ~IT~ the matched value. The order of
+  the rules was the order of the tokens on a headline, which a list
+  would give.

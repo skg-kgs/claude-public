@@ -1,0 +1,13 @@
+title: 'a fifth: the graph the saves leave'
+pid: 2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1
+body: |2-
+  Each invariant would be written once, over the graph, and checked on
+  the graph the saves would leave.
+  Read ~invariants~ as the graph's rules and ~graph after saves~ as the
+  candidate the save would leave. The three shapes could not say "the
+  result would have an owned note that forks and contains one note"
+  without restating that invariant in terms of saves. The code did
+  this: it derived a candidate graph and validated what could have
+  changed. How to check it incrementally would stay the engine's
+  business, not the language's. It would need each kind of save to have
+  a stated effect ([[id:1f2398b9-873c-4f95-bdbc-560ed188dc1f][each save would have a postcondition]]).

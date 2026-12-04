@@ -1,0 +1,8 @@
+title: the grammar as I found it
+pid: 66af96c6-dc29-47d4-81c8-5c18a961803b
+body: |2-
+  In BNF, from "The metadata headers" and "Content view" in
+  docs/api-and-formats.org; I did not check it against
+  parse_metadata_sexp.rs.
+  A headline with no kind was a node. The parser read the parts in any
+  order; the server wrote them in this one.

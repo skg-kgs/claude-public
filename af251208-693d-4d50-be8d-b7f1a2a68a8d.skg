@@ -1,0 +1,13 @@
+title: 'missing: closure'
+pid: af251208-693d-4d50-be8d-b7f1a2a68a8d
+body: |2-
+  The list lacks closure, the one thing first-order formulas cannot
+  say.
+  Read ~f+~ as "f, one or more times" and ~f*~ as "zero or more". No
+  combination of the nine listed items says "through any number of
+  others", and the code needed it in at least three places: the forks
+  folder listed every mirror, the indirect ones too; the containerward
+  chain climbed to the roots; the cycle herald asked whether an
+  ancestor repeated. It would be the only recursion on the graph side.
+  A bound on the number of steps, as ~max_roleTree_depth~ gave the
+  chain, would be an optional argument.

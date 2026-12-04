@@ -1,0 +1,18 @@
+title: a herald rule runs in two places
+pid: 8f5c651b-f090-45bc-b033-86fe8cbed36f
+body: |2-
+  A herald rule would run partly on the server and partly in a client,
+  and I would let the language show which. ~nContainers~ would need the
+  graph, so the server would compute it. But "detach" had to show the
+  moment the user marked a headline ~noClaim~, before any save, so a
+  client computed it. That was the code's split: the server wrote facts
+  into ~(view ...)~, "no rendered text rides in the metadata", the
+  clients rendered them through the rule table, and three heralds the
+  clients computed from the buffer itself. In one language every token
+  would mix the two: what it read from the graph would be as of the
+  last rendering; what it read from the declared parts of a headline
+  and its ancestors would be live. I would have the user write ~fact~
+  for the first and ~token~ for the second, a token reading facts, so
+  that it would be visible that a count can be stale and a request
+  cannot. The clients would then need an evaluator for tokens only,
+  with no access to the graph; the lens engines were that already.

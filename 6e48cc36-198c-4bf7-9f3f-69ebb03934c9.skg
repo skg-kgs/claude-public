@@ -1,0 +1,7 @@
+title: the language's own grammar
+pid: 6e48cc36-198c-4bf7-9f3f-69ebb03934c9
+body: |2-
+  This gathers the notation the other replies use.
+  It would have no user-written recursion and no IO
+  ([[id:f0cc6f8c-0d4b-4b5a-ad63-7481938697cc][every rule would end]]). The postfix closure ~f+~ and the
+  numeric ~+~ would need telling apart; I have not chosen how.

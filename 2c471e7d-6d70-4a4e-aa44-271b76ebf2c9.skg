@@ -1,0 +1,10 @@
+title: MSV would leave the user's sight
+pid: 2c471e7d-6d70-4a4e-aa44-271b76ebf2c9
+body: |2-
+  If each field of a note were written by its own kind of save, no
+  field of any save would need MSV. MSV distinguished "no opinion" from
+  "empty"; "no opinion about the aliases" would then be "no Aliases
+  save in the set". The code's fieldIntents already had that shape; MSV
+  appeared when they were lowered into one nodeIntent per note. So the
+  ~MSV<String>~ of [[id:1695eb1a-b0a6-4203-9202-7d4631060050][the parse rules]] would be ~Maybe String~ (a
+  body is there or not), and MSV would stay inside the engine.

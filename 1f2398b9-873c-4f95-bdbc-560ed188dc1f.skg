@@ -1,0 +1,10 @@
+title: each save's effect, as a postcondition
+pid: 1f2398b9-873c-4f95-bdbc-560ed188dc1f
+body: |2-
+  The "high-level description" a user needs of each save would be its
+  effect, written as a postcondition.
+  Read each line as: this save, and what would be true of the graph
+  once it is applied. A user would read these in place of the logic, in
+  the language they already read rules in;
+  [[id:2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1]["the graph after some saves" would be built from them]]; and
+  each line could be run as a test.

@@ -1,0 +1,7 @@
+title: 'a function applied to a set: the union'
+pid: 21507ced-d6f9-44ec-908d-3d0ee0880041
+body: |2-
+  I would let a set-valued function applied to a set mean the union of
+  its values. ~contents (forkees n)~ would read "everything n's forkees
+  contain". This would be the composition of relations with no new
+  operator, and it would read as the docs' prose did.

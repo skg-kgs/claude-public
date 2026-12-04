@@ -1,0 +1,12 @@
+title: shape 2 was a key
+pid: 9bce0689-2117-46af-a817-1df77a3d0948
+body: |2-
+  In the code it was a key, not a predicate. The accumulator for one ID
+  (~FieldIntentsForOneId~) had one slot per kind of save: a second save
+  of that kind with an equal payload was a silent no-op, and one with a
+  different payload an error. That was "target and kind determine the
+  payload". I would give it sugar, ~key saves by (target, kind)~. It
+  applied to the kinds the code called exclusive, eight as I counted
+  them (the comment there said seven), and not to four it called
+  combineable, which were signals for later resolution; the language
+  would mark each constructor of ~Save~ as one or the other.

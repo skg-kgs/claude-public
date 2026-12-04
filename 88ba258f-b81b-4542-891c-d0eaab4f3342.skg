@@ -1,0 +1,8 @@
+title: 'Text: two names, a misnamed field, MSV'
+pid: 88ba258f-b81b-4542-891c-d0eaab4f3342
+body: |2-
+  ~type Text implements Save = Redefine { ... }~ gives one thing two
+  names. Its field ~text~ holds the title, so I called it ~title~. Its
+  ~body : MSV<String>~ would be ~Maybe String~ (the reply on MSV, under
+  [[id:4a94dd2e-a16a-4a31-ac42-efe096a24f31][the types]]). And a save that creates a note would have to say its
+  home skgrepo; the code's ~SetTitleAndBody~ carried one.

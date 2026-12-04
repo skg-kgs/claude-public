@@ -1,0 +1,19 @@
+title: derive the grammar from a type
+pid: d6cfcf5e-6ea1-4df0-913c-e52da335b925
+body: |2-
+  A BNF would say less than a type does, so I would write the Viewnode
+  type once and derive the grammar from it.
+  Read each field as: name, type, default, class. The BNF of the reply
+  beside this one could not say which parts went with which kind (that
+  took the second table, shared/metadata-fields.json), nor which parts
+  the save read. The metadata was the printed form of a typed record.
+  From the one type I would derive four things: the grammar, the
+  per-kind field table, the metadata editors' menus, and the parser's
+  refusals. The printing convention would be fixed and short: a Bool
+  field would print as a bare atom when it differs from its default;
+  any other field as ~(name value)~; a field at its default would be
+  omitted; the derived fields would be gathered in ~(view ...)~ and
+  ~(diff ...)~.
+contains:
+- aa51c6c4-19dd-4c89-8c38-20849b0bd2a4
+- 10900d90-28ec-4d5c-89c3-3cbdcbd1e7be

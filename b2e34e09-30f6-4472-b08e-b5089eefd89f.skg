@@ -1,0 +1,13 @@
+title: the recursion would not end
+pid: b2e34e09-30f6-4472-b08e-b5089eefd89f
+body: |2-
+  ~map contentView (content (root))~ would not end, and could not be
+  made to end from inside. It descends the whole graph, and containment
+  could cycle (there was a herald for it, ~⟳~). What stopped the code
+  were things a function of one gnid cannot see: the node budget; that
+  a note had one editable occurrence in the buffer, any other being
+  drawn write-protected and not extended; and what the buffer already
+  showed. So I would have the user state the goal of each position and
+  leave the walk to the engine
+  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162][a position would state a goal, not a recursion]];
+  [[id:f0cc6f8c-0d4b-4b5a-ad63-7481938697cc][the user would write no recursion]]).

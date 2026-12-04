@@ -1,0 +1,12 @@
+title: 'shape 3: which others'
+pid: 7c82f777-6dfd-4b14-b7af-88a0fb1b5663
+body: |2-
+  "No other save" would have to say which others, since the code's
+  exclusions were per gnid and sometimes across two. What I found: a
+  Delete excluded every other exclusive save of its ID; a nodeMerge and
+  a flag request excluded each other on one ID; a save that deleted the
+  acquirer or the acquiree of a nodeMerge was refused; and a note could
+  not be both moved and merged. The last two related saves of different
+  notes. The pairwise form, as in the reply on the three shapes, would
+  say either: the others of the same target, or those of the other
+  party.

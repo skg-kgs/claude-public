@@ -1,0 +1,6 @@
+title: 'type application: ~Map String Font~'
+pid: 020671e7-5ce8-4a79-b6f9-e9ae82a371e8
+body: |2-
+  The sketches have ~MSV<String>~, ~List[OrgNode]~ and ~Map String
+  Font~. I would pick the last: it has the least noise, and it is
+  Haskell's.

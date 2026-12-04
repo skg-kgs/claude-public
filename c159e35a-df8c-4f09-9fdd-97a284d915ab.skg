@@ -1,0 +1,13 @@
+title: 'nContainers: a definition, and a style function'
+pid: c159e35a-df8c-4f09-9fdd-97a284d915ab
+body: |2-
+  The "way to compute it" would be a plain definition, and the style a
+  function of the viewnode, not a constant beside it.
+  Read the block as the in-side of the contains herald: the count,
+  unless ancestors account for all of it, then a letter for each
+  ancestor that is a container. With the graph property language the
+  computation would be one expression, ~#containers (gnid v)~, and
+  would need no ~progn~. The style could not be a constant: a count's
+  style depended on the viewnode (the parent as sole container was
+  shown low, as the birth). The block leaves out the docs' carrier rule
+  and the foreign fraction, both of which I think it could say.

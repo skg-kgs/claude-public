@@ -1,0 +1,16 @@
+title: three fragments already existed as tables
+pid: 29746ca7-0a66-4aae-a496-4cc5a11a7f0d
+body: |2-
+  "Not duplicated, the single source of truth" had precedent in three
+  tables.
+  - shared/metadata-fields.json said which fields each kind of headline
+    took; the server's parser and both clients' metadata editors read
+    it.
+  - shared/herald-styles.json gave each style its look and each herald
+    its style; the server embedded it and both clients read it.
+  - The herald rule table in server/heralds.rs was served to both
+    clients, which interpreted it.
+  Each was declarative, read by several programs, and held to the code
+  by a conformance test. The DSL would be the one notation those three
+  are written in. That would give a cheap test of any notation we
+  choose: it should be able to state those three tables as they stood.

@@ -1,0 +1,27 @@
+title: validating [[id:1695eb1a-b0a6-4203-9202-7d4631060050][Saves]]
+pid: 00e2905c-7886-4158-8ac1-321af1dc8af4
+body: |2-
+  These operate on Saves (the class defined in the parse langauge).
+  It *seems* like they should all be expressible as:
+
+  - For every save s, some property holds.
+  - For the collection C of saves with the same gnid, some property holds
+    (e.g. they don't contradict each other on any field).
+  - If any save satisfies <property>, no other save should satisfy <property>
+    (e.g. if any is a merge, no other should exist).
+contains:
+- af54e872-d83b-44ef-b8e5-5d9e56b12067
+- 9bce0689-2117-46af-a817-1df77a3d0948
+- 7c82f777-6dfd-4b14-b7af-88a0fb1b5663
+- b96f3b90-657f-428c-b190-35d13a97cb0e
+- 2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1
+- 6998a85b-2756-4897-9c1f-56da508d8745
+- 19f32b6e-427a-45e9-89d0-49dd0087646b
+forks:
+- 1f808132-34c4-4426-9ac3-05e18752a9a8
+attribution:
+  original: 1f808132-34c4-4426-9ac3-05e18752a9a8
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

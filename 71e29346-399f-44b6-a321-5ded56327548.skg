@@ -1,0 +1,6 @@
+title: 'grandchildren: the union covers both'
+pid: 71e29346-399f-44b6-a321-5ded56327548
+body: |2-
+  ~children c~, for one child c, would be "grandchildren via some
+  child"; ~children (children v)~ would be "all grandchildren", by
+  [[id:21507ced-d6f9-44ec-908d-3d0ee0880041][a set-valued function applied to a set would mean the union]].

@@ -1,0 +1,10 @@
+title: 'two versions too: "at baseline"'
+pid: 35698b48-3fc6-4616-bea2-3111868f9b1d
+body: |2-
+  The view would take the qualifier that the graph takes for HEAD
+  ([[id:f45c4378-d2df-4b72-9b84-9eed88b28ea7][one qualifier for both]]). The baseline was the text the
+  server last drew for the buffer. A rule would need it to say what the
+  user did: ~editable v and not (editable v at baseline)~ would be the
+  refused "made editable by its line"; a child that stood under m at
+  baseline and stands nowhere now was cut. The viewnode ID is what
+  would make "the same viewnode at baseline" mean something.

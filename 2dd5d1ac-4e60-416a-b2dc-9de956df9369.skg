@@ -1,0 +1,6 @@
+title: 'variables: typed, none free'
+pid: 2dd5d1ac-4e60-416a-b2dc-9de956df9369
+body: |2-
+  A variable would be bound by ~<-~, by ~let~, or as a parameter of a
+  definition, and would have one type. A ~rule~ would have no free
+  variable.

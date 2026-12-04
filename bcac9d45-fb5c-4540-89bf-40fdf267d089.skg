@@ -1,0 +1,15 @@
+title: '"equality and the inequalities": four orders'
+pid: bcac9d45-fb5c-4540-89bf-40fdf267d089
+body: |2-
+  Four different orders hide in this item, and I would give two of them
+  their own words.
+  - IDs would have only equality, and it would be equality after
+    resolution: an extra ID and its note's pid named one note.
+  - Numbers would have ~<~.
+  - A list would have position: ~c before d in contents n~.
+  - Skgrepos had the privacy order, which was partial, since the docs
+    gave a foreign skgrepo no privacy rank. They also had the
+    declaration order of the config, which sorted the forks folder's
+    tail.
+  The words would be ~morePrivateThan~ and ~declaredBefore~, keeping
+  ~<~ for numbers.

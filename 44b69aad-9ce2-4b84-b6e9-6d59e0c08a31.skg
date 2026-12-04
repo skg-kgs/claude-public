@@ -1,0 +1,32 @@
+title: idea in brief
+pid: 44b69aad-9ce2-4b84-b6e9-6d59e0c08a31
+body: |2-
+  We need not implement any of this.
+  I just want to find a minimal DSL in which we can describe
+  - node properties
+  - graph traversals
+  - buffer validation
+  - parsing $ save instructions
+  - view construction
+
+  The idea will be for people to define their own behaviors for each.
+  (Probably people will want different views but similar parsing.)
+
+  It should be the minimal language, so a minimum of syntactic noise,
+  without eliding essential concepts like types. It therefore resembles Haskell,
+  modulo some details (I'm using : for typeof, :: for cons, // for comments,
+  and I'm (? simplifying, mangling) the class syntax.
+contains:
+- 1017b162-2bc5-4d3d-a482-97702f008dd6
+- 0dd3d982-baff-4701-a16a-9bf64729b52d
+- 6f1b00e4-f228-404b-a226-55ed7fc719cd
+- f0cc6f8c-0d4b-4b5a-ad63-7481938697cc
+- 9fda7ea6-e32a-4fb5-9f09-27f84327052c
+forks:
+- 4d268c35-1a4c-4457-b1f5-535cb1169fb7
+attribution:
+  original: 4d268c35-1a4c-4457-b1f5-535cb1169fb7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

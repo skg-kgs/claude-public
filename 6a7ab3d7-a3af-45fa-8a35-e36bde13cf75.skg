@@ -1,0 +1,6 @@
+title: '"not, and, or": add "implies" and "no"'
+pid: 6a7ab3d7-a3af-45fa-8a35-e36bde13cf75
+body: |2-
+  Most of the rules I found were conditionals, so ~P => Q~ would earn
+  its place though ~not P or Q~ says it; and ~no x <- S. P~ would read
+  better than ~not (some x <- S. P)~.

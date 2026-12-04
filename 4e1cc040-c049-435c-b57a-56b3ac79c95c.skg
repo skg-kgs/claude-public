@@ -1,0 +1,6 @@
+title: two slips in the block
+pid: 4e1cc040-c049-435c-b57a-56b3ac79c95c
+body: |2-
+  ~n~ is unbound where ~root~ is meant; and ~containerwardView(n) ::
+  map contentView (...)~ types only if ~containerwardView~ returns one
+  node, which would be right if it is the containers folder.

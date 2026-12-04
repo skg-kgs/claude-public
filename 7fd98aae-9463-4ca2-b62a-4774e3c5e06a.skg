@@ -1,0 +1,10 @@
+title: 'parent, grandparent, root, leaf: from parent'
+pid: 7fd98aae-9463-4ca2-b62a-4774e3c5e06a
+body: |2-
+  All of this item would be defined from ~parent~, and I would add the
+  generation.
+  The generation was what the heralds' letters a, b, c counted.
+  ~noteAbove~ was the notion the docs used most, under several names
+  ("the folder's viewparent", "the note whose folder holds it", "the
+  nearest node occurrence above"): the nearest vognode above, folders
+  passed over.

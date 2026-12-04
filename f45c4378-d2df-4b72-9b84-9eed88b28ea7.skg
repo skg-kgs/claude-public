@@ -1,0 +1,9 @@
+title: 'missing: two graphs at once'
+pid: f45c4378-d2df-4b72-9b84-9eed88b28ea7
+body: |2-
+  A qualifier, ~at HEAD~, would let one expression speak of two graphs.
+  The diff view spoke of the graph at HEAD and of the worktree's. An
+  expression would read the worktree unless it said ~at HEAD~. The view
+  had two versions in the same way, the buffer and its baseline, and I
+  would use the one qualifier for both
+  ([[id:2db8ce0f-6f63-4c98-9f01-37e7dc778fb9][the view would have the same qualifier, "at baseline"]]).

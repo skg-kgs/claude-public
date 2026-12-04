@@ -1,0 +1,11 @@
+title: a relationship is three things
+pid: 6a212801-6958-46b6-bddc-49001c2c6d68
+body: |2-
+  For "relationship expressions": a relationship would be three things,
+  not two, and each relation would be declared once.
+  Read a declaration as naming the relation and its two roles; the
+  plural of a role would be the accessor. "n contains c" names a pair,
+  but a stored relationship also had a place in its list and a skgrepo
+  that recorded it, and the privacy rules spoke of that skgrepo
+  constantly. The one declaration would give the accessors' names, the
+  two sides of the relation's herald, and the names of its folders.

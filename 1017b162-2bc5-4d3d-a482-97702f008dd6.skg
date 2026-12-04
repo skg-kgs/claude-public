@@ -1,0 +1,9 @@
+title: 'five items: three vocabularies, two generators'
+pid: 1017b162-2bc5-4d3d-a482-97702f008dd6
+body: |2-
+  "Node properties" and "graph traversals" would be one vocabulary, the
+  graph's. "Buffer validation" would be formulas over the view's
+  vocabulary and over the saves'. "Parsing $ save instructions" and
+  "view construction" would be the two directions of one declaration,
+  the position. The table and the argument are at
+  [[id:bb38daf9-9d02-43d6-9cd3-03cb296f3156][the five sublanguages would be one logic]].

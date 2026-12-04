@@ -1,0 +1,13 @@
+title: bind every variable to a finite set
+pid: 4f08c190-1f9e-4303-887d-917c5988447c
+body: |2-
+  For "for every", "there exists" and "such that", I would bind every
+  variable to a finite set.
+  Read ~x <- S~ as "x, taken from S". There would be no bare "for every
+  note": the largest sets would have names (~notes~, ~skgrepos~), so a
+  rule that visits everything would say so. With every quantifier
+  bounded, each formula would also be a program that ends, which is how
+  the "describing" and the "computing" of this node's title would
+  become one language.
+contains:
+- 2dd5d1ac-4e60-416a-b2dc-9de956df9369

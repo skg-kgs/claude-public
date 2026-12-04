@@ -1,0 +1,8 @@
+title: a herald as styled spans
+pid: 38bf8f7c-2b08-4ee7-8f85-6697c18897f0
+body: |2-
+  A herald would be a list of styled spans, not a string.
+  ~herald : (v : viewnode) -> (herald : string)~ could not carry a
+  style, and one token had several: in ~1/5aL~ the 1 was shown high,
+  the 5 medium and the a low. So a token would be a list of spans, and
+  the sketch's ~intercalate " "~ would join tokens.

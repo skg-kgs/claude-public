@@ -1,0 +1,12 @@
+title: 'missing: an ID that names nothing'
+pid: a71b6637-ad59-4776-9c1f-4730610fed38
+body: |2-
+  What a list held were IDs, not notes, and the language would have to
+  say which a variable ranges over. A stored list could hold an ID no
+  note answered to, or the ID of a note the skgrepo restriction kept
+  out; the code kept both representable. I would have ~x <- contents n~
+  range over the notes that are there, since most rules would mean
+  those, and ~ids (contents n)~ give the raw IDs for the few that would
+  not, with ~presence i : present | restricted | absent~ to tell them
+  apart. This needs your decision more than most: the other choice
+  would be to make every accessor return a Maybe.

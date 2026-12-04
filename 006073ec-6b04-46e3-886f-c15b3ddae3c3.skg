@@ -1,0 +1,10 @@
+title: where a new note comes from
+pid: 006073ec-6b04-46e3-886f-c15b3ddae3c3
+body: |2-
+  The parse would need one word for a step that is no pure function of
+  the buffer. A headline typed with no metadata had no gnid and no home
+  skgrepo, and the refresh was handed viewforests in which every new
+  headline already had both. So some step made an ID and chose a home.
+  I did not read that step
+  (buffer_to_viewnodes/add_missing_info.rs). The word could be ~fresh~,
+  and the rule for the home would have to be written out.

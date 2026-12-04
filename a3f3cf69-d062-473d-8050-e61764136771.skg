@@ -1,0 +1,6 @@
+title: 'has type: ~:~'
+pid: a3f3cf69-d062-473d-8050-e61764136771
+body: |2-
+  The idea in brief states ~:~, and ~save :: Instruction -> IO~ in the
+  parse rules uses ~::~. I would keep ~:~ everywhere and leave ~::~ to
+  cons.

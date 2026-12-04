@@ -1,0 +1,34 @@
+title: a language for describing|computing graph properties
+pid: e983938f-979d-4576-8cab-95c92ac7d19d
+body: |2-
+  Maybe all we need is
+  - for every
+  - there exists
+  - variables
+  - such that
+  - properties of nodes ("has title _, has alias _")
+  - not, and, or
+  - equality and the inequalities
+  - relationship expressions on variables ("n contains c")
+  - set cardinality
+contains:
+- 4f08c190-1f9e-4303-887d-917c5988447c
+- 126fa778-a114-4c96-bf10-d15293bc8f17
+- 6a212801-6958-46b6-bddc-49001c2c6d68
+- 21507ced-d6f9-44ec-908d-3d0ee0880041
+- af251208-693d-4d50-be8d-b7f1a2a68a8d
+- 6a7ab3d7-a3af-45fa-8a35-e36bde13cf75
+- bcac9d45-fb5c-4540-89bf-40fdf267d089
+- 66d47030-41ca-497d-a1f5-dbd423020018
+- 1ff390d9-1aa2-4105-9e0e-fa63468c35db
+- f45c4378-d2df-4b72-9b84-9eed88b28ea7
+- a71b6637-ad59-4776-9c1f-4730610fed38
+- a2f2a3f9-0f4f-407d-9955-5dfd5bd7fbfa
+forks:
+- 6d725b8e-2aeb-4e3a-a3a3-f385ffb37239
+attribution:
+  original: 6d725b8e-2aeb-4e3a-a3a3-f385ffb37239
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,25 @@
+title: fixed for the user
+pid: 2add8de8-2588-4f62-b177-ef6753b6d108
+body: |2-
+  These is not for the user to edit, but they are implemented
+  (not duplicated -- this should be the single source of truth)
+  via a DSL that is maximally readable for the user.
+contains:
+- 29746ca7-0a66-4aae-a496-4cc5a11a7f0d
+- f109b246-a7be-430a-b1ef-5ec8c538a525
+- 80458d75-bf2d-4a3e-928e-565ea2d5a314
+- 460b61f0-03d9-42f4-929d-746e3f2d9eb8
+- 3fd364ef-b2ed-4b45-9ea9-5bf24f75c2be
+- 6e486b21-bfa0-42df-ba9f-5216cc7e1be6
+- 6d725b8e-2aeb-4e3a-a3a3-f385ffb37239
+- 15504520-41fc-46a2-b69c-6f77e9c392b3
+- 1f808132-34c4-4426-9ac3-05e18752a9a8
+- 4a94dd2e-a16a-4a31-ac42-efe096a24f31
+forks:
+- 6915198a-5388-41db-ae57-49fb18af9b76
+attribution:
+  original: 6915198a-5388-41db-ae57-49fb18af9b76
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

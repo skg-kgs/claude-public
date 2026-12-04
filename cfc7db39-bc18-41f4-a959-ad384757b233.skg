@@ -1,0 +1,9 @@
+title: 'Members: whose role; aliases do not fit'
+pid: cfc7db39-bc18-41f4-a959-ad384757b233
+body: |2-
+  ~other : Role~ names the role the members play, so I called it
+  ~role~. Only the out-side roles of the stored relations could be
+  saved, since a note's file recorded what it contained and not what
+  contained it: hence ~content | forkee | hidden~. Aliases were
+  strings, so ~List Gnid~ does not hold them; I gave them their own
+  constructor.

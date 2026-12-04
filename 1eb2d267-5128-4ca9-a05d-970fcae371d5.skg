@@ -1,0 +1,11 @@
+title: placement rules would mostly go unwritten
+pid: 1eb2d267-5128-4ca9-a05d-970fcae371d5
+body: |2-
+  Only the rules that compare headlines across the buffer would stay
+  rules.
+  This is one (the code called its failure
+  Multiple_Defining_Viewnodes). The local ones, "Alias must have an
+  AliasFolder parent." and its like, would each follow from the ~under~
+  line of a position's declaration
+  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162]["under" would be the row of the ancestry table]]), as the
+  refresh's ancestry table followed from the kinds.

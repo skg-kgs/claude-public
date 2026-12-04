@@ -1,0 +1,11 @@
+title: a child for the skgrepo restriction
+pid: 3fd364ef-b2ed-4b45-9ea9-5bf24f75c2be
+body: |2-
+  This section would want one, for the one thing the language could not
+  name. In the code every reading of the graph was "as the skgrepo
+  restriction lets it be seen". I would make that ambient: every
+  accessor of the graph language would be gated, counts would count
+  what is visible, and no expression would say "ungated". A user rule
+  then could not leak, whatever it said. The cost: the invariants,
+  which must see everything, would be evaluated under no restriction,
+  by the engine's choice and not the rule's.

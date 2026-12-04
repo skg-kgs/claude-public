@@ -1,0 +1,5 @@
+title: ~=~ defines, ~==~ tests
+pid: 3094a93f-12f0-44cd-9892-8bf4febf3b6a
+body: |2-
+  The sketches use ~=~ for both. I would have ~=~ define and ~==~ test,
+  since a rule would be full of tests.

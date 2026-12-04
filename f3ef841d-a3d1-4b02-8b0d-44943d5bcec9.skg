@@ -1,0 +1,7 @@
+title: each token would carry its sentence
+pid: f3ef841d-a3d1-4b02-8b0d-44943d5bcec9
+body: |2-
+  A line ~says "..."~ on a token, as in the aliases example under
+  [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][the root]], would be the one source for three things that were
+  kept apart: the glyph, the plain sentence that
+  ~skg-describe-at-point~ read out, and the row in docs/heralds.org.

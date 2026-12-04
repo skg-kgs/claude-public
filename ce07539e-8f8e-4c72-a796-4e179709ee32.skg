@@ -1,0 +1,17 @@
+title: the metadata language
+pid: ce07539e-8f8e-4c72-a796-4e179709ee32
+body: |2-
+  That is, the sexp specification.
+  Perhaps it's a BNP grammar.
+  Whatever is simplest.
+contains:
+- 66af96c6-dc29-47d4-81c8-5c18a961803b
+- d6cfcf5e-6ea1-4df0-913c-e52da335b925
+forks:
+- 6e486b21-bfa0-42df-ba9f-5216cc7e1be6
+attribution:
+  original: 6e486b21-bfa0-42df-ba9f-5216cc7e1be6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

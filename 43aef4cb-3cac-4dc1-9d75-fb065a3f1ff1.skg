@@ -1,0 +1,11 @@
+title: closed types and open ones
+pid: 43aef4cb-3cac-4dc1-9d75-fb065a3f1ff1
+body: |2-
+  "Not user-configurable" would hold with one amendment: two of the
+  types would be enumerations to which the user's declarations add
+  members. Closed, because a new constructor would change what the
+  graph is or what a save may do: ~Save~, ~Relation~, ~Presence~, and
+  the kinds of vognode. Open, because their members would be declared
+  by the user's half: the kinds of folder
+  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162][a folder would be a named goal]]) and the tokens of a
+  herald.

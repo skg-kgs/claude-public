@@ -1,0 +1,14 @@
+title: 'a failed rule: three outcomes'
+pid: 19f32b6e-427a-45e9-89d0-49dd0087646b
+body: |2-
+  A rule would name what its failure does, and carry a message that
+  names headlines.
+  I found three outcomes: ~refuse~ (nothing was written), ~confirm~
+  (the save stopped and asked, as for a fork, a delete-from, a Hoist),
+  ~warn~ (the save proceeded and reported, as for the telescope
+  warnings and the unedited stale graphnodes). The message would be a
+  template over the rule's bound variables, a viewnode in it printed as
+  the docs' "How a message names a headline" had it. One complication:
+  the outcome could depend on the occasion. The fork-and-contain pair
+  with a foreign note was a warning at startup and a refusal at a save,
+  so the outcome would be allowed a condition.

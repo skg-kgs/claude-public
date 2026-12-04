@@ -1,0 +1,17 @@
+title: Haskell's expressions, without recursion or IO
+pid: f0cc6f8c-0d4b-4b5a-ad63-7481938697cc
+body: |2-
+  I would keep Haskell's expressions and give the user no recursion of
+  their own and no IO. A user's rule would run inside the server at
+  every refresh and every save. If rules could recurse freely, one
+  could fail to end, and the refresh could no longer promise what
+  tests/idempotence.rs asserted, that refreshing its own output changes
+  nothing. So I would allow repetition in three forms only: a
+  quantifier or comprehension over a finite set
+  ([[id:4f08c190-1f9e-4303-887d-917c5988447c][every variable would be bound to a finite set]]), the
+  closure operator ([[id:af251208-693d-4d50-be8d-b7f1a2a68a8d][closure would be the one recursion]]), and
+  the engine's own walk of the view
+  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162][the engine, not the user, would walk the view]]). Then
+  every definition would end, and "describing" and "computing" would be
+  one act. The one ~IO~ in the sketches, ~save~, would be on the fixed
+  side.

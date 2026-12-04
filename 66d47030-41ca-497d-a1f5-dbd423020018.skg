@@ -1,0 +1,9 @@
+title: '"set cardinality": with set and list operations'
+pid: 66d47030-41ca-497d-a1f5-dbd423020018
+body: |2-
+  Besides ~#S~ the language would need the set and list operations the
+  goals already used.
+  This was the forker-only tail of the forks folder's goal as the data
+  model worded it: the notes that fork n, less those n forks or hides,
+  by the declaration order of their homes, then pid. So: ~∪~, ~∩~, ~\~,
+  ~in~, list concatenation, and a sort by a key.

@@ -1,0 +1,15 @@
+title: Save as a closed sum
+pid: f8edd8d4-0292-41e4-9822-e98781a0a7e0
+body: |2-
+  ~Save~ would be a closed sum on the fixed side, not a class.
+  A class invites instances, and no user should add a way to write the
+  graph, so I would put this type with [[id:4a94dd2e-a16a-4a31-ac42-efe096a24f31][the types]]. As a sum it
+  would give ~kind s~ and ~target s~ to
+  [[id:1f808132-34c4-4426-9ac3-05e18752a9a8][the rules that validate saves]]; I named the first field ~target~
+  in every constructor for that reason. In ~save :: Instruction -> IO~
+  the ~::~ is Haskell's typeof, against the convention of
+  [[id:4d268c35-1a4c-4457-b1f5-535cb1169fb7][the idea in brief]], and I take ~Instruction~ to be ~Save~ itself.
+contains:
+- 88ba258f-b81b-4542-891c-d0eaab4f3342
+- cfc7db39-bc18-41f4-a959-ad384757b233
+- 6b45faa0-16f4-4e22-867a-f18a8cd3243a

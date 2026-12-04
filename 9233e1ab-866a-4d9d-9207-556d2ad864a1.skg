@@ -1,0 +1,17 @@
+title: the view rules
+pid: 9233e1ab-866a-4d9d-9207-556d2ad864a1
+body: |2-
+contains:
+- c49554b2-244b-4324-ac1d-0bc691b21255
+- b2e34e09-30f6-4472-b08e-b5089eefd89f
+- 41479683-eb41-4fbc-9026-3a9747460d8c
+- ce9fb607-93bd-4270-b561-38b64e371ab6
+- 4e1cc040-c049-435c-b57a-56b3ac79c95c
+forks:
+- e16628c1-1557-4832-af55-448cb0bfe143
+attribution:
+  original: e16628c1-1557-4832-af55-448cb0bfe143
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

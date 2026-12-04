@@ -1,0 +1,11 @@
+title: 'filtering a traversal: two filters'
+pid: f6b84f31-eef3-4c15-9862-ca00e09fd96f
+body: |2-
+  "Filtering a branch traversal" names two different filters, and only
+  one would be a comprehension.
+  The second says "go down only through editable occurrences", which no
+  filter on the result could say, since it decides what is reached. So
+  the closure would take a filtered step. The three filters this node
+  names (home skgrepo, folder types, write-protection) are all
+  predicates on a viewnode, so ~where~ with any predicate would cover
+  them.

@@ -1,0 +1,11 @@
+title: '"editable" only where the goal is stored'
+pid: d77fb66a-b1f5-45d8-9d74-1fe42e9d2923
+body: |2-
+  The word would be allowed only where the goal is a stored field, and
+  that type check would keep a user's folder from writing nonsense.
+  ~aliases (gnid o)~ could be read back; ~containers (gnid o)~ could
+  not, since a note's file did not record what contained it; and a
+  filtered goal such as "its content less what the note hides" could
+  not be read back as a list at all. Those filtered positions were the
+  hard part of the code and would stay fixed
+  ([[id:5e5a8b79-b710-4648-b6ca-b26bad7165b6][the third kind of parse rule would stay fixed]]).

@@ -1,0 +1,8 @@
+title: 'missing: named definitions'
+pid: 1ff390d9-1aa2-4105-9e0e-fa63468c35db
+body: |2-
+  A definition in the language would be the one source for a term the
+  docs defined in prose and the code again in a function.
+  This one was the docs' sentence on a substantive mentioner.
+  "Mirror", "kept elsewhere" and "what a member shows" were defined
+  twice in the same way.

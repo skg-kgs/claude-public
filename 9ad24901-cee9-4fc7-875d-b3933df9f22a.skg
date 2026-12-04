@@ -1,0 +1,22 @@
+title: a language for describing|computing view properties
+pid: 9ad24901-cee9-4fc7-875d-b3933df9f22a
+body: |2-
+  In addition to the [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][graph property language]], introduces viewnode concepts:
+  parent, grandparent, root, leaf, children,
+  grandchildren via some child, all grandchildren,
+  filtering a branch traversal by {homeskgrep, folder types, write-protection, ...}
+contains:
+- 2db8ce0f-6f63-4c98-9f01-37e7dc778fb9
+- 7fd98aae-9463-4ca2-b62a-4774e3c5e06a
+- 71e29346-399f-44b6-a321-5ded56327548
+- f6b84f31-eef3-4c15-9862-ca00e09fd96f
+- 9e12b785-6012-4ad1-a7e9-6b066d5bd58f
+- 1eb2d267-5128-4ca9-a05d-970fcae371d5
+forks:
+- 15504520-41fc-46a2-b69c-6f77e9c392b3
+attribution:
+  original: 15504520-41fc-46a2-b69c-6f77e9c392b3
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

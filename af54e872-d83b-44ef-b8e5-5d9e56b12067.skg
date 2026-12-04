@@ -1,0 +1,8 @@
+title: the three shapes would be one
+pid: af54e872-d83b-44ef-b8e5-5d9e56b12067
+body: |2-
+  Each would be a formula over the set of saves.
+  So this node would need no language of its own: it would be the graph
+  property language with ~saves~ as one more set, and ~target~, ~kind~
+  and the payload fields as its given facts. That would need ~Save~ to
+  be one sum type ([[id:f8edd8d4-0292-41e4-9822-e98781a0a7e0][Save would be a closed sum]]).

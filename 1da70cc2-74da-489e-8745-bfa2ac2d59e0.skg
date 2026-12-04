@@ -1,0 +1,5 @@
+title: a record type without its repeated name
+pid: 1da70cc2-74da-489e-8745-bfa2ac2d59e0
+body: |2-
+  ~type Font = Font { ... }~ repeats the name, as Haskell does. I would
+  write ~type Font = { ... }~, and name a constructor only in a sum.
