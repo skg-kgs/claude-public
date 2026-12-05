@@ -1,0 +1,6 @@
+title: must users edit rules while skg runs
+pid: cb6b3206-5ad4-4c73-858f-a480d3092d36
+body: |2-
+  If the user's half only loads at startup, it could be compiled with
+  the rest; if it must change while the server runs, it needs an
+  interpreter. My pick: at startup only.

@@ -1,0 +1,7 @@
+title: report everything, or keep the masks
+pid: 7b39dbda-969d-4637-b009-17ac9e5d4109
+body: |2-
+  The code checked in stages and each stage hid the next; two of the
+  boundaries were not forced by anything. Would you rather a failed
+  save report every violation it can, or keep today's masks? My pick:
+  report everything a stage can define.

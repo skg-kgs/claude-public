@@ -1,0 +1,7 @@
+title: may behavior change
+pid: 212c38e4-48dd-4059-be53-7b9176930db5
+body: |2-
+  Where the declarative reading and the code differed, would the code
+  win (the language bends to reproduce it) or the reading (the code
+  gets fixed)? My pick: the reading wins, case by case, each case put
+  to you.

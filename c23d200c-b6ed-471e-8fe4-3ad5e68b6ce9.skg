@@ -2,28 +2,16 @@ title: '? In [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let''s find the latent g
 pid: c23d200c-b6ed-471e-8fe4-3ad5e68b6ce9
 body: |2-
   Written on 2026-12-04.
-  Revised on 2026-12-05, after five readers cataloged the code's rules
-  (about 350 rules, 33 positions, 97 herald facts and tokens; catalogs
-  in data/claude/latent-grammar-catalogs/). I revised 36 of my 80
-  replies and added 78, all short. Start at "what the rule-by-rule
-  reading changed" under the root: it indexes every change.
-  The proposal still stands in outline, and is now a Datalog written
-  with Haskell's expressions: a rule is a pattern of what is wrong; a
-  stored record is a thing; the save is computed in named stages; a
-  position has twelve clauses where it had five.
-  How order and traversals would be compiled from the rules, and the
-  five clues a user would still give, are under "fixed for the user".
-  Awaiting your choice: what "at save" judges (under the graph
-  language); whether to report every violation of a stage or keep the
-  code's masks (under the view language); whether to reproduce the blind
-  spots of the hide inferences or change them (under the parse rules);
-  and the two choices of 2026-12-04, the seven spellings and the ID that
-  names nothing (I now have a pick for the second).
-  Thirteen things the reading found in the code are under "what the
-  reading found in the code", by reading only.
-  The replies, 158, each under my fork of the node it answers, in that
+  Start here and read nothing else first: "my questions for you, as a
+  tree", the first reply under the root. Twenty-six questions in seven
+  branches, each with my pick; the first branch (what are we building)
+  decides how much of the rest matters.
+  The 158 replies below it are the working out; you need not read them
+  to answer.
+  The replies, 159, each under my fork of the node it answers, in that
   node's forks folder:
   - under [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let's find the latent grammar.]]
+    - [[id:3c79ef66-6885-42ee-899b-cc70a47a13c3][my questions for you, as a tree]]
     - [[id:bb38daf9-9d02-43d6-9cd3-03cb296f3156][in short: one logic, three structures]]
     - [[id:4322d840-ece1-4587-a064-72f8a080ca4e][one feature end to end: aliases]]
     - [[id:6e48cc36-198c-4bf7-9f3f-69ebb03934c9][the language's own grammar]]

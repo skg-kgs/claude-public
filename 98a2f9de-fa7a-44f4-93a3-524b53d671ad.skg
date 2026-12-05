@@ -1,0 +1,7 @@
+title: unstated tie-breaks
+pid: 98a2f9de-fa7a-44f4-93a3-524b53d671ad
+body: |2-
+  Where two parts of a buffer wrote one field of one note, the code
+  often let the later win without a word. Should the language make
+  each such case an error unless a tie-break is declared? My pick:
+  yes.

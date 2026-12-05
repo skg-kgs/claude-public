@@ -1,0 +1,7 @@
+title: which area first
+pid: 8a735073-5779-4b0e-8d4d-29d0d1cc6adc
+body: |2-
+  Candidates: the graph's invariants (about fifteen rules, and the code
+  already had an oracle to test against), the heralds (already a
+  table), the positions (the largest gain, the hardest). My pick: the
+  invariants, then the heralds.

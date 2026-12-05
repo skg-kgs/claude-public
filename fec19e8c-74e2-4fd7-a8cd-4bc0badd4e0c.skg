@@ -1,0 +1,7 @@
+title: which members are open for editing
+pid: fec19e8c-74e2-4fd7-a8cd-4bc0badd4e0c
+body: |2-
+  The mirrored-content folder's goal read which members of the forks
+  folder beside it were editable in the buffer. Would you accept
+  making that a declared fact of the folder? My pick: yes; it is the
+  one place I would change the design to fit the language.

@@ -1,0 +1,7 @@
+title: a specification, or a compiler
+pid: b63be31b-6beb-4b61-9ce6-c8f90433b714
+body: |2-
+  Would the language first be a document that says what skg does,
+  checked against the code by tests, or something the server runs? My
+  pick: a specification first, turned into generated checks one area
+  at a time.

@@ -1,0 +1,8 @@
+title: what "at save" judges
+pid: f08be279-b1d8-4e32-a780-5e3130da69ae
+body: |2-
+  For a graph invariant at a save: (a) every violation in the graph
+  the save would leave; (b) those that bind a note the save writes;
+  (c) only those the save creates. The code did (b), so an old, warned
+  violation refused any later save of its note. My pick: (b), stated
+  once.

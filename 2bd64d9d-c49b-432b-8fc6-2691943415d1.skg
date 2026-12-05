@@ -1,0 +1,7 @@
+title: test them, and which first
+pid: 2bd64d9d-c49b-432b-8fc6-2691943415d1
+body: |2-
+  Each finding is by reading only. I could write one failing test per
+  finding, single-threaded, starting where you say. My pick for the
+  first three: the relRepo request keyed by the wrong ID, the node
+  request that vanished, the hide inference.
