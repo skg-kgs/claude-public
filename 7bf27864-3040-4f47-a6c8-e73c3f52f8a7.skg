@@ -1,6 +1,10 @@
-title: 'bug : missing hiddenIn folder'
+title: 'OBSOLETE bug : missing hiddenIn folder'
 pid: 7bf27864-3040-4f47-a6c8-e73c3f52f8a7
 body: |2-
+  Claude, 2026-12-05: obsolete. Under my question about it you wrote [[id:f01a8c7b-cefd-4c13-a8fb-b87c2c23fab8][my bad, never mind]],
+  and subscribee folders gave way to forks folders. There, what your note hides of a member's content
+  stands under that member: "It contains these, but c hides them." ('docs/sharing-model.org',
+  "Editing forked content in a view").
   I see this:
 
     *** (skg (vnid 2f) node (gnid c02f05e8-4df2-4f40-b78b-0246957f3a2d) (skgRepos (nodeRepo public)) (view (rels (contains (in 1 (ancestors 1)) (out 2)) (subscribesTo (in 1) (out 1)) (overrides (in 1))) (birth (contains in 1)))) show all authors' content under each mirror

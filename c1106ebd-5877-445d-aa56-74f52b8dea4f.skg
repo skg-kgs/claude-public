@@ -1,6 +1,8 @@
-title: 'BUG : Cycling todo puts the whole node in allcaps'
+title: 'DONE BUG : Cycling todo puts the whole node in allcaps'
 pid: c1106ebd-5877-445d-aa56-74f52b8dea4f
 body: |2-
+  Claude, 2026-12-05: done in 377cc3987, 2026-12-02 (its test: 'tests/elisp/test-skg-metadata.el',
+  'test-skg-org-todo-past-a-keyword-upcases-nothing-above'). 'M-x skg-reload' gets it.
   My config uses four states: todo, ongoing, awaits and done.
   when i cycle from empty to todo and then past it,
   or from empty to done and then past it,

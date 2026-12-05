@@ -1,6 +1,8 @@
-title: 'bug : couldn''t copy an ancestry'
+title: 'DONE bug : couldn''t copy an ancestry'
 pid: a9371fbb-a533-4c16-b09c-6f54d37e7080
 body: |2-
+  Claude, 2026-12-05: done in d46ee5d77, 2026-11-24 (its test: 'tests/integration/push-ancestry-through-a-mirror').
+  'M-x skg-reload' gets it.
   I tried to copy the ancestry from [[id:8ad4ece5-7cbc-4723-9f70-6da3496d2497][Let's abbreviate that]]
   in a view with [[id:9c5619e5-81ad-4a67-9705-e4761bdd6839][shareable knowledge gardens (skg)]] as the root.
   I got this error:

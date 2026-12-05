@@ -1,0 +1,16 @@
+title: 'DONE bug : They are appearing sometimes but not always.'
+pid: f3980bbe-5607-4e34-ac32-013f765f718f
+body: |2-
+  Claude, 2026-12-05: done in 1e70c2104 (Emacs) and 290c6e429 (Neovim), 2026-11-24: every forks folder
+  gets its messages after a whole-view redraw ('docs/forks.org', "A member that restates its note";
+  test 'tests/integration/restated-forks-members'). 'M-x skg-reload' gets it.
+  In particular, not when I ask for a folder of forks,
+  among maybe other conditions.
+forks:
+- f017a2f2-efbb-46bc-84ca-e1435d0e4bb7
+attribution:
+  original: f017a2f2-efbb-46bc-84ca-e1435d0e4bb7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

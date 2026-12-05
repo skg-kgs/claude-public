@@ -1,6 +1,8 @@
-title: 'BUG : herald no longer shows pending source changes'
+title: 'DONE BUG : herald no longer shows pending source changes'
 pid: 0519f470-fd63-4172-bdef-45f79f0c9427
 body: |2-
+  Claude, 2026-12-05: done in 17948f23b, 2026-11-21 ('docs/heralds.org', "Other heralds": a pending
+  move reads '⌂:NEW'); eb81003a4 tests every pending request. 'M-x skg-reload' gets it.
   If you ask to change a source, before Emacs sends to Rust,
   it should be herald-visible.
 contains:
