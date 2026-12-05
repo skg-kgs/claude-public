@@ -5,6 +5,6 @@ body: |2-
   user opened for editing.
   Read the goal as "what the unopened members show that the opened
   ones do not". What the vocabulary omits:
-  - ~opened~ is read from the buffer, so the goal changes when the user opens a member, with no change in the graph.
+  - ~openedMembers~ is read from the buffer, so the goal changes when the user opens a member, with no change in the graph.
   - ~byUrgency~: a key of three parts (the rank of the author who owns the member's home, the member's place, the child's place in that member's list), sorted so that the most urgent came last.
   - No save read the folder; two gestures there were found by comparing the buffer with the text last drawn, and every other edit was refused.

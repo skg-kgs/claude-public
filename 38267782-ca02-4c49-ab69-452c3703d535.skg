@@ -2,9 +2,9 @@ title: 'rule 1: the content of an occurrence'
 pid: 38267782-ca02-4c49-ab69-452c3703d535
 body: |2-
   What a user would write for the commonest position.
-  Read ~goal~ as what the graph says the children should be, and
-  ~reads~ as the save an edited buffer yields. What the vocabulary
-  omits here:
+  Read ~contentGoal~ as what the graph says the children of the
+  headline ~o~ should be, and ~contentReadBack~ as the save an edited
+  buffer yields. What the vocabulary omits here:
   - ~contents~ gave a member that named no note, or a note the restriction kept out, as an item too; such a member was drawn as an unknown or restricted viewnode.
   - ~standsFor~ was the note a child stood in place of, where a mirror was drawn, else its own; a child marked for deletion did not count.
   - An occurrence marked ~contentInPart~ wrote no content at all.

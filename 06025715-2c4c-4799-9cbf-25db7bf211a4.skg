@@ -8,5 +8,5 @@ body: |2-
   vocabulary omits:
   - ~warrant v~ was set earlier in the same refresh, at the forks folder's visit; the goal depends on that order.
   - "Of the user's" meant: the restriction shows the note and the user owns its home.
-  - There is no ~reads~: an edit here wrote to two notes, by inference ([[id:1a5fec5d-241e-4e11-bd85-1b8ad97778e6][rule 7]] is one of the six inferences).
+  - There is no ~readBack~: an edit here wrote to two notes, by inference (rule 7 is one of the six inferences).
   - In the diff view the last subtraction was dropped.
