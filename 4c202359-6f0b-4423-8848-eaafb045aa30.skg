@@ -1,0 +1,17 @@
+title: 'Default search: Tantivy syntax, AND between expressions'
+pid: 4c202359-6f0b-4423-8848-eaafb045aa30
+body: |2-
+  Jeff, 2026-12-05: "The default search should use tantivy syntax, with
+  implicit AND between all expressions. (Quotation marks can define an
+  expression with whitespace, right?)"
+  Yes: since before 2026-12-05 the default search (C-c f RET) has read
+  each balanced pair of double quotes as a phrase, its words adjacent
+  and in order, searched literally. What it did not do: the words
+  outside quotes were joined by OR, and the hits ranked by BM25 times
+  coverage times prominence (docs/COMMANDS.org, the interactive search's
+  Caveats). Tantivy's own parser, used with option t, also joined terms
+  by OR: skg never called its 'set_conjunction_by_default'. So the
+  change would be AND as the default joiner in all three readings, the
+  literal one, the pattern one and option t. Coverage would then matter
+  less, since every hit would hold every term.
+  An older note of his asked the same: [[id:de3b6951-4dc3-4328-89e8-95ad3c2ae954][faster search : first use AND between all tokens]].
