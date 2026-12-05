@@ -1,0 +1,17 @@
+title: DONE the warning about two modified buffers
+pid: ab49d83d-fc86-4f4d-8d54-efd34ca018f9
+body: |2-
+  Claude, 2026-12-05: done in 1f5a3f250 (2026-10-03): Emacs asks at the
+  first edit of the second view, not at the save ('docs/COMMANDS.org',
+  "C-x C-s : skg-save";
+  'tests/elisp/test-skg-dirty-view-confirmation.el'). A save still
+  refuses where two dirty views conflict.
+
+  should not come upon save, but upon modifying the second
+forks:
+- ca32796c-419b-4e7c-86af-5eebca87cec4
+attribution:
+  original: ca32796c-419b-4e7c-86af-5eebca87cec4
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

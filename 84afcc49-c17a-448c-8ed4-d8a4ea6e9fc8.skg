@@ -1,0 +1,20 @@
+title: DONE obsolete elisp macros
+pid: 84afcc49-c17a-448c-8ed4-d8a4ea6e9fc8
+body: |2-
+  Claude, 2026-12-05: done. No 'when-let' or 'if-let' without its star
+  stands in 'elisp/', and 'bash/compile-elisp.sh' under Emacs 31.1 prints
+  no "obsolete" warning at 4ee821270 (run tonight). I did not find the
+  commit that changed them.
+
+  ../elisp/skg-state.el: Warning: ‘when-let’ is an obsolete macro (as of 31.1); use ‘when-let*’ or ‘and-let*’ instead. [3 times]
+  ../elisp/skg-length-prefix.el: Warning: ‘if-let’ is an obsolete macro (as of 31.1); use ‘if-let*’ instead.
+  ../elisp/skg-worktree-guard.el: Warning: ‘when-let’ is an obsolete macro (as of 31.1); use ‘when-let*’ or ‘and-let*’ instead. [2 times]
+  ../elisp/skg-request-reload-paths.el: Warning: ‘if-let’ is an obsolete macro (as of 31.1); use ‘if-let*’ instead.
+  ../elisp/skg-request-reload-paths.el: Warning: ‘when-let’ is an obsolete macro (as of 31.1); use ‘when-let*’ or ‘and-let*’ instead. [3 times]
+forks:
+- 1a7a4e5e-a524-40a7-ad13-498e17457d39
+attribution:
+  original: 1a7a4e5e-a524-40a7-ad13-498e17457d39
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

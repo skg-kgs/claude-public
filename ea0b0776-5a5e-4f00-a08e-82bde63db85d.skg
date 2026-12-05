@@ -1,0 +1,18 @@
+title: DONE What happened to the guard to prevent dirtying a second buffer?
+pid: ea0b0776-5a5e-4f00-a08e-82bde63db85d
+body: |2-
+  Claude, 2026-12-05: done in 1f5a3f250 (2026-10-03), Emacs: the first
+  edit that would dirty a view while another has unsaved edits pauses and
+  asks ('docs/COMMANDS.org', "C-x C-s : skg-save";
+  'tests/elisp/test-skg-dirty-view-confirmation.el'). Neovim asks too
+  ('confirm_before_dirtying_another_view').
+
+  I made that change around <2026-09-11 Fri>,
+  but now <2026-09-14 Mon> it's not warning me.
+forks:
+- aa78176a-6bb8-47dd-a09f-1f54d96fd1f7
+attribution:
+  original: aa78176a-6bb8-47dd-a09f-1f54d96fd1f7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
