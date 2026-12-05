@@ -5,9 +5,12 @@ body: |2-
   is every one that the seven rules beside this reply use, each type
   defined.
   Read ~do~ blocks over ~Q~ as patterns: each line narrows the
-  answers, ~guard~ tests, ~none~ denies, ~<|>~ means "then". It is
-  meant to be exactly Haskell, with no extension; I have not compiled
-  it. The kinds of headline and of folder are the code's
+  answers, ~guard~ tests, ~none~ denies, ~<|>~ means "then". It is meant
+  to be exactly Haskell as GHC's default language accepts it: a
+  signature written on a variable, as the rules now have on every one,
+  needs ~ScopedTypeVariables~, which that default (GHC2021) includes as
+  I recall. I have not compiled it. The kinds of headline and of folder
+  are the code's
   (server/types/viewnode.rs and viewnode/folder.rs, read on
   2026-12-05), with three folders renamed to plurals. What the types
   simplify:
