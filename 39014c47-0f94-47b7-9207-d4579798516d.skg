@@ -1,0 +1,15 @@
+title: To see what Emacs draws, run it in tmux against a scratch server.
+pid: 39014c47-0f94-47b7-9207-d4579798516d
+body: |2-
+  A batch Emacs draws no herald, so a fault of display (a title hidden,
+  a herald lost) cannot be seen there. On 2026-12-05 this showed one in
+  ten minutes:
+    tmux new-session -d -s NAME -x 110 -y 34 "TERM=xterm-256color emacs -nw -Q -l INIT.el"
+    tmux send-keys -t NAME C-n C-c C-t
+    tmux capture-pane -t NAME -p
+  INIT.el loads 'skg-init.el' from an 'elisp/' folder, calls
+  'skg-client-init' on the scratch server's config (made-up notes, a
+  port not in 'tools/team-processing/ports'), and opens a view with
+  'skg-request-single-root-content-view-from-id'. The same with the
+  client of an older commit ('git archive COMMIT elisp shared | tar -x
+  -C FOLDER') shows whether that commit is what mended the fault.
