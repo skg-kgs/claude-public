@@ -1,0 +1,27 @@
+title: 'DONE bug : changes getting skipped in the diff view'
+pid: 053d0592-182d-43b5-8d09-47edd2fa1aaf
+body: |2-
+  Claude, 2026-12-05: done in b8bede013 and 337d81289 ('docs/diff-view.org', "A redraw holds every changed note definitively"): a new empty fork now stands as a root of its own, and C-c r n u stops there. On a copy of your diff of 2026-12-05 your fork below is such a stop, and marking at each of that motion's 1,538 stops left all 732 changed nodes processed.
+  #+begin_example
+    *** (skg (vnid 0w) node (gnid 74e19c28-e328-48b1-9041-faaf2e0a37a7) (skgRepos (nodeRepo claude-public)) (view (rels (contains (in 1 (ancestors 1) (foreign 1 (ancestors 1)))) (forks (in 1))) (birth (contains in 1)))) two faults found, and mended
+    A review of the save as built found two faults that wrote what
+    nobody asked for. It is 'TODO/flat-fork-view/5_review_of_slice_2.org'.
+    In the first, a 'writeProtected' mark was removed by hand from a
+    mirror beside the folder. The save made the note hide that mirror's
+    content, and fork it.
+    In the second, a member was moved under the note with its mark
+    removed. It lost its body and its contents.
+    Both were mended in 410b865d3, with tests. A final review with real
+    clients was running when this was written.
+    **** (skg (vnid 0x) forksFolder)
+    ***** (skg (vnid 0y) node (gnid c6078cd2-b0d7-4e83-9cbd-a0b01946d5c7) (skgRepos (nodeRepo decid)) noClaim writeProtected (view omittedBody (rels (contains (out 1 (unintegrated 1))) (forks (out 1 (ancestors 2)))) (birth (forks out 2)) (attribution claude-public) repoBoundary) (diff (node added) (rel added) (leaves 3 node rel))) two faults found, and mended
+  #+end_example
+  C-c r n u should jump from above to the last line, but it goes past it.
+forks:
+- 25cf66bd-5f70-4552-8d1f-597a08dbc81c
+attribution:
+  original: 25cf66bd-5f70-4552-8d1f-597a08dbc81c
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,12 @@
+title: 'DONE URGENT : diff mode is too slow'
+pid: a4f2e231-4b0a-402f-ad26-b6cc834138ab
+body: |2-
+  Claude, 2026-12-05: done in 24d88c930 ('docs/diff-view.org', "Processed requests and gestures"): a mark, a folder request or a fork now only writes its request into the buffer, and one save carries them all. What is still slow, each save of a large diff view, is your later "bug : diffview ops are slow".
+  Each request hits the server. Maybe don't; accumulate them.
+forks:
+- d4c9a6d5-1560-45a2-8970-0e92046aff40
+attribution:
+  original: d4c9a6d5-1560-45a2-8970-0e92046aff40
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
