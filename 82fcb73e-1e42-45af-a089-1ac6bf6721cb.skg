@@ -1,6 +1,11 @@
-title: TODO changing editRequest from delete to none in metadata buffer
+title: DONE changing editRequest from delete to none in metadata buffer
 pid: 82fcb73e-1e42-45af-a089-1ac6bf6721cb
 body: |2-
+  Claude, 2026-12-05: done in 85a602866, 2026-11-27, in both clients
+  ('docs/COMMANDS.org', "C-c v m : skg-view-metadata"; test
+  'test-sexp-edit-herald-hints-follow-the-values'). It reaches you by
+  'M-x skg-reload'.
+
   works, but leaves a red DELETE herald in the metadata buffer.
 contains:
 - d2c8c9fc-03c4-4f56-bdda-047798d2ad93

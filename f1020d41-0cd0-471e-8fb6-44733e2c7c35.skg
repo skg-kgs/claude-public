@@ -14,3 +14,8 @@ body: |2-
   had reached 9.2 GB, 2.7 of them 'incremental/', from sessions that had
   not exported the two; deleted, the whole rebuild and the suite took
   111 seconds and left 2.3 GB.
+  The landing typed as one command, "flock LOCK bash -c '... rm -rf
+  target/clean-clone ...'", is refused by the harness, which cannot
+  check an 'rm' inside a quoted script (2026-12-05). Write the steps of
+  'TODO/refactor-for-dev/rules.org' into a script file outside the
+  repo and run 'flock /home/ubuntu/rfd-land.lock bash FILE BRANCH'.

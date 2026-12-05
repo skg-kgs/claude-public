@@ -1,0 +1,22 @@
+title: 'DONE bug : not warning me when I make changes under an indeefinitive node'
+pid: 446a4e94-ed59-4d7f-b5d3-745681b77265
+body: |2-
+  Claude, 2026-12-05: done, though not as "prevent save" throughout. An
+  edit of a write-protected headline itself (title, home skgrepo,
+  aliases, flags) refuses the whole save. A headline typed under one is
+  not lost: the save keeps it as a note of its own that nothing contains,
+  and warns "Created an orphan graphnode ..." ('docs/COMMANDS.org',
+  "first some vocab: 'editable' and 'write-protected'"; 81fbc464e,
+  2026-10-26; 'tests/orphan_warning.rs').
+
+  Maybe that's in the spec but it's definitely bad.
+  Should prevent save.
+  Otherwise I save things under an write-protected,
+  think it worked, and lose them.
+forks:
+- 99a867b3-0288-4fb1-b336-2ef2662aa57f
+attribution:
+  original: 99a867b3-0288-4fb1-b336-2ef2662aa57f
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

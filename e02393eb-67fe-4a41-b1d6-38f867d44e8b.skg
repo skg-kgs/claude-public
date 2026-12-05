@@ -1,0 +1,20 @@
+title: DONE bugs in make-link / make-content
+pid: e02393eb-67fe-4a41-b1d6-38f867d44e8b
+body: |2-
+  Claude, 2026-12-05: neither of the two below happens at 00a919677. On a
+  scratch server I searched 'sharing', made a link under a hit into
+  content, visited the note that had held the link, deleted it and saved,
+  the search still open: each save drew 'search:sharing' again as a
+  collateral view, with no error and no warning. I did not find the
+  commit that mended it; the server redraws an open view from its memory
+  now, not from a file.
+contains:
+- f55ece43-99ee-41a1-8767-48ef2c91ce19
+- 822eee54-4480-465e-a270-9828c5106885
+forks:
+- ae09b338-54a9-4f89-bec1-8e62b0c1725a
+attribution:
+  original: ae09b338-54a9-4f89-bec1-8e62b0c1725a
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

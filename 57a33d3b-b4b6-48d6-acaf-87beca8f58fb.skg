@@ -1,0 +1,23 @@
+title: DONE org import of aliases with quotation marks
+pid: 57a33d3b-b4b6-48d6-acaf-87beca8f58fb
+body: |2-
+  Claude, 2026-12-05: done in 35926ef7d, tonight: ':ROAM_ALIASES: "AMI
+  (\"Amazon Machine Image\")"' is imported as the one alias 'AMI ("Amazon
+  Machine Image")', by both importers ('docs/COMMANDS.org', "What is
+  imported"; test
+  'test_parse_roam_aliases_escaped_quotes_and_backslashes'). It needs a
+  rebuilt server. Aliases already imported are not mended.
+
+    * AWS AMI ("Amazon Machine Image")
+    **
+    *** AMI (\
+    *** Amazon
+    *** Machine
+    *** Image\")"
+forks:
+- 47f35af8-f52a-4401-92c8-b3172a3196a2
+attribution:
+  original: 47f35af8-f52a-4401-92c8-b3172a3196a2
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

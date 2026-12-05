@@ -1,6 +1,13 @@
-title: 'TODO bug : C-c G on an alias kills the buffer'
+title: 'DONE bug : C-c G on an alias kills the buffer'
 pid: 299328d6-c61a-4d04-ac9e-856b993a0038
 body: |2-
+  Claude, 2026-12-05: done in 99d5f177a, 2026-11-27, and 151023890, in
+  both clients: on an alias the buffer stays, and Emacs says "No ID found
+  on this line" ('docs/COMMANDS.org', "C-c G RET :
+  skg-goto-most-focused-and-close-this"; test
+  'test-skg-goto-most-focused-and-close-this-without-an-id-keeps-the-buffe
+  r'). It reaches you by 'M-x skg-reload'.
+
   intending to replace it, but can't replace it.
   There are likely other viewnode kinds for which this happens.
 contains:
