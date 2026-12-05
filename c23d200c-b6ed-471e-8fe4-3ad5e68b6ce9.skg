@@ -2,15 +2,19 @@ title: '? In [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let''s find the latent g
 pid: c23d200c-b6ed-471e-8fe4-3ad5e68b6ce9
 body: |2-
   Written on 2026-12-04.
-  Start here and read nothing else first: "my questions for you, as a
-  tree", the first reply under the root. Twenty-six questions in seven
-  branches, each with my pick; the first branch (what are we building)
-  decides how much of the rest matters.
-  The 158 replies below it are the working out; you need not read them
-  to answer.
-  The replies, 159, each under my fork of the node it answers, in that
+  Two things you asked for on 2026-12-05 are filed. Your notes are
+  collected under the six domains of "the domains to vocabulary-cover",
+  21 short headlines quoting you. The proposal is under "Ask Claude for
+  a proposal, that I would critique": the vocabulary as Haskell
+  signatures, seven rules about (view + graph) in exact Haskell, each
+  with what the vocabulary omits, and one closing reply; ten headlines
+  in all, counting an answer to your monad question.
+  The question tree below still stands; the 158 older replies are the
+  working out and need not be read.
+  The replies, 160, each under my fork of the node it answers, in that
   node's forks folder:
   - under [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let's find the latent grammar.]]
+    - [[id:46ebfa5c-7ad0-4045-b974-350e656e1345][the vocabulary, as Haskell signatures]]
     - [[id:3c79ef66-6885-42ee-899b-cc70a47a13c3][my questions for you, as a tree]]
     - [[id:bb38daf9-9d02-43d6-9cd3-03cb296f3156][in short: one logic, three structures]]
     - [[id:4322d840-ece1-4587-a064-72f8a080ca4e][one feature end to end: aliases]]

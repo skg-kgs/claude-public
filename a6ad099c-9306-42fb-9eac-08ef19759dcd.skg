@@ -1,0 +1,29 @@
+title: PENDING Ask Claude for a proposal, that I would critique.
+pid: a6ad099c-9306-42fb-9eac-08ef19759dcd
+body: |2-
+  Write down what you think a user would have to write,
+  if they needed to express exactly the details now in place for
+  the hardest domain: statements about (view + graph).
+
+  For each rule, describe what relevant logic the vocabulary omits.
+
+  Let us use exactly Haskell syntax. It's sufficient and nearly silent.
+contains:
+- d3c24da9-57c2-4582-a958-31d852429faa
+- 46ebfa5c-7ad0-4045-b974-350e656e1345
+- 38267782-ca02-4c49-ab69-452c3703d535
+- 749c9187-762e-47ea-9418-37714310cd0c
+- 45685e83-f310-48b7-b7ee-b82c022bcffe
+- 06025715-2c4c-4799-9cbf-25db7bf211a4
+- f1f751f6-0b00-499e-9de6-c944471cc0f0
+- d3a50799-981b-456d-909c-3a2efea39b0d
+- d619dd08-be9f-42c1-ab2d-ca4e80337313
+- b51b6364-8e33-44ff-9f1b-c72b05ebf93d
+forks:
+- 1a5fec5d-241e-4e11-bd85-1b8ad97778e6
+attribution:
+  original: 1a5fec5d-241e-4e11-bd85-1b8ad97778e6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

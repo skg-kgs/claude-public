@@ -1,0 +1,10 @@
+title: 'rule 2: the containers folder'
+pid: 749c9187-762e-47ea-9418-37714310cd0c
+body: |2-
+  The goal subtracts the ancestors, so it reads the buffer as well as
+  the graph.
+  Read the ~none~ line as "and no ancestor of this headline stands for
+  k". What the vocabulary omits:
+  - ~ancestors~ passed over folders, and for an ancestor that stood in place of another note it counted both notes.
+  - ~Chain~: each member carried a chain of its own containers, a breadth-first tree to a depth limit.
+  - When it was drawn unasked (under a fresh member of a forks folder, on a search hit), and that a child standing for an ancestor vanished while any other unnamed child stayed.

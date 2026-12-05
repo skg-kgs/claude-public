@@ -1,0 +1,12 @@
+title: 'yes: one query monad, composed by Kleisli'
+pid: 9945fa23-f7a1-4c74-8722-c4fa8d0b5dfd
+body: |2-
+  Every traversal would have the type ~a -> Q b~, and such functions
+  compose whatever number of things they are given.
+  Read ~Q a~ as "zero or more answers of type a, in order". One note is
+  ~pure n~, so a singleton and a set are one type. The list monad is
+  nearly it: ~Q~ would be the list monad that can also read the graph
+  and the buffer. Haskell's ~Set~ is not a monad (it needs ~Ord~), so
+  ~Q~ would keep order and duplicates, and a goal that wants neither
+  would say ~distinct~. The whole vocabulary built on it is at
+  [[id:1a5fec5d-241e-4e11-bd85-1b8ad97778e6][the proposal]].

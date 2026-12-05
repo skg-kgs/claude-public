@@ -1,0 +1,19 @@
+title: what every rule here omits
+pid: b51b6364-8e33-44ff-9f1b-c72b05ebf93d
+body: |2-
+  Five things are hidden inside the vocabulary in all seven rules, and
+  they are most of the code.
+  - The restriction. Every ~contents~, ~forkers~ and the rest answered only what the skgrepo restriction showed, by the record and sometimes also by the note.
+  - Identity. A list held IDs; an ID could be an extra ID of a note, name nothing, or name a note kept out. The vocabulary answers in notes.
+  - Order of evaluation. Goals before warrants, warrants before claims, the forks folder before the folder beside it. I think this can be derived from what each definition reads, and need not be written.
+  - The walk. Which occurrence of a note is editable, the node budget, what stays from the buffer as it was: facts of the engine, not of any rule.
+  - The second mode. In the diff view nearly every goal was a merge of two versions of a list.
+  Counted in lines, the seven rules are about ninety; the code they
+  stand for, with what this reply lists, is several thousand. Whether
+  that is the right trade is what I would like you to critique.
+
+  MAIL ITEM
+  Kind: ?
+  Summary:
+  Two things you asked for on 2026-12-05 are filed. Your notes are collected under the six domains of "the domains to vocabulary-cover", 21 short headlines quoting you. The proposal is under "Ask Claude for a proposal, that I would critique": the vocabulary as Haskell signatures, seven rules about (view + graph) in exact Haskell, each with what the vocabulary omits, and one closing reply; ten headlines in all, counting an answer to your monad question.
+  The question tree below still stands; the 158 older replies are the working out and need not be read.

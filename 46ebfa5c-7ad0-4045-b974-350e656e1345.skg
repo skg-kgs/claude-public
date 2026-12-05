@@ -1,0 +1,10 @@
+title: the vocabulary, as Haskell signatures
+pid: 46ebfa5c-7ad0-4045-b974-350e656e1345
+body: |2-
+  A user would write against about thirty names; this is all of them
+  that the seven rules beside this reply use.
+  Read ~do~ blocks over ~Q~ as patterns: each line narrows the
+  answers, ~guard~ tests, ~none~ denies, ~<|>~ means "then". It is
+  exactly Haskell, with no extension. What this vocabulary hides in
+  every rule is in the last reply of this list; what it hides in one
+  rule is in that rule's reply.
