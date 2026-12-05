@@ -1,0 +1,8 @@
+title: order where the graph gives none
+pid: 6106346b-4585-4cba-85c2-92476842642f
+body: |2-
+  For an unordered goal the members stayed in the order the buffer had
+  them, and new ones were added. So ~Unordered~ would mean "as given,
+  then the new ones", and that could be said in the type's comment
+  rather than left to the engine. I have not checked where exactly a
+  new member went.

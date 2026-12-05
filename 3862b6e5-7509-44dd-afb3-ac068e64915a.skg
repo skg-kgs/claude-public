@@ -1,0 +1,19 @@
+title: if the vocabulary [[id:b51b6364-8e33-44ff-9f1b-c72b05ebf93d][talks about notes and not ids]]
+pid: 3862b6e5-7509-44dd-afb3-ac068e64915a
+body: |2-
+  then we'll need a few kinds of notes, including unknown ones,
+  [[id:dd928477-67b6-458d-b4f6-71be96f50f33][because the language will describe how to draw and interpret unknown ids]].
+contains:
+- 483a339d-938e-4937-ac34-54e36a374f54
+- 6b982dd4-1a1d-4161-8789-0ff175742363
+- d26770ee-3dc1-435a-bfcd-2bff120fcd5d
+- 101399ec-68fb-40a1-86a2-bd7c23e57a82
+- dc1e7869-d2ce-4d38-b5e4-ffb72a2c47d0
+forks:
+- 51f8ec81-44a6-490b-a9eb-1ca304245ca9
+attribution:
+  original: 51f8ec81-44a6-490b-a9eb-1ca304245ca9
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

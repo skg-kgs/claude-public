@@ -1,0 +1,20 @@
+title: '? the engine would hide [[id:b51b6364-8e33-44ff-9f1b-c72b05ebf93d][what stays from the buffer as it was]]'
+pid: 08ca8aa5-5c4b-469e-b26b-573e2b9ccb68
+body: |2-
+  I'm not sure that's optimal.
+  Is it hard to include that in the vocabulary?
+contains:
+- 6708cd3e-15f5-4115-8c19-bebec9e9c08c
+- a3958478-21d2-4d0c-b01a-a6b8b7648ed6
+- 3eee8ca8-346a-4e68-badd-ca7600f26265
+- 6106346b-4585-4cba-85c2-92476842642f
+- 4a985257-0bf3-45d7-840b-17b77c61d1de
+- 286f230b-eebf-4f83-a419-6bc04bf5ebf8
+forks:
+- a31bc7c1-88d6-480a-8e5d-6fe50072395c
+attribution:
+  original: a31bc7c1-88d6-480a-8e5d-6fe50072395c
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

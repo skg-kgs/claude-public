@@ -1,0 +1,9 @@
+title: reading an unknown child back
+pid: 101399ec-68fb-40a1-86a2-bd7c23e57a82
+body: |2-
+  At a save a child that stood for a missing or kept-out ID said that
+  ID, as the list had spelled it, so the save would be a list of IDs
+  and not of notes.
+  In the code a claiming unknown or restricted child contributed its
+  ID and any relRepo request to its parent's content (catalog E, E2).
+  That is how a buffer round-tripped a list it could not fully see.

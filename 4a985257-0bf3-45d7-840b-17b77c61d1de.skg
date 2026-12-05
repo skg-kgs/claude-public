@@ -1,0 +1,9 @@
+title: what I would still leave out
+pid: 4a985257-0bf3-45d7-840b-17b77c61d1de
+body: |2-
+  Two things: the node budget, and which occurrence of a note is made
+  editable when none was. They are not "what stays" (though "an
+  occurrence that held editability keeps it" is, and ~asGiven~ would
+  say it). They are "the first in level order gets it", a fact of the
+  whole walk. They can be stated; stating them would not give a way to
+  compute them other than the walk.

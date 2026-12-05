@@ -1,0 +1,9 @@
+title: 'agreed: a list answers in entries'
+pid: 483a339d-938e-4937-ac34-54e36a374f54
+body: |2-
+  You are right, and the fix would be a type for what a list holds.
+  Read an ~Entry~ as one line of a note's file: the ID as written, the
+  skgrepo that records it, and what the ID turns out to name. The code
+  had these three cases under the names present, restricted and
+  absent. Your "a few kinds of notes" would be the constructors of
+  ~Target~.
