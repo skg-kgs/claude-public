@@ -1,0 +1,13 @@
+title: frozen facts went stale after a move
+pid: 2d148832-b806-44a3-a590-7a698437efeb
+body: |2-
+  Every fact about a headline's position (the ancestor letters, birth,
+  cycle, the skgrepo boundary, the relRepo, the warrant) was computed
+  at render and frozen in the buffer. After the user moved a headline
+  or inserted a level, they described the old position, and a letter
+  silently named another headline. One client command even wrote a
+  derived atom itself as a forecast (~repoBoundary~, on changing a
+  home). With the site inferred, the compiler could at least mark a
+  token "frozen, positional", and a client could dim those on a moved
+  headline. The forecast would become honest: ~when repoBoundary v or
+  nodeRepo v /= nodeRepo v at baseline~.

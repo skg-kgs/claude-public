@@ -1,0 +1,25 @@
+title: the save set was rewritten in stages
+pid: a2879389-2124-4585-bdc1-fa1335b00016
+body: |2-
+  The saves were rewritten at least fourteen times in a fixed order,
+  and later rules judged the result; the language would name the
+  stages.
+  Read a stage as: the saves of the stage before, minus what is
+  dropped, with replacements, plus what is emitted. Every clause of
+  one stage reads the stage before, so within a stage there is no
+  order; where order mattered there are two stages, or a guard, as the
+  second ~drop~ repeats "it is not a no-op". The stages I would
+  start from, each named for what it adds:
+  | stage     | what it holds                                                         |
+  |-----------+-----------------------------------------------------------------------|
+  | read      | what headlines say: read-back by position, and requests               |
+  | placed    | children placed under members as such                                 |
+  | forked    | forks inferred from cuts                                              |
+  | hidden    | hides and unhides inferred                                            |
+  | supplied  | fields the buffer did not show, from the graph; relRepos              |
+  | trimmed   | no-ops, restricted and unedited stale saves dropped                   |
+  | policy    | foreign edits become forks; adoption; filing                          |
+  | confirmed | restores, delete propagation, strandeds resets, Hoist repairs, clones |
+  | merged    | the merge's three writes, built from the graph after confirmed        |
+  The names are mine and provisional; the catalogs give the code's
+  order as 32 steps (B) and 31 (E).

@@ -3,12 +3,12 @@ pid: 9e12b785-6012-4ad1-a7e9-6b066d5bd58f
 body: |2-
   The list lacks claim and warrant, of which the second would be
   derivable in the language.
-  The claim was declared: the user made it, by the atom ~noClaim~ or
-  its absence. The warrant was derived, and given the goal of a
-  position ([[id:7a4d789c-04d0-4a8d-9027-919578c48162][each position would have a goal]]) it would be
-  one line. The last two lines are the two ways they could differ, as
-  "Claim and warrant" in the data model told them. ~readsClaims~ is my
-  reading of that section and simplifies it: under a member of a forks
-  folder the claims were read as a signal for the note's hides, not as
-  the member's own list. ~noteAbove~ would be the nearest vognode
-  above, folders passed over.
+  Read the three clauses of ~readsClaims~ as "or". They are the
+  server's definition as the reader found it (refresh/ancestry.rs,
+  A41 to A108 used it); on 2026-12-04 I had guessed one clause. The
+  claim was declared, by the atom ~noClaim~ or its absence; the
+  warrant was derived from the goal of the position
+  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162][each position would have a goal]]). One wrinkle the
+  definition hides: under a forks folder that read claims, the refresh
+  overwrote each member's claim with what the graph said, so "claims"
+  there was not wholly the user's.

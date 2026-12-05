@@ -1,13 +1,17 @@
-title: bind every variable to a finite set
+title: 'a rule: a pattern of what is wrong'
 pid: 4f08c190-1f9e-4303-887d-917c5988447c
 body: |2-
-  For "for every", "there exists" and "such that", I would bind every
-  variable to a finite set.
-  Read ~x <- S~ as "x, taken from S". There would be no bare "for every
-  note": the largest sets would have names (~notes~, ~skgrepos~), so a
-  rule that visits everything would say so. With every quantifier
-  bounded, each formula would also be a program that ends, which is how
-  the "describing" and the "computing" of this node's title would
-  become one language.
+  "For every", "there exists" and "such that" would all be written as
+  patterns, and a rule would be a pattern of what is wrong.
+  Read the rule as "wherever an owned n forks and contains one m, that
+  is a violation, about the pair (n, m)". The parenthesis after the
+  name is the rule's head: one violation per distinct head, and every
+  other variable means "there is some". ~some (...)~ and ~not (...)~
+  ask whether a pattern can be completed. On 2026-12-04 I wrote rules
+  as what must hold, with ~all x <- S.~; the readers' renderings came
+  out shorter as what is wrong, and that form is what Prolog and
+  TypeQL readers would expect: a query that should return nothing.
+  Every variable would still be bound to a finite set, so every
+  pattern would still be a program that ends.
 contains:
 - 2dd5d1ac-4e60-416a-b2dc-9de956df9369

@@ -1,0 +1,11 @@
+title: folders stayed once drawn
+pid: 6f6c8af0-8b59-4282-b74f-a946dca3e413
+body: |2-
+  In a content view a folder, once it stood, was never removed: the
+  unasked rules only inserted. In the diff view the folders under an
+  occurrence were a goal, derived both ways. So ~stands~ would have
+  two forms, ~inserted when~ and ~iff~. The first is where the law
+  "a refresh of a refreshed view changes nothing" could fail, since
+  what stands then depends on history; the code held the law by a
+  test (tests/idempotence.rs), and a generated engine would need the
+  same test for any positions a user writes.

@@ -8,10 +8,11 @@ body: |2-
      editable occurrence per note, in validate_tree.rs).
   3. The saves against each other and against the graph (the
      instructionMerge, and from_text/validate.rs).
-  4. The graph the save would leave, against the graph's seven hard
+  4. The graph the save would leave, against the graph's hard
      constraints (docs/data-model_technical.org).
   The tree has 3 as [[id:1f808132-34c4-4426-9ac3-05e18752a9a8][validating Saves]], and I take 1 and 2 to be
   meant by [[id:15504520-41fc-46a2-b69c-6f77e9c392b3][the view property language]]; 4 has no node. I would make
-  all four the one construct ~rule~: they would differ only in which
-  structure the formula quantifies over, so the stage at which a rule
-  runs could be derived from what it mentions.
+  all four the one construct ~rule~, differing only in which structure
+  the pattern reads. The readers then found the four to be about
+  eight stages, each of which ran only if the one before refused
+  nothing ([[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][errors hid errors]]).

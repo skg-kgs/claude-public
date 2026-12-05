@@ -1,11 +1,15 @@
-title: a relationship is three things
+title: a stored entry is a thing
 pid: 6a212801-6958-46b6-bddc-49001c2c6d68
 body: |2-
-  For "relationship expressions": a relationship would be three things,
-  not two, and each relation would be declared once.
-  Read a declaration as naming the relation and its two roles; the
-  plural of a role would be the accessor. "n contains c" names a pair,
-  but a stored relationship also had a place in its list and a skgrepo
-  that recorded it, and the privacy rules spoke of that skgrepo
-  constantly. The one declaration would give the accessors' names, the
-  two sides of the relation's herald, and the names of its folders.
+  A stored entry of a note's list would be a thing with four facts, and
+  "n contains c" would be defined from it.
+  Read the last two lines as the definition of every stored relation,
+  ~R~ ranging over them. On 2026-12-04 I wrote ~relRepo (n contains
+  c)~, a function of the pair. That could not say what the code said:
+  two records of one member at different skgrepos in one list (B54), a
+  member spelled by an extra ID (the merge, the weave), a record whose
+  member named nothing. Aliases were records too: they carried a
+  relRepo and the restriction gated them. This is the shape TypeDB
+  gives a relation, which owns attributes. ~linksTo~ would stay
+  derived from text, with no record. The accessors (~contents~,
+  ~containers~, ...) would stay, as before.

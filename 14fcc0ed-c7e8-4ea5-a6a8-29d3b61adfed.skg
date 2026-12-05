@@ -1,0 +1,9 @@
+title: a rule that silenced another
+pid: 14fcc0ed-c7e8-4ea5-a6a8-29d3b61adfed
+body: |2-
+  Several rules were reported only where another had not fired on the
+  same headline, and the name of a rule would serve as the test.
+  Read ~not (badMetadata v)~ as "unless that rule fired on v". A18
+  took precedence over A19 so, A39 over A40, A41 over A64 to A67. The
+  other way to say it, repeating the first rule's pattern under a
+  ~not~, doubles every such pattern.

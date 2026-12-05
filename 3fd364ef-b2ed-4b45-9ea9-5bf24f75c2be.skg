@@ -1,11 +1,15 @@
 title: a child for the skgrepo restriction
 pid: 3fd364ef-b2ed-4b45-9ea9-5bf24f75c2be
 body: |2-
-  This section would want one, for the one thing the language could not
-  name. In the code every reading of the graph was "as the skgrepo
-  restriction lets it be seen". I would make that ambient: every
-  accessor of the graph language would be gated, counts would count
-  what is visible, and no expression would say "ungated". A user rule
-  then could not leak, whatever it said. The cost: the invariants,
-  which must see everything, would be evaluated under no restriction,
-  by the engine's choice and not the rule's.
+  This section would want one. I proposed on 2026-12-04 to make the
+  restriction ambient, with no word for "ungated". The readers showed
+  that would not hold: the restriction was three separate gates, and
+  rules mixed readings.
+  Read the first line as the default where the definition is about a
+  view (a position, a herald, a view rule); in a rule about the graph
+  or the saves the default would be the whole graph, and ~seen~ would
+  flip one atom. A109 found a note unrestricted and read its title
+  restricted; the delete-from confirmation used two restrictions at
+  once; mirrors needed a visible record and a shown node at each step.
+  A user's position still could not leak, if ~whole~ were allowed only
+  on the fixed side.

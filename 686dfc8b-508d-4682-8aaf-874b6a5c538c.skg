@@ -1,0 +1,11 @@
+title: the diff view merged two lists
+pid: 686dfc8b-508d-4682-8aaf-874b6a5c538c
+body: |2-
+  A diff view's goal was a merge of a list's two versions, with each
+  item marked added, removed or kept, in an order that was the
+  worktree's list with removed entries placed among it; for the forks
+  folder, an ordered head and then a tail in the view's own order.
+  With ~at HEAD~ the two lists are sayable; their merge is one more
+  builtin on lists, beside the weave. The reader's remark: the diff
+  view was the more declarative half, since there the folders under an
+  occurrence were a real goal.

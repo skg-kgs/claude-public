@@ -1,0 +1,15 @@
+title: 'at a save: seeded by what changed'
+pid: a6c1eb2b-0603-4d1a-8170-3a92135803b1
+body: |2-
+  At a save each graph rule would be asked only where the save could
+  have made it true, and that set would be derived from the rule.
+  Read each line as "if this atom is new, complete the pattern from
+  it". The code did this by hand: after a save it rechecked the fork
+  rules on the touched notes, one hop out and in over contains and
+  forks, plus the recorders, in the base, of any ID whose note
+  changed. The reader of that code noted that its scope is what the
+  derivation gives: the number of hops is the number of atoms joined,
+  less one; identity changes spread through the inverse indexes at the
+  old key. The hand-written checks would remain as test oracles, as
+  ~validate_complete_graph_candidate~ already was for the incremental
+  path.

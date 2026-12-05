@@ -1,0 +1,12 @@
+title: the hide inference read too early a stage
+pid: b1d610dd-8c73-4921-9c65-c8b586f7f077
+body: |2-
+  The first hide step judged "kept after the save" from the buffer's
+  content lists alone; it ran before children were placed under
+  members as such, before clones and before filing. So a child cut
+  from H's content and pasted under an owned member of another note's
+  forks folder would be hidden in H where a partner of H contained it,
+  although an owned note kept it after the save
+  (rv/contains_removals.rs:63-227). The same reading found a refusal
+  that looks unintended in the conflict check (EI0). Both are at
+  [[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][the stages had blind spots]].

@@ -1,0 +1,9 @@
+title: checks of the machinery would not be rules
+pid: 7c583fd8-6a82-4199-910e-72b717cd650a
+body: |2-
+  Five of the catalog's entries asserted that the code had done what
+  the definitions say (B11, B21, B42, B77, B78): each stored index
+  equals the one recomputed; lowering lost nothing; the plan was built
+  against one snapshot. In a derived implementation the first and
+  third would hold by construction. I would keep them as tests, not
+  as rules a user reads.

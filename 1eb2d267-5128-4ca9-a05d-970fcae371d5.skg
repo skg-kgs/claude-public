@@ -1,11 +1,12 @@
 title: placement rules would mostly go unwritten
 pid: 1eb2d267-5128-4ca9-a05d-970fcae371d5
 body: |2-
-  Only the rules that compare headlines across the buffer would stay
-  rules.
-  This is one (the code called its failure
-  Multiple_Defining_Viewnodes). The local ones, "Alias must have an
-  AliasFolder parent." and its like, would each follow from the ~under~
-  line of a position's declaration
-  ([[id:7a4d789c-04d0-4a8d-9027-919578c48162]["under" would be the row of the ancestry table]]), as the
-  refresh's ancestry table followed from the kinds.
+  Sixty-four of the buffer's rules were four facts about a kind of
+  place, and would be four clauses of its position.
+  Read ~under~ as the required parent, ~accepts~ as the kinds of child
+  allowed, ~once~ as "no sibling of this kind", ~distinct by~ as "no
+  two claiming members alike". The reader of local.rs found A42 to
+  A108 to be seven shapes of those four facts, and about 25 positions
+  would replace them. Only the rules that compare headlines across the
+  buffer would stay rules, as the last one. On 2026-12-04 I had only
+  ~under~, one step of it.

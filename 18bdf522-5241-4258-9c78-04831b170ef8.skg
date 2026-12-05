@@ -1,0 +1,8 @@
+title: merge monogamy compared IDs as written
+pid: 18bdf522-5241-4258-9c78-04831b170ef8
+body: |2-
+  A27 to A29 compared a merge's target as written with the acquirer's
+  pid. So ~(merge X)~ and ~(merge Y)~ for two IDs of one note, or a
+  note that was acquirer by pid and acquiree by an extra ID, passed
+  those three rules; later checks worked by pid. In the language the
+  difference would be visible: ~i == j~ against ~i names n, j names n~.

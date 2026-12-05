@@ -1,0 +1,20 @@
+title: what the reading found in the code
+pid: 5b75ea98-a847-4392-8f08-290712d0ac07
+body: |2-
+  Writing the rules as declarations exposed places where the code was
+  not what its comments or its neighbors said. Each child is one, by
+  reading only: nothing was run, and any of them may be intended.
+contains:
+- 167f2d0b-aec2-4472-861c-8a6dafc3f8b3
+- a93aef9a-708d-4f6b-9ac7-885cdb7af867
+- 18bdf522-5241-4258-9c78-04831b170ef8
+- 27233c94-9330-41fc-adcd-51a545b47e81
+- d2b28a81-13c5-416e-9742-1423d52e3630
+- 9423339e-551e-4473-b098-808f7930d964
+- d1a3fd72-bec7-49a9-b49a-91e6aef726a8
+- a40f1848-467b-49b4-b00b-0e04e3912db6
+- b1d610dd-8c73-4921-9c65-c8b586f7f077
+- 25705e8b-a2e0-49bb-977c-46e2862193c6
+- cf7db3a7-254c-4df5-b704-67a2c3b6a6ea
+- 0b91e06a-6c9b-4646-b4dd-12448cb17aed
+- 689f1128-1af7-491b-86a7-6525d26bcabe

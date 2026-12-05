@@ -1,11 +1,10 @@
 title: 'a sixth: the buffer against its graph'
 pid: 6998a85b-2756-4897-9c1f-56da508d8745
 body: |2-
-  A rule about staleness would compare the buffer with the graph it was
-  drawn from. A graphnode was stale in a buffer when the baseline's
-  copy of it no longer matched the graph, and a save that edited a
-  stale graphnode was refused (ChangedSinceRendered). In the language
-  it would be ~stale n = n in targets (reads (view at baseline))~,
-  where ~reads~ would be the parse; the glossary called that set "the
-  baseline's writes". So this rule would need the parse as a function
-  it could apply to either version of the view.
+  Staleness would be the save's own rules run on a second input, the
+  baseline.
+  Read ~saves at baseline in trimmed~ as "what the same parse yields
+  on the text the server last drew, taken at the stage trimmed". On
+  2026-12-04 I wrote this as ~reads (view at baseline)~, the parse as a
+  function; with stages it would be a qualifier on ~saves~. Two things
+  the reader added are at [[id:5d3701e7-2012-424f-9149-5d0c0c3d5221][staleness ran the parse twice]].

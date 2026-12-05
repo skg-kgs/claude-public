@@ -1,6 +1,10 @@
-title: '"not, and, or": add "implies" and "no"'
+title: '"not, and, or": the comma, some, not'
 pid: 6a7ab3d7-a3af-45fa-8a35-e36bde13cf75
 body: |2-
-  Most of the rules I found were conditionals, so ~P => Q~ would earn
-  its place though ~not P or Q~ says it; and ~no x <- S. P~ would read
-  better than ~not (some x <- S. P)~.
+  In a pattern, "and" would be the comma, "or" would be a second
+  clause of a definition, and "not" would be ~not (PATTERN)~, meaning
+  "this cannot be completed". ~some (PATTERN)~ would say "it can"
+  without binding anything, so that "p has some bad child" is one
+  violation and not one per child. I withdrew ~=>~ and ~no x <- S.~ of
+  2026-12-04: once a rule says what is wrong, a conditional is just a
+  longer pattern.

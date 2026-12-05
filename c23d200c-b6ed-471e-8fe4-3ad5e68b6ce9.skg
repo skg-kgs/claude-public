@@ -2,24 +2,46 @@ title: '? In [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let''s find the latent g
 pid: c23d200c-b6ed-471e-8fe4-3ad5e68b6ce9
 body: |2-
   Written on 2026-12-04.
-  I replied under every node of the note, about eighty short points. The
-  main claim: the five sublanguages would be one logic over three
-  structures (graph, view, saves), plus two generators.
-  The main proposal: the user's half would be a list of positions (each
-  with a goal) and a list of tokens; the parse rules and the view rules
-  would both follow from the positions.
-  Extensions the language would not do without: closure, "at HEAD" / "at
-  baseline", "graph after saves", and a rule's outcome (refuse, confirm,
-  warn).
-  Two places await your choice: the seven spellings under "idea in
-  brief" (each its own child, each with my pick), and how an ID that
-  names nothing is treated, under the graph property language.
-  The replies, 80, each under my fork of the node it answers, in that
+  Revised on 2026-12-05, after five readers cataloged the code's rules
+  (about 350 rules, 33 positions, 97 herald facts and tokens; catalogs
+  in data/claude/latent-grammar-catalogs/). I revised 36 of my 80
+  replies and added 78, all short. Start at "what the rule-by-rule
+  reading changed" under the root: it indexes every change.
+  The proposal still stands in outline, and is now a Datalog written
+  with Haskell's expressions: a rule is a pattern of what is wrong; a
+  stored record is a thing; the save is computed in named stages; a
+  position has twelve clauses where it had five.
+  How order and traversals would be compiled from the rules, and the
+  five clues a user would still give, are under "fixed for the user".
+  Awaiting your choice: what "at save" judges (under the graph
+  language); whether to report every violation of a stage or keep the
+  code's masks (under the view language); whether to reproduce the blind
+  spots of the hide inferences or change them (under the parse rules);
+  and the two choices of 2026-12-04, the seven spellings and the ID that
+  names nothing (I now have a pick for the second).
+  Thirteen things the reading found in the code are under "what the
+  reading found in the code", by reading only.
+  The replies, 158, each under my fork of the node it answers, in that
   node's forks folder:
   - under [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let's find the latent grammar.]]
     - [[id:bb38daf9-9d02-43d6-9cd3-03cb296f3156][in short: one logic, three structures]]
     - [[id:4322d840-ece1-4587-a064-72f8a080ca4e][one feature end to end: aliases]]
     - [[id:6e48cc36-198c-4bf7-9f3f-69ebb03934c9][the language's own grammar]]
+    - [[id:a8805c96-b810-4911-8079-30c0f3a34b5a][what the rule-by-rule reading changed]]
+    - [[id:5b75ea98-a847-4392-8f08-290712d0ac07][what the reading found in the code]]
+      - [[id:167f2d0b-aec2-4472-861c-8a6dafc3f8b3][three duplicate-member rules could never fire]]
+      - [[id:a93aef9a-708d-4f6b-9ac7-885cdb7af867][a subfolder's parent rule was unreachable]]
+      - [[id:18bdf522-5241-4258-9c78-04831b170ef8][merge monogamy compared IDs as written]]
+      - [[id:27233c94-9330-41fc-adcd-51a545b47e81][a ghost refused change viewnodes it was offered]]
+      - [[id:d2b28a81-13c5-416e-9742-1423d52e3630][a node request with no gnid vanished]]
+      - [[id:9423339e-551e-4473-b098-808f7930d964][a typed alias lost its body silently]]
+      - [[id:d1a3fd72-bec7-49a9-b49a-91e6aef726a8]["(skg" was a prefix test]]
+      - [[id:a40f1848-467b-49b4-b00b-0e04e3912db6][a relRepo request keyed by the wrong ID]]
+      - [[id:b1d610dd-8c73-4921-9c65-c8b586f7f077][the hide inference read too early a stage]]
+      - [[id:25705e8b-a2e0-49bb-977c-46e2862193c6][client and server disagreed on "reads claims"]]
+      - [[id:cf7db3a7-254c-4df5-b704-67a2c3b6a6ea][three loose ends in the herald tables]]
+      - [[id:0b91e06a-6c9b-4646-b4dd-12448cb17aed][collateral redraw: cases I could not settle]]
+      - [[id:689f1128-1af7-491b-86a7-6525d26bcabe][three costs the declarations would remove]]
   - under [[id:4d268c35-1a4c-4457-b1f5-535cb1169fb7][idea in brief]]
     - [[id:1017b162-2bc5-4d3d-a482-97702f008dd6][five items: three vocabularies, two generators]]
     - [[id:0dd3d982-baff-4701-a16a-9bf64729b52d][buffer validation was four checks]]
@@ -39,25 +61,42 @@ body: |2-
     - [[id:80458d75-bf2d-4a3e-928e-565ea2d5a314][a child for the graph's invariants]]
     - [[id:460b61f0-03d9-42f4-929d-746e3f2d9eb8][a child for the engine]]
     - [[id:3fd364ef-b2ed-4b45-9ea9-5bf24f75c2be][a child for the skgrepo restriction]]
+    - [[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][order and traversal would be compiled]]
+      - [[id:392e66f8-9542-4dc4-83b9-4a9ea4a75bf3][a rule would compile to index probes]]
+      - [[id:a6c1eb2b-0603-4d1a-8170-3a92135803b1][at a save: seeded by what changed]]
+      - [[id:a90d45e3-585a-4ee6-933a-75142453d5ee][order: derived from what reads what]]
+      - [[id:466a79ad-e8e6-49df-8eb5-3f2b5234e86c][one walk for the view's rules]]
+      - [[id:985365e4-27cb-4758-b1d1-71a16a4421dd][goals: one hop each, computed once]]
+      - [[id:86ef05c3-e80d-431c-8f12-e84ad35a1a3a][which views to redraw: from read sets]]
+      - [[id:658d5645-88e2-492e-baec-4a6fdf55ce44][the clues a user would give]]
+      - [[id:1a998556-cf99-45da-be86-34a176bb0fe4][where order was meaning, not speed]]
+      - [[id:6eeff1f7-58dd-4a91-8d0b-4860e0323c02][what it shares with Prolog and TypeDB]]
+      - [[id:1bd7f0a3-ff34-4de2-9f26-97d3cc03e3b6][build it by generating Rust]]
   - under [[id:6e486b21-bfa0-42df-ba9f-5216cc7e1be6][the metadata language]]
     - [[id:66af96c6-dc29-47d4-81c8-5c18a961803b][the grammar as I found it]]
     - [[id:d6cfcf5e-6ea1-4df0-913c-e52da335b925][derive the grammar from a type]]
       - [[id:aa51c6c4-19dd-4c89-8c38-20849b0bd2a4][four classes, where the docs had two]]
       - [[id:10900d90-28ec-4d5c-89c3-3cbdcbd1e7be][a suspicion about relRepo in (skgRepos ...)]]
   - under [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][a language for describing|computing graph properties]]
-    - [[id:4f08c190-1f9e-4303-887d-917c5988447c][bind every variable to a finite set]]
+    - [[id:4f08c190-1f9e-4303-887d-917c5988447c][a rule: a pattern of what is wrong]]
       - [[id:2dd5d1ac-4e60-416a-b2dc-9de956df9369][variables: typed, none free]]
     - [[id:126fa778-a114-4c96-bf10-d15293bc8f17][properties of nodes: fields, and four near-fields]]
-    - [[id:6a212801-6958-46b6-bddc-49001c2c6d68][a relationship is three things]]
+    - [[id:6a212801-6958-46b6-bddc-49001c2c6d68][a stored entry is a thing]]
     - [[id:21507ced-d6f9-44ec-908d-3d0ee0880041][a function applied to a set: the union]]
     - [[id:af251208-693d-4d50-be8d-b7f1a2a68a8d][missing: closure]]
-    - [[id:6a7ab3d7-a3af-45fa-8a35-e36bde13cf75]["not, and, or": add "implies" and "no"]]
+    - [[id:6a7ab3d7-a3af-45fa-8a35-e36bde13cf75]["not, and, or": the comma, some, not]]
     - [[id:bcac9d45-fb5c-4540-89bf-40fdf267d089]["equality and the inequalities": four orders]]
     - [[id:66d47030-41ca-497d-a1f5-dbd423020018]["set cardinality": with set and list operations]]
     - [[id:1ff390d9-1aa2-4105-9e0e-fa63468c35db][missing: named definitions]]
     - [[id:f45c4378-d2df-4b72-9b84-9eed88b28ea7][missing: two graphs at once]]
     - [[id:a71b6637-ad59-4776-9c1f-4730610fed38][missing: an ID that names nothing]] (awaits your choice)
     - [[id:a2f2a3f9-0f4f-407d-9955-5dfd5bd7fbfa][a test: the hard constraints, written out]]
+    - [[id:02fe8e75-6f93-4e7c-8cbd-39cc17f8de05][graph rules that were tricky to say]]
+      - [[id:eeffbc6a-c3da-4e7e-9112-5a3f4db5f54c][one invariant, two outcomes]]
+      - [[id:48172d84-0442-4620-aa31-2e9351b83bd1][a merge re-keyed other notes' records]]
+      - [[id:e9a0c794-d725-4444-80c0-f1f250b56822][the telescope's files]]
+      - [[id:1c9eab9c-38cd-4740-9788-f270f8295ed5][the hide floor: a best path]]
+      - [[id:7c583fd8-6a82-4199-910e-72b717cd650a][checks of the machinery would not be rules]]
   - under [[id:15504520-41fc-46a2-b69c-6f77e9c392b3][a language for describing|computing view properties]]
     - [[id:2db8ce0f-6f63-4c98-9f01-37e7dc778fb9][a tree, a bridge, a few facts]]
       - [[id:35698b48-3fc6-4616-bea2-3111868f9b1d][two versions too: "at baseline"]]
@@ -66,6 +105,14 @@ body: |2-
     - [[id:f6b84f31-eef3-4c15-9862-ca00e09fd96f][filtering a traversal: two filters]]
     - [[id:9e12b785-6012-4ad1-a7e9-6b066d5bd58f][missing: claim and warrant]]
     - [[id:1eb2d267-5128-4ca9-a05d-970fcae371d5][placement rules would mostly go unwritten]]
+    - [[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][buffer rules that were tricky to say]]
+      - [[id:72fd15c3-eda3-493c-93c0-bfe0ecf8f4ce][the text before it was a tree]]
+      - [[id:b4718697-2c8d-4ef8-a1a4-f15e5e5288c9][pairing a buffer with its baseline]]
+      - [[id:a8f58e5c-0bba-48a4-b43b-efca6d5d3edb][one message for many violations]]
+      - [[id:14fcc0ed-c7e8-4ea5-a6a8-29d3b61adfed][a rule that silenced another]]
+      - [[id:fc4b58dc-8e47-48c7-9149-f0c7b464dd29][errors hid errors]]
+      - [[id:70de6ea3-0d03-458a-a1a6-340fba4f03f3][contradictory processed requests: "may", not "does"]]
+      - [[id:ec7469ce-bce2-4812-9dbd-9b5f906c2f0c][messages that were case analyses]]
   - under [[id:1f808132-34c4-4426-9ac3-05e18752a9a8][validating Saves]]
     - [[id:af54e872-d83b-44ef-b8e5-5d9e56b12067][the three shapes would be one]]
     - [[id:9bce0689-2117-46af-a817-1df77a3d0948][shape 2 was a key]]
@@ -73,7 +120,17 @@ body: |2-
     - [[id:b96f3b90-657f-428c-b190-35d13a97cb0e][a fourth shape: a save against the graph]]
     - [[id:2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1][a fifth: the graph the saves leave]]
     - [[id:6998a85b-2756-4897-9c1f-56da508d8745][a sixth: the buffer against its graph]]
-    - [[id:19f32b6e-427a-45e9-89d0-49dd0087646b][a failed rule: three outcomes]]
+    - [[id:19f32b6e-427a-45e9-89d0-49dd0087646b][a failed rule: four outcomes]]
+    - [[id:5d3701e7-2012-424f-9149-5d0c0c3d5221][save rules that were tricky to say]]
+      - [[id:a2879389-2124-4585-bdc1-fa1335b00016][the save set was rewritten in stages]]
+      - [[id:87d7f2a7-ce8f-4a2e-8afc-cf7492908f5c][a foreign edit became a fork]]
+      - [[id:4ce7eab8-0f55-43f3-9c2b-dc633d71ee70][confirmations carried answers]]
+      - [[id:fe2903b6-0ccc-4bac-8332-9414b8875be3][staleness ran the parse twice]]
+      - [[id:04258e16-1a0e-4f69-a26f-fc13d15541b9][delete propagation wrote other notes]]
+      - [[id:f500d2fb-cba5-43a8-a2ed-9e770a2c8562][relRepo: a default with memory]]
+      - [[id:7b5fcf95-4b27-43bc-a26d-7f28866597a3][the weave kept what the restriction hid]]
+      - [[id:3064437f-86e6-4c15-8808-b8b58b5ddb17][other buffers of the session]]
+      - [[id:4958d9c5-9090-4e7c-b55d-e7531042e0bc][the merge was a second batch]]
   - under [[id:4a94dd2e-a16a-4a31-ac42-efe096a24f31][the types]]
     - [[id:8ca4ca25-90e4-40f2-b409-6dcd3930a6ed][the types the rules needed]]
     - [[id:43aef4cb-3cac-4dc1-9d75-fb065a3f1ff1][closed types and open ones]]
@@ -81,7 +138,7 @@ body: |2-
     - [[id:2799c670-72e1-457d-8424-fab84873567d][four identifiers; a rule needs two]]
   - under [[id:94776e24-9ab5-4d81-9682-ebc1deee9c31][user-defined]]
     - [[id:7a4d789c-04d0-4a8d-9027-919578c48162][positions and tokens, not rule files]]
-      - [[id:d77fb66a-b1f5-45d8-9d74-1fe42e9d2923]["editable" only where the goal is stored]]
+      - [[id:d77fb66a-b1f5-45d8-9d74-1fe42e9d2923]["reads" only where it type-checks]]
     - [[id:fb7d376f-5cd1-429b-83fd-023be2cb8811][a view would be a declaration too]]
     - [[id:6e64c4d6-0f26-4cc1-af8a-cd6ee022f9ae][where definitions live; what a broken one does]]
     - [[id:450c6689-b862-490d-96ee-ec06745934dc][what a user's rule could not do]]
@@ -91,9 +148,19 @@ body: |2-
       - [[id:cfc7db39-bc18-41f4-a959-ad384757b233][Members: whose role; aliases do not fit]]
       - [[id:6b45faa0-16f4-4e22-867a-f18a8cd3243a][a slip: "acquierer"]]
     - [[id:011c52f6-3572-4afa-93dc-229e24cedfdd][saves the sketch lacks]]
-    - [[id:5e5a8b79-b710-4648-b6ca-b26bad7165b6][the missing rules: three kinds]]
+    - [[id:5e5a8b79-b710-4648-b6ca-b26bad7165b6][the missing rules: five kinds]]
     - [[id:1f2398b9-873c-4f95-bdbc-560ed188dc1f][each save's effect, as a postcondition]]
     - [[id:006073ec-6b04-46e3-886f-c15b3ddae3c3][where a new note comes from]]
+    - [[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][parse rules that were tricky to say]]
+      - [[id:8ed8aaf1-95ee-446a-ad7c-8640ace5ed35][read-back differed by position]]
+      - [[id:b61e2f8e-e0ec-4c27-a3a8-777c8e1333ec][a relRepo request belonged to the parent]]
+      - [[id:32b1513c-72ea-44ec-9c81-17af0d23d8cf][a fork inferred from a cut]]
+      - [[id:feb6b40c-fc20-4a87-9eea-bc359017f314][each hide step read the earlier ones]]
+      - [[id:80f39973-a952-4d09-882f-c10350366f9c][the stages had blind spots]]
+      - [[id:bb088215-514e-47cf-9b0d-dc419da3c7ab][one shape, three outcomes]]
+      - [[id:6b7f0624-d7da-4a16-97e2-8b92ac5a5d69][gestures in the mirrored-content folder]]
+      - [[id:ae22e9cd-3083-4b2c-873d-faf1e21a0433][saves that wrote something else]]
+      - [[id:d5ce4d25-8a43-46e5-a3cf-d63557bdcb12][the hide report repeated the inferences]]
   - under [[id:483eb5eb-0a8d-4261-85a0-a75f80ae7ff5][the herald rules]]
     - [[id:bb9ada5b-8faf-4575-a7fd-93fc3bea72f4][styles: twelve names existed]]
     - [[id:38bf8f7c-2b08-4ee7-8f85-6697c18897f0][a herald as styled spans]]
@@ -102,9 +169,27 @@ body: |2-
     - [[id:1930273f-3a68-45d1-983a-6d2dd5caed99][the rule table: a DSL to subsume]]
     - [[id:f3ef841d-a3d1-4b02-8b0d-44943d5bcec9][each token would carry its sentence]]
     - [[id:f395af1d-55db-45a5-925a-691bb9c3eae5][three slips in the block]]
+    - [[id:9d617c44-7918-467f-98c2-4d135ad52356][herald rules that were tricky to say]]
+      - [[id:9e409b5d-5296-4404-8c50-09dafe9d67ba][the relationship token's style]]
+      - [[id:2d148832-b806-44a3-a590-7a698437efeb][frozen facts went stale after a move]]
+      - [[id:0f849f72-03af-4bec-adbb-8579c760a726][one definition, two implementations]]
+      - [[id:4ebf943f-44a4-42d5-ab5d-d53de8ba7c4d][a few tokens read the neighbors]]
+      - [[id:c306c14b-816d-4a36-98cd-cbe43fde1861][sentences and tokens were keyed differently]]
+      - [[id:8e62e338-c965-4bfd-a821-2c7b93bfe522][a fact asked for later]]
   - under [[id:e16628c1-1557-4832-af55-448cb0bfe143][the view rules]]
     - [[id:c49554b2-244b-4324-ac1d-0bc691b21255][build viewnodes, not org text]]
     - [[id:b2e34e09-30f6-4472-b08e-b5089eefd89f][the recursion would not end]]
     - [[id:41479683-eb41-4fbc-9026-3a9747460d8c][updating: with goals, nothing to write]]
     - [[id:ce9fb607-93bd-4270-b561-38b64e371ab6][what a goal could not say]]
     - [[id:4e1cc040-c049-435c-b57a-56b3ac79c95c][two slips in the block]]
+    - [[id:ddb0fc9a-c9f0-4e1e-a8c2-83766a3b8bf5][what made positions harder than I thought]]
+      - [[id:a56c7530-eb36-4093-a192-75564b72bddb][goals that read the view]]
+      - [[id:c3c6623b-0c3e-4cc9-9510-ff41eb60b558][the forks folder, written out]]
+      - [[id:a93936cd-5385-4e9d-9054-633646ae49fc][the content of a member as such]]
+      - [[id:badcc28c-d3f5-4360-938e-bcc13b8e6333][the mirrored-content folder read a sibling]]
+      - [[id:cfb835c2-ee0f-4ec3-a127-9536aca54398][first in level order]]
+      - [[id:d03a2019-805e-49db-b873-1883d7dc0279][a child the goal did not name]]
+      - [[id:6f6c8af0-8b59-4282-b74f-a946dca3e413][folders stayed once drawn]]
+      - [[id:4c85183e-a8f7-47ec-a125-794b81353b41][the node drawn was not the item]]
+      - [[id:1ff470b9-417c-4a85-bb36-ea8873835702][the refresh read the old buffer]]
+      - [[id:686dfc8b-508d-4682-8aaf-874b6a5c538c][the diff view merged two lists]]

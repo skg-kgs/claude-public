@@ -1,0 +1,9 @@
+title: client and server disagreed on "reads claims"
+pid: 25705e8b-a2e0-49bb-977c-46e2862193c6
+body: |2-
+  The client's test for "this parent reads claims", which decided the
+  "detach" herald, differed from the server's for the ID folder, the
+  hidden-outside-of-fork-partners folder and the hidden mirrored-content
+  folder (catalog D, DF26). One definition, used on both sides, would
+  make that impossible
+  ([[id:8f5c651b-f090-45bc-b033-86fe8cbed36f][where a herald runs would be inferred]]).

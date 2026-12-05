@@ -1,0 +1,11 @@
+title: the merge was a second batch
+pid: 4958d9c5-9090-4e7c-b55d-e7531042e0bc
+body: |2-
+  A merge was built from the graph the other saves would leave, so it
+  could not be a save of the same stage as they.
+  Read the three emissions as the merge's triple: a note that
+  preserves the acquiree's text under "MERGED: ...", the acquirer with
+  both notes' lists combined, and the removal. The combination kept
+  one record per key, spelled as the first list spelled it, at the
+  most private of the duplicates' skgrepos. The graph rules were then
+  judged twice, once per batch.

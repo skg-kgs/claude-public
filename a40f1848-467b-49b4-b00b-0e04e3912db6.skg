@@ -1,0 +1,9 @@
+title: a relRepo request keyed by the wrong ID
+pid: a40f1848-467b-49b4-b00b-0e04e3912db6
+body: |2-
+  Under a restriction the contains list was respelled to the graph's
+  raw IDs before the relRepo pass, while the map of explicit requests
+  was keyed by the buffer's IDs (supplement_from_disk.rs:254-270, 464).
+  A relRepo request on a member the graph spelled by an extra ID would
+  then be missed and fall back to the stored value. Not verified by a
+  test.

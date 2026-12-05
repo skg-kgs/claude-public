@@ -1,0 +1,9 @@
+title: three duplicate-member rules could never fire
+pid: 167f2d0b-aec2-4472-861c-8a6dafc3f8b3
+body: |2-
+  The check "must not have duplicate Occurrence children" ran for
+  folders that never read claims, so it had no members to compare: the
+  three folders under a member as such (A55, local.rs:248-250), the
+  integrated mirrored-content subfolder (A67), and A73. As position
+  clauses they would show at once: ~distinct by gnid~ on a position
+  with no ~reads~.

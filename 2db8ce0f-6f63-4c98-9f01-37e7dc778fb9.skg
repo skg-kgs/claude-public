@@ -2,11 +2,14 @@ title: a tree, a bridge, a few facts
 pid: 2db8ce0f-6f63-4c98-9f01-37e7dc778fb9
 body: |2-
   The view's vocabulary would be a tree, a bridge to the graph in each
-  direction, and a few facts per viewnode.
+  direction, kinds that carry fields, and a few facts per viewnode.
   I agree with this node that the view language would be the graph
-  language plus viewnode concepts. What would make it more than a
-  language of trees is the bridge: ~gnid~ would let a rule about a
-  headline ask the graph, and ~occurrences~ would let a rule about a
-  note ask the buffer.
+  language plus viewnode concepts; what would make it more than a
+  language of trees is the bridge. Two things are new since
+  2026-12-04. ~written~: the parse minted a gnid and inherited a home
+  skgrepo where the text had none, and several rules had to tell the
+  written from the supplied (A18, A19, the foreign-creation policy).
+  And kinds with fields: a flag member carried its flag, a change
+  viewnode its aspect and old and new values.
 contains:
 - 35698b48-3fc6-4616-bea2-3111868f9b1d

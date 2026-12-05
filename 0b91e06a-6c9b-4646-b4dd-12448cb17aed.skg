@@ -1,0 +1,11 @@
+title: 'collateral redraw: cases I could not settle'
+pid: 0b91e06a-6c9b-4646-b4dd-12448cb17aed
+body: |2-
+  After a save, the views to redraw were chosen by a hand-picked
+  neighborhood (one hop over four relations, plus mirrors) tested
+  against each view's registered occurrences. The reader could not
+  show it complete: notes that stood only as ghosts, unknown or
+  restricted viewnodes were not registered; a goal's changed member
+  might not yet be drawn anywhere in the view; and an illegal edit was
+  none of the four relations. These are questions, not bugs
+  ([[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][which views to redraw: from read sets]]).

@@ -1,0 +1,10 @@
+title: sentences and tokens were keyed differently
+pid: c306c14b-816d-4a36-98cd-cbe43fde1861
+body: |2-
+  A token was chosen by the headline's kind; a sentence by the path of
+  a metadata element, whatever the kind. So a sentence could be said
+  for an element the lens drew nothing for on that kind, and the two
+  disagreed in at least one text
+  ([[id:5b75ea98-a847-4392-8f08-290712d0ac07][three loose ends in the herald tables]]).
+  ~sentence ... covers [tokens]~ would key both the
+  same way.

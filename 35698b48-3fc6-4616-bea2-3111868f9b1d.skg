@@ -1,10 +1,12 @@
 title: 'two versions too: "at baseline"'
 pid: 35698b48-3fc6-4616-bea2-3111868f9b1d
 body: |2-
-  The view would take the qualifier that the graph takes for HEAD
-  ([[id:f45c4378-d2df-4b72-9b84-9eed88b28ea7][one qualifier for both]]). The baseline was the text the
-  server last drew for the buffer. A rule would need it to say what the
-  user did: ~editable v and not (editable v at baseline)~ would be the
-  refused "made editable by its line"; a child that stood under m at
-  baseline and stands nowhere now was cut. The viewnode ID is what
-  would make "the same viewnode at baseline" mean something.
+  The view would take version qualifiers as the graph does, and one
+  builtin that pairs two versions.
+  Read ~v ~ b~ as "the same viewnode, then and now". On 2026-12-04 I
+  thought the viewnode ID would give that pairing for free. It did
+  not: the mirrored-content check paired folders as multisets, by note
+  and editability, trying equal pairs first
+  ([[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][pairing a buffer with its baseline]]). ~at input~ is
+  new: the refresh was a function of the buffer it was handed, and
+  what a viewnode kept came from there.

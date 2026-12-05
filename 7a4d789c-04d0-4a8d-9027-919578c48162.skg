@@ -3,22 +3,19 @@ pid: 7a4d789c-04d0-4a8d-9027-919578c48162
 body: |2-
   The user's half would be a list of positions and a list of tokens,
   where this section has three sets of rules.
-  Read a declaration as: a kind of position; where it may stand
-  (~under~); what the graph says its children should be (~goal~); and
-  whether the save reads them back (~editable~). Four things the
-  sketches write apart would follow from the one declaration:
-  - view construction: draw the goal;
-  - view update: the refresh would move the children toward the goal;
-  - placement validation: ~under~ would be the row of the ancestry
-    table;
-  - parsing: an editable position whose goal is a stored field f of a
-    note n would be read as "f of n is its claiming children".
-  So [[id:1695eb1a-b0a6-4203-9202-7d4631060050][the parse rules]] and [[id:e16628c1-1557-4832-af55-448cb0bfe143][the view rules]] would be one list,
-  and [[id:483eb5eb-0a8d-4261-85a0-a75f80ae7ff5][the herald rules]] a list of tokens beside it. This follows
-  the code more than it invents: the refresh computed a goal for each
-  parent (~goal_of_parent~), kept an ancestry table
-  (~required_ancestry~), and asked each kind of folder a few per-kind
-  questions (was its goal ordered, did it go when empty, did it omit
-  view-ancestors).
+  Read a declaration as: a kind of place; where it may stand; what the
+  graph says its children should be; and what the engine does about
+  the difference. Five things the sketches write apart would follow
+  from it: view construction, view update, placement validation
+  (~under~, ~accepts~, ~once~, ~distinct~), read-back at a save
+  (~reads~), and the folder's label. On 2026-12-04 the declaration had
+  five clauses; the reader of the refresh showed it needs these twelve,
+  though most positions would write three or four
+  ([[id:ddb0fc9a-c9f0-4e1e-a8c2-83766a3b8bf5][what made positions harder than I thought]]). The
+  default for ~stray~: a claiming child the goal does not name
+  vanishes, any other stays unwarranted. This follows the code more
+  than it invents: the refresh computed a goal for each parent
+  (~goal_of_parent~), kept an ancestry table, and asked each kind of
+  folder a few per-kind questions.
 contains:
 - d77fb66a-b1f5-45d8-9d74-1fe42e9d2923

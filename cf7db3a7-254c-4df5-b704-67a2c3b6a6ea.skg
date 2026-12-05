@@ -1,0 +1,7 @@
+title: three loose ends in the herald tables
+pid: cf7db3a7-254c-4df5-b704-67a2c3b6a6ea
+body: |2-
+  The lens drew ~request:processed:node request:processed:rel~ where
+  the sentence said ~request:processed:node:rel~. ~contentInPart~ was
+  emitted with no rule and was outside the conformance vocabulary.
+  ~floors.other~ in the styles file was read by no code.

@@ -1,0 +1,11 @@
+title: the mirrored-content folder read a sibling
+pid: badcc28c-d3f5-4360-938e-bcc13b8e6333
+body: |2-
+  Its goal depended on which members of the forks folder beside it
+  were editable in the view.
+  Read ~ed~ as a set taken from the buffer: the members the user had
+  opened for editing. The goal was "what the unopened members show
+  that the opened ones do not", in an order that put the most urgent
+  last (C21). This is the one place where I would suggest changing the
+  design to fit the language: make "which members are open" a declared
+  fact of the folder, instead of a reading of a sibling's subtree.

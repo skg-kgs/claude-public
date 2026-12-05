@@ -1,0 +1,13 @@
+title: a merge re-keyed other notes' records
+pid: 48172d84-0442-4620-aa31-2e9351b83bd1
+body: |2-
+  A merge wrote two notes and thereby changed what records in other
+  notes meant.
+  Read the second line as the merge's effect: every ID of the acquiree
+  now names the acquirer. If R forked a and contained e, then after
+  merging e into a, R forks and contains one note, though no save
+  wrote R. With relations defined from records through ~names~ this
+  needs no special rule: the atom ~R contains a~ simply becomes true.
+  The cost is in evaluation ([[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][at a save, seeded by what changed]]):
+  a changed ~names~ must reach every record that spelled
+  the old ID.

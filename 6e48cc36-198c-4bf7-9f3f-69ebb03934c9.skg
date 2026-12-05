@@ -1,7 +1,11 @@
 title: the language's own grammar
 pid: 6e48cc36-198c-4bf7-9f3f-69ebb03934c9
 body: |2-
-  This gathers the notation the other replies use.
+  This gathers the notation the other replies use, as revised on
+  2026-12-05.
   It would have no user-written recursion and no IO
-  ([[id:f0cc6f8c-0d4b-4b5a-ad63-7481938697cc][every rule would end]]). The postfix closure ~f+~ and the
-  numeric ~+~ would need telling apart; I have not chosen how.
+  ([[id:f0cc6f8c-0d4b-4b5a-ad63-7481938697cc][every rule would end]]). What changed from the grammar of
+  2026-12-04: the quantifiers ~all~, ~some~, ~no~ with a dot gave way
+  to patterns; a rule gained a head and a stage; ~folder~ became
+  ~position~ with more clauses; ~stage~, ~effect~ and ~sentence~ are
+  new; paths replaced the postfix closure of functions.

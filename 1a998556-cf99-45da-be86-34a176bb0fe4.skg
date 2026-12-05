@@ -1,0 +1,21 @@
+title: where order was meaning, not speed
+pid: 1a998556-cf99-45da-be86-34a176bb0fe4
+body: |2-
+  In some places the code's order of steps decided the result, and a
+  compiler could not recover it from the rules; the stages would have
+  to state it.
+  - An unedited stale save was dropped before the foreign policy, which
+    would otherwise have forked it.
+  - The no-op filter ran before restricted saves were dropped, so that
+    an unchanged restricted node raised no warning.
+  - Flag requests were judged before supplementation erased the
+    difference between "said" and "filled in".
+  - The hide steps ran in a fixed order, each reading the hides the
+    earlier ones left
+    ([[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][each hide step read the earlier ones]]).
+  - Delete propagation ran twice, the second time to cover the saves
+    added in between.
+  - Each stage of checking hid the next
+    ([[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][errors hid errors]]).
+  In each case the stage boundary would be a line of the definitions,
+  and visible; today it is the position of a call.

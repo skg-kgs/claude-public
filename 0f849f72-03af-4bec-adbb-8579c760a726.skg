@@ -1,0 +1,10 @@
+title: one definition, two implementations
+pid: 0f849f72-03af-4bec-adbb-8579c760a726
+body: |2-
+  "This parent reads claims" was computed by the server for the
+  refresh and by the clients for the "detach" herald, and the two
+  differed for three kinds of folder
+  ([[id:5b75ea98-a847-4392-8f08-290712d0ac07][client and server disagreed on "reads claims"]]). The
+  relRepo shown for an occurrence and for an unknown or an alias also
+  used different defaults. This is the best single argument for the
+  language: a definition written once, compiled for both sides.

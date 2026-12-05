@@ -1,0 +1,13 @@
+title: one walk for the view's rules
+pid: 466a79ad-e8e6-49df-8eb5-3f2b5234e86c
+body: |2-
+  All rules about the buffer whose pattern is local would be evaluated
+  in one walk from the root, passing facts down.
+  Read the three lines as the three ways a buffer rule meets its data.
+  A pattern that binds a viewnode, its parent and its ancestors needs
+  only what the walk carries. A pattern that binds two viewnodes of
+  one note needs the buffer grouped by note, once. This is an
+  attribute grammar. The server's statistics pass already worked so,
+  pushing and popping a set of ancestor gnids; the tree-wide checks did
+  not, and made about ten traversals. Which rules share a walk would
+  be decided by the shape of their patterns; the user would not know.

@@ -1,0 +1,11 @@
+title: the node drawn was not the item
+pid: 4c85183e-a8f7-47ec-a125-794b81353b41
+body: |2-
+  Under an editable parent the engine could draw, for an item, another
+  note: a mirror of it, chosen by a perspective that belonged to the
+  buffer, and marked ~inPlaceOf~ so that the save read it back as what
+  it stood for.
+  The definition of ~mirrorShown~ fits (a minimum over the mirror
+  class by a key). The costs are a parameter of the view, the
+  perspective, and the bridge in read-back; under a folder the item
+  was drawn raw.

@@ -1,0 +1,18 @@
+title: goals that read the view
+pid: a56c7530-eb36-4093-a192-75564b72bddb
+body: |2-
+  | what the goal read                                          | positions                                         |
+  |-------------------------------------------------------------+---------------------------------------------------|
+  | the graph, with the parent's note bound                     | 14, among them content and most folders           |
+  | also one fixed ancestor's note                              | 2                                                 |
+  | also a fact this refresh set earlier (a warrant, a claim)   | 4: the content of members as such and two folders |
+  | every ancestor of the parent                                | 1: the containers folder                          |
+  | the children of a sibling folder, as they stood in the view | 3: the mirrored-content folder and its subfolders |
+  | nothing: no goal                                            | 8                                                 |
+  Read the rows as rising cost. The second row needs only a longer
+  ~under~ path in the header. The third and fourth make the goal a
+  function of the place, not of the note, so two folders of one note
+  could not share an answer. The fifth is the hard one, and needs the
+  user to say which state of the view is meant
+  ([[id:658d5645-88e2-492e-baec-4a6fdf55ce44][which version of a view fact]]). ~goal = none~ is the last
+  row: children there were not the graph's to decide.

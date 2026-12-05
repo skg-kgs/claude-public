@@ -1,0 +1,9 @@
+title: a ghost refused change viewnodes it was offered
+pid: 27233c94-9330-41fc-adcd-51a545b47e81
+body: |2-
+  A change viewnode accepted any vognode as parent, and
+  refresh/ancestry.rs:67-68 required "an occurrence or a ghost"; but a
+  ghost's own rule refused every child that was not a vognode or an
+  acquiredBy folder (A75 against A85, A90, A93, A96). Net effect at a
+  save: change viewnodes could stand under occurrences, unknowns and
+  restricted viewnodes, not under ghosts.

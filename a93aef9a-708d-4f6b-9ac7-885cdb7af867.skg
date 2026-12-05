@@ -1,0 +1,8 @@
+title: a subfolder's parent rule was unreachable
+pid: a93aef9a-708d-4f6b-9ac7-885cdb7af867
+body: |2-
+  "{K} must have a MirroredContentFolder parent." (A64,
+  local.rs:334-339) could not be reported: an earlier check (A41)
+  fired on exactly that condition and replaced the whole local check.
+  Likewise the parser's own "Failed to parse metadata as s-expression"
+  and two more, caught earlier by A2.

@@ -1,0 +1,14 @@
+title: 'which views to redraw: from read sets'
+pid: 86ef05c3-e80d-431c-8f12-e84ad35a1a3a
+body: |2-
+  Each goal, when computed, would record which cells of the graph it
+  read, and a save would redraw the views whose cells it changed.
+  Read a cell as (note, relation, direction). The compiler would know
+  them from the goal's atoms; the server would record them per view at
+  each render. Then "does this save concern that view" would be an
+  intersection, exact where the code's neighborhood was hand-chosen,
+  and the open cases under [[id:5b75ea98-a847-4392-8f08-290712d0ac07][collateral redraw]] would close.
+  It could also redraw only the positions whose cells changed. The
+  same record would say cheaply that a buffer is stale, though not
+  quite as the code defined stale: a note changed and changed back
+  would count.

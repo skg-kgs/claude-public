@@ -1,0 +1,5 @@
+title: '"(skg" was a prefix test'
+pid: d1a3fd72-bec7-49a9-b49a-91e6aef726a8
+body: |2-
+  ~(skgX ...)~ was taken as metadata and its first element was never
+  checked (uninterpreted.rs:349-381).

@@ -1,0 +1,12 @@
+title: the refresh read the old buffer
+pid: 1ff470b9-417c-4a85-bb36-ea8873835702
+body: |2-
+  The refresh was a function of the buffer it was handed, and several
+  of its steps were transitions between two states of one viewnode.
+  Folders that stayed, the fold and the focus, the viewnode ID, the
+  order of an unordered folder's members: all were carried from the
+  input. Re-kinding had eleven (old kind, new kind) cases; the merge
+  of two viewnodes had its own table. I did not try to write those as
+  rules; forcing them would hide that they are a small state machine.
+  The rows above are illustrative, not the code's. ~at input~ is the
+  one word the language would give this.

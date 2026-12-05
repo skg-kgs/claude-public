@@ -1,24 +1,27 @@
 title: 'in short: one logic, three structures'
 pid: bb38daf9-9d02-43d6-9cd3-03cb296f3156
 body: |2-
-  The five sublanguages would be one logic with three vocabularies,
-  plus two generators.
-  Read each row as a finite set of things with a few given facts. In all
-  three one would write the same formulas: quantifiers bound to finite
-  sets, comprehension, counting. The two generators would not be
-  formulas: the herald (viewnode to styled text) and the view (graph to
-  viewnodes).
+  The five sublanguages would be one logic, a Datalog written with
+  Haskell's expressions, over a few structures, plus two generators.
+  Read each row as a finite set of things with a few given facts. In
+  all of them one would write the same thing, a pattern: a rule would
+  be a pattern of what is wrong, a goal a pattern of what should stand.
+  The two generators would not be patterns: the herald (viewnode to
+  styled text) and the view (graph to viewnodes).
 
-  The rest of what I propose would follow from that:
+  The first three rows were my proposal of 2026-12-04. The last two,
+  and the words "records" and "staged", came from reading the code rule
+  by rule ([[id:a8805c96-b810-4911-8079-30c0f3a34b5a][what that reading changed]]). The rest would follow:
   - [[id:7a4d789c-04d0-4a8d-9027-919578c48162][the parse rules and the view rules would both follow from one list of positions]];
-  - [[id:2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1][the graph's invariants would be written once and checked on the graph the saves would leave]];
-  - [[id:af251208-693d-4d50-be8d-b7f1a2a68a8d][the language would need a closure operator, which first-order formulas lack]];
-  - [[id:f45c4378-d2df-4b72-9b84-9eed88b28ea7]["at HEAD" and "at baseline" would be one qualifier, for the graph and for the view]].
+  - [[id:a2879389-2124-4585-bdc1-fa1335b00016][the save would be computed in named stages, each a rewrite of the one before]];
+  - [[id:2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1][the graph's invariants would be written once and checked on the graph a stage would leave]];
+  - [[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][the order of evaluation and the traversals would be compiled from the rules]].
 
-  What I read for this, on 2026-12-04: docs/heralds.org,
-  docs/data-model_technical.org, the metadata and content-view parts of
-  docs/api-and-formats.org, some glossary entries, and the types in
-  server/types/save.rs, server/types/viewnode/folder.rs and
-  server/from_text/local_fieldintent_collection/types.rs. I did not read
-  the refresh's code or the visibility resolution, so what I say of
-  them came from their docs.
+  What I read on 2026-12-04: docs/heralds.org,
+  docs/data-model_technical.org, parts of docs/api-and-formats.org,
+  some glossary entries, and three files of types. Later that day five
+  readers of mine cataloged the code's rules, area by area: about 350
+  rules, 33 positions, 97 facts and tokens of heralds. They read and
+  ran nothing. Their catalogs are in
+  data/claude/latent-grammar-catalogs/, with entry numbers (A12, B37,
+  C15, DT6, EI4) that these replies cite.

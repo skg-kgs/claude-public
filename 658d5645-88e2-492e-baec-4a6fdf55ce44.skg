@@ -1,0 +1,20 @@
+title: the clues a user would give
+pid: 658d5645-88e2-492e-baec-4a6fdf55ce44
+body: |2-
+  Five things could not be derived, and I would ask the user for each
+  in a word.
+  | clue                          | why it could not be derived                                            | how it would be said                    |
+  |-------------------------------+------------------------------------------------------------------------+-----------------------------------------|
+  | what a violation is about     | it decides how many messages there are                                 | the rule's head                         |
+  | which version of a view fact  | "as the buffer came" and "as redrawn so far" both make sense           | ~at input~, ~at baseline~               |
+  | a tie-break                   | two derivations write one field: the first in level order, or the last | ~first [ ... ] by ORDER~; else an error |
+  | a bound                       | a closure up the containers has no natural end                         | ~attach chain~ and the budget: engine's |
+  | which stage a save rule reads | the code's choice was sometimes its meaning                            | ~in STAGE~                              |
+  What would need no clue: the order of atoms, the index used, which
+  rules share a traversal, what is kept between uses, what to recheck
+  after a save, where a herald runs, and the order of rungs and
+  sibling folders. The third row is the one I would watch: wherever
+  two clauses could write one field of one note, the compiler would
+  demand a tie-break, and several of the code's quiet behaviors were
+  unstated tie-breaks ("the same member under two notes: the second
+  signal's list overwrote the first").

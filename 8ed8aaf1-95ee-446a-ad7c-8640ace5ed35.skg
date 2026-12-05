@@ -1,0 +1,18 @@
+title: read-back differed by position
+pid: 8ed8aaf1-95ee-446a-ad7c-8640ace5ed35
+body: |2-
+  "Claiming children are read back as the stored field" was true of
+  two positions; each of the others read something else.
+  | position                | a child stood for            | an absent folder meant | what was written                            |
+  |-------------------------+------------------------------+------------------------+---------------------------------------------|
+  | content                 | ~inPlaceOf c~, else ~gnid c~ | (always stated)        | the whole list, even when empty             |
+  | alias folder            | its text                     | no opinion             | the whole list; empty cleared it            |
+  | forks folder            | ~gnid c~                     | no opinion             | the claiming members; duplicates dropped    |
+  | a member as such        | (not a list)                 |                        | hides and unhides of the note two levels up |
+  | hidden-outside folder   | ~gnid c~                     | no opinion             | a subset of the note's hides, the rest kept |
+  | mirrored-content folder | (nothing read)               |                        | two gestures, found against the baseline    |
+  Read the clause as "a claiming child says its gnid, to the forks
+  list". A deleted child did not count; content was stated even when
+  empty unless the occurrence was marked ~contentInPart~; under a
+  restriction every list replaced only its visible part
+  ([[id:5d3701e7-2012-424f-9149-5d0c0c3d5221][the weave]]). This is why ~editable~ became ~reads~.

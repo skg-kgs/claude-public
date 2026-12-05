@@ -1,0 +1,14 @@
+title: buffer rules that were tricky to say
+pid: f7aebdb1-c396-49b1-8968-a8fe62bd54a8
+body: |2-
+  Of the 128 rules the reader found between a buffer's text and its
+  saves, about 85 fit as plain patterns or position clauses. Each
+  child here is one that did not.
+contains:
+- 72fd15c3-eda3-493c-93c0-bfe0ecf8f4ce
+- b4718697-2c8d-4ef8-a1a4-f15e5e5288c9
+- a8f58e5c-0bba-48a4-b43b-efca6d5d3edb
+- 14fcc0ed-c7e8-4ea5-a6a8-29d3b61adfed
+- fc4b58dc-8e47-48c7-9149-f0c7b464dd29
+- 70de6ea3-0d03-458a-a1a6-340fba4f03f3
+- ec7469ce-bce2-4812-9dbd-9b5f906c2f0c

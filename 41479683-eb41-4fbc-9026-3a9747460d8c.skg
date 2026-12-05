@@ -1,17 +1,19 @@
 title: 'updating: with goals, nothing to write'
 pid: 41479683-eb41-4fbc-9026-3a9747460d8c
 body: |2-
-  For "also the rules for updating a view" there would be none to
-  write. Updating was the refresh: at each parent it compared the
-  children with the goal and ran eight fixed rungs. What a user could
-  choose per position would be small:
-  | choice              | values              | as the code had it                                    |
-  |---------------------+---------------------+-------------------------------------------------------|
-  | is the goal ordered | yes, no             | content yes; a containers folder no                   |
-  | extent              | all, none           | editable content all; write-protected content none    |
-  | when empty          | stays, goes         | the alias folder stayed                               |
-  | drawn               | unasked, on request | the forks folder unasked where a fork partner existed |
-  What becomes of a child the goal does not name would stay fixed. And
-  the law this would buy would hold for any goals a user writes,
-  because the engine would be fixed: a refreshed view, refreshed again,
-  would not change.
+  For "also the rules for updating a view" there would be little to
+  write, though more than I said on 2026-12-04. Updating was the
+  refresh: at each parent it compared the children with the goal and
+  ran eight fixed rungs. What a position would choose:
+  | choice                         | values                               | as the code had it                                         |
+  |--------------------------------+--------------------------------------+------------------------------------------------------------|
+  | is the goal ordered            | yes, no, an ordered head then a tail | content yes; a containers folder no; the diff's forks both |
+  | extent                         | all, none, once                      | editable content all; the chain once                       |
+  | when empty                     | stays, goes                          | the alias folder stayed                                    |
+  | how it comes to stand          | derived, inserted, on request        | most folders were only ever inserted                       |
+  | a child the goal does not name | vanishes, entombed, stays            | seven positions had their own condition                    |
+  | the node drawn for an item     | the item, or a mirror of it          | under an editable parent, not under a folder               |
+  The law this would buy, that a refreshed view refreshed again does
+  not change, held in the code because a test asserted it, not because
+  the declarations implied it; a generated engine would have to check
+  it too ([[id:ddb0fc9a-c9f0-4e1e-a8c2-83766a3b8bf5][folders stayed once drawn]]).

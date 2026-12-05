@@ -1,9 +1,14 @@
 title: 'missing: two graphs at once'
 pid: f45c4378-d2df-4b72-9b84-9eed88b28ea7
 body: |2-
-  A qualifier, ~at HEAD~, would let one expression speak of two graphs.
-  The diff view spoke of the graph at HEAD and of the worktree's. An
-  expression would read the worktree unless it said ~at HEAD~. The view
-  had two versions in the same way, the buffer and its baseline, and I
-  would use the one qualifier for both
-  ([[id:2db8ce0f-6f63-4c98-9f01-37e7dc778fb9][the view would have the same qualifier, "at baseline"]]).
+  One expression would speak of several graphs, by a qualifier.
+  Read each qualifier as naming the graph an atom is read from. On
+  2026-12-04 I had two, the worktree and HEAD. The readers found six
+  in one save: HEAD, the base, the candidate after the ordinary saves
+  (from which the merge was built), the final candidate, the graph
+  after the write, and "homes as this plan declares them" while the
+  plan was still being computed. ~after STAGE~ would cover the middle
+  ones ([[id:a2879389-2124-4585-bdc1-fa1335b00016][the stages of one save]]). A rule could mention two
+  versions of one atom; the extra-ID rule B12 and the relRepo default
+  did. The view has versions in the same way
+  ([[id:2db8ce0f-6f63-4c98-9f01-37e7dc778fb9]["at baseline" and "at input"]]).

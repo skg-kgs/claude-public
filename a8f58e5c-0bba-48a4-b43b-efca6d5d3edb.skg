@@ -1,0 +1,11 @@
+title: one message for many violations
+pid: a8f58e5c-0bba-48a4-b43b-efca6d5d3edb
+body: |2-
+  The code said one thing per group, where a pattern has one solution
+  per combination.
+  Read the head ~(n)~ as "one message per note". Without it the
+  pattern would yield one violation per pair of headlines. The code
+  grouped per viewnode (all its local messages joined by "; "), per ID
+  naming all its headlines, per ID naming the first, and per buffer.
+  The first three are a head and a comprehension; "the first" needs an
+  order, and several of the code's lists came out in hash-map order.

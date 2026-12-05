@@ -1,0 +1,14 @@
+title: build it by generating Rust
+pid: 1bd7f0a3-ff34-4de2-9f26-97d3cc03e3b6
+body: |2-
+  I would compile the definitions to Rust when the server is built,
+  not interpret them when it runs. The patterns are small, the
+  indexes exist, and generated functions would be type-checked with
+  the rest. The fixed half (invariants, stages, effects) would be
+  compiled so; the user's half (positions, tokens) would have to be
+  read at startup, as the herald rule table was, so it would need a
+  small interpreter, and the clients already had one for tokens. The
+  hand-written code would not be thrown away at once: each generated
+  check could run beside its original as an oracle until they agree
+  on the test suite. Crates that turn Datalog into Rust exist; I have
+  not compared them.

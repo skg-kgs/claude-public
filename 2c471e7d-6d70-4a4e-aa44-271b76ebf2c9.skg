@@ -1,10 +1,15 @@
 title: MSV would leave the user's sight
 pid: 2c471e7d-6d70-4a4e-aa44-271b76ebf2c9
 body: |2-
-  If each field of a note were written by its own kind of save, no
-  field of any save would need MSV. MSV distinguished "no opinion" from
-  "empty"; "no opinion about the aliases" would then be "no Aliases
-  save in the set". The code's fieldIntents already had that shape; MSV
-  appeared when they were lowered into one nodeIntent per note. So the
-  ~MSV<String>~ of [[id:1695eb1a-b0a6-4203-9202-7d4631060050][the parse rules]] would be ~Maybe String~ (a
-  body is there or not), and MSV would stay inside the engine.
+  I withdrew this on 2026-12-05: "no opinion" would have to stay
+  visible, as a Maybe and one operator.
+  Read ~x else y~ as "x, unless x is no opinion". I had argued that "no
+  opinion about the aliases" would just be "no Aliases save". The
+  reader found the distinction doing work in four places: the test of
+  whether a buffer's copy differs from the graph's treated an
+  unspecified list as matching anything; supplementation filled it
+  from the graph; an absent alias folder said nothing while a present
+  empty one cleared the list; and for content an editable occurrence
+  with no children always emptied it. So a list field of a save would
+  be ~Maybe (List a)~, and each position would say what absence means
+  ([[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][read-back differed by position]]).

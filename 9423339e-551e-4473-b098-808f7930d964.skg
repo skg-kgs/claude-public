@@ -1,0 +1,7 @@
+title: a typed alias lost its body silently
+pid: 9423339e-551e-4473-b098-808f7930d964
+body: |2-
+  A bare headline typed under an alias folder became an alias, and
+  everything else it carried was dropped without a word: body, gnid,
+  node requests, view requests, claim mark. The same body under ~(skg
+  alias)~ was refused (A16).

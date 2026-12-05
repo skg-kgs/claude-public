@@ -1,0 +1,15 @@
+title: one invariant, two outcomes
+pid: eeffbc6a-c3da-4e7e-9112-5a3f4db5f54c
+body: |2-
+  The rule that an owned note may not contain its forker was a refusal
+  at a save and, where a foreign note took part, only a warning at
+  startup; that leaves open what "at save" judges.
+  Read the outcome as two, one per occasion. Since the pair could
+  already stand in the graph, warned, a save had three possible
+  readings: (a) judge every violation of the candidate graph; (b)
+  judge those that bind a note the save writes or re-keys; (c) judge
+  only those the save creates. The code did (b): it rechecked whole
+  every note in a scope computed from the save, so a warned pair
+  refused any later save that touched its owned note, even an edit of
+  its title. I would keep (b) and state it once for all graph rules.
+  (c) would be kinder and would let old violations live forever.

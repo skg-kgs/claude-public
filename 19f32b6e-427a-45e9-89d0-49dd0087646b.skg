@@ -1,14 +1,16 @@
-title: 'a failed rule: three outcomes'
+title: 'a failed rule: four outcomes'
 pid: 19f32b6e-427a-45e9-89d0-49dd0087646b
 body: |2-
-  A rule would name what its failure does, and carry a message that
-  names headlines.
-  I found three outcomes: ~refuse~ (nothing was written), ~confirm~
-  (the save stopped and asked, as for a fork, a delete-from, a Hoist),
-  ~warn~ (the save proceeded and reported, as for the telescope
-  warnings and the unedited stale graphnodes). The message would be a
-  template over the rule's bound variables, a viewnode in it printed as
-  the docs' "How a message names a headline" had it. One complication:
-  the outcome could depend on the occasion. The fork-and-contain pair
-  with a foreign note was a warning at startup and a refusal at a save,
-  so the outcome would be allowed a condition.
+  A rule would name what its failure does, per occasion, and carry a
+  message that is an expression.
+  I found four outcomes: ~refuse~ (nothing was written), ~confirm~ (the
+  save stopped and asked), ~warn~ (the save proceeded and reported),
+  and ~notice~ (reported after the commit). Three things changed since
+  2026-12-04. The outcome could differ by occasion, as in the second
+  rule. A confirmation carried an answer that later steps read
+  ([[id:5d3701e7-2012-424f-9149-5d0c0c3d5221][confirmations carried answers]]). And the message
+  would be an expression, not a template: one message often named
+  every headline of a group, which is what the head is for
+  ([[id:4f08c190-1f9e-4303-887d-917c5988447c][one violation per distinct head]]), and about twenty of the
+  code's messages were case analyses
+  ([[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][messages that were case analyses]]).

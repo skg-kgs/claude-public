@@ -2,9 +2,11 @@ title: 'one feature end to end: aliases'
 pid: 4322d840-ece1-4587-a064-72f8a080ca4e
 body: |2-
   Four declarations would hold everything the system says of aliases.
-  Read it top to bottom as the life of one feature: what is stored, where
-  it is shown and read back, how it is counted on a headline, and what a
-  buffer may not do with it. I argued each construct where it belongs:
-  [[id:7a4d789c-04d0-4a8d-9027-919578c48162][a folder would be a position with a goal]],
+  Read it top to bottom as the life of one feature: what is stored,
+  where it is shown and read back, how it is counted on a headline. No
+  rule is written: "AliasFolder must have an Occurrence parent." and
+  "AliasFolder must be unique among its siblings." (A45, A46) would
+  follow from ~under~ and ~once~. I argued each construct where it
+  belongs: [[id:7a4d789c-04d0-4a8d-9027-919578c48162][a folder would be a position with a goal]],
   [[id:38bf8f7c-2b08-4ee7-8f85-6697c18897f0][a token would be a list of styled spans]],
-  [[id:19f32b6e-427a-45e9-89d0-49dd0087646b][a rule would name what its failure does]].
+  [[id:6a212801-6958-46b6-bddc-49001c2c6d68][a stored entry would be a thing of its own]].

@@ -1,0 +1,10 @@
+title: gestures in the mirrored-content folder
+pid: 6b7f0624-d7da-4a16-97e2-8b92ac5a5d69
+body: |2-
+  Two edits there were read as saves only if nothing else in the
+  folder differed from the baseline.
+  Read the last qualifier as "and no rule of the mirrored stage fired
+  anywhere in that folder". A premise that is the absence of other
+  rules' violations is sayable because a rule's name is a predicate.
+  The other gesture, a member moved directly under the note's editable
+  occurrence, was read as content.

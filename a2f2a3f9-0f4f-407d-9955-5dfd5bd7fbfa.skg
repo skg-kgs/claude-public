@@ -1,11 +1,12 @@
 title: 'a test: the hard constraints, written out'
 pid: a2f2a3f9-0f4f-407d-9955-5dfd5bd7fbfa
 body: |2-
-  Constraints 1 to 6 of "Hard validation constraints" each came out as
-  one line, with nothing beyond what the replies beside this one add.
-  Constraint 7, that every stored index equals the one recomputed, has
-  no line: in this language ~containers~ would be defined as the other
-  side of ~contents~, so the two could not differ. One thing these
-  lines do not yet say: a pair of ~forkOrHold~ in which a foreign note
-  took part was a warning at startup and a refusal at a save
-  ([[id:19f32b6e-427a-45e9-89d0-49dd0087646b][a rule's outcome could depend on the occasion]]).
+  Each hard constraint came out as one or two patterns.
+  Read each as a query that should return nothing. These are my
+  renderings from the catalog's B1 to B10; its own, with the code's
+  messages and the exact ownership tests, are in catalog B. Constraint
+  7, that every stored index equals the one recomputed, would have no
+  rule: ~containers~ would be defined as the other side of ~contains~
+  ([[id:02fe8e75-6f93-4e7c-8cbd-39cc17f8de05][checks of the machinery would not be rules]]). Writing
+  them out raised the question of what "at save" judges
+  ([[id:02fe8e75-6f93-4e7c-8cbd-39cc17f8de05][one invariant, two outcomes]]).

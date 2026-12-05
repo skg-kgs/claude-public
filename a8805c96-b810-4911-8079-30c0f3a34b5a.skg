@@ -1,0 +1,26 @@
+title: what the rule-by-rule reading changed
+pid: a8805c96-b810-4911-8079-30c0f3a34b5a
+body: |2-
+  On 2026-12-05 I revised 36 of my replies and added 78; the ones listed
+  here; this reply is the index of both.
+  | what changed                                | where                                       |
+  |---------------------------------------------+---------------------------------------------|
+  | a rule says what is wrong, and has a head   | [[id:4f08c190-1f9e-4303-887d-917c5988447c][a rule: a pattern of what is wrong]]          |
+  | a stored entry is a thing                   | [[id:6a212801-6958-46b6-bddc-49001c2c6d68][a stored entry is a thing]]                   |
+  | paths replace the closure of functions      | [[id:af251208-693d-4d50-be8d-b7f1a2a68a8d][closure, written on relations]]               |
+  | more graph versions than two                | [[id:f45c4378-d2df-4b72-9b84-9eed88b28ea7][several graphs at once]]                      |
+  | the restriction is three gates, not ambient | [[id:3fd364ef-b2ed-4b45-9ea9-5bf24f75c2be][a child for the skgrepo restriction]]         |
+  | a position has twelve clauses, not five     | [[id:7a4d789c-04d0-4a8d-9027-919578c48162][positions and tokens]]                        |
+  | "editable" gave way to "reads"              | [[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][read-back differed by position]]              |
+  | the save is computed in stages              | [[id:a2879389-2124-4585-bdc1-fa1335b00016][the save set was rewritten in stages]]        |
+  | three kinds of parse rule became five       | [[id:5e5a8b79-b710-4648-b6ca-b26bad7165b6][the missing rules: five kinds]]               |
+  | "no opinion" stays visible                  | [[id:4a94dd2e-a16a-4a31-ac42-efe096a24f31][MSV would leave the user's sight, withdrawn]] |
+  | where a herald runs is inferred             | [[id:8f5c651b-f090-45bc-b033-86fe8cbed36f][a herald rule runs in two places]]            |
+  | order and traversal would be compiled       | [[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][order and traversal would be compiled]]       |
+  New clusters, each a parent with one child per tricky rule:
+  [[id:02fe8e75-6f93-4e7c-8cbd-39cc17f8de05][in the graph]], [[id:f7aebdb1-c396-49b1-8968-a8fe62bd54a8][in the buffer]],
+  [[id:5d3701e7-2012-424f-9149-5d0c0c3d5221][in the saves]], [[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][in the parse]],
+  [[id:9d617c44-7918-467f-98c2-4d135ad52356][in the heralds]], [[id:ddb0fc9a-c9f0-4e1e-a8c2-83766a3b8bf5][in the refresh]];
+  and [[id:5b75ea98-a847-4392-8f08-290712d0ac07][what the reading found in the code]]. I did not write
+  out every rule: the catalogs hold all of them, in an earlier
+  notation.

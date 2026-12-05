@@ -1,0 +1,8 @@
+title: three costs the declarations would remove
+pid: 689f1128-1af7-491b-86a7-6525d26bcabe
+body: |2-
+  Not defects. The baseline was parsed and fully extracted on every
+  save, whether or not any rule then read it. The forks folder's goal
+  was recomputed three or more times per mirrored-content folder, and
+  two occurrences of one note computed the same goal twice. The
+  tree-wide buffer checks made about ten separate full traversals.

@@ -1,0 +1,10 @@
+title: 'contradictory processed requests: "may", not "does"'
+pid: 70de6ea3-0d03-458a-a1a6-340fba4f03f3
+body: |2-
+  A23 refused two requests of opposite sign that could name one change
+  leaf, judged on symbolic descriptions of leaf sets; the declarative
+  reading, "that do name one leaf", is weaker. The code never built the
+  change forest for this. I would state the rule against the forest
+  and call the code a sound approximation; if "could" is the intent,
+  the rule would need the five shapes of leaf set as a type and a case
+  function, which the language can hold.

@@ -1,0 +1,7 @@
+title: a node request with no gnid vanished
+pid: d2b28a81-13c5-416e-9742-1423d52e3630
+body: |2-
+  A node request on a write-protected occurrence that wrote no gnid was
+  neither refused (A18 required the gnid) nor kept (a write-protected
+  occurrence stored no node request). The reader found no later rule
+  that caught it.

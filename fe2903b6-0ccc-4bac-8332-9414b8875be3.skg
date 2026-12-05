@@ -1,0 +1,12 @@
+title: staleness ran the parse twice
+pid: fe2903b6-0ccc-4bac-8332-9414b8875be3
+body: |2-
+  Two things beyond the definition
+  ([[id:1f808132-34c4-4426-9ac3-05e18752a9a8][a sixth: the buffer against its graph]]). First, "the baseline
+  can be read" (B57) was "the rules, run on the baseline, refused
+  nothing", which a rule cannot say of the rule set it belongs to; I
+  would write it as a builtin test, ~readable (saves at baseline)~.
+  Second, the baseline run was deliberately a different run: without
+  the validators and without the gestures. So ~at baseline~ on saves
+  would have to mean "the stages through trimmed, the judging rules
+  left out", and that list would be part of the fixed definitions.

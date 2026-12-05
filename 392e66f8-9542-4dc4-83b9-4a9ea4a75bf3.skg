@@ -1,0 +1,14 @@
+title: a rule would compile to index probes
+pid: 392e66f8-9542-4dc4-83b9-4a9ea4a75bf3
+body: |2-
+  Every atom would have a known way to be answered from each side, and
+  the compiler would pick an order of atoms in which each is a lookup.
+  Read the three comments as three plans for one rule. The graph kept
+  both directions of every relation: each note's lists forward, and
+  four inverse indexes (contained_by, forkers_of, hiders_of,
+  mentioners_of) plus the ID map. So any pattern could be started from
+  whichever variable is known. This is Prolog's mode analysis and a
+  query planner's join order. Its use for the user: a rule or goal
+  that no plan can answer without a scan would be refused when the
+  definitions are loaded, with the atom named, unless it is marked for
+  startup only.

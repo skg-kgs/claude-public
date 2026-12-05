@@ -1,4 +1,8 @@
 title: the types the rules needed
 pid: 8ca4ca25-90e4-40f2-b409-6dcd3930a6ed
 body: |2-
-  An inventory, in five groups; I argued each type where it is used.
+  An inventory, in six groups; I argued each type where it is used.
+  New since 2026-12-04: ~Record~, ~Section~ (a file of a note in one
+  skgrepo), ~Stage~, ~Image~, the session and changes groups, ~Bag~
+  (the mirrored-content check compared multisets) and ~Asked~ (a fact
+  the client asked for later).

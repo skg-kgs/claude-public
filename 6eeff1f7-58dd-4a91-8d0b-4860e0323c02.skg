@@ -1,0 +1,20 @@
+title: what it shares with Prolog and TypeDB
+pid: 6eeff1f7-58dd-4a91-8d0b-4860e0323c02
+body: |2-
+  You guessed "something Prologgy, or reminiscent of TypeDB"; both fit,
+  each for a different half.
+  | here                                 | Prolog or Datalog                                 | TypeDB                                 |
+  |--------------------------------------+---------------------------------------------------+----------------------------------------|
+  | a pattern, comma for "and"           | a clause body                                     | a ~match~                              |
+  | a derived predicate, several clauses | a predicate with several clauses                  | a rule (a function, in newer versions) |
+  | a record with relRepo and index      | a fact with extra columns                         | a relation that owns attributes        |
+  | a rule of what is wrong              | an integrity constraint: a query that should fail | a ~match~ expected to return nothing   |
+  | a goal                               | a query                                           | ~match~ then ~get~                     |
+  | ~emit~ in a stage                    | a rule deriving new facts                         | ~match~ then ~insert~                  |
+  | ~not~, ~#~, and the sort by "reads"  | stratified negation                               |                                        |
+  | paths                                | transitive closure, a recursive rule              | a recursive rule                       |
+  | answers kept per refresh             | tabling                                           |                                        |
+  | plans started from what is known     | modes                                             | the query planner                      |
+  What it would not take from either: recursion written by the user,
+  and an engine that runs at query time. What I recall of TypeDB's
+  newer versions is from memory, not checked on 2026-12-05.

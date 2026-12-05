@@ -1,0 +1,10 @@
+title: saves that wrote something else
+pid: ae22e9cd-3083-4b2c-873d-faf1e21a0433
+body: |2-
+  Three things the parse produced were not writes of the graph: marks
+  in the processed store (E24), a headline moved in the view by the
+  filing step (EI11), and a notice after the commit (EI6). I would let
+  a save name its store (~Mark { leaf, ... }~ beside the graph's
+  saves) and add ~notice~ to the outcomes. The moved headline is an
+  edit of the view by the save; I would leave that to the engine and
+  state only its effect, that the reply is drawn where it was filed.

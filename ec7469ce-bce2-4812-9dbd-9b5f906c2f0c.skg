@@ -1,0 +1,9 @@
+title: messages that were case analyses
+pid: ec7469ce-bce2-4812-9dbd-9b5f906c2f0c
+body: |2-
+  About twenty messages were chosen by facts the rule's pattern never
+  mentioned: who owned the note, whether the buffer held an editable
+  occurrence of it, the folder's kind. Others carried a computed diff,
+  or a value from another area. So ~says~ would take any expression,
+  and a message could be a named function, ~advice f o = case ...~. It
+  costs nothing in the logic and keeps the rules short.

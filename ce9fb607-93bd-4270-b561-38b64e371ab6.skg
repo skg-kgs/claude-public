@@ -1,10 +1,11 @@
 title: what a goal could not say
 pid: ce9fb607-93bd-4270-b561-38b64e371ab6
 body: |2-
-  Two things the content view drew were not "the children of this
-  position are that set": the chain and the substitution. The
-  containerward chain under a folder's member climbed breadth-first to
-  a depth limit and drew a container met again as a leaf. Mirror
-  substitution showed one note in the place of another. I would make
-  each an option a position switches on (~members carry chain~), fixed
-  in what it does.
+  Besides the chain and the substitution, which I named on 2026-12-04,
+  a goal as "a comprehension over the graph with the parent bound"
+  failed for more than half of the 33 positions. The count and the
+  reasons are at [[id:ddb0fc9a-c9f0-4e1e-a8c2-83766a3b8bf5][goals that read the view]]. The
+  containerward chain would stay an option a position switches on
+  (~attach chain~), fixed in what it does: it was a breadth-first
+  shortest-path tree with one visited set and a depth limit, not a
+  path expression. Mirror substitution would be the ~shows~ clause.

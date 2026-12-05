@@ -1,0 +1,12 @@
+title: graph rules that were tricky to say
+pid: 02fe8e75-6f93-4e7c-8cbd-39cc17f8de05
+body: |2-
+  Most of the graph's invariants came out as one pattern each
+  ([[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][the hard constraints, written out]]). Each child here is one
+  that did not, with what it would cost the language.
+contains:
+- eeffbc6a-c3da-4e7e-9112-5a3f4db5f54c
+- 48172d84-0442-4620-aa31-2e9351b83bd1
+- e9a0c794-d725-4444-80c0-f1f250b56822
+- 1c9eab9c-38cd-4740-9788-f270f8295ed5
+- 7c583fd8-6a82-4199-910e-72b717cd650a
