@@ -1,17 +1,25 @@
 title: the vocabulary, as Haskell signatures
 pid: 46ebfa5c-7ad0-4045-b974-350e656e1345
 body: |2-
-  A user would write against about forty names; this is all of them
-  that the seven rules beside this reply use.
+  A user would write against about forty names and fifteen types; this
+  is every one that the seven rules beside this reply use, each type
+  defined.
   Read ~do~ blocks over ~Q~ as patterns: each line narrows the
   answers, ~guard~ tests, ~none~ denies, ~<|>~ means "then". It is
   meant to be exactly Haskell, with no extension; I have not compiled
-  it. Holding to that cost three names on 2026-12-05: the field I
+  it. The kinds of headline and of folder are the code's
+  (server/types/viewnode.rs and viewnode/folder.rs, read on
+  2026-12-05), with three folders renamed to plurals. What the types
+  simplify:
+  - ~Note~, ~Viewnode~ and ~Skgrepo~ are left opaque: a user would only pass them to the functions here.
+  - An ~Item~ here is always a note. In the code an item could also be an ID that named nothing, or a note the restriction kept out.
+  - ~Save~ lists only what these rules yield; my fuller list is under the parse rules.
+  - ~after~ takes no stage, and would have to.
+  Holding to Haskell cost three names on 2026-12-05: the field I
   called ~reads~ is ~readBack~, because the Prelude has a ~reads~;
   ~empty~ is ~whenEmpty~, because ~Alternative~ has an ~empty~; and the
   field for a position's kind is ~kind'~ in the type, since ~kind~ is
   the function on viewnodes (the rules still write ~kind =~; one of
-  the two would need renaming). The saves are ~SetContains~ and
-  ~SetForks~, the code's names, because ~Forks~ is a kind of folder.
-  What this vocabulary hides in every rule is in the last reply of
-  this list; what it hides in one rule is in that rule's reply.
+  the two would need renaming). What this vocabulary hides in every
+  rule is in the last reply of this list; what it hides in one rule is
+  in that rule's reply.
