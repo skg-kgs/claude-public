@@ -1,0 +1,14 @@
+title: What this would add to the vocabulary
+pid: 48e388b7-5c8f-4cd4-8190-79ce94bb3845
+body: |2-
+  New words: ~Ord Note~ (by ID), ~Step~, ~Path~, ~cheapest~ (a
+  shortest-path search whose steps cost 0 or 1), ~firstOf~, ~changed~,
+  and from Haskell's base ~nub~, ~unzip3~, ~minimumBy~, ~comparing~ and
+  ~maybeToList~.
+  What it would still omit:
+  - The code stopped a walk at a root that forks nothing; ~cheapest~ would walk past it. Only a tie of cost and ID could tell them apart.
+  - A note's home was read at HEAD when the worktree lacked the note.
+  - The sets were computed once per straddle and kept with it, and the walk remembered the notes from which no root was reachable; both were for speed.
+  - When D was recomputed for a buffer that already stood, its standing roots were kept first, so a cycle never gained a second root.
+  - A root with several containers got a folded containers folder.
+  - [[id:f026f9d0-7fb5-4cdc-a2d0-65cdfc4275d0][the 'yours in others' folder]] would add one more set, computed on the branch 'yours-in-others' and not drawn; five questions under it wait for you.

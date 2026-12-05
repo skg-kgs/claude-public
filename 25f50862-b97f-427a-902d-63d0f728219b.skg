@@ -1,0 +1,45 @@
+title: 'D: the greatest origin of each sink'
+pid: 25f50862-b97f-427a-902d-63d0f728219b
+body: |2-
+  -- within U: up a note's containers, and along the fork steps from it
+  upWithin :: [Note] -> [(Note, Note)] -> Note -> Q Note
+  upWithin (u :: [Note]) (fs :: [(Note, Note)]) (n :: Note) = do
+    (m :: Note) <- up n <|> each [ t | (f, t) <- fs, f == n ]
+    guard (m `elem` u)
+    pure m
+
+  reaches :: [Note] -> [(Note, Note)] -> Note -> Note -> Q ()
+  reaches (u :: [Note]) (fs :: [(Note, Note)]) (a :: Note) (b :: Note) = exists $ do
+    (m :: Note, dist :: Int) <- closure (upWithin u fs) a
+    guard (dist > 0 && m == b)
+
+  -- D: the origins that reach, within U, only origins that reach them
+  -- back and have lesser IDs
+  keptOrigins :: [Note] -> [Note] -> [(Note, Note)] -> Q Note
+  keptOrigins (r :: [Note]) (u :: [Note]) (fs :: [(Note, Note)]) = do
+    (o :: Note) <- each r
+    none $ do
+      (o' :: Note) <- each r
+      guard (o' /= o)
+      reaches u fs o o'
+      none (reaches u fs o' o) <|> guard (o' > o)
+    pure o
+
+  data Sets = Sets { cSet, rSet, uSet, dSet :: [Note], forkSteps :: [(Note, Note)] }
+
+  setsOver :: [Note] -> Q Sets
+  setsOver (cs :: [Note]) = do
+    (xs :: [([Note], [Note], [(Note, Note)])]) <- collect (each cs >>= fromChange)
+    let (rss, wss, fss) = unzip3 xs
+        rs = nub (concat rss)
+        us = nub (cs ++ concat wss ++ rs)
+        fs = nub (concat fss)
+    (ds :: [Note]) <- collect (keptOrigins rs us fs)
+    pure (Sets cs rs us ds fs)
+  The code computed D as a fold: R in ID order, each origin dropped if
+  it reached, within U, an origin still kept. I checked by hand that the
+  fold kept exactly this: in each class of origins that reach one
+  another and reach no origin outside the class, the greatest. So a
+  cycle of content origins was rooted at its greatest ID. ~setsOver~
+  would serve every buffer: the "all changes" buffer over all of C, the
+  merges and skgrepo-changes buffers over their parts of it.

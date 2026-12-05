@@ -1,0 +1,45 @@
+title: 'R and U: a climb, maybe a walk'
+pid: dad3f9d4-016a-433b-862f-90a8fd8dea44
+body: |2-
+  -- C: the changed notes of one buffer, given (docs/diff-view.org, "C")
+  changed :: Q Note
+
+  -- a container in either graph, each once
+  up :: Note -> Q Note
+  up (n :: Note) = distinct (fst <$> straddle (containers n))
+
+  -- the climb: follow a lone container until a note has none or several,
+  -- or the path comes back on itself
+  data Climb = Climb { path :: [Note], origins :: [Note] }   -- path: the changed note first
+
+  climb :: Note -> Q Climb
+  climb (x :: Note) = go [x]
+    where
+      go :: [Note] -> Q Climb
+      go (p :: [Note]) = do
+        (ks :: [Note]) <- collect (up (last p))
+        case ks of
+          [k] | k `elem` p -> pure (Climb p (dropWhile (/= k) p))   -- a rootlike cycle
+              | otherwise  -> go (p ++ [k])
+          _                -> pure (Climb p [last p])               -- a content origin
+
+  -- settled: an owned note with a container, or with none that forks nothing
+  settled :: Note -> Q ()
+  settled (o :: Note) = do
+    guard (owned (home o))
+    exists (up o) <|> none (forkees o)
+
+  -- what one changed note adds: to R, to U, and fork steps
+  fromChange :: Note -> Q ([Note], [Note], [(Note, Note)])
+  fromChange (x :: Note) = do
+    (k  :: Climb)       <- climb x
+    (ws :: [Path Note]) <- collect $ do
+      none (each (origins k) >>= settled)
+      throughMirrors k
+    pure ( origins k ++ map end ws
+         , path k ++ concatMap passedBy ws
+         , concatMap forkStepsOf ws )
+  Read ~fromChange~ as: climb; if no origin the climb reached is a
+  settled note of yours, walk on through mirrors (next reply); either
+  way the origins go into R and the climb into U, and a walk adds its
+  root to R and its path to U.

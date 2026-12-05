@@ -1,0 +1,30 @@
+title: The pruning would be one test on editability
+pid: 92b51434-6004-4212-b650-9edc4b2a8a2f
+body: |2-
+  -- the buffer's roots, in D's order
+  roots :: [Note] -> Q Note
+  roots (cs :: [Note]) = do
+    (s :: Sets) <- setsOver cs
+    each (dSet s)
+
+  -- in the diff view a headline could be editable only if U held its note;
+  -- rule 1's extent then draws all of an editable one's content, none of another's
+  mayBeEditable :: [Note] -> Viewnode -> Q ()
+  mayBeEditable (cs :: [Note]) (o :: Viewnode) =
+        (do ContentView <- mode
+            pure ())
+    <|> (do DiffView <- mode
+            (n :: Note) <- note o
+            (s :: Sets) <- setsOver cs
+            guard (n `elem` uSet s))
+
+  -- the forks folder would stand under a note a fork step reached, and
+  -- the member the step came from would be editable in it
+  forksStandsInDiff :: [Note] -> Viewnode -> Q ()
+  forksStandsInDiff (cs :: [Note]) (o :: Viewnode) = do
+    (n :: Note) <- note o
+    (s :: Sets) <- setsOver cs
+    guard (n `elem` map snd (forkSteps s))
+  The first rule would join the engine's own test of editability, which
+  the vocabulary keeps opaque (~editable~); the second would be one more
+  way for rule 3's forks folder to stand, beside ~forksStands~.

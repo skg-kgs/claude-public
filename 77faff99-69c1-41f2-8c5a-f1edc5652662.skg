@@ -1,0 +1,20 @@
+title: It would be four queries and rule 1
+pid: 77faff99-69c1-41f2-8c5a-f1edc5652662
+body: |2-
+  The program would split where the code split. First four queries
+  over both graphs: C, the changed notes; R, the roots their climbs
+  reach; U, every note on those climbs; and D, the roots that stay.
+  Then the drawing, by the content view's positions, unchanged: the
+  roots would be D, and a headline would be editable only if U held its
+  note. Rule 1 of [[id:1a5fec5d-241e-4e11-bd85-1b8ad97778e6][the proposal]] already draws the whole
+  content of an editable headline and none of a write-protected one, so
+  that would be the pruning: a branch would stop at its first note
+  outside U, and that note would still be drawn. The replies below give
+  each part in the proposal's Haskell, with the words of
+  [[id:24214ead-1db6-47df-98d6-e7c572703224][the language must cover diff mode]]. Read from the code on
+  2026-12-05 (server/diff_view/pruned_change_view.rs, root_walk.rs and
+  docs/diff-view.org, "C, R, U and D"); not compiled, since this
+  machine had no GHC.
+  "Minimal" would hold in one sense: no root in D would reach another
+  within U. U itself would not be minimal: it would hold every note of
+  every climb.

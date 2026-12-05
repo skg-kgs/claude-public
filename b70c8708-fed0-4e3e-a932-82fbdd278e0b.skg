@@ -1,0 +1,23 @@
+title: How would we represent the minimal spanning forest program?
+pid: b70c8708-fed0-4e3e-a932-82fbdd278e0b
+body: |2-
+  The (or at least one buffer of the) diff view is drawn using this:
+  It presents a pruned minimal spanning forest, sufficient to show all changes,
+  pruning view-branches (leaving each branch's root, which might not be
+  a root of the buffer) that would reveal no change.
+contains:
+- 77faff99-69c1-41f2-8c5a-f1edc5652662
+- dad3f9d4-016a-433b-862f-90a8fd8dea44
+- f3ad181c-84d9-4291-b295-e75a82655e15
+- 25f50862-b97f-427a-902d-63d0f728219b
+- 92b51434-6004-4212-b650-9edc4b2a8a2f
+- 48e388b7-5c8f-4cd4-8190-79ce94bb3845
+- 47ceb4dc-bc1c-434e-9bdf-bb103d95b180
+forks:
+- 517d3daf-8371-4886-8913-c88dd1fa85e9
+attribution:
+  original: 517d3daf-8371-4886-8913-c88dd1fa85e9
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

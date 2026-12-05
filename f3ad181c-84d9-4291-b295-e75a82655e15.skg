@@ -1,0 +1,69 @@
+title: 'The walk through mirrors: a cheapest path'
+pid: f3ad181c-84d9-4291-b295-e75a82655e15
+body: |2-
+  data Step   = ByContainer | ByFork  deriving Eq
+  data Path a = Path { cost :: Int, hops :: [(a, Step, a)], end :: a }  -- each hop: from, step, to
+
+  -- new: every node reachable from the starts, once, by a path of least
+  -- cost; cheapest first, then by ID. A start is a path of cost 0, no hops.
+  cheapest :: Ord a => (a -> Q (a, Step, Int)) -> [a] -> Q (Path a)
+  firstOf  :: Q a -> Q a                     -- new: the first answer, if any
+
+  passedBy    :: Path a -> [a]
+  passedBy (p :: Path a) = [ t | (_, _, t) <- hops p ]
+  forkStepsOf :: Path a -> [(a, a)]
+  forkStepsOf (p :: Path a) = [ (f, t) | (f, ByFork, t) <- hops p ]
+
+  -- a container step would cost nothing, a fork step one; the climb had
+  -- already taken the container steps of the notes it climbed
+  nextFrom :: [Note] -> Note -> Q (Note, Step, Int)
+  nextFrom (climbed :: [Note]) (n :: Note)
+     =  (do guard (n `notElem` climbed)
+            (k :: Note) <- up n
+            pure (k, ByContainer, 0))
+    <|> (do (m :: Note) <- forkPartners n         -- the worktree's forks, either way
+            pure (m, ByFork, 1))
+
+  rootBeyond :: Note -> Q ()                      -- where a walk may end
+  rootBeyond (n :: Note) = do
+    guard (owned (home n))
+    none (up n)
+
+  -- the nearest root that forks nothing; failing that, the nearest that forks something
+  oneWalk :: [Note] -> Q (Path Note)
+  oneWalk (climbed :: [Note]) = firstOf (endsAt (none . forkees) <|> endsAt (exists . forkees))
+    where
+      endsAt :: (Note -> Q ()) -> Q (Path Note)
+      endsAt (test :: Note -> Q ()) = do
+        (p :: Path Note) <- cheapest (nextFrom climbed) climbed
+        guard (cost p > 0)
+        rootBeyond (end p)
+        test (end p)
+        pure p
+
+  -- from a root that forks something, go on as its own walk would; a ring
+  -- of such forks would end at its least member, or, where that is the
+  -- fork the climb ended at, at no root beyond it
+  throughMirrors :: Climb -> Q (Path Note)
+  throughMirrors (k :: Climb) = do
+    (start :: [(Note, Maybe (Path Note))]) <- collect $ do
+      (o :: Note) <- each [last (path k)]
+      rootBeyond o
+      pure (o, Nothing)
+    (p :: Path Note) <- oneWalk (path k)
+    goOn start p
+
+  goOn :: [(Note, Maybe (Path Note))] -> Path Note -> Q (Path Note)
+  goOn (ends :: [(Note, Maybe (Path Note))]) (p :: Path Note)
+     =  (do none (forkees (end p))
+            pure p)
+    <|> (do exists (forkees (end p))
+            case dropWhile ((/= end p) . fst) ends of
+              []   ->     (do (q :: Path Note) <- oneWalk [end p]
+                              goOn (ends ++ [(end p, Just p)]) (p <> q))
+                      <|> (do none (oneWalk [end p])
+                              pure p)
+              ring -> each (maybeToList (snd (minimumBy (comparing fst) ring)))))
+  Read ~p <> q~ as ~p~ followed by ~q~, which begins where ~p~ ends.
+  The ring's rule was the one part of the code I could not make shorter
+  than its own loop; ~goOn~ is that loop.

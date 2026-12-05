@@ -1,0 +1,7 @@
+title: '? Should a cycle''s root be its least ID?'
+pid: 47ceb4dc-bc1c-434e-9bdf-bb103d95b180
+body: |2-
+  D kept a cycle's greatest ID; the walk through mirrors ended a ring of
+  forks at its least. My pick: the least in both, so that one sentence
+  would say both. Buffers that already stood would keep their roots,
+  since a recomputed D kept those first.
