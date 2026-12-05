@@ -1,0 +1,9 @@
+title: 'In the graph: a link whose target is a change'
+pid: 7034c61d-102a-4e24-8584-8e931da3e286
+body: |2-
+  A note would be about a change by linking to it. The link's target
+  would be an ID of a new kind: before a commit, the change's key (its
+  note and aspect); at the commit, the key would gain the commit's
+  hash and stop moving. Such a note would be made from the diff view,
+  by a gesture on a change, as 'C-c m e' makes an empty fork. So only
+  the changes someone writes about would get a note, as you said.

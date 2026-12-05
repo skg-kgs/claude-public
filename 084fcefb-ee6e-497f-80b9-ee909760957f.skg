@@ -1,0 +1,20 @@
+title: Changes should be first-class entities.
+pid: 084fcefb-ee6e-497f-80b9-ee909760957f
+body: |2-
+  Ones you can write about in the graph.
+  Probably not all that happen need a note to represent them.
+contains:
+- 456ebca5-748c-4809-a67d-682d7cf874a5
+- 9e6ef7d9-e87d-4b1e-ab29-8231f3e4dc74
+- 7034c61d-102a-4e24-8584-8e931da3e286
+- f404cb9b-17c2-4bc3-839e-a4a4dcfd3e4e
+- 7aa104ca-1dba-4496-b084-cedc65994406
+- 8e9d7957-cd2c-4bef-9dea-104ab3ff3b6d
+forks:
+- 797ab83f-91f9-4931-9896-23c1fb59c7fe
+attribution:
+  original: 797ab83f-91f9-4931-9896-23c1fb59c7fe
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

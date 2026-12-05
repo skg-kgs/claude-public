@@ -1,0 +1,9 @@
+title: Until now no change was an entity.
+pid: 456ebca5-748c-4809-a67d-682d7cf874a5
+body: |2-
+  A change existed only while the diff view computed it: a leaf of the
+  change-forest, the difference between a note's file at HEAD and in
+  the worktree, keyed by the note and the aspect that differed (title,
+  body, a membership, ...). A processed mark was kept beside it, outside
+  the graph. At a commit the change went into Git and out of reach: no
+  note could link to it, and nothing in skg could show it again.

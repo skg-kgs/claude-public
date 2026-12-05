@@ -1,0 +1,7 @@
+title: '? Should a committed change stay readable?'
+pid: 8e9d7957-cd2c-4bef-9dea-104ab3ff3b6d
+body: |2-
+  After a commit, a note's link to a change would show it (old and new
+  text) only if skg read that commit and its parent. The diff view
+  read only HEAD and the worktree. My pick: yes, read through Git when
+  the note is viewed, since the note exists to keep the change in view.

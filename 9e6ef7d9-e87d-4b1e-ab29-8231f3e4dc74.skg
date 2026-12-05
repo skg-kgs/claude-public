@@ -1,0 +1,16 @@
+title: 'In the language: a change would be a value'
+pid: 9e6ef7d9-e87d-4b1e-ab29-8231f3e4dc74
+body: |2-
+  #+begin_example
+  data Aspect  = Title | Body | Aliases | ExtraIds | Flags | Home | Order
+  data Subject = OfNote Id Aspect           -- one aspect of one note
+               | OfRel Rel Id Id            -- one membership: Containing x y
+  data Change  = Change { subject :: Subject, was :: Maybe Value, now :: Maybe Value }
+  changes :: Q Change                       -- each change since the last commit
+  #+end_example
+  Read ~changes~ as "the diff view's leaves, one answer each". ~was~ is
+  ~Nothing~ for what was added, ~now~ for what was removed. The diff
+  view's own rules (which notes changed, which root each is drawn
+  under) would then be goals over ~changes~, in the words of
+  [[id:1a5fec5d-241e-4e11-bd85-1b8ad97778e6][the proposal]], beside ~atHead~ and ~straddle~ from
+  [[id:24214ead-1db6-47df-98d6-e7c572703224][the language must cover diff mode]].

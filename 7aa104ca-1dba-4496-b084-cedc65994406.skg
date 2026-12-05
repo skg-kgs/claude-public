@@ -1,0 +1,7 @@
+title: '? Should a commit be a note?'
+pid: 7aa104ca-1dba-4496-b084-cedc65994406
+body: |2-
+  A commit message was writing about changes, kept in Git, not in the
+  graph. If a commit were a note, the notes about its changes would be
+  its content, and its message its body. My pick: later; the link to a
+  change would come first, and would not need it.
