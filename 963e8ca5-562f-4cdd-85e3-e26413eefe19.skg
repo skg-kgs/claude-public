@@ -1,0 +1,43 @@
+title: 'collected: what I read, what fit nowhere'
+pid: 963e8ca5-562f-4cdd-85e3-e26413eefe19
+body: |2-
+  I sorted twenty-one pieces of your notes under the six domains; this
+  reply says where I looked and lists what belonged to none.
+
+  Where I looked, on 2026-12-05: your twelve nodes under
+  [[id:08491f10-4b38-41e1-855a-05980cdec262][We talked a lot.]], the
+  three under
+  [[id:6ed91954-8955-494f-9221-7c081d4346da][the buffer's geometric grammar]],
+  [[id:ab5ce5df-051f-4d69-bdd2-9f4fe480e2b6][algebra | DSL]],
+  [[id:93263ff6-5287-43b0-81cb-e259605a50e5][Replace tests with declarations.]],
+  and your question under the pending proposal. I searched only
+  jeff-public, for "DSL", "grammar" and "declaration"; tell me if
+  notes elsewhere belong here.
+
+  What fit no domain, being about the language as a whole:
+  #+begin_example
+  We need not implement any of this.
+  I just want to find a minimal DSL in which we can describe [the five domains]
+  The idea will be for people to define their own behaviors for each.
+  It should be the minimal language, so a minimum of syntactic noise,
+  without eliding essential concepts like types. It therefore resembles Haskell,
+  modulo some details (I'm using : for typeof, :: for cons, // for comments,
+  and I'm (? simplifying, mangling) the class syntax.
+
+  These is not for the user to edit, but they are implemented
+  (not duplicated -- this should be the single source of truth)
+  via a DSL that is maximally readable for the user.
+
+  Permits statements about what is and should be in a graph or a view,
+  including optional order.
+  Use it to validate, and to generate the heralds and the views.
+  #+end_example
+  The first block is from
+  [[id:4d268c35-1a4c-4457-b1f5-535cb1169fb7][idea in brief]], the second
+  from [[id:6915198a-5388-41db-ae57-49fb18af9b76][fixed for the user]],
+  the third from
+  [[id:ab5ce5df-051f-4d69-bdd2-9f4fe480e2b6][algebra | DSL]]. Your newer
+  "Let us use exactly Haskell syntax" replaces the conventions of the
+  first. Heralds have no domain of their own: I put what a herald
+  counts under node properties and how it is drawn under view
+  construction.

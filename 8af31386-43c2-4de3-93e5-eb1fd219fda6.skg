@@ -1,0 +1,17 @@
+title: the buffer's geometric grammar
+pid: 8af31386-43c2-4de3-93e5-eb1fd219fda6
+contains:
+- 1910b211-2999-49c7-bc43-1fdb4fe8d564
+- 26c91f8e-3b45-44fa-98e2-6d7b076fe827
+- a628a620-d2fd-44ac-943a-6a316e5375c6
+- 8ae6ec9c-2a05-469f-921f-b73baaa55c47
+- ef5431f4-cc71-4edf-a749-03f082bf71bd
+- 4dee495b-7a5c-4852-99b7-b9db3de2c5b7
+forks:
+- 6ed91954-8955-494f-9221-7c081d4346da
+attribution:
+  original: 6ed91954-8955-494f-9221-7c081d4346da
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

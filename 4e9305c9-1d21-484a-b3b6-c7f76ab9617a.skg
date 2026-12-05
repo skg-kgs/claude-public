@@ -1,0 +1,7 @@
+title: '"has title _, has alias _"'
+pid: 4e9305c9-1d21-484a-b3b6-c7f76ab9617a
+body: |2-
+  From [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][the graph property language]]:
+  #+begin_example
+  - properties of nodes ("has title _, has alias _")
+  #+end_example

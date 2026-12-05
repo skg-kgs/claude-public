@@ -1,0 +1,8 @@
+title: the viewnode concepts
+pid: 8ae6ec9c-2a05-469f-921f-b73baaa55c47
+body: |2-
+  From [[id:15504520-41fc-46a2-b69c-6f77e9c392b3][the view property language]]:
+  #+begin_example
+  parent, grandparent, root, leaf, children,
+  grandchildren via some child, all grandchildren,
+  #+end_example

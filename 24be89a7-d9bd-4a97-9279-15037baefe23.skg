@@ -1,0 +1,9 @@
+title: relationship expressions
+pid: 24be89a7-d9bd-4a97-9279-15037baefe23
+body: |2-
+  From [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][the graph property language]],
+  and one use in [[id:e16628c1-1557-4832-af55-448cb0bfe143][the view rules]]:
+  #+begin_example
+  - relationship expressions on variables ("n contains c")
+  map contentView ( content (root) )
+  #+end_example

@@ -1,0 +1,9 @@
+title: one type for a note and a set
+pid: 043ddac7-fc5d-493e-a1a0-19f5af6cc73d
+body: |2-
+  Your question,
+  [[id:d3c24da9-57c2-4582-a958-31d852429faa][is there a monad for mixing singletons and sets?]]:
+  #+begin_example
+  Such that (forkers . containers) could be applied to either and be of one type?
+  The list monad?
+  #+end_example

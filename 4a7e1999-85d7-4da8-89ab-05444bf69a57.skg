@@ -1,0 +1,9 @@
+title: connectives, comparisons, cardinality
+pid: 4a7e1999-85d7-4da8-89ab-05444bf69a57
+body: |2-
+  From [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][the graph property language]]:
+  #+begin_example
+  - not, and, or
+  - equality and the inequalities
+  - set cardinality
+  #+end_example

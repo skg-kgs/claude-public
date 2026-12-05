@@ -1,0 +1,8 @@
+title: the types are not the user's
+pid: 3d2a69a6-7103-4a85-b2d0-99c5e2bc9744
+body: |2-
+  From [[id:4a94dd2e-a16a-4a31-ac42-efe096a24f31][the types]]:
+  #+begin_example
+  Even in the rules that are user-defind,
+  the types used are not user-configurable.
+  #+end_example

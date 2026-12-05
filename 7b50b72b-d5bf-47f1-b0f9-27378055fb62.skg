@@ -1,0 +1,9 @@
+title: accessors the sketches use
+pid: 7b50b72b-d5bf-47f1-b0f9-27378055fb62
+body: |2-
+  From [[id:e16628c1-1557-4832-af55-448cb0bfe143][the view rules]] and
+  [[id:483eb5eb-0a8d-4261-85a0-a75f80ae7ff5][the herald rules]]:
+  #+begin_example
+  title(n)      body(n)      gnid(v)      content (root)
+  #+end_example
+  ~gnid(v)~ takes a viewnode; the others take a note.

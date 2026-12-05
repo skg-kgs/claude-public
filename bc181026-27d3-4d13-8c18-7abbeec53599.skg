@@ -1,0 +1,15 @@
+title: view construction
+pid: bc181026-27d3-4d13-8c18-7abbeec53599
+contains:
+- 5c2983fd-a867-4dac-8b6f-e152d7c41c45
+- 8fda0422-93f2-49c8-afc1-a916f29b62a0
+- b2eaa410-a26e-40f5-ad19-f953b9fe7a94
+- 5e05b5b2-2b13-4025-9653-eced0820b344
+forks:
+- db898b74-faeb-41ae-9dd0-9c4038193082
+attribution:
+  original: db898b74-faeb-41ae-9dd0-9c4038193082
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

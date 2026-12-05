@@ -1,0 +1,7 @@
+title: filtering a branch traversal
+pid: ef5431f4-cc71-4edf-a749-03f082bf71bd
+body: |2-
+  From [[id:15504520-41fc-46a2-b69c-6f77e9c392b3][the view property language]]:
+  #+begin_example
+  filtering a branch traversal by {homeskgrep, folder types, write-protection, ...}
+  #+end_example

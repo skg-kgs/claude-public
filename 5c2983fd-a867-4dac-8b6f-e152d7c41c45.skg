@@ -1,0 +1,17 @@
+title: OrgNode and contentView
+pid: 5c2983fd-a867-4dac-8b6f-e152d7c41c45
+body: |2-
+  From [[id:e16628c1-1557-4832-af55-448cb0bfe143][the view rules]]:
+  #+begin_example
+  type OrgNode = OrgNode { headline : String,
+                           body : String,
+                           children : List[OrgNode] }
+  contentView : (root : gnid) -> (buffer : OrgNode)
+    = OrgNode {
+        headline = herald(n) ++ title(n),
+        body = body(n),
+        children = containerwardView(n)
+                 :: map contentView ( content (root) ) // pitfall: here :: is cons
+  ...
+  // Also the rules for updating a view
+  #+end_example

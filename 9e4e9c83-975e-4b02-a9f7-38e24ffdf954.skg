@@ -1,0 +1,10 @@
+title: '"use it to validate"'
+pid: 9e4e9c83-975e-4b02-a9f7-38e24ffdf954
+body: |2-
+  From [[id:ab5ce5df-051f-4d69-bdd2-9f4fe480e2b6][algebra | DSL]], and its
+  sibling
+  [[id:93263ff6-5287-43b0-81cb-e259605a50e5][Replace tests with declarations.]],
+  which has a title and no body.
+  #+begin_example
+  Use it to validate, and to generate the heralds and the views.
+  #+end_example

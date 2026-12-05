@@ -1,0 +1,10 @@
+title: quantifiers, variables, "such that"
+pid: be410915-1972-45a4-9760-be4ddf00b1fd
+body: |2-
+  From [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][the graph property language]]:
+  #+begin_example
+  - for every
+  - there exists
+  - variables
+  - such that
+  #+end_example

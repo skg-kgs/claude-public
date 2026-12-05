@@ -1,0 +1,11 @@
+title: the metadata language
+pid: 56ab5a4a-6f01-474d-adcd-ac7f7809fc3c
+body: |2-
+  From [[id:6e486b21-bfa0-42df-ba9f-5216cc7e1be6][the metadata language]]:
+  #+begin_example
+  That is, the sexp specification.
+  Perhaps it's a BNP grammar.
+  Whatever is simplest.
+  #+end_example
+  I was unsure of this one: it is the grammar of one headline, which
+  the parse reads first, and not of the tree.

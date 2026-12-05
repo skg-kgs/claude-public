@@ -1,0 +1,13 @@
+title: the herald function
+pid: 8fda0422-93f2-49c8-afc1-a916f29b62a0
+body: |2-
+  From [[id:483eb5eb-0a8d-4261-85a0-a75f80ae7ff5][the herald rules]]:
+  #+begin_example
+  herald : (v : viewnode) -> (herald : string)
+    = case v of
+      vognode -> let gn : gnid = gnid(v)
+                 in intercalate( " ",
+                      [ show nContainers(gn) + "C" + show nContent(n),
+                        // similarly the mention herald, etc.
+                        ... ]
+  #+end_example

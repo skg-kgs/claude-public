@@ -1,0 +1,12 @@
+title: '[to Claude] Please collect from my .skg notes into these.'
+pid: 28fe888e-693e-49bb-8f4a-add7a4ba775d
+contains:
+- 963e8ca5-562f-4cdd-85e3-e26413eefe19
+forks:
+- 3c9d9624-8fb6-4726-8efb-be8f5af655a4
+attribution:
+  original: 3c9d9624-8fb6-4726-8efb-be8f5af655a4
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

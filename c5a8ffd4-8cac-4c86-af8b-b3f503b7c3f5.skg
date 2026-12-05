@@ -1,0 +1,19 @@
+title: the Save class and four saves
+pid: c5a8ffd4-8cac-4c86-af8b-b3f503b7c3f5
+body: |2-
+  From [[id:1695eb1a-b0a6-4203-9202-7d4631060050][the parse rules]]:
+  #+begin_example
+  class Save implements
+    save :: Instruction -> IO
+    save = ... // users need not see this logic, but need a high-level description
+  type Merge  implements Save = Merge { acquierer : Gnid,
+                                        acquiree : Gnid }
+  type Delete implements Save = Delete { it : Gnid }
+  type Text   implements Save = Redefine { gnid : Gnid,
+                                           text : String,
+                                           body : MSV<String> }
+  type Members implements Save = Members {
+    focus : Gnid,
+    other : Role, ;; e.g. content, if this defines the focus's content
+    members : List<Gnid> }
+  #+end_example

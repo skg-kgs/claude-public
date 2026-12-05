@@ -1,0 +1,11 @@
+title: three shapes of rule over saves
+pid: ee00b59a-04d1-4f85-908d-703ec3d0f3d5
+body: |2-
+  From [[id:1f808132-34c4-4426-9ac3-05e18752a9a8][validating Saves]]:
+  #+begin_example
+  - For every save s, some property holds.
+  - For the collection C of saves with the same gnid, some property holds
+    (e.g. they don't contradict each other on any field).
+  - If any save satisfies <property>, no other save should satisfy <property>
+    (e.g. if any is a merge, no other should exist).
+  #+end_example

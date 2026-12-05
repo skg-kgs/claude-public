@@ -1,0 +1,14 @@
+title: node properties
+pid: 7798f9fe-3ba9-45e7-9e69-f1090e633067
+contains:
+- 4e9305c9-1d21-484a-b3b6-c7f76ab9617a
+- 7b50b72b-d5bf-47f1-b0f9-27378055fb62
+- b4863d47-ef93-4757-9981-50b46222bf62
+forks:
+- aacb4da1-852d-46e0-8182-a15604c7e489
+attribution:
+  original: aacb4da1-852d-46e0-8182-a15604c7e489
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

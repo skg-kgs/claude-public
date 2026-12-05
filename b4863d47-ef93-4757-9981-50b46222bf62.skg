@@ -1,0 +1,14 @@
+title: what a herald counts
+pid: b4863d47-ef93-4757-9981-50b46222bf62
+body: |2-
+  From [[id:483eb5eb-0a8d-4261-85a0-a75f80ae7ff5][the herald rules]]:
+  #+begin_example
+  nContainers = { progn = the way to compute it,
+                  style },
+  nMentnioners = ...
+  ...
+  homeSkgRepo = { progn, style }
+  nAliases = ...
+  [ show nContainers(gn) + "C" + show nContent(n),
+  #+end_example
+  Each is a property of a note with a style beside it.
