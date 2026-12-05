@@ -1,0 +1,28 @@
+title: Forks of your notes marking them done or obsolete
+pid: 4224a4e4-1659-4e9e-aafb-530065958c0f
+body: |2-
+  Each gives its evidence, a commit or a doc section, in its body.
+  One more, about cycling TODO hiding text, is in claude-private.
+  - [[id:0519f470-fd63-4172-bdef-45f79f0c9427][DONE BUG : herald no longer shows pending source changes]]
+  - [[id:053d0592-182d-43b5-8d09-47edd2fa1aaf][DONE bug : changes getting skipped in the diff view]]
+  - [[id:0692bfe8-a1f0-47f4-bcea-4d4b4b46a2b9][OBSOLETE staging should refresh views]]
+  - [[id:299328d6-c61a-4d04-ac9e-856b993a0038][DONE bug : C-c G on an alias kills the buffer]]
+  - [[id:2a3f2698-4aa9-49a5-8701-e01db9fc4c56][DONE CRITICAL : representation change for safety]]
+  - [[id:32f66221-b5fe-42f3-bc97-915752a21d60][OBSOLETE ? Is overrides unnecessary?]]
+  - [[id:446a4e94-ed59-4d7f-b5d3-745681b77265][DONE bug : not warning me when I make changes under an indeefinitive node]]
+  - [[id:57a33d3b-b4b6-48d6-acaf-87beca8f58fb][DONE org import of aliases with quotation marks]]
+  - [[id:7bf27864-3040-4f47-a6c8-e73c3f52f8a7][OBSOLETE bug : missing hiddenIn folder]]
+  - [[id:7c388c66-ad7f-4973-a5cc-1bb0f1f011af][DONE source -> repository]]
+  - [[id:82fcb73e-1e42-45af-a089-1ac6bf6721cb][DONE changing editRequest from delete to none in metadata buffer]]
+  - [[id:83b4180b-5085-4927-a487-715a5db495a7][DONE should be able to follow links to paths]]
+  - [[id:84afcc49-c17a-448c-8ed4-d8a4ea6e9fc8][DONE obsolete elisp macros]]
+  - [[id:a22a364c-8ec1-4491-ac8c-d4aef0f0de2a][DONE CRITICAL : don't force that we keep owned files under 'owned/']]
+  - [[id:a4f2e231-4b0a-402f-ad26-b6cc834138ab][DONE URGENT : diff mode is too slow]]
+  - [[id:a9371fbb-a533-4c16-b09c-6f54d37e7080][DONE bug : couldn't copy an ancestry]]
+  - [[id:ab49d83d-fc86-4f4d-8d54-efd34ca018f9][DONE the warning about two modified buffers]]
+  - [[id:c1106ebd-5877-445d-aa56-74f52b8dea4f][DONE BUG : Cycling todo puts the whole node in allcaps]]
+  - [[id:c846f49e-90cf-4793-b8e2-c4a48211b41d][OBSOLETE CRITICAL: subscription heralds must count historical changes contentward]]
+  - [[id:e02393eb-67fe-4a41-b1d6-38f867d44e8b][DONE bugs in make-link / make-content]]
+  - [[id:ea0b0776-5a5e-4f00-a08e-82bde63db85d][DONE What happened to the guard to prevent dirtying a second buffer?]]
+  - [[id:f3980bbe-5607-4e34-ac32-013f765f718f][DONE bug : They are appearing sometimes but not always.]]
+  - [[id:f8ab10a3-e6c9-4ae4-beb7-dfb7fb711a65][DONE CRITICAL : workflow for committing changes to repositories]]

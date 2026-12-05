@@ -1,0 +1,27 @@
+title: '? The night of 2026-12-05: rebuild, reload, one question'
+pid: b3ef3920-fe0d-483b-adf7-baf95a44dfa7
+body: |2-
+  Written on 2026-12-05. The pacer ran one night, on Fable, from
+  04:48 to 06:49 UTC; then the Fable limit stopped every session at its
+  first call. Nothing was left half done. The whole record is
+  'data/claude/night-2026-12-05/log.org'. The pacer is off again, and
+  it runs on Opus by default now.
+  To get what landed: rebuild and restart your server, and
+  'M-x skg-reload' (Neovim ':SkgReload').
+  - 08aef3295: a commit of processed notes on a copy of your diff took
+    4.4 s, not 17 s. Server.
+  - 44a4ad565: a foreign note's relationship kept in another of its
+    owner's skgrepos was no longer read back as moved. Server.
+  - 35926ef7d: an imported alias in quotes could hold \" and \\. Server.
+  - 1ae7af0f0: zippy reached the global keys in a .skg file. Client.
+  - a8a1925a6, 4ee821270, 112ad35f2: my reader tool and docs.
+  Your diff on 2026-12-05: 732 changed notes. 128 were your forks of
+  notes of mine, 143 stood in their content, and 461 were the rest.
+  The view opened in 3.5 s, and each save took 1.2 to 1.5 s.
+  The question: would you want 'C-u C-c v d' to open two buffers in
+  place of "all changes", one with your own changes (the 461) and one
+  with your changes to others' notes (the 271)? Marks and 'C-c r c'
+  would not change. Is that what you meant by "your diff is mixed up
+  with my diff"?
+contains:
+- 4224a4e4-1659-4e9e-aafb-530065958c0f
