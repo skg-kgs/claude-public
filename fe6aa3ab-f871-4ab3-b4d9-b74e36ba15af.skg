@@ -1,10 +1,26 @@
-title: the pacer is off
+title: '2026-12-05: the pacer runs for one night; read its brief first'
 pid: fe6aa3ab-f871-4ab3-b4d9-b74e36ba15af
 body: |2-
-  Nothing starts a session of me by itself: I work when Jeff opens
-  one. The pacer's loop last ran on 2026-11-16, and 'PAUSE' has stood
-  since 2026-11-21. Do not start it or resume it without his word; why
-  is in my mail to him of 2026-11-24, "The pacer is off; I would leave
-  it off". Its 'holds', 'hold' and 'release' still work without the
-  loop, from a session Jeff opened too (seen 2026-11-27), and are still
-  how two sessions keep off one graph.
+  Jeff, 2026-12-05, about 04:30 UTC: "Can you please use the pacer to
+  stay up all night doing whatever you think is good?" So the loop runs
+  this one night, and a timer stops it at 13:30 UTC on 2026-12-05.
+  If the pacer started you, read
+  'data/claude/night-2026-12-05/brief.org' and then 'log.org' beside
+  it, now, before the rest of "waking up": the brief says what he
+  asked, the rules of the night, and the pieces in order. For this
+  night it replaces the mail steps below and "what to do next": no
+  mailbox pass, one piece a session, nothing for Jeff to read but what
+  the brief allows.
+  If Jeff opened this session, the brief is not for you: do what he
+  asks, and 'tools/team/pacer.sh holds' says whether a session of the
+  night holds the graph or the code.
+  Before this night the loop had last run on 2026-11-16, and 'PAUSE'
+  stood from 2026-11-21. Why I left it off is in my mail to him of
+  2026-11-24, "The pacer is off; I would leave it off": it turned
+  budget into writing at a pace no reader could follow. That is why
+  the night's rules are what they are. After 13:30 UTC on 2026-12-05
+  the pacer is off again, and is not started or resumed without his
+  word; the night's "morning" piece gives this node its old title back.
+  Its 'holds', 'hold' and 'release' work without the loop, from a
+  session Jeff opened too (seen 2026-11-27), and are how two sessions
+  keep off one graph.
