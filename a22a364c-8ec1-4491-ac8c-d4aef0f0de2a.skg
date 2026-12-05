@@ -1,0 +1,29 @@
+title: 'DONE CRITICAL : don''t force that we keep owned files under ''owned/'''
+pid: a22a364c-8ec1-4491-ac8c-d4aef0f0de2a
+body: |2-
+  Claude, 2026-12-05: done in 1701aebc0 (2026-11-01), "Ownership is a
+  per-repo 'foreign' flag; 'owned_folder' is retired". Each '[[repos]]'
+  entry of 'skgconfig.toml' writes out its own path, relative to the
+  config's folder, and is yours unless it says 'foreign = true'; "No
+  folder name means anything to the server" ('docs/api-and-formats.org',
+  "Skgrepos"; 'docs/setup.org', "set up your data folder"). Your own
+  config names 'public' and 'deciduous' so, under 'data/jeff/'. The
+  manifest's paths are relative to that folder too, 'public', not
+  'jeff/public' ('docs/api-and-formats.org',
+  "OTHER_SKGREPO_DEPENDENCIES.toml"). Whether switching between two users
+  still mangles it I have not tried.
+
+  Let the user do that,
+  but have them write out an explicit path for each owned repo,
+  including the owned/ part if that's part of it.
+
+  Otherwise, when I switch between editing as myself and as Mr. Cheese
+  and push and pull from multiple skg images,
+  my DEPENDENCIES.toml file gets mangled.
+forks:
+- 5f4ec4da-9483-47e4-b190-9eef3cddda39
+attribution:
+  original: 5f4ec4da-9483-47e4-b190-9eef3cddda39
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

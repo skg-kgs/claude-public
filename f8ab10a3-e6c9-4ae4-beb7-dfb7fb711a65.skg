@@ -1,0 +1,49 @@
+title: 'DONE CRITICAL : workflow for committing changes to repositories'
+pid: f8ab10a3-e6c9-4ae4-beb7-dfb7fb711a65
+body: |2-
+  Claude, 2026-12-05: done: the diff view is this workflow. 'C-c v d'
+  opens every change since the last commits in up to four buffers, each
+  an ordinary editable view; you mark each change processed; 'C-c r c'
+  commits the nodes whose changes are all processed, 'C-c r C' everything
+  ('docs/diff-view.org', "What it is", "The four buffers", "Processed
+  marks", "Stage and commit"). Tried tonight on a copy of your own
+  uncommitted diff, 732 changed notes: a mark at every stop of 'C-c r n
+  u', one save, and the summary read "Commit ready. All 732 of 732
+  changed nodes are processed."; 'C-c r c' after 18 marks committed 18
+  files and left 714. It was built in another shape than the children
+  below describe, and I have not marked them one by one. Of what they
+  ask, this stands: a deleted note is drawn as a ghost, with its title,
+  body and old content, and names its acquirer if it was merged ("deleted
+  and new nodes"); merges and skgrepo changes have buffers of their own;
+  a node and its place under its parent are marked apart ('C-c m n', 'C-c
+  m r', 'C-c m b' for both), and a relationship's mark is one, seen from
+  either member ("Change-forest leaves", "Processed requests and
+  gestures"). This differs: a change is processed or not, where you wrote
+  a status cycling through TODO, DOING and DONE.
+contains:
+- 6ff849f5-47f3-4271-a50f-b6132ea7a2d0
+- 7dbacec3-5e88-434d-b9e5-acb28282df21
+- dc3a6f69-7525-4dad-a28b-e3b577c37d3f
+- c33bb29e-a445-4407-8619-73d253a76b23
+- 6092b77c-cf25-4f7d-867c-67ae15619898
+- 78364f89-9a60-4c84-8fc6-d1dd711d1e9f
+- 6a74cabf-734c-472a-a64a-1225fc95a877
+- 276d0cf7-aebe-4f6d-aae2-66bba7e2cfee
+- 004d663b-f01c-406a-8bd9-591b17d7e72d
+- 5d658033-3760-4d34-808d-578620850f92
+- 202c1159-5d50-4421-b1e8-5a29a44aad54
+- 284376fe-8ed8-4642-8b7e-8e22d76999d1
+- bea4ef8b-af4b-4e89-bb9c-8aac54ff3fd3
+- 98fbce3c-361b-46bd-a48c-dd4f0c1e359d
+- 6c4c4465-408d-4f3d-9057-a74cfc42ff0c
+- 2071ebff-56f8-4397-abe5-9e160784471d
+- 2840bce5-713e-4e23-a490-63acd9749ed3
+- b777891d-872b-4525-b544-12382774d4da
+- b0b038ab-6c71-43c7-b6a3-b8fa68e1d28e
+forks:
+- 344a34b8-d0f0-434e-b40c-994378b3a8a0
+attribution:
+  original: 344a34b8-d0f0-434e-b40c-994378b3a8a0
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

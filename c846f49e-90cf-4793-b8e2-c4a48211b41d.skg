@@ -1,0 +1,26 @@
+title: 'OBSOLETE CRITICAL: subscription heralds must count historical changes contentward'
+pid: c846f49e-90cf-4793-b8e2-c4a48211b41d
+body: |2-
+  Claude, 2026-12-05: obsolete. No note subscribes to another since
+  ec1d728a5 (2026-11-16), which merged 'subscribesTo' and 'overrides'
+  into one relation, 'forks'; the old keys are refused
+  ('docs/glossary.org', "retired keys"), and no herald speaks of a
+  subscribee. What took its place: under R, which forks E, E stands in
+  R's forks folder with a count like 'C2/8', two of E's eight direct
+  contents not yet integrated ('docs/heralds.org', "Fractions";
+  'docs/forks.org', "Unintegrated content: the forks folder"). That count
+  is of E's direct content only: nothing counts a change deeper in it,
+  the C of your example. If you still want that, it is a new wish, about
+  forks.
+
+  If R subscribes to E, and E contains C,
+  and C has changed,
+  the herald on E as a subscribee of R's
+  should count that change among the changes it is reporting.
+forks:
+- f0963f8d-8ac2-42c7-a148-9f649dd99e8b
+attribution:
+  original: f0963f8d-8ac2-42c7-a148-9f649dd99e8b
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

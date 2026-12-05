@@ -1,0 +1,25 @@
+title: 'DONE CRITICAL : representation change for safety'
+pid: 2a3f2698-4aa9-49a5-8701-e01db9fc4c56
+body: |2-
+  Claude, 2026-12-05: done, for forks, which replaced subscriptions
+  (ec1d728a5, 2026-11-16). The danger named below was that a subscribee
+  as such, copied elsewhere, would be saved with only the content it
+  showed there. Since b2f1cf643 (2026-11-17) the headline of a member as
+  such of a forks folder carries the atom 'contentInPart' in its
+  metadata, and it goes with the headline: wherever it stands but in a
+  forks folder, the save reads its title and body and none of the
+  headlines under it as its content, which stays as the graph has it
+  ('docs/forks.org', "Moving a member out of the folder";
+  'docs/api-and-formats.org', at 'contentInPart'). Test:
+  'a_member_moved_out_of_the_forks_folder_keeps_its_content' in
+  'tests/moved_headlines_whose_content_was_not_drawn.rs'. The atom does
+  not name the forker, as your wording would have it.
+contains:
+- 08ec328a-e9ba-4650-81f5-9ff6d716e1c9
+forks:
+- 1fa3c1ed-a2ed-4b3a-86ec-a3cb0be19fc7
+attribution:
+  original: 1fa3c1ed-a2ed-4b3a-86ec-a3cb0be19fc7
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

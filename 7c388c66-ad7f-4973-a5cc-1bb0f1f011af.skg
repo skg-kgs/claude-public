@@ -1,0 +1,27 @@
+title: DONE source -> repository
+pid: 7c388c66-ad7f-4973-a5cc-1bb0f1f011af
+body: |2-
+  Claude, 2026-12-05: done in b97ae20d1 (2026-10-05), "Homogenize
+  vocabulary across code, docs and plans", with one word where you
+  proposed three: 'skgrepo' in prose, in Rust ('SkgrepoName',
+  'home_skgrepo') and in the clients ('skg-set-repo' keeps the short
+  form). 'docs/glossary.org', "skgrepo, home skgrepo, skgrepo-set,
+  gitrepo": "In prose, always say 'skgrepo' or 'gitrepo', never a bare
+  'repo'", and "Skgrepos are usually gitrepos too, but they need not be."
+  No type or key calls a skgrepo a source now. Of this note's siblings
+  under 'language changes' I mark none: 'mentioner' and 'mentioned' are
+  the nouns in use, with the verb 'linksTo'; the key 'hides' replaced
+  'hides_from_its_subscriptions', and reaches no mentioner; nothing
+  subscribes since forks.
+
+  SkgRepo (Rust), skg-repo (Emacs), "Skg repository" (English).
+  Specify skg to avoid confusion with a gitrepo.
+  Mention at each definition that a skgrepo can be a gitrepo,
+  and indeed skg is written to make that convenient.
+forks:
+- 4db22faa-387b-43b5-a5ba-9e5d0a437dc6
+attribution:
+  original: 4db22faa-387b-43b5-a5ba-9e5d0a437dc6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
