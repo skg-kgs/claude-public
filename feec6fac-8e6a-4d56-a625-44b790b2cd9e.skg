@@ -1,0 +1,16 @@
+title: 'Built: which changes the folder would hold'
+pid: feec6fac-8e6a-4d56-a625-44b790b2cd9e
+body: |2-
+  On 2026-12-05 I built the first slice, on the branch
+  'yours-in-others' (188742cc8), not on main. The server now computes,
+  for each changed note, whether it stands in someone else's note, and
+  if so the roots of others it would be drawn under. Nothing draws
+  them yet: the buffer is as before. A test on the fixture
+  'through_mirrors' checks it, and the suite was green.
+  The rule: a change stands in someone else's note when the climb up
+  its containers ends at a note of someone else's; or when it ends at a
+  fork of yours with no container, and what that fork forks is someone
+  else's and is contained only by notes of others, or by nothing.
+  On your diff of this morning that would be about 271 of the 732
+  changed notes: your 128 forks of my notes, and the 143 notes in their
+  content.

@@ -1,0 +1,7 @@
+title: '? Its title, and which buffers have it'
+pid: 58950258-a63a-4a7a-a8f7-e0f0af4f8ba9
+body: |2-
+  I would title it "These of yours stand in others' notes." and draw it
+  in the "all changes" buffer only, first, and only when it is not
+  empty. The merges and skgrepo-changes buffers would draw those
+  changes where they draw them now.

@@ -1,0 +1,7 @@
+title: 'Not built: drawing the folder'
+pid: c28d691e-a1f3-40fe-b88f-b4c739a10260
+body: |2-
+  About 25 places in the refresh and the save take "its parent is the
+  buffer root" to mean "it is a root". Each would have to take a member
+  of the folder for a root too. That is the slice most likely to break
+  the diff view, and your answers below change it, so I stopped there.

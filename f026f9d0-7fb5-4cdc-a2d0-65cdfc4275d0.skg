@@ -1,0 +1,25 @@
+title: A save-inert 'yours contained in other things' folder.
+pid: f026f9d0-7fb5-4cdc-a2d0-65cdfc4275d0
+body: |2-
+  The diff view begins with this as a root.
+  It begins with roots (foreign) for everything you've written
+  that is not contained in one of your own.
+  Refreshing that view extends more children into the "yours in others'" folder if necessary.
+
+  Its "save inertia" does not extend to its descendents.
+contains:
+- feec6fac-8e6a-4d56-a625-44b790b2cd9e
+- c28d691e-a1f3-40fe-b88f-b4c739a10260
+- 4b642452-71fe-43a0-952f-249ce30e28da
+- 3510c28b-5665-4964-b6da-54fc6e04dd3f
+- d68b0276-e15e-49aa-aaa1-da12cac23be1
+- 58950258-a63a-4a7a-a8f7-e0f0af4f8ba9
+- 1d239ee4-eaaa-4e52-8777-83fd3e114991
+forks:
+- ffaffc18-19d5-4496-8ba4-11ccda5bfdb6
+attribution:
+  original: ffaffc18-19d5-4496-8ba4-11ccda5bfdb6
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
