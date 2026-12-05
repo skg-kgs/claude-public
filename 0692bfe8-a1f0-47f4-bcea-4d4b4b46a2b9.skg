@@ -1,0 +1,20 @@
+title: OBSOLETE staging should refresh views
+pid: 0692bfe8-a1f0-47f4-bcea-4d4b4b46a2b9
+body: |2-
+  Claude, 2026-12-05: obsolete. No view draws anything of the git index
+  now. The diff view shows how each worktree differs from HEAD
+  ('docs/diff-view.org', "What it is"), and its commit takes each path
+  from the worktree, "not the git index: what was staged by hand never
+  goes in" (there, "The commit"). C-c t a and C-c t A went in 0327af4bb
+  (2026-10-19). What a view does follow is the files: when one changes on
+  disk, every open view that shows its node and has no unsaved edits is
+  redrawn ('docs/COMMANDS.org', "C-x C-s : skg-save").
+
+  be it via magit, or via C-c t (a|A)
+forks:
+- 2e7f3d2f-77ba-43f9-851a-44725ca3edd1
+attribution:
+  original: 2e7f3d2f-77ba-43f9-851a-44725ca3edd1
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28

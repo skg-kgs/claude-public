@@ -1,0 +1,27 @@
+title: DONE BUG cycling TODO | DONE etc. hides text
+pid: bd79c0b0-623b-456f-aac3-d0fe8cbbf202
+body: |2-
+  Claude, 2026-12-05: done in 377cc3987 (2026-12-02; test
+  'test-skg-org-todo-past-a-keyword-upcases-nothing-above',
+  'tests/elisp/test-skg-metadata.el'). Seen tonight in a terminal Emacs,
+  on seven made-up notes. With the client as it was before that commit,
+  C-c C-t on an intermediate child, from TODO on, put the headline's
+  title and body in capitals and turned the herald of every headline
+  below it into its raw metadata, which pushed each of those titles off
+  the right edge of the window. With the present client the five states
+  leave every title and body on the screen. The function at fault had
+  stood since 2025-08-28. Your example, c02b9d3d, I did not open: it is
+  in neither skgrepo of yours that I read. If you have not run M-x
+  skg-reload since 12-02, you need it.
+
+  e.g. go to c02b9d3d-8857-4cf0-84b2-244b127160fc
+  and try toggling that for one of its intermediate children.
+contains:
+- 1316e25a-1232-405f-8907-c9f32adaf8e3
+forks:
+- 84e857f7-6b89-48b0-8006-7f60c3bff7f2
+attribution:
+  original: 84e857f7-6b89-48b0-8006-7f60c3bff7f2
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
