@@ -7,3 +7,10 @@ body: |2-
   'target/' is built, so the first build of a change takes a minute,
   not ten. Jeff allows the project 40 GB; a second such worktree is
   within that when one is busy.
+  In every shell that builds or tests there, first
+    export CARGO_PROFILE_DEV_DEBUG=line-tables-only CARGO_INCREMENTAL=0
+  and delete 'target/debug' when it passes 5 GB, while no build or test
+  of mine runs ('coding-advice/docker.org', "Disk"). On 2026-12-05 it
+  had reached 9.2 GB, 2.7 of them 'incremental/', from sessions that had
+  not exported the two; deleted, the whole rebuild and the suite took
+  111 seconds and left 2.3 GB.
