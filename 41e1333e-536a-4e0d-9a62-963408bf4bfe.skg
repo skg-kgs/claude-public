@@ -1,0 +1,8 @@
+title: questions for you, each with my pick
+pid: 41e1333e-536a-4e0d-9a62-963408bf4bfe
+body: |2-
+  1. Where the after-half is a commit, should the view be read-only throughout? My pick: yes.
+  2. Should old commits be read as if migrated, in memory? My pick: yes, the December renaming first, and the November grouping only if you want history from before November.
+  3. What names a state: a date for every skgrepo, "my last push", or a commit per skgrepo? My pick: the first two, and a commit per skgrepo only by typing it.
+  4. For another author's changes, record the last-read commit per foreign skgrepo first, and per note later? My pick: yes.
+  5. Count changes in both directions of follows (notes I follow, and their followers of mine)? My pick: both, as your forest note asks.

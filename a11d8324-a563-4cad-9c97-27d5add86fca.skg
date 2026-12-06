@@ -1,0 +1,11 @@
+title: 'since a commit: C to the worktree'
+pid: a11d8324-a563-4cad-9c97-27d5add86fca
+body: |2-
+  Everything changed since C, committed or not: "what did I change this
+  week". The after-half is the worktree, so edits work. Marks and
+  "commit what is processed" assume that the before-half is HEAD, and a
+  change already committed after C cannot be committed again. So
+  changes between C and HEAD would be drawn write-protected, with a
+  herald saying they are committed, and marks would apply only to the
+  part from HEAD to the worktree.
+  Your notes: [[id:26a9d5b7-532d-48bf-aabd-dd7843c4aba7][What if a whole commit of yours is news to me.]]; [[id:5a6ef826-6614-4251-82a2-2af7cf9f2d13][Topics should be searchable for new content.]] (its timestamp would be the date that names C).

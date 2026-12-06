@@ -1,0 +1,6 @@
+title: 'HEAD and a commit: C to HEAD'
+pid: 9c40f2d2-0412-4323-9699-97072715db2b
+body: |2-
+  The committed history alone, and read-only. It is what a note about
+  a past change would need in order to show that change again.
+  Your notes: [[id:eb835847-9131-4696-acfe-37b9df74082c][? Should a committed change stay readable?]]; [[id:07eba754-b2fe-49ae-b199-a0c8b0d8d527][In the graph: a link to a change]]; [[id:44ce48c9-3695-4191-981c-6096917cddf3][In the language: a change as a value]].

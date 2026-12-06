@@ -1,0 +1,16 @@
+title: 'the general case: each half a commit or the worktree'
+pid: b3fa874f-42c1-4dcc-9faf-f3099c44d149
+body: |2-
+  The straddle would take, for each skgrepo, a state for each half: a
+  commit, or the worktree. The union walk, C, R, U and D, the change
+  viewnodes and the heralds would not change; they already compare two
+  graphs and never ask where either came from. Four things would:
+  - Editing. Where the after-half is a commit, nothing in it can be edited, marked or committed: those buffers would be write-protected throughout.
+  - The cache. Today it is keyed by the owned skgrepos' HEADs; it would be keyed by the commits chosen. Reading a commit costs what reading HEAD costs now.
+  - Old formats. A commit from before December 2026 holds 'forks', and one from before November holds 'subscribesTo'. Today the straddle refuses a HEAD with retired keys. An old commit would have to be read as if migrated, in memory. The December rename is a pure renaming of keys, so it can be done on read. The November one grouped sections across skgrepos; that can be done in memory too, but it is more work.
+  - Naming a state. Each skgrepo is its own gitrepo, so "a commit" means one commit per skgrepo. A date names one in each (the last commit before it), and so does "my last push" (each skgrepo's upstream).
+  The three cases are its children.
+contains:
+- a11d8324-a563-4cad-9c97-27d5add86fca
+- 9c40f2d2-0412-4323-9699-97072715db2b
+- ac4bd75a-36c9-4b57-a5cf-4dd93c3136b4

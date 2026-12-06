@@ -1,0 +1,7 @@
+title: 'two commits: C1 to C2'
+pid: ac4bd75a-36c9-4b57-a5cf-4dd93c3136b4
+body: |2-
+  The same as HEAD and a commit, with HEAD replaced by any commit, and
+  also read-only. Its main use would be reading another author's
+  history in their skgrepo, which is the next case with both states
+  chosen by hand. Your hub for it: [[id:383f24c2-e5b0-4187-b2db-bba0a9a1a1ab][version control and the diff view ("Vic")]].

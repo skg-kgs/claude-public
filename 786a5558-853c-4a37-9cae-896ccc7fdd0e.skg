@@ -1,0 +1,6 @@
+title: the language
+pid: 786a5558-853c-4a37-9cae-896ccc7fdd0e
+body: |2-
+  [[id:24214ead-1db6-47df-98d6-e7c572703224][the language must cover diff mode]]: in my rewritten proposal, ~atHead~ and ~straddle~ would
+  take a state instead of meaning HEAD, so one rule covers every row of
+  the table above. [[id:44ce48c9-3695-4191-981c-6096917cddf3][In the language: a change as a value]] is a change as a value. [[id:86205c83-4ab4-4e41-8be7-97668afa4015][On these things I wish for a clean math and easy commands.]].

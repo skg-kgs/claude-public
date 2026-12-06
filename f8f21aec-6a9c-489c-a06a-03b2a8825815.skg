@@ -1,0 +1,20 @@
+title: another author's changes, via followers
+pid: f8f21aec-6a9c-489c-a06a-03b2a8825815
+body: |2-
+  Your note [[id:a178b2f2-94db-4007-96e8-e9519862412d][diff across time ~ diff across people]] says the two are one. Here they meet: another
+  author's changes are a foreign skgrepo's straddle, from the commit I
+  last read to its worktree (the last pull). The notes that matter are
+  those joined to mine by follows, either way: what they changed in
+  notes I follow, and in their followers of my notes. Your
+  [[id:5b193076-fdb1-476f-8267-59538dc668aa][minimal update-spanning forest]] asks for both directions.
+  This needs one new record: the commit at which I last read their
+  work. [[id:79756d67-2984-48bb-9934-1796b99d49b3][Record which commit you last completely read of another's node.]] would keep it per note, asking "did you read it
+  completely?". I would start with one commit per foreign skgrepo, moved
+  by "mark all read", and keep it per note later, since that needs a
+  store like the processed marks.
+  How a follower differs from its followee now, with no time involved,
+  is what the followed-and-followers folder and the mirrored-content
+  folder already show. The justified hides of [[id:ad4ef8cf-6feb-4c9b-995e-20a7b24b21a1][mergeable diff view for others' changes]] add the
+  reasons, and [[id:0934ce16-665c-45ce-9e78-4df319a9f5ba][SETTLED which diff view]] settled that "the diff view" there means
+  that author view.
+  Related: [[id:b058fdb4-57c7-4e45-99aa-e225ef3c6ab0][Integrating a node from a fork should not immediately hide it]]; [[id:095bd323-0c2c-4085-b4f6-4a0a8b68bde7][merge another's changes]]; [[id:178886a4-92b2-46b0-8fc1-d86890858a5a][tree-aware mail]]; [[id:d27593b6-0103-4212-9ca2-c6e5119fba6d][diffing merges]]; [[id:10b29206-b43c-46f2-99e1-cec1b28d471a][show that a removed backlink was replaced by a less direct path]].

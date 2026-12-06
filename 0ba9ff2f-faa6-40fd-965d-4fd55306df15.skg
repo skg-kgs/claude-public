@@ -1,0 +1,7 @@
+title: a lens on any view
+pid: 0ba9ff2f-faa6-40fd-965d-4fd55306df15
+body: |2-
+  [[id:68989f41-ef5a-4ac9-a303-adc7aa9bcdb5][Need skg-diff mode from any view.]] and [[id:f35b1df5-0a76-4186-807b-4eb76e576e93][? make a partial diff-mode]]: diff heralds over a view you already
+  have, with no new buffer. With the general straddle, a lens would be
+  an ordinary view drawn over a straddle: unpruned, so it shows what it
+  always shows, with each change's heralds where they fall.

@@ -1,0 +1,12 @@
+title: today's diff view, and your notes on it
+pid: e98f1cc3-f791-4b98-8d42-613e0a82bd14
+body: |2-
+  HEAD to the worktree, editable, with processed marks and a commit of
+  what is processed. Your notes on it:
+  - [[id:2666bda9-12a6-4de6-880f-184bc497959b][TODO C-c v d : skg-view-diff-mode]]: what it is for.
+  - [[id:25cf66bd-5f70-4552-8d1f-597a08dbc81c][bug : changes getting skipped in the diff view]]: done (b8bede013, 337d81289).
+  - [[id:723c33df-315c-4271-aa79-b10650f018fc][bug : diffview ops are slow]] and [[id:7f079dc3-3d13-4f3d-8608-c8d19e29a908][behavior change : include forkward in more traversals]]: built on 2026-11-28.
+  - Speed, which I did not check tonight: [[id:d4c9a6d5-1560-45a2-8970-0e92046aff40][TODO URGENT : diff mode is too slow]]; [[id:4eda8d52-f2ee-4801-92b2-e341c90062cc][a big git diff view is intolerably slow]]; [[id:d780bad1-71ed-41d3-8560-cc56be89a85b][foreign changes are slowing the diff view]].
+  - How a change is drawn, which I did not check tonight: [[id:a8ea6cd5-e888-49bd-b55a-06a1790c52b2][the git diff view's X and M would be better as A (atom) and M (membership)]]; [[id:f95ad464-adf8-4b6f-897e-8c666aae5240][a false branch appears offering a diff view of its title text before and after]]; [[id:11ca46c4-aff3-4c59-9934-63fabcd3c413][bug ? diff view was missing the modified text indicators]]; [[id:84508eeb-aa53-4ca6-8e3d-695d553f84ab][justifying deleted content rels, and marking them okay]].
+  - [[id:ffaffc18-19d5-4496-8ba4-11ccda5bfdb6][A save-inert 'yours contained in other things' folder.]]: a root for what you wrote that no note of yours contains.
+  - [[id:3268c542-9c7d-4df1-9ef1-a34539abd7c1][AWAITS TODO/total-diff-view/]]: the larger rewrite, on hold.

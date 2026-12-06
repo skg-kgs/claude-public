@@ -1,0 +1,12 @@
+title: diff view
+pid: 0792e514-ab5f-48d1-832a-87861257372b
+contains:
+- 1ae60e31-b433-42e4-a49e-7bfb1e086026
+forks:
+- de61f9f9-1676-4010-af92-adbb2259492d
+attribution:
+  original: de61f9f9-1676-4010-af92-adbb2259492d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true
