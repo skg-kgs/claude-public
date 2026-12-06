@@ -1,15 +1,11 @@
 title: what every rule here omits
 pid: b51b6364-8e33-44ff-9f1b-c72b05ebf93d
 body: |2-
-  Five things were hidden inside the vocabulary when I first wrote
-  these rules. After your three points, two of them are in it; this
-  reply says where each stands on 2026-12-05.
-  - The restriction: still hidden. Every ~entries~, ~forkers~ and the rest answers only what the skgrepo restriction shows, by the record and sometimes also by the note.
-  - Identity: now in the vocabulary. A list answers in entries, and an entry says whether its ID names a present note, one kept out, or nothing. Rule 1 and the forkees of rule 3 use it; the other rules answer in notes.
-  - What stays from the buffer: now in the vocabulary, as ~asGiven~. Rule 3 uses it for a folder that stays. What a headline keeps on changing kind has a type, ~keeps~, and no cases yet.
-  - Order of evaluation, and the walk: still hidden. Goals before warrants, warrants before claims, the forks folder before the folder beside it; which occurrence of a note is editable, and the node budget. I think the order can be derived from what each definition reads; the last two are facts of the engine.
-  - The diff view: begun. The words are there (~atHead~, ~straddle~, ~Existence~, ~mode~) and rule 1 uses them; rules 2 to 7 are the content view's, and I have not read the diff view's code.
-  Counted in lines, the seven rules are about a hundred and fifty with
-  a signature on every variable; the code they stand for is several
-  thousand. Whether that is the right trade is what I would like you
-  to critique.
+  Where the five things the vocabulary hid stand on 2026-12-06.
+  - The restriction: still hidden. Every ~beam~ and accessor answers only what the skgrepo restriction shows, by the record and sometimes also by the note.
+  - Identity: in the vocabulary. A relp's end is a ~Target~: ~Visible~, ~Invisible~, ~Missing~, or ~Gone~ in the diff view. Rule 1 and the followees of rule 3 use it; the other rules answer in notes.
+  - What stays from the buffer: in the vocabulary, as ~asGiven~. Rule 3 uses it for a folder that stays. What a headline keeps on changing kind has a type, ~keeps~, and no cases yet.
+  - Order of evaluation, and the walk: still hidden. Goals before warrants, warrants before claims, the followed-and-followers folder before the folder beside it; which occurrence of a note is editable, and the node budget. The order could be derived from what each definition reads. Written point-free, a rule is a chain of compositions, which is the form a compiler fuses: two walks of one beam become one.
+  - The diff view: begun. The words are there (~atHead~, ~straddle~, ~Existence~, ~mode~) and rule 1 uses them; rules 2 to 7 are the content view's.
+  The seven rules are about a hundred and twenty lines; the code they
+  stand for is several thousand.

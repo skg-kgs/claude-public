@@ -1,29 +1,17 @@
 title: the vocabulary, as Haskell signatures
 pid: 46ebfa5c-7ad0-4045-b974-350e656e1345
 body: |2-
-  A user would write against about fifty names and twenty types; this
-  is every one that the seven rules beside this reply use, each type
-  defined. Amended on 2026-12-05 to hold what I answered under your
-  three points: entries, ~asGiven~, and the words for the diff view.
-  Read ~do~ blocks over ~Q~ as patterns: each line narrows the
-  answers, ~guard~ tests, ~none~ denies, ~<|>~ means "then", and a
-  pattern on the left of ~<-~ that does not match drops that answer.
-  It is meant to be exactly Haskell as GHC's default language accepts
-  it: a signature written on a variable needs ~ScopedTypeVariables~,
-  which that default (GHC2021) includes as I recall. I have not
-  compiled it. The kinds of headline and of folder are the code's
-  (server/types/viewnode.rs and viewnode/folder.rs, read on
-  2026-12-05), with three folders renamed to plurals. What changed in
-  this amendment, and why:
-  - A list answers in entries, so that a goal can name an ID that names nothing; ~contents~ and its kin keep the short meaning, "the notes that are there".
-  - An item carries its entry and its existence; ~drawnAs~ says how each kind of entry is drawn.
-  - A save's lists hold IDs, as a headline says them.
-  - ~asGiven~ replaces the constructor ~Inserted~: a folder that stays says "it stood, or ...".
-  - ~after~ takes a stage; the stage names are provisional.
-  - The field for a position's kind is ~place~, of its own type, which ends the clash with ~kind~ on headlines.
-  - The relations are ~Containing~, ~Forking~, ~Hiding~, because ~Forks~ is a kind of folder.
+  About forty names and fifteen types. Every one the seven rules use is
+  here, and each type is defined. Rewritten on 2026-12-06.
+  Read ~f <=< g~ as "g, then f on each answer". It is Haskell's Kleisli
+  composition in the list monad, and it composes a note and a list
+  alike: ~(followers <=< containers) n~ is everyone who follows a
+  container of n. Your two examples:
+  ~containers <> followees~ is the two functions' answers one after
+  the other (the Monoid of functions). I have not compiled any of this.
+  Two folder kinds carry a prime (~Hidden'~, ~Containers'~) where
+  they would clash with an ~End~; in a compiled version they would live
+  in their own module instead.
   What the types still simplify: ~Note~, ~Viewnode~, ~Skgrepo~ and ~Id~
   are opaque; ~Save~ lists only what these rules yield; ~keeps~ has no
-  cases written; and only rule 1 is written for the diff view. What
-  this vocabulary hides in every rule is in the last reply of this
-  list; what it hides in one rule is in that rule's reply.
+  cases written; and only rule 1 is written for the diff view.

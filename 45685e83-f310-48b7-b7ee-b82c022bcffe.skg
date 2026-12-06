@@ -1,14 +1,16 @@
-title: 'rule 3: the forks folder'
+title: 'rule 3: the followed-and-followers folder'
 pid: 45685e83-f310-48b7-b7ee-b82c022bcffe
 body: |2-
-  Three runs, in order: the forkees, those that only fork the note,
+  Three runs, in order: the followees, those that only follow the note,
   then mirrors further off.
-  Read ~forksStands~ as "it stands if it stood, or if the note is
-  editable here and has a fork partner". The forkees are entries, so
-  one that names nothing is still listed; the other two runs answer in
-  notes. What the vocabulary omits:
-  - Each step of ~closure~ needed a visible record and a shown note, two different tests of the restriction.
-  - Only a claimable item could be claimed; the refresh overwrote the claim of every member with what the graph said.
-  - A member the view had drawn that the buffer no longer showed was a second signal to the save: the note hid it.
-  - The folder came to stand on four other occasions too (a request, under a chain member, in a search stub, after a forking save), which ~forksStands~ leaves out.
-  - In the diff view it listed direct partners only; this goal is the content view's.
+  Read ~f &&& g~ as the pair of both answers, sorted by the first then
+  the second; ~declarationRank . home &&& pid~ is your
+  ~(declarationRank . home, pid)~. Read ~folderStands~ as "it stands if
+  it stood, or if the note is editable here and has a follow partner".
+  The followees are targets, so one that is ~Missing~ is still listed;
+  the other two runs answer in notes. What the vocabulary leaves out:
+  - Each step of ~closure~ needs a visible record and a shown note, two different tests of the restriction.
+  - Only a claimable item can be claimed; the refresh overwrites the claim of every member with what the graph says.
+  - A member the view had drawn that the buffer no longer shows is a second signal to the save: the note hides it.
+  - The folder comes to stand on four other occasions too (a request, under a chain member, in a search stub, after a following save), which ~folderStands~ leaves out.
+  - In the diff view it lists direct partners only; this goal is the content view's.

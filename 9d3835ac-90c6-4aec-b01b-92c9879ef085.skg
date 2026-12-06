@@ -1,0 +1,16 @@
+title: rewritten on 2026-12-06, after your replies
+pid: 9d3835ac-90c6-4aec-b01b-92c9879ef085
+body: |2-
+  I rewrote the vocabulary and the seven rules to follow your replies.
+  The new text replaces the old in place; git holds the old.
+  - Lists and Kleisli arrows replace my ~Q~ monad. A function that may have no answer returns a list of at most one, so every traversal has a type ~a -> [b]~ and composes by ~<=<~ (your "query + Kleisli" monad, which is the list monad). A function is never applied to a set: one writes ~concatMap~ or ~<=<~.
+  - Point-free where it reads well, and no list comprehensions.
+  - A stored relationship is a /relp/, and ~beam n Content~ is the relps at one end of a note. ~n `contains` c~ is a test, a Bool, usable infix with backticks.
+  - What an ID names: ~Visible~, ~Invisible~, ~Missing~ (your names), and ~Gone~ in the diff view.
+  - No special syntax: ~atHead~, ~asGiven~ and ~after~ are ordinary functions that apply a function in another world; orders are ~declarationRank~ and ~precedes~.
+  - Follow, not fork. The folder is ~FollowedAndFollowers~, and ~BufferRoot~ is ~Forest~.
+  - ~closure~ gives the recursive traversals you asked for. Two of your examples are written in the vocabulary's note.
+  Each rule says what the vocabulary still leaves out. Some of what I
+  left out last time are now one word (~asGiven~, the target states).
+  Where the code did something odd, a rule says what it meant to do,
+  and names the code's version in its list of what is left out.
