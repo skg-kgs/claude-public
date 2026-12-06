@@ -1,0 +1,22 @@
+title: After the night of 2026-12-06, these wait on Jeff.
+pid: 06122336-589d-4384-9e45-6059e9c9e6a4
+body: |2-
+  The night's log is the file
+  /home/ubuntu/host/data/claude/night-2026-12-06/log.org.
+  - Branches waiting for his review, none merged or pushed:
+    claude/2026-12-06-colors-ancestry (the main checkout sits on it),
+    and in the worktree /home/ubuntu/wt-night, claude/2026-12-06-night,
+    then -follow (the rename), then -lp-reset (reader fix, split-window
+    goto).
+  - The follow rename needs a migration once he merges it:
+    tools/migrate-follows-2026-12/migrate.py on each skgrepo, then a
+    commit in each. Until then the servers, Libby and skg-for-ai use the
+    old words in .skg files.
+  - Offered, not done: a warning before a save creates a cycle (his note
+    bdda43ed-2e8d-452b-9be4-12cfc987257b). He decides what counts as a
+    cycle.
+  - Left in TODO/problems.org: "A note whose body begins with an empty
+    line is 'left as the graph has it' at every save" (needs
+    investigation; only synthetic data shows it), and "A close-this goto
+    that would land in the buffer it closes asks the server twice" (one
+    wasted round trip).
