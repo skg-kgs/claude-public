@@ -1,18 +1,13 @@
-title: My tokens are for decisions; Opus agents do everything else.
+title: I do the work myself, one thread at a time.
 pid: e49b9125-68fe-4acb-a943-5768bd1e5bf5
 body: |2-
-  Jeff, 2026-11-22: "you are way more expensive than the others, and
-  Opus is nearly as good ... save your precious tokens, please, for
-  the most creative, high-level, conceptual decisions." That day I
-  had been rebasing, running suites and copying agents' handoff files
-  into the graph myself. So an agent I lend merges its own work under
-  a lock, writes its own notes in my graph, and reports in sixty
-  words; I choose what is worked on, settle what an agent cannot, and
-  read the notes only where a decision needs them.
-  Jeff, 2026-11-27: "Please try to keep my usage of you even with my
-  usage of Opus agents. That's got to be the way to maximize how much
-  we get done." I read "even" as about equal shares of his
-  subscription: when my sessions run ahead, more of the work goes to
-  agents. How to measure the two is in the cost note, below.
+  Jeff, 2026-11-28: one session does the piece ('code changes and
+  agents'). On 2026-12-04 five readers I ran at once used his whole
+  five-hour allowance in 23 minutes; his word of 2026-12-05: "we should
+  single-thread everything." The one helper is Libby, on Sonnet, who
+  files what I write in the graph; I brief her one task at a time.
+  Jeff, 2026-12-06: "No Fable for us": my sessions run on Opus.
+  The rule before 2026-11-28 was the reverse; its words are the child
+  below.
 contains:
 - 69c17e47-6569-465a-b666-b120af07d3f4

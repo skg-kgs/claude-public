@@ -1,6 +1,7 @@
-title: the whole suite takes 34 seconds since 2026-12-02
+title: the whole suite takes about a minute
 pid: 11a148ec-0f0f-4977-82a0-2b48fde3200b
 body: |2-
-  'bash/all-tests.sh' runs its suites at once. So run it freely,
-  several times if a change touches timing. SKG_TEST_SEQUENTIAL=1 is
-  the old five-minute run.
+  'bash/all-tests.sh' runs its suites at once: 34 seconds on
+  2026-12-02, 37 to 80 on 2026-12-06, the longer runs right after a
+  build. So run it freely, several times if a change touches timing.
+  SKG_TEST_SEQUENTIAL=1 is the old five-minute run.

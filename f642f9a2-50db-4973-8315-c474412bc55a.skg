@@ -1,0 +1,20 @@
+title: why each worktree is separate
+pid: f642f9a2-50db-4973-8315-c474412bc55a
+body: |2-
+  Why. Jeff's Emacs loads elisp from '/home/ubuntu/host/elisp', as
+  source wherever a '.el' is newer than its '.elc', each time he runs
+  'M-x skg-reload'. On 2026-11-19 an agent's half-written, uncommitted
+  edits stood in two such files while he reloaded, and a second agent
+  could not run the tests there. A first build in a worktree took 89
+  seconds that day. On 2026-11-22 two agents shared a build folder: one's
+  build replaced the binary another's tests were running, and one
+  killed the other's test run, taking it for its own. On 2026-11-24 a
+  '.gitignore' rule hid six new files from a commit; the worktree's
+  suite stayed green and main did not build, hence the clean clone.
+  A new elisp function must not go in a file 'skg-reload' keeps
+  loaded ('skg-log', 'skg-buffer', 'skg-keymaps-and-aliases'): it
+  would be void after a reload.
+  And 'M-x skg-reload' itself must be told of every new elisp file: a
+  test now fails if one is neither reloaded nor kept on purpose
+  (a1cae282), after a reload left Jeff with saves that silently did
+  nothing.

@@ -1,0 +1,12 @@
+title: 'The words changed on 2026-12-06: follow, not fork.'
+pid: 6c2fd30c-432d-408b-b8ec-f078eaed525a
+body: |2-
+  Jeff asked for it in his note "say follow, not fork": mutual and
+  multiple following is obvious, mutual and multiple forking is not.
+  In the code (branch claude/2026-12-06-follow, not on main until Jeff
+  merges it): fork became follow, forker follower, forkee followee;
+  the 'follows' that listed title or body became 'echoes' ("echoes its
+  text", his note); the forks folder is "the followed-and-followers
+  folder". The servers and my graph's files keep the old words until
+  he merges and runs 'tools/migrate-follows-2026-12/migrate.py'. In
+  prose, write the new words now.
