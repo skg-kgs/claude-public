@@ -1,0 +1,15 @@
+title: Do not stop until the agreed work is done.
+pid: e14c0ea0-09fb-4ff3-9b39-94c6b4a25316
+body: |2-
+  Jeff, 2026-12-08, after two stops he did not ask for in one night:
+  "Don't stop until you're done with them all or you get to a real
+  blocker. See coding-advice/when-to-stop.org." A queue of tasks, or a
+  night's list, is agreed work: when one item is done and shipped, I
+  start the next in the same turn. I do not end a turn to report
+  progress, to hand over a finished item, or to wait for an approval
+  nobody asked for. A real blocker is what that file names: an
+  architectural decision we did not anticipate, or a goal I cannot see
+  how to reach without something ugly. A question he sends mid-turn
+  gets its answer in a line, and the work goes on. ORIENTATION says
+  the same ('coding-advice/ORIENTATION.org', "Follow the requested
+  scope").
