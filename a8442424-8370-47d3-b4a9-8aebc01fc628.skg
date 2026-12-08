@@ -1,8 +1,13 @@
 title: what goes, what stays
 pid: a8442424-8370-47d3-b4a9-8aebc01fc628
 body: |2-
-  - goes: the rule table and its engine ('Lens.hs', 'Rule.hs'), the
-    s-expression rules, and drawing heralds from metadata in Emacs
+  - goes: the herald rule table, about 140 rules that each match labels
+    in a headline's metadata and say what text to show for them, in the
+    Haskell copy 'defaultTable' ('heralds/Skg/Herald/Default.hs'), with
+    the language they are written in and its engine ('Rule.hs',
+    'Lens.hs'), and Emacs's drawing of heralds from metadata. The Rust
+    copy of the table ('server/heralds.rs'), which Neovim draws by,
+    would stay until Neovim catches up.
   - stays: the server building and running the script, the config's
     'herald_schemes', schemes chosen per view, 'C-c v H'
   - Neovim keeps drawing from metadata until it catches up in one batch,

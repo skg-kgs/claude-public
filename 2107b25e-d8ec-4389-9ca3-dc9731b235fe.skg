@@ -9,7 +9,7 @@ body: |2-
     Nothing -> pure none            -- a folder, say
     Just n  -> do
       cs     <- containers n
-      mine   <- filterM ownedByMe cs
+      mine   <- filterM isMine cs
       kids   <- content n
       near   <- take 3 <$> ancestorNodes v
       linked <- filterM (\k -> anyM (k `linksTo`) near) kids

@@ -4,7 +4,8 @@ body: |2-
   Each has my pick.
   - A question budget: a herald that asks more than some number of
     questions (a walk up every ancestor, say) is cut off and shows a
-    mark saying so. My pick: yes, about 1000 per headline.
+    mark saying so. My pick: yes, about 1000 per headline. Jeff,
+    2026-12-08: yes, 1000.
   - The diff view: should its buffers use the same scheme, with the
     change facts as view questions (my pick), or keep their heralds as
     they are? Jeff, 2026-12-08: the same kind of schemes.

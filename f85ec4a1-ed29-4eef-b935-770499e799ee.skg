@@ -6,6 +6,6 @@ body: |2-
   - a node's relations, either way: containers, content, mentions
     ("links to"), mentioners, hides, hiders, follows, followers;
     and "linksTo a b" for one link
-  - its skgrepo, and whether the user owns it ("ownedByMe")
+  - its skgrepo, and whether the user owns it ("isMine")
   - its title, aliases, extra IDs, flags, and whether it has a body
   - its mirrors
