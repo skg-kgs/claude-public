@@ -1,0 +1,9 @@
+title: what goes, what stays
+pid: a8442424-8370-47d3-b4a9-8aebc01fc628
+body: |2-
+  - goes: the rule table and its engine ('Lens.hs', 'Rule.hs'), the
+    s-expression rules, and drawing heralds from metadata in Emacs
+  - stays: the server building and running the script, the config's
+    'herald_schemes', schemes chosen per view, 'C-c v H'
+  - Neovim keeps drawing from metadata until it catches up in one batch,
+    as for every feature while its development is paused

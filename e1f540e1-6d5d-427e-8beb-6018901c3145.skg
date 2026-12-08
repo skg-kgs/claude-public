@@ -1,0 +1,13 @@
+title: decisions for you
+pid: e1f540e1-6d5d-427e-8beb-6018901c3145
+body: |2-
+  Each has my pick.
+  - A question budget: a herald that asks more than some number of
+    questions (a walk up every ancestor, say) is cut off and shows a
+    mark saying so. My pick: yes, about 1000 per headline.
+  - The diff view: should its buffers use the same scheme, with the
+    change facts as view questions (my pick), or keep their heralds as
+    they are?
+  - 'do' blocks: a herald that asks questions cannot be a pure function
+    in Haskell, so a user writes 'do' as above. Acceptable? My pick:
+    yes.

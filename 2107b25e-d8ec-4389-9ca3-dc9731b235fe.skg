@@ -1,0 +1,30 @@
+title: what a user writes
+pid: 2107b25e-d8ec-4389-9ca3-dc9731b235fe
+body: |2-
+  Jeff's example, "<containers I own>/<containers>C<content linking to
+  one of the first three ancestors>/<the rest of the content>":
+  #+begin_src haskell
+  myHerald :: Viewnode -> Query Herald
+  myHerald v = case node v of
+    Nothing -> pure none            -- a folder, say
+    Just n  -> do
+      cs     <- containers n
+      mine   <- filterM ownedByMe cs
+      kids   <- content n
+      near   <- take 3 <$> ancestorNodes v
+      linked <- filterM (\k -> anyM (k `linksTo`) near) kids
+      pure $ count mine <> "/" <> count cs
+          <> letter "C"
+          <> count linked <> "/" <> count (kids \\ linked)
+  #+end_src
+  The default scheme is written the same way, and reads as a list of
+  what a headline shows:
+  #+begin_src haskell
+  defaultScheme :: Viewnode -> Query Herald
+  defaultScheme v = case kind v of
+    NodeView n    -> spaced <$> sequence
+                       [ relationHerald Contains n, relationHerald Mentions n
+                       , homeRepo n, propertyCounts n ]
+    AliasesFolder -> pure (styled Message "aliases")
+    ...
+  #+end_src

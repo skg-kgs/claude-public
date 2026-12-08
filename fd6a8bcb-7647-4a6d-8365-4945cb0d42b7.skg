@@ -1,0 +1,11 @@
+title: 'the vocabulary: text and style'
+pid: fd6a8bcb-7647-4a6d-8365-4945cb0d42b7
+body: |2-
+  - a Herald is styled text; "<>" joins, "spaced" separates with spaces,
+    "none" is no herald
+  - "count", "letter", and "styled STYLE TEXT", a style named in
+    'shared/herald-styles.json'
+  - ready-made helpers, each with a one-sentence promise of what it
+    shows: "relationHerald" (today's "2/5C3", with its fractions,
+    ancestor flags and colors), "homeRepo", "propertyCounts". A user may
+    call them or write their own.

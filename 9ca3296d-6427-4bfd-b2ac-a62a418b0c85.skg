@@ -1,0 +1,10 @@
+title: 'the vocabulary: the view'
+pid: 9ca3296d-6427-4bfd-b2ac-a62a418b0c85
+body: |2-
+  Asked of the server's copy of the view as it last drew it: while the
+  user edits, these answers may be stale, until the next save or
+  redraw. A headline the user has typed since has no herald until then.
+  - the viewnode's kind (a node, or which folder), and its node if any
+  - parent, ancestors, ancestorNodes (only those that are nodes), root,
+    children, siblings, depth
+  - in the diff view, the change facts the diff view draws today

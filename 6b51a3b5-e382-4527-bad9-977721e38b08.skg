@@ -1,0 +1,22 @@
+title: 'Claude proposes: heralds the user writes, from the server''s graph and views'
+pid: 6b51a3b5-e382-4527-bad9-977721e38b08
+body: |2-
+  A herald scheme becomes a Haskell function that asks the server
+  questions about the graph and about the view, and builds its herald
+  from the answers with ordinary Haskell. The server runs it whenever
+  it draws a view, and sends each headline's herald with the view. This
+  follows the sketch above,
+  "[[id:d3c24da9-57c2-4582-a958-31d852429faa][use a (query + Kleisli?) monad]]",
+  "[[id:ebf0671c-ea36-4640-904d-c3b08856e570][read sets]]" and
+  "[[id:49ffc649-1de2-48a7-b6e2-c199c524fa71][builtins with a stated promise]]".
+  It replaces what I built on 2026-12-08, a port of
+  the old Emacs rule engine, which made the user read the engine.
+contains:
+- 2107b25e-d8ec-4389-9ca3-dc9731b235fe
+- f85ec4a1-ed29-4eef-b935-770499e799ee
+- 9ca3296d-6427-4bfd-b2ac-a62a418b0c85
+- fd6a8bcb-7647-4a6d-8365-4945cb0d42b7
+- 1098e745-113a-45db-88e0-5c9f4cc0b36a
+- 326fb6a5-8c4b-43d0-9258-c05b8db7bbe7
+- a8442424-8370-47d3-b4a9-8aebc01fc628
+- e1f540e1-6d5d-427e-8beb-6018901c3145
