@@ -1,12 +1,13 @@
 title: what a save redraws
 pid: 326fb6a5-8c4b-43d0-9258-c05b8db7bbe7
 body: |2-
-  While it draws a herald, the server records the nodes whose facts it
-  read: its read set. A save already computes the notes it touched and
+  While it draws a herald, the server would record the nodes whose
+  facts it read: its read set. A save already computes the notes it touched and
   everything one hop from them, before and after ('SaveAffectedIds').
   Every fact the vocabulary asks about is stored in the file of a note
   it concerns: a property in the note's own, a relation in one of the
   two notes'. So a herald whose read set misses that set cannot have
-  changed. After a save the server recomputes only the
-  heralds whose read set meets it, in every open view, and sends just
-  those. A view a save redraws anyway gets all its heralds anew.
+  changed. After a save the server would recompute only the
+  heralds whose read set meets it, in every open view, and would send
+  just those. A view a save redraws anyway would get all its heralds
+  anew.

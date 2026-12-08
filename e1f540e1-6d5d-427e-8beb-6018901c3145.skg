@@ -7,7 +7,7 @@ body: |2-
     mark saying so. My pick: yes, about 1000 per headline.
   - The diff view: should its buffers use the same scheme, with the
     change facts as view questions (my pick), or keep their heralds as
-    they are?
+    they are? Jeff, 2026-12-08: the same kind of schemes.
   - 'do' blocks: a herald that asks questions cannot be a pure function
     in Haskell, so a user writes 'do' as above. Acceptable? My pick:
-    yes.
+    yes. Jeff, 2026-12-08: acceptable.
