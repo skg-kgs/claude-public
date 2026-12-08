@@ -3,7 +3,9 @@ pid: 9ca3296d-6427-4bfd-b2ac-a62a418b0c85
 body: |2-
   Asked of the server's copy of the view as it last drew it: while the
   user edits, these answers may be stale, until the next save or
-  redraw. A headline the user has typed since has no herald until then.
+  redraw. A headline the user has typed since would show its raw
+  metadata until Emacs, once the user is idle, asked the server to
+  draw that metadata in place, with its parent's context.
   - the viewnode's kind (a node, or which folder), and its node if any
   - parent, ancestors, ancestorNodes (only those that are nodes), root,
     children, siblings, depth

@@ -1,0 +1,49 @@
+title: As built, 2026-12-08
+pid: 0c645b31-3655-4a01-9357-51266c75c821
+body: |2-
+  Built on the skg branch claude/2026-12-08-herald-schemes, in commits
+  7d3610932 and 959a1aaeb. All tests pass. It is not yet in Jeff's
+  checkout: his uncommitted one-line edit to
+  'heralds/Skg/Herald/Default.hs' blocks the fast-forward.
+
+  A scheme became 'Viewnode -> Query Herald'.
+  - The view half is pure. A Viewnode carries the view as the server
+    last drew it: metadata, parent, children, ancestors and the
+    tables. 'pendingDetachment' and 'folderChange' are computed from
+    the view in Haskell, so Emacs sends no context.
+  - The graph half is the Query monad. It is Haxl-like: independent
+    questions are batched across every headline drawn in one render.
+    The budget is 1000 questions per herald, after which the herald
+    is drawn as "⋯" in style 'stop'. This is the budget "decisions
+    for you" settled on, counted per herald, not per headline.
+
+  The wire format between server and script:
+  #+begin_example
+  server -> script  (render "SCHEME" (outline ("VNID" "PARENT"|nil "METADATA")...) (draw "VNID"...))
+  script -> server  (ask (QID QUESTION)...)        zero or more times
+  server -> script  (answers (QID ANSWER)...)      to each ask
+  script -> server  (heralds ("VNID" HERALD (reads "GNID"...))...)
+  #+end_example
+
+  The server pushes 'view-heralds' messages unprompted, keyed by
+  vnid, each with '(complete t|nil)'. After this connection's save,
+  it redraws only the heralds whose reads intersect the save's
+  affected IDs. It redraws a view whole when the view's outline, its
+  scheme or the skgrepo restriction changed.
+
+  New requests:
+  - 'heralds on'.
+  - 'set herald scheme'.
+  - 'draw edited': while the user edits, Emacs shows an edited line's
+    raw metadata, then, once idle, asks the server to draw that
+    metadata in place, with its parent context. This replaced the
+    proposal's "no herald until the next save", in "the vocabulary:
+    the view".
+  - 'draw metadata': draws metadata with no view, for the metadata
+    editor's hints and the linkstack.
+
+  The older request 'render heralds' is gone. Four passages above
+  were edited to match: the headline typed since the last draw (the
+  vocabulary of the view), how heralds reach Emacs ("how it runs"),
+  what a save redraws, and the budget's unit (per herald, not per
+  headline).

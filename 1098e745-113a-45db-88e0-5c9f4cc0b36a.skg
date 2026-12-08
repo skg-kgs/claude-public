@@ -2,9 +2,10 @@ title: how it runs
 pid: 1098e745-113a-45db-88e0-5c9f4cc0b36a
 body: |2-
   The server would run the script whenever it draws or redraws a view,
-  for every headline, and would send the heralds with the view; Emacs
-  would only show them. The script's questions would be batched: each
-  round it would send every question its headlines are waiting on, so
-  a view of 300 headlines would cost a few round trips, not thousands.
+  for every headline, and would send the heralds in 'view-heralds'
+  messages, unprompted, keyed by headline; Emacs would only show
+  them. The script's questions would be batched: each round it would
+  send every question its headlines are waiting on, so a view of 300
+  headlines would cost a few round trips, not thousands.
   Each open view would have a scheme, which the server would keep;
   'C-c v H' would ask it to redraw the view's heralds in the next one.
