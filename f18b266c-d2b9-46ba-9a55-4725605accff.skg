@@ -3,6 +3,7 @@ pid: f18b266c-d2b9-46ba-9a55-4725605accff
 body: |2-
   = an app in progress
 contains:
+- 7f2b11ee-c097-4dca-9733-a61bc5759d95
 - c977b9cc-54bf-4a8a-91fa-9abbf98d800c
 - 763ee756-cb6d-403e-b00d-59c9feff4569
 - dbc915b4-5a8f-4c3d-82cc-625e4e87bcdd

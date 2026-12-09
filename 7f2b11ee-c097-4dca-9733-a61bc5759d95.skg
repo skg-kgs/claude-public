@@ -1,0 +1,17 @@
+title: claude collected (skg docs) on 2026-12-09
+pid: 7f2b11ee-c097-4dca-9733-a61bc5759d95
+body: |2-
+  Jeff asked on 2026-12-09 for his notes on documenting skg, read
+  broadly: docs, usage, explaining and pitching skg, help in the
+  clients, how to read, write and organize a graph. Found by reading
+  his 'shareable knowledge gardens (skg)' and by searches ("docs",
+  "documentation", "usage", "using", "manual", "explain", "introduce",
+  "onboarding", "README", "tutorial", "pitch", "help", "glossary",
+  "teach", "user"), each hit looked at containerward. Two branches:
+  the hits as links, then their contents regrouped by category.
+  Notes of his personal-ish and personal-proc skgrepos are named here
+  by his word that day ("those two sources are fine to include"), so
+  'public-leak-check.sh' names them: lines to pass over.
+contains:
+- 1b0c2eed-8840-4e86-a0e4-2257d71ecf05
+- 71b8d947-7b13-4167-918e-47880c8d8aec
