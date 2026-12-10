@@ -1,0 +1,7 @@
+title: Link notes in full, not by ID prefix.
+pid: 9481a37a-31ed-4f24-b201-8639c0a5e6cb
+body: |2-
+  When telling Jeff about a note, link it in full: an id link made of
+  the note's whole ID, labelled with its title. A partial ID (the first
+  8 characters) is useless to him: he cannot follow it. (Jeff,
+  2026-12-10.)
