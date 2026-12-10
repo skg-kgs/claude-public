@@ -1,0 +1,6 @@
+title: 'point jumping: fixed, and answered under your bug note'
+pid: 6f6344e4-5de1-4cd2-a7f0-cded46955841
+body: |2-
+  The bug you filed, 'bug : point jumping for no reason', is fixed
+  (cf80cc551, on your main; M-x skg-reload). The explanation is under
+  your note: [[id:0e225c5a-f978-4713-adbc-341511001108][fixed: a hidden view's remembered point survives its redraw]].

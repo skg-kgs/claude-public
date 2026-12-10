@@ -1,0 +1,15 @@
+title: 'bug : point jumping for no reason'
+pid: a9894fc7-034b-40e4-ab74-498f510d1d3e
+body: |2-
+  When I save in one buffer, (sometimes? always?)
+  point moves (always to the top?) of some other buffer.
+contains:
+- 0e225c5a-f978-4713-adbc-341511001108
+forks:
+- d2a2cb93-7f3a-4f42-9fb5-49b54fa0b497
+attribution:
+  original: d2a2cb93-7f3a-4f42-9fb5-49b54fa0b497
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

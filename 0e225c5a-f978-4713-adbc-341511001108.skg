@@ -1,0 +1,22 @@
+title: 'fixed: a hidden view''s remembered point survives its redraw'
+pid: 0e225c5a-f978-4713-adbc-341511001108
+body: |2-
+  Fixed in cf80cc551, on your main; M-x skg-reload to get it.
+
+  When you save one view, the server redraws every other open view the
+  save changed. Each redraw kept point in place, both the buffer's own
+  and that of any window showing the view. But a window that had shown
+  the view earlier, and now shows another buffer, remembers its own
+  point in that view (window-prev-buffers), and switch-to-buffer takes
+  you back to that point, not to the buffer's. Replacing the view's text
+  dropped that remembered point to the view's start, so going back to a
+  view the save had redrawn landed at its top.
+
+  So: always to the top, and only in a view that was hidden when you
+  saved and that the save changed. Now those remembered points are kept
+  the same way the visible ones are: on the same headline, the same
+  lines below it and the same column. A test redraws a hidden view and
+  switches back to it; it fails without the fix.
+
+  If point still jumps in a view that was visible when you saved, that
+  is a different bug; tell me.
