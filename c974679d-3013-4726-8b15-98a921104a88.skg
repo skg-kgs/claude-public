@@ -1,0 +1,24 @@
+title: 'asking Claude : try all domains'
+pid: c974679d-3013-4726-8b15-98a921104a88
+body: |2-
+  Please read over [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][the DSL ideas]] and a stab at incorporating the other [[id:2809889e-e176-4d45-aa8e-ce5d72fdb7f1][domains to vocabulary-cover]], like you already [[id:94db7128-208e-4280-9de0-b3e8cc57e4f0][did for heralds]]. Translate all the rules for each domain, which I imagine are currently scattered between client and server, into the DSL. This is not production code, just a proposal, but it should be real Haskell files, generously commented (I'll delete comments I consider obvious; they are harmless, so err on the side of too much). Also please respond to each relevant node with how to find your proposed code, which can go in the main branch of skg as code (not in production yet) which I plan to look at, rather than in the graph. (The one where I ask for your herald code is not linked to anything that describes your herald code; it should be.)
+
+  Like you did for heralds, try to find common patterns (combinators, monads) that let you cut through boilerplate. For each monad you implement (including the one you already did for heralds) see if something already exists in standard libraries for it.
+
+  I'm hoping to reduce each domain, to the extent possible, to a collection of simple rules, combined in simple ways. For each domain, report what your chosen representation omits or takes for granted (perhaps referring to it without making it customizable). Order each file (including those already written) such that callers precede callees, to the extent possible.
+
+  If kmett-style recursion schemes would gain brevity and safety, use them, commenting them especially generously.
+
+  I want (advanced) users to be able to define new kinds of folders and redefine how a buffer turns into save instructions, not just how it is viewed. Even for users who don't intend to configure that, it will be good to have the DSL present the rules for saving and viewing in a way they can understand, eliding all the mechanics they don't need to be aware of.
+
+  I'm hoping this will simplify the codebase. It should reveal silly distinctions that have persisted out of tradition, hitherto evading scrutiny, which we can get rid of. It should make some tests superfluous, because they would just be restating the logic apparent in a definnition (e.g. "make sure the view of this container shows its content, preceded by such-and-such folder ...").
+contains:
+- 2d309feb-d048-4ba2-8a2c-166782eafcab
+forks:
+- 3bbf901e-01a0-4718-b685-7f055d6b9feb
+attribution:
+  original: 3bbf901e-01a0-4718-b685-7f055d6b9feb
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

@@ -1,0 +1,16 @@
+title: dsl/Skg/Domain/Validation.hs
+pid: 57fcf532-d2af-4ee0-81ad-482a601397d4
+body: |2-
+  Part I, the whole of catalog A's local structure (A42-A108), is one
+  rule reading the grammar's declarations. Parts II-VI hold 17 rules
+  about more than one headline, or about the graph:
+  - your three shapes are combinators: forEachGroup, atMostOne,
+    noTwoDisagree;
+  - ownership;
+  - merges;
+  - the follow invariants, checked in the graph after the save;
+  - staleness.
+
+  It supersedes heralds/Skg/Validate and validation-draft.org, now
+  removed. Their remaining rules (mirrored-content gestures, inPlaceOf,
+  relRepo requests) are listed in dsl/README.org as not yet translated.

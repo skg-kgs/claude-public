@@ -1,0 +1,28 @@
+title: the herald code, described
+pid: 2490b172-5510-445f-a7d3-9e8307f92b64
+body: |2-
+  PRODUCTION (built by the server with GHC; heralds/):
+  - heralds/Main.hs: the default script. It names its schemes and colors
+    headlines (the rainbow).
+  - Skg/Herald/Scheme.hs: a scheme is Viewnode -> Query Herald.
+  - Skg/Herald/Default.hs: the default heralds, a case per kind of
+    headline. It reads each headline's metadata as an s-expression,
+    checked against the shared cases in
+    tests/shared/herald-rendering-cases.txt.
+  - Skg/Herald/Query.hs: the batching monad for questions to the
+    server.
+  - Skg/Herald/Protocol.hs: how the script talks to the server.
+  - View.hs, Sexp.hs, Tables.hs, Relationships.hs, Text.hs, Styled.hs,
+    Color.hs: the headline, its metadata, the shared tables, the
+    relation counts, the herald text, styles and colors.
+  - docs/heralds.org describes the heralds themselves.
+
+  PROPOSED REWRITE (dsl/Skg/Domain/Heralds.hs; see dsl/README.org):
+  - The metadata is typed, so a misspelt atom is a compile error, not a
+    silently missing herald.
+  - The default scheme is a table of 14 clauses ("when the headline is
+    of these kinds, emit these tokens"), as catalog D section 3.2 found
+    it to be. A user's scheme is another list.
+  - The question monad is the one every other domain uses (Query).
+
+  Production keeps running until you choose.

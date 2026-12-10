@@ -1,0 +1,19 @@
+title: 'Part of [[id:3cc0a866-659e-456c-ba85-9dba95ac8905][Let''s find the latent grammar.]]: a herald language.'
+pid: 65dc2c05-6c15-46a2-905a-3187c4c49962
+body: |2-
+  Please implement whatever is needed of the herald language
+  in order to put the herald logic entirely into a user-configurable
+  haskell script. They should be able to implement multiple herald schemes,
+  including one named 'default' which is used by default;
+  some command should let them choose another one for the present buffer only,
+  letting them cycle among the herald schemes they define.
+contains:
+- 2490b172-5510-445f-a7d3-9e8307f92b64
+forks:
+- 94db7128-208e-4280-9de0-b3e8cc57e4f0
+attribution:
+  original: 94db7128-208e-4280-9de0-b3e8cc57e4f0
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: a64bef8ff9a25de2e57645d5ed67254881b50c28
+  uncommitted: true

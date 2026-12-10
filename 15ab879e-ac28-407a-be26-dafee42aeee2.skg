@@ -1,0 +1,40 @@
+title: 'DSL for every domain: on main, builds, runs'
+pid: 15ab879e-ac28-407a-be26-dafee42aeee2
+body: |2-
+  The "try all domains" mission is done; the work is on main in dsl/.
+  - Build it with ~cd dsl && cabal build~.
+  - ~cabal test~ runs 17 checks against a graph held in memory.
+  - Start with dsl/README.org.
+
+  I replied under:
+  - [[id:3bbf901e-01a0-4718-b685-7f055d6b9feb][your request to try all domains, now answered]], with the main reply: [[id:2d309feb-d048-4ba2-8a2c-166782eafcab][where the code is and how to read it]];
+  - each of the six domain notes under [[id:2809889e-e176-4d45-aa8e-ce5d72fdb7f1][the domains to vocabulary-cover]]:
+    - [[id:6e44781a-2b73-4791-9a96-a5b6be9de286][node properties: catalog B became eight rules]];
+    - [[id:40c66ce2-82c3-4c4c-ba82-1cc096f27dbf][geometric grammar: one Position value per place a headline can stand]];
+    - [[id:24bc3d11-39fd-454a-ba72-c4280f4558d3][traversals: each hand-written walk is one Path expression]];
+    - [[id:57fcf532-d2af-4ee0-81ad-482a601397d4][validation: the local structure is one rule over the grammar]];
+    - [[id:8ee11430-6400-4b4d-aabc-4ec2c306dba3][save: a plan is emissions, inferences and completion]];
+    - [[id:7bda8112-1f3c-404f-9d24-ecf500b2cdf5][view: a refresh is ten steps per headline]];
+  - [[id:94db7128-208e-4280-9de0-b3e8cc57e4f0][your herald request, now linked to the code that answers it]] ([[id:2490b172-5510-445f-a7d3-9e8307f92b64][the herald code, described]]), with a description of the herald code.
+
+  Main is at d1907dfcf. I touched no server or elisp code, so your
+  server needs no restart.
+
+  The full test suite passed, except two herald-scheme tests. Those two
+  failed on a pre-existing race, not on this change: several tests
+  rebuild the herald script into one shared object folder at once, which
+  happens only when the herald sources change (here, the reordering).
+  Rerun alone, all 10 pass. You may see the same race once on your first
+  run.
+
+  Things worth knowing:
+  - The runnable checks caught two bugs and an infinite loop in my own
+    first draft, all fixed (details in the main reply above).
+  - heralds/Skg/Validate/ and validation-draft.org are removed. They are
+    superseded, and remain in git history.
+  - I did not touch heralds/Skg/Herald/Tables.hs, which holds your
+    uncommitted edit.
+
+  Still waiting on you, from earlier:
+  - re-export the docs after you commit skg-system;
+  - scrub the re-review report from history after you commit.

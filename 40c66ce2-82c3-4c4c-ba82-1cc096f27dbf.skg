@@ -1,0 +1,16 @@
+title: dsl/Skg/Domain/Grammar.hs
+pid: 40c66ce2-82c3-4c4c-ba82-1cc096f27dbf
+body: |2-
+  Every position of catalog C (C1-C31) is one Position value. Each value
+  carries the fields read by each domain:
+  - for view construction: goal, ordered, extent, stray, draws, appears;
+  - for saving: readBack;
+  - for validation: under, accepts, once, distinct, refusesEdits.
+
+  That is the sense in which the grammar "subsumes buffer validation,
+  save generation and view construction": each of those three modules
+  reads it, and none repeats it. A user's folder is one declaration; the
+  file ends with an example ("(forkers . containers)").
+
+  dsl/README.org has a table of what each position shows, how it is
+  drawn, and what saving it does.

@@ -1,0 +1,17 @@
+title: dsl/Skg/Domain/Traversals.hs (on dsl/Skg/Core/Path.hs)
+pid: 24bc3d11-39fd-454a-ba72-c4280f4558d3
+body: |2-
+  A walk is a Path: compose with ".", unite with "<>", plus closure,
+  upTo, whereP and inverse. Path is a Category, and a Path is data, so
+  it can be printed and inverted.
+
+  The server's hand-written walks are each one line:
+  - the flock;
+  - the containerward chain;
+  - delete propagation;
+  - the update-relevant neighbourhood;
+  - collateral redraw;
+  - your graph-aware search example (914b6c61), which is
+    "hopsEitherWay 1 allRelations".
+
+  Paths also serve as folder goals.
