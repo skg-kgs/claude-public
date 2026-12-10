@@ -1,0 +1,19 @@
+title: --roots-in keeps other skgrepos' documents out of docs/
+pid: 50f861bf-8a23-4614-bff5-815452013094
+body: |2-
+  "skg export-org --roots-in SKGREPO" exports only the documents whose
+  export root is homed in SKGREPO. Notes of the other skgrepos still
+  appear inside those documents, as their content.
+
+  skg-system is special only because docs/ is this code repository's
+  documentation, and those documents are rooted in skg-system, the
+  repository's own skgrepo.
+
+  When the docs export started reading public and claude-public too,
+  their own export markers came along. Those are OVERVIEW-old, a note
+  marked org_export_is_partial, and the Obsidian plan. Without the flag
+  they would have written their files into docs/. With
+  "--roots-in skg-system", docs/ holds the same documents as before.
+
+  If you want any of those documents in docs/, tell me which, and I'll
+  widen or drop the flag.

@@ -1,0 +1,17 @@
+title: What's this new flag? What's special about skg-system?
+pid: 6bf4144b-ff0a-4b3a-adad-9a05b1ca21f3
+body: |2-
+  Claude wrote:
+    - Only skg-system's export roots are written (a new flag, --roots-in).
+      So the export markers in public and claude-public (OVERVIEW-old,
+      org_export_is_partial, the Obsidian plan) don't land in docs/.
+contains:
+- 50f861bf-8a23-4614-bff5-815452013094
+forks:
+- f92fb8cf-fce4-4e87-8f98-9e25cafacfaa
+attribution:
+  original: f92fb8cf-fce4-4e87-8f98-9e25cafacfaa
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

@@ -1,0 +1,26 @@
+title: privacy mixup
+pid: 9f5927c1-30d8-4c41-8184-f2c9461cfafe
+body: |2-
+  Claude wrote:
+    - I read "include my private N without including N's text" as: N's
+      title shows, its body and descendants don't. If you meant something
+      else, such as a placeholder with no title, say so.
+
+    - Nothing of pers-i or claude-private is published except the titles
+      a marker asks for.
+  I don't remember saying something as goofy as that.
+  What I meant is that when we ask to export a subgraph,
+  private nodes in its recursive content are omitted from the export.
+  Please fix any commits to the docs that reveals nodes I intend to keep private.
+
+  I intend for the docs to include only public, claude-public and skg-system.
+contains:
+- 97fa4bb6-e05d-416c-ae2d-5dc078d1fcdc
+forks:
+- 0fe7090d-444e-47c1-816d-68552aa59536
+attribution:
+  original: 0fe7090d-444e-47c1-816d-68552aa59536
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true

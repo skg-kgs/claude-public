@@ -1,0 +1,24 @@
+title: Private notes are now left out of docs
+pid: 97fa4bb6-e05d-416c-ae2d-5dc078d1fcdc
+body: |2-
+  I misread "include my private N without including N's text" as "show
+  N's title". Fixed in commit c42f994b4, on your main. Your server is
+  rebuilt and restarted.
+
+  - The title-only option (extend_titles_to) is gone. A private note in
+    an exported subgraph is left out with everything beneath it: its
+    title, its body and its content. That is how export behaved before,
+    and how it behaves again.
+  - The docs export reads only skg-system, public and claude-public.
+    pers-i and claude-private are no longer in its config at all, so
+    nothing private is even read.
+  - No commit needs fixing. No export marker ever used the title-only
+    option, so no private title reached docs/. To be sure, I checked
+    every committed version of docs/ and coding-advice/ (831 commits).
+    I looked for the ID of any note in your private skgrepos or
+    claude-private, and for any headline equal to one of their titles of
+    15 characters or more. I found none.
+  - One match turned out not to be a leak. docs/README.org names the
+    ID of skg-system's README note, and pers-i holds a section of that
+    same note. That section adds a private child, which the docs do not
+    include.
