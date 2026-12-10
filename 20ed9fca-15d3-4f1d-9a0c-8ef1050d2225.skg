@@ -1,0 +1,40 @@
+title: 'done: a privacy ceiling for the docs, and private notes shown by title alone'
+pid: 20ed9fca-15d3-4f1d-9a0c-8ef1050d2225
+body: |2-
+  You asked for two things.
+
+  An export marker may now say how far to extend:
+  : extend_titles_to = pers-i
+  - In that document's tree, a note the export would leave out, homed
+    in pers-i or a more public owned skgrepo, appears as its headline
+    alone: no body, nothing beneath it.
+  - Without the line, nothing changes.
+  - It works in the Emacs export too (skg-export-some-to-org), where it
+    can name any of your owned skgrepos.
+  - I read "include my private N without including N's text" as: N's
+    title shows, its body and descendants don't. If you meant something
+    else, such as a placeholder with no title, say so.
+
+  The docs export now has the ceiling you named:
+  - bash/export-docs.sh writes its own config, whose ladder is
+    skg-system, public, claude-public | pers-i, claude-private, and
+    exports under claude-public.
+  - Nothing of pers-i or claude-private is published except the titles
+    a marker asks for.
+  - Only skg-system's export roots are written (a new flag, --roots-in).
+    So the export markers in public and claude-public (OVERVIEW-old,
+    org_export_is_partial, the Obsidian plan) don't land in docs/.
+  - No config needed reordering. Yours and mine are untouched;
+    claude-public and claude-private stay foreign in yours.
+  - It reads the data from the main checkout's data/, so a worktree
+    exports the same docs. It reads the old keys as long as your config
+    says keys_before_december_2026.
+  - Today's export is byte-identical to the committed docs. One
+    skg-system note so far holds a public note: 452cd965, which is new
+    and uncommitted in your checkout.
+
+  A cost: the docs check now depends on public and claude-public. If you
+  edit a public note that stands inside a document,
+  bash/check-docs-exported.sh fails until you rerun bash/export-docs.sh.
+
+  Commit 9424f1ae6, on your main. Your server is rebuilt and restarted.

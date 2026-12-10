@@ -1,0 +1,14 @@
+title: 'done: mirrors drawn to a depth of one'
+pid: 5f9b765f-ce31-47a7-ab47-08d0d022f785
+body: |2-
+  Under "Its mirrors are these.", each mirror's children are drawn
+  write-protected with nothing beneath them, and the mirror carries no
+  containers folder, so a big flock no longer explodes the view.
+  - C-c s e on such a child opens it for editing and draws its own
+    children.
+  - So a reply typed under a mirrored message needs C-c s e on that
+    message first.
+  - Commit 0c0c2b1ac, on your main.
+  Open, if you want them:
+  - let a reply under a write-protected message work without C-c s e
+  - prune the containers folders under members integrated elsewhere too

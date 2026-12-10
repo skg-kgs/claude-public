@@ -1,0 +1,8 @@
+title: 'answered: why the new rainbow didn''t show'
+pid: ad2b6e66-985d-4611-a967-37dd1c2fff46
+body: |2-
+  Your server was already drawing the new colors: it built
+  heralds/Main.hs when it started. Your Emacs was still running the code
+  from before the change. No Emacs restart is needed: M-x skg-reload,
+  then reopen or save the view so the server sends its colors again. If
+  the colors still cycle after that, tell me.

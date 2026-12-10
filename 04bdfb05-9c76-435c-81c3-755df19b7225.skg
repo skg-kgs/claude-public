@@ -1,0 +1,16 @@
+title: 'done: RET in the title menu goes to the note'
+pid: 04bdfb05-9c76-435c-81c3-755df19b7225
+body: |2-
+  You asked: in C-c f RET's menu, RET on the highlighted line should go
+  straight there, not to the bigger menu.
+  - Why it didn't: 3,489 titles in your graph belong to more than one
+    note, mostly followers that kept their original's title. The menu
+    listed titles, so a shared one could not say which note it meant.
+  - Now the menu lists notes. A shared title stands once per note,
+    followed by that note's home skgrepo (and the start of its ID where
+    the skgrepo is shared too). RET or a click on a line goes to that
+    note, and so does RET after C-n or C-p, until you type.
+  - Unchanged: RET on text you typed yourself that several notes share
+    still opens the bigger menu, since nothing says which you mean.
+  - Commit f1681a85e, on your main. Your server is rebuilt and
+    restarted; run M-x skg-reload in Emacs to get the client side.
