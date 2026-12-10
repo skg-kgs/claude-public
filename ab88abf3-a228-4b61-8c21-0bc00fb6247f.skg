@@ -1,0 +1,23 @@
+title: 'a check that needs no IDs: every line of the docs is accounted for'
+pid: ab88abf3-a228-4b61-8c21-0bc00fb6247f
+body: |2-
+  You're right that the ID test was weak. In the docs, an ID shows only
+  for an export root or a headline given a CUSTOM_ID: docs/README.org
+  has 20 headlines and one ID. And the title test looked only at
+  headlines, only at titles of 15 characters or more, and never at
+  bodies.
+
+  So I ran a check that needs no IDs. Every line ever added to docs/ or
+  coding-advice/ since they became exports (8877faec8, 2026-11-20) must
+  appear in some version of a skg-system note, or in a current public or
+  claude-public note. There were 7,676 distinct lines. 270 differed only
+  by link rewriting or quoting, and each of those was found in public
+  text too. None is left over, and none equals a line of any private
+  note.
+
+  Two facts back this up:
+  - Before 8877faec8 the docs were not exported. They were written by
+    hand, and skg-system was imported from them.
+  - From then on the export config held skg-system alone. Only
+    9424f1ae6 added pers-i and claude-private, with a ceiling that kept
+    them out, and c42f994b4 removed them again today.

@@ -1,0 +1,19 @@
+title: TODO a check you ran is insufficient
+pid: 4f02982a-52e9-4ecd-b308-4234c8444c28
+body: |2-
+  You wrote "I checked
+    every committed version of docs/ and coding-advice/ (831 commits).
+    I looked for the ID of any note in your private skgrepos or
+    claude-private, and for any headline equal to one of their titles of
+  1  15 characters or more. I found none."
+  But most of the nodes exported to docs/ contain their ID.
+contains:
+- ab88abf3-a228-4b61-8c21-0bc00fb6247f
+forks:
+- a630f4d4-4fb4-4d45-8454-c51de7976552
+attribution:
+  original: a630f4d4-4fb4-4d45-8454-c51de7976552
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 9e9c03e8e9e050cf9d7cc82ef9e299e7cc6b1bd5
+  uncommitted: true
