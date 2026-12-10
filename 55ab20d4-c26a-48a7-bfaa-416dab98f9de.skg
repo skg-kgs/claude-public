@@ -10,6 +10,13 @@ body: |2-
   deepest, blending between. A deep view stays reddish near its top.
   C-c v r turns it off and on.
 
+  Headlines you type: a headline the server has not drawn yet, such as
+  one typed since the last save, takes the color of its level's
+  headlines (or, if none of them has one, of the deepest shallower
+  level that has one), since the default colors depend on depth alone.
+  That was your new-headlines-disrespect-rainbow.png. Fixed in
+  80088afad; M-x skg-reload to get it.
+
   Why it didn't show: two bugs, each hiding the other.
   - A new view's buffer turned on heralds mode before it recorded which
     view it showed, so the view's colored heralds, arriving meanwhile,
