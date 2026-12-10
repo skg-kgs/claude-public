@@ -1,26 +1,28 @@
 title: 'rainbow mode: how to get it, and why you didn''t'
 pid: 55ab20d4-c26a-48a7-bfaa-416dab98f9de
 body: |2-
-  What you do: run M-x skg-reload in Emacs, then open a view anew. A
-  view opened before the reload keeps its colorless heralds until you
-  save it. Your server needs nothing from you: I restart it myself when
-  it needs new code.
+  What you do: run M-x skg-reload in Emacs, then open a view anew (or
+  press C-c v r twice in an open one). Your server needs nothing from
+  you: I restart it myself when it needs new code.
 
   What you then see: each headline's stars and title colored by depth,
   red at the view's top headlines, green halfway down, blue at its
-  deepest, blending between. C-c v r turns it off and on.
+  deepest, blending between. A deep view stays reddish near its top.
+  C-c v r turns it off and on.
 
-  Why it didn't show:
+  Why it didn't show: two bugs, each hiding the other.
   - A new view's buffer turned on heralds mode before it recorded which
-    view it showed. So heralds mode took it for no view, and asked the
-    server to draw its heralds as loose metadata, which carries no
-    colors, waiting for the answer.
-  - The view's own heralds, colors and all, arrived during that wait,
-    found no buffer for their view, and were dropped. The colorless
-    answer then replaced every herald.
-  - Searches lost their colors the same way.
-  - The fix landed at 03:35 on 2026-12-10. Your last skg-reload was at
-    03:24, so your Emacs still runs the old code.
+    view it showed, so the view's colored heralds, arriving meanwhile,
+    found no buffer and were dropped. Fixed in 0a1b587da.
+  - Each headline did then get its color, as the face
+    (:foreground COLOR :inherit org-level-N). But Emacs merges such a
+    face's attributes in order, so the level face's own color
+    overwrote it: you saw your level colors. The face is now
+    (:inherit org-level-N :foreground COLOR). Fixed in ca4014749.
+  - Every test passed throughout, because the tests read the face's
+    value, never the color drawn. A new test (2c1afd513) has a second
+    Emacs draw a view on a real terminal and reads back the drawn
+    color. It fails on the old face.
 
-  Commits on your main: 30a249515 (the rainbow), 0a1b587da (the fix),
-  00b6af660 (red, green, blue).
+  Other commits on your main: 30a249515 (the rainbow), 00b6af660 (red,
+  green, blue).
