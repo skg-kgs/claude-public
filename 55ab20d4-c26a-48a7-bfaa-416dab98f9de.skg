@@ -1,0 +1,21 @@
+title: 'fixed: the rainbow, lost to the order a view opened in'
+pid: 55ab20d4-c26a-48a7-bfaa-416dab98f9de
+body: |2-
+  You were right that reloading didn't help: the bug was in the client.
+  - A new view's buffer turned on heralds mode before it recorded which
+    view it showed. So heralds mode took it for no view, and asked the
+    server to draw its heralds as loose metadata, which carries no
+    colors, waiting for the answer.
+  - The view's own heralds, colors and all, arrived during that wait,
+    found no buffer for their view, and were dropped. The colorless
+    answer then replaced every herald.
+  - Searches opened the same way, and lost their colors the same way.
+  - Now each buffer records its view first. The herald integration test
+    now checks the color drawn on a headline, in a view and in a search.
+    It fails without the fix.
+  - Your .emacs (its org-level faces) played no part: skg's own level
+    palette is the same as yours.
+  - Commit 0a1b587da, on your main; elisp recompiled. No server restart
+    is needed. Run M-x skg-reload, then open a view anew: a view opened
+    before the reload keeps its colorless heralds until a save redraws
+    them.
