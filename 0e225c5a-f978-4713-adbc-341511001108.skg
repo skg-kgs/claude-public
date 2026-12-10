@@ -1,4 +1,4 @@
-title: 'fixed: a hidden view''s remembered point survives its redraw'
+title: 'fixed: hidden views keep their remembered point'
 pid: 0e225c5a-f978-4713-adbc-341511001108
 body: |2-
   Fixed in cf80cc551, on your main; M-x skg-reload to get it.
