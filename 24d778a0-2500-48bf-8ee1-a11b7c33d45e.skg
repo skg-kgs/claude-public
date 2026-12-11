@@ -1,0 +1,18 @@
+title: Slices 1 to 3 are built (2026-11-21); nobody has opened a vault yet
+pid: 24d778a0-2500-48bf-8ee1-a11b7c33d45e
+body: |2-
+  'skg export-obsidian', 'skg check-obsidian-vault' and 'skg
+  import-obsidian' exist; none needs a server. Two vaults were
+  exported, git-ignored, under the repo's 'obsidian-vaults/': the docs
+  ('skg-system') and a copy of Jeff's public skgrepo ('jeff-public').
+
+  The export is lossless by test: importing a vault gives back the same
+  '.skg' files. Org markup in a body is written as Markdown only where
+  it reads back exactly, and otherwise stays Org text.
+
+  No one has opened either vault in Obsidian. A checker confirms that
+  every link and embed resolves and that the properties parse, but how
+  it reads is still Jeff's to see. That is the thing most needed before
+  the next slice.
+
+  The detail, slice by slice, is in 'TODO/export-obsidian/progress.org'.

@@ -1,0 +1,16 @@
+title: settled with Jeff, 2026-11-21, while building
+pid: a041e261-330f-49da-b43a-272ea0694627
+body: |2-
+  Building raised five questions beyond the six above, which still
+  stand. Jeff answered them:
+  - A link whose label holds a backtick or a '|' stays Org text, which
+    keeps the export lossless. Jeff: "seems fine until someone
+    complains".
+  - No hidden manifest file; see "superseded: there is no manifest".
+    Jeff: "agreed".
+  - A link to a local file stays Org text. Jeff: "good, stay".
+  - Org comment lines ('# ...') stay visible in Obsidian, since in his
+    notes they are mostly shell comments. Jeff: "good, stay".
+  - A body that ends in a list runs, in display only, into the bullets
+    of the notes after it. Known, and left alone: Jeff marked it done
+    "because meh".

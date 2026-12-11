@@ -7,3 +7,5 @@ body: |2-
   "broken links" note, and a map from ID to file. It holds no timestamps,
   so two exports of the same data are identical byte for byte.
   'README.md' explains the format to readers and to responders.
+contains:
+- 26e1d0a8-6356-4d18-9058-efa477c4c28d

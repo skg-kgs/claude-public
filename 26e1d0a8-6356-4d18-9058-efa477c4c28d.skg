@@ -1,0 +1,8 @@
+title: 'superseded: there is no manifest (Jeff agreed, 2026-11-21)'
+pid: 26e1d0a8-6356-4d18-9058-efa477c4c28d
+body: |2-
+  The hidden '.skg-export.toml' was dropped. The format version, and
+  each folder's skgrepo, remote hash and commit, are now properties of
+  the vault's 'README.md'. The map from each ID to its file was dropped:
+  nothing read it, and a note is found by its block ID. Details are in
+  'TODO/export-obsidian/progress.org', "No manifest (2026-11-21)".
