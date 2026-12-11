@@ -16,13 +16,3 @@ body: |2-
     Color.hs: the headline, its metadata, the shared tables, the
     relation counts, the herald text, styles and colors.
   - docs/heralds.org describes the heralds themselves.
-
-  PROPOSED REWRITE (dsl/Skg/Domain/Heralds.hs; see dsl/README.org):
-  - The metadata is typed, so a misspelt atom is a compile error, not a
-    silently missing herald.
-  - The default scheme is a table of 14 clauses ("when the headline is
-    of these kinds, emit these tokens"), as catalog D section 3.2 found
-    it to be. A user's scheme is another list.
-  - The question monad is the one every other domain uses (Query).
-
-  Production keeps running until you choose.

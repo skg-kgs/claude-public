@@ -1,45 +1,8 @@
 title: 'Done: each way the server walks a view is now the recursion scheme of its order.'
 pid: 9cf4ba52-07d0-40ea-82c0-9f3bded9812f
 body: |2-
-  Done, in commit f22809a1d, in dsl/ on main. The comment at the top of
-  dsl/Skg/Domain/View.hs lists each walk the server makes to build a
-  view. For each it gives the order of the walk, the recursion scheme
-  that expresses that order, and the server's code it mirrors:
-  - The fresh draw and the refresh go in level order (breadth-first),
-    by 'unfoldLevels'.
-  - Which occurrence of a note keeps its editability is decided in
-    level order, by 'mapAccumLevels'.
-  - The containerward chain under a member of a flock folder grows in
-    level order up the containers, by 'unfoldLevels'. The notes it
-    has already met are its state, so a note met twice is drawn the
-    second time as a leaf.
-  - The 'cycle' and 'repoBoundary' facts are set in preorder (parents
-    before children), by 'inherit'.
-  - Pruning childless tombstones goes in postorder (children before
-    parents), by a fold.
-  - Numbering the viewnodes goes in preorder, by 'mapAccumL'.
-  - Notes found by a search can be drawn in context, under the notes
-    that lead to them from their roots, as the diff view draws its
-    changed notes. That is built from the leaves, by 'pathsFromRoots'
-    and 'spanningForest' (see
-    [[id:bbb477ea-1fea-4ce2-b43a-70564d85806d][my reply about tree operations]]).
-
-  The server builds the shape of a view only in level order. Its
-  preorder and postorder walks only read or trim the shape the
-  level-order walk built.
-
-  Level order matters because the walk carries state. The budget of
-  editable notes is spent nearest the root first. And of two
-  occurrences of one note, the shallower one stays editable, even when
-  the deeper one comes first in the text. The DSL's old code drew
-  depth-first while its comment said level order; that is fixed, and a
-  check now catches it.
-
-  On types: as you say, the step of a fold or an unfold handles one
-  layer, so a walk cannot forget a child or visit one twice. To make a
-  forgotten case a type error as well, the library is now compiled with
-  -Werror=incomplete-patterns. A 'case' over the kinds of headline
-  that leaves one out does not compile.
-
-  I added eight checks, one for each order; all 25 pass (cd dsl, then
-  cabal test). This is still proposal code: the server does not run it.
+  Superseded on 2026-12-11: the walks are now the engine's, hidden from
+  whoever writes a view, as you asked in
+  [[id:3dbe9716-860e-461c-83c4-3c5088dfecf5][a user-facing 'unfoldLevels' is hopefully avoidable]]. dsl/Skg/Lang/Draw.hs
+  grows a view level by level; dsl/Skg/Domain/View.hs, which this
+  described, is deleted.

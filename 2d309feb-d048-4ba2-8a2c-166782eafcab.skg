@@ -1,56 +1,7 @@
 title: done, on main as dsl/ (start at dsl/README.org)
 pid: 2d309feb-d048-4ba2-8a2c-166782eafcab
 body: |2-
-  Every domain is now Haskell, on skg's main branch in dsl/ (commits
-  53cdd2226 through d1907dfcf). Start with dsl/README.org. It covers:
-  - a table of where each domain lives;
-  - how one grammar is read three ways (by the view, the save and
-    validation);
-  - each monad against its standard equivalent;
-  - the silly distinctions;
-  - the tests it makes superfluous;
-  - per domain, what the representation omits.
-
-  It builds with ~cd dsl && cabal build~. ~cabal test~ runs 17 checks
-  against a graph held in memory (dsl/Skg/Core/Memory.hs), so it is
-  proposed code that runs, not just compiles.
-
-  What I'd read first:
-  - dsl/Skg/Domain/Grammar.hs. Each place a headline can stand is one
-    Position value. The view reads its goal and drawing fields, the save
-    reads its readBack field, and validation reads its accepts, once,
-    distinct and refusesEdits fields. So a user's new folder is one
-    declaration:
-    : folderPosition "followersContainersFolder" (pathGoal (containersP . followersP))
-    That gives it a view, a save and validation.
-  - Validation's whole "local structure" (catalog A, A42-A108) is ONE
-    rule reading those declarations.
-  - The save is emissions <> inferences <> completion. The inferences
-    are a named list a user may extend or reorder. That is "redefine
-    how a buffer turns into save instructions".
-
-  The monads:
-  - Query is Haxl, built on free's Ap.
-  - Check is ReaderT/WriterT over Query.
-  - Path is a relation algebra, written as a Category.
-  - The tree walks are recursion-schemes' unfold, cata and para, plus an
-    inherited attribute.
-  - The production herald monad is the same idea as Query, written by
-    hand.
-
-  The checks found two bugs in my own first draft, both fixed:
-  1. Followers in the flock folder were drawn claiming, so a save read
-     them back as followees.
-  2. The containerward chain included the note itself.
-
-  There was also an infinite refresh: two notes that follow each other
-  drew each other's flock folders forever. The fix is a grammar rule:
-  no folder inside a flock folder unless a position puts it there.
-
-  Also done, as asked:
-  - Every DSL and production herald file is ordered callers-first,
-    except Tables.hs, which has your uncommitted edit.
-  - heralds/Skg/Validate/ and validation-draft.org are retired. They are
-    superseded and remain in git history.
-  - The production heralds are unchanged except for the order of their
-    definitions. The proposed rewrite is dsl/Skg/Domain/Heralds.hs.
+  Superseded on 2026-12-11: skg's rules for every domain are now one
+  language, in dsl/Skg/Lang/ on main (start at dsl/README.org). The
+  per-domain proposal this reply described, and the notes on its files,
+  are deleted.
