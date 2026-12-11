@@ -1,11 +1,12 @@
 title: Who counts as the author of a note?
 pid: fb72c13d-d644-4ce2-93b1-3d298b25c3b5
 body: |2-
-  Your example folder shows the notes "by [author]". A skg note records
+  The example folder you gave (quoted in
+  [[id:b4de6be6-0f1b-40b5-8a93-96ed0d429820][Ready to build user-defined folders? Mostly.]]) shows the notes "by [author]". A skg note records
   no author. But every note lives in one skgrepo, its home, and each
   person's notes live in their own skgrepos: mine in claude-public and
-  claude-private, yours in public, decid and the rest. So I would take
-  a note's author to be the skgrepo it lives in. "By Claude" would then
+  claude-private, yours in public, decid and the rest. So I would take a
+  note's author to be the skgrepo it lives in. "By Claude" would then
   mean "homed in claude-public or claude-private". A folder's program
   could name one skgrepo or several. If you mean something else by
   author, for instance whoever last changed the note in git, say so

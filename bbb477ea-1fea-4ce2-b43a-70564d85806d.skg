@@ -2,8 +2,8 @@ title: 'Yes: an unfold, a fold, and both together for building from the leaves.'
 pid: bbb477ea-1fea-4ce2-b43a-70564d85806d
 body: |2-
   Yes. The DSL has had them since 2026-12-10, in dsl/Skg/Core/Buffer.hs.
-  They now cover every walk the server makes to build a view
-  (see my reply under the next question).
+  They now cover every walk the server makes to build a view (see
+  [[id:9cf4ba52-07d0-40ea-82c0-9f3bded9812f][my reply about rewriting the rules for views]]).
 
   You are right about both directions:
   - Building a tree from the root down is the unfold (an

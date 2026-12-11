@@ -21,7 +21,8 @@ body: |2-
   - Notes found by a search can be drawn in context, under the notes
     that lead to them from their roots, as the diff view draws its
     changed notes. That is built from the leaves, by 'pathsFromRoots'
-    and 'spanningForest' (see my reply under the previous question).
+    and 'spanningForest' (see
+    [[id:bbb477ea-1fea-4ce2-b43a-70564d85806d][my reply about tree operations]]).
 
   The server builds the shape of a view only in level order. Its
   preorder and postorder walks only read or trim the shape the

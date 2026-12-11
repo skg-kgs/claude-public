@@ -4,4 +4,6 @@ body: |2-
   When telling Jeff about a note, link it in full: an id link made of
   the note's whole ID, labelled with its title. A partial ID (the first
   8 characters) is useless to him: he cannot follow it. (Jeff,
-  2026-12-10.)
+  2026-12-10.) Any phrase that points at a note ("your example", "the
+  previous reply", "your copy of X") carries that note's full link too
+  (Jeff, 2026-12-11).
