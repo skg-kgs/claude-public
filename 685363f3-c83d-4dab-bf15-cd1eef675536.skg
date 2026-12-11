@@ -1,0 +1,46 @@
+title: 'Backing up to GitHub without committing: tools/backup-to-github/Backup.hs'
+pid: 685363f3-c83d-4dab-bf15-cd1eef675536
+body: |2-
+  What it is for: an off-site copy of your notes and code while some
+  edits are still unreviewed. An ordinary commit would mark them all
+  reviewed: the diff view shows only what changed since the last commit.
+  This script commits nothing you can see. Your files, what you have
+  staged, and every branch stay exactly as they were.
+
+  How to run it, on the host (the container has no ssh, so it cannot
+  reach GitHub), from the root of the skg checkout:
+  - 'runghc tools/backup-to-github/Backup.hs' is a dry run, and the
+    default: it does all the local work and asks GitHub whether it would
+    accept each push, but sends nothing.
+  - 'runghc tools/backup-to-github/Backup.hs --push' really pushes.
+  It reports each step, carries on past a failure, and lists the
+  failures at the end.
+
+  What it does:
+  - For each repo it backs up, it makes a snapshot commit, on top of
+    HEAD, that no branch points to, and pushes it to that repo's GitHub
+    remote as the branch 'backup/latest'. Each run replaces the last
+    snapshot there; nothing piles up.
+  - It pushes the code repo's own branches as they are, adding only.
+    It never deletes a branch on GitHub.
+
+  What a snapshot holds:
+  - From a notes repo (public, decid, the personal ones, RETIRED): its
+    '.skg' files, new, changed or deleted, and changes to files git
+    already tracks there.
+  - From the other repos (the code, data/jeff with your config,
+    my-dot-claude, docker-typedb-rust): every file '.gitignore' does not
+    exclude.
+  - From none of them: editor leftovers ('name~', '#name#', '.#name').
+  - Not Claude's graphs: tools/team/push-graphs-to-github.sh pushes
+    those.
+
+  Careful: a snapshot is as visible as its repo. Your public notes repo
+  is public on GitHub, so its 'backup/latest' shows your unreviewed
+  edits there too.
+
+  To get a snapshot back: 'git fetch origin backup/latest', then look at
+  or check out FETCH_HEAD like any commit.
+
+  To change which repos it covers, edit the list 'snapshotRepos' at the
+  top of the script. Each repo there is marked Notes or Whole.

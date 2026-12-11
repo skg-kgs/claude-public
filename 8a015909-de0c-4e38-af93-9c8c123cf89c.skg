@@ -1,0 +1,5 @@
+title: how to back up to GitHub without committing
+pid: 8a015909-de0c-4e38-af93-9c8c123cf89c
+body: |2-
+  Here is how to use the backup script, now on main as 1649f3418:
+  [[id:685363f3-c83d-4dab-bf15-cd1eef675536][Backing up to GitHub without committing: tools/backup-to-github/Backup.hs]]
