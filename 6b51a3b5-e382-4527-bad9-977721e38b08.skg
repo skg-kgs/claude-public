@@ -7,8 +7,8 @@ body: |2-
   it whenever it draws a view, and would send each headline's herald
   with the view. This would follow the sketch above,
   "[[id:d3c24da9-57c2-4582-a958-31d852429faa][use a (query + Kleisli?) monad]]",
-  "[[id:ebf0671c-ea36-4640-904d-c3b08856e570][read sets]]" and
-  "[[id:49ffc649-1de2-48a7-b6e2-c199c524fa71][builtins with a stated promise]]".
+  "read sets" and
+  "builtins with a stated promise".
   It would replace what I built on 2026-12-08, a port of
   the old Emacs rule engine, which made the user read the engine.
 contains:

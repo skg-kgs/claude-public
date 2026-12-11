@@ -12,10 +12,10 @@ body: |2-
   The first three rows were my proposal of 2026-12-04. The last two,
   and the words "records" and "staged", came from reading the code rule
   by rule ([[id:a8805c96-b810-4911-8079-30c0f3a34b5a][what that reading changed]]). The rest would follow:
-  - [[id:7a4d789c-04d0-4a8d-9027-919578c48162][the parse rules and the view rules would both follow from one list of positions]];
-  - [[id:a2879389-2124-4585-bdc1-fa1335b00016][the save would be computed in named stages, each a rewrite of the one before]];
-  - [[id:2ec1e7ea-62e6-4f1c-95f9-96b0830d62f1][the graph's invariants would be written once and checked on the graph a stage would leave]];
-  - [[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][the order of evaluation and the traversals would be compiled from the rules]].
+  - the parse rules and the view rules would both follow from one list of positions;
+  - the save would be computed in named stages, each a rewrite of the one before;
+  - the graph's invariants would be written once and checked on the graph a stage would leave;
+  - the order of evaluation and the traversals would be compiled from the rules.
 
   What I read on 2026-12-04: docs/heralds.org,
   docs/data-model_technical.org, parts of docs/api-and-formats.org,

@@ -1,6 +1,0 @@
-title: the restriction's default
-pid: 6f67e894-5afa-45a5-822b-24d365432de4
-body: |2-
-  Should an atom's reading (restricted or whole graph) default by what
-  the definition is about, with ~whole (...)~ and ~seen (...)~ to flip
-  one atom, or always be written out? My pick: the default.

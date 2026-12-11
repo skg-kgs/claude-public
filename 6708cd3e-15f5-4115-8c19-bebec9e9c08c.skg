@@ -1,8 +1,0 @@
-title: 'not hard: one word, asGiven'
-pid: 6708cd3e-15f5-4115-8c19-bebec9e9c08c
-body: |2-
-  Most of it would take one function, the twin of ~after~.
-  Read ~asGiven q~ as "q, answered from the buffer before this refresh
-  changed anything". You are right that hiding it is not optimal: it
-  is where the refresh's results depend on history, and a user who
-  cannot see that cannot predict a view.

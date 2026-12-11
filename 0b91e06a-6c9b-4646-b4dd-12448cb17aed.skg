@@ -8,4 +8,4 @@ body: |2-
   restricted viewnodes were not registered; a goal's changed member
   might not yet be drawn anywhere in the view; and an illegal edit was
   none of the four relations. These are questions, not bugs
-  ([[id:57eac1cb-a8b7-40dc-ad20-e5695666b45e][which views to redraw: from read sets]]).
+  (which views to redraw: from read sets).

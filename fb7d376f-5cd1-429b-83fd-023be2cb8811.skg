@@ -1,9 +1,0 @@
-title: a view would be a declaration too
-pid: fb7d376f-5cd1-429b-83fd-023be2cb8811
-body: |2-
-  Which positions a view draws would be a short declaration of its own.
-  "People will want different views" would then mean: other roots,
-  other folders drawn unasked, other goals for folders the save does
-  not read. The content view, the search view and the diff view would
-  be three such declarations over the same kinds, which is why one
-  parse could read them all.

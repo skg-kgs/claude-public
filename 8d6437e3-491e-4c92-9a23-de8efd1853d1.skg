@@ -1,6 +1,0 @@
-title: a goal that would scan the graph
-pid: 8d6437e3-491e-4c92-9a23-de8efd1853d1
-body: |2-
-  Should a user's goal or rule that cannot be answered by index
-  lookups be refused when loaded, with the offending atom named? My
-  pick: yes.

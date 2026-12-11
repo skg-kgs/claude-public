@@ -1,8 +1,0 @@
-title: four identifiers; a rule needs two
-pid: 2799c670-72e1-457d-8424-fab84873567d
-body: |2-
-  Of the four identifiers I met, a rule would need two. ~Gnid~: any ID
-  that named a note, equal after resolution. ~Vnid~: it named a
-  viewnode within its buffer, and would pair a viewnode with itself at
-  baseline. The pid and the extra IDs would appear only in the
-  invariants about identity.

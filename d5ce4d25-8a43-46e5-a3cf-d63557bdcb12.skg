@@ -1,9 +1,0 @@
-title: the hide report repeated the inferences
-pid: d5ce4d25-8a43-46e5-a3cf-d63557bdcb12
-body: |2-
-  After a save the server explained each hide and each "hides
-  nothing, because ..." in a sentence, from its own copy of the
-  definitions and in its own priority order (hide_report.rs:59-289).
-  With the inferences as named clauses, the report would be generated:
-  each clause would carry a ~says~, and "which clause derived this
-  hide" is what the evaluator knows.

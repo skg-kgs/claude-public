@@ -1,6 +1,0 @@
-title: re-kinding and request lifetimes
-pid: 36a21fc0-eefb-400d-829d-d50107f6ceb7
-body: |2-
-  What a viewnode keeps when it changes kind, and when a request is
-  consumed: I would describe these as tables in prose, not as rules.
-  Agreed?

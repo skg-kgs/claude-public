@@ -1,7 +1,0 @@
-title: a child for the graph's invariants
-pid: 80458d75-bf2d-4a3e-928e-565ea2d5a314
-body: |2-
-  This section would want one. The seven hard constraints of
-  docs/data-model_technical.org would be rules in the graph property
-  language, and fixed. I wrote them out under that node, as
-  [[id:6d725b8e-2aeb-4e3a-a3a3-f385ffb37239][a test of that language]].

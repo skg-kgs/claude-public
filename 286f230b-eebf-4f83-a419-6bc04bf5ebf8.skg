@@ -1,7 +1,0 @@
-title: what it would buy
-pid: 286f230b-eebf-4f83-a419-6bc04bf5ebf8
-body: |2-
-  A check. A view refreshed twice should equal the view refreshed
-  once, and the only definitions that could break that are those that
-  read ~asGiven~. A compiler could list them, and the idempotence test
-  could be aimed at exactly those.

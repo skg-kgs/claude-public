@@ -1,8 +1,0 @@
-title: both readings of contents would stay
-pid: 6b982dd4-1a1d-4161-8789-0ff175742363
-body: |2-
-  Most rules mean "the notes that are there", so the short name would
-  keep that meaning, defined from the long one.
-  Read the middle line as "keep only the entries that name a present
-  note". ~memberShows~ and the hide inference would go on using
-  ~contents~; a goal that draws would use ~entries~.

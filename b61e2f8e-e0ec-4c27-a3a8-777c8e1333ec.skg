@@ -1,9 +1,0 @@
-title: a relRepo request belonged to the parent
-pid: b61e2f8e-e0ec-4c27-a3a8-777c8e1333ec
-body: |2-
-  A request written on a child was a parameter of its parent's save,
-  not a save of its own.
-  Read ~rel v~ as given by the position: under content, "the parent
-  contains this"; in a forks folder, "the note forks this". The diff
-  view's ~restoreRel~ named a relationship the same way. So a position
-  would also declare which relationship its members stand for.

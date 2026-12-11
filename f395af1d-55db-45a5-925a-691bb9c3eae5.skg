@@ -1,8 +1,0 @@
-title: three slips in the block
-pid: f395af1d-55db-45a5-925a-691bb9c3eae5
-body: |2-
-  In case they are not deliberate: ~gnid(parent(v)~ lacks a
-  parenthesis; ~nContent(n)~ uses ~n~ where ~gn~ is bound; and
-  ~fromList [ error = Font { ... } ]~ writes a map's entries with ~=~,
-  which would need a syntax of its own (I would write ~{ error = ...,
-  interesting = ... }~).

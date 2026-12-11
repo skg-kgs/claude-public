@@ -4,7 +4,7 @@ body: |2-
   This gathers the notation the other replies use, as revised on
   2026-12-05.
   It would have no user-written recursion and no IO
-  ([[id:f0cc6f8c-0d4b-4b5a-ad63-7481938697cc][every rule would end]]). What changed from the grammar of
+  (every rule would end). What changed from the grammar of
   2026-12-04: the quantifiers ~all~, ~some~, ~no~ with a dot gave way
   to patterns; a rule gained a head and a stage; ~folder~ became
   ~position~ with more clauses; ~stage~, ~effect~ and ~sentence~ are

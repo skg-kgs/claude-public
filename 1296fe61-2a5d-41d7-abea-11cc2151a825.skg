@@ -1,7 +1,0 @@
-title: a note that is only at HEAD
-pid: 1296fe61-2a5d-41d7-abea-11cc2151a825
-body: |2-
-  The diff view drew a note that was deleted since the last commit, as
-  a ghost. That is the fourth case of ~Target~
-  ([[id:51f8ec81-44a6-490b-a9eb-1ca304245ca9][under your first point]]):
-  ~Gone Note~, an entry whose note exists only ~atHead~.

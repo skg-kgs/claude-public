@@ -1,6 +1,0 @@
-title: read sets, with or without the language
-pid: ebf0671c-ea36-4640-904d-c3b08856e570
-body: |2-
-  Recording which cells of the graph each view read, to decide exactly
-  which views a save redraws, would be useful even if nothing else
-  were built. Would you want that sooner, on its own?

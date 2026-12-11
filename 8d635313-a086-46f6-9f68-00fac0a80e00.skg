@@ -1,6 +1,0 @@
-title: rules as patterns of what is wrong
-pid: 8d635313-a086-46f6-9f68-00fac0a80e00
-body: |2-
-  I rewrote rules from "what must hold" to "what is wrong", with a head
-  naming what a violation is about. Does that read well to you? My
-  pick: keep it.

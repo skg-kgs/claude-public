@@ -8,7 +8,7 @@ body: |2-
   (from which the merge was built), the final candidate, the graph
   after the write, and "homes as this plan declares them" while the
   plan was still being computed. ~after STAGE~ would cover the middle
-  ones ([[id:a2879389-2124-4585-bdc1-fa1335b00016][the stages of one save]]). A rule could mention two
+  ones (the stages of one save). A rule could mention two
   versions of one atom; the extra-ID rule B12 and the relRepo default
   did. The view has versions in the same way
   ([[id:2db8ce0f-6f63-4c98-9f01-37e7dc778fb9]["at baseline" and "at input"]]).

@@ -1,5 +1,0 @@
-title: 'concatenation: ~++~'
-pid: 43089719-804d-49fc-a5bb-44720c7e4abb
-body: |2-
-  The herald rule uses ~+~ and the view rule ~++~. I would pick ~++~
-  for strings and lists, leaving ~+~ to numbers.

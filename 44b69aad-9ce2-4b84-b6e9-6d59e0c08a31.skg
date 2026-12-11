@@ -17,11 +17,7 @@ body: |2-
   modulo some details (I'm using : for typeof, :: for cons, // for comments,
   and I'm (? simplifying, mangling) the class syntax.
 contains:
-- 1017b162-2bc5-4d3d-a482-97702f008dd6
-- 0dd3d982-baff-4701-a16a-9bf64729b52d
 - 6f1b00e4-f228-404b-a226-55ed7fc719cd
-- f0cc6f8c-0d4b-4b5a-ad63-7481938697cc
-- 9fda7ea6-e32a-4fb5-9f09-27f84327052c
 forks:
 - 4d268c35-1a4c-4457-b1f5-535cb1169fb7
 attribution:

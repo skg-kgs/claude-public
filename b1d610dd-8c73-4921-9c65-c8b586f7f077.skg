@@ -9,4 +9,4 @@ body: |2-
   although an owned note kept it after the save
   (rv/contains_removals.rs:63-227). The same reading found a refusal
   that looks unintended in the conflict check (EI0). Both are at
-  [[id:134fce3a-ec79-45cb-a89f-ca867f7e793a][the stages had blind spots]].
+  the stages had blind spots.

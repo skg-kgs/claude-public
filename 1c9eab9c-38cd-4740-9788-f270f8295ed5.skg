@@ -1,9 +1,0 @@
-title: 'the hide floor: a best path'
-pid: 1c9eab9c-38cd-4740-9788-f270f8295ed5
-body: |2-
-  The skgrepo at which an inferred hide was recorded was an optimum
-  over paths, which a path expression cannot say.
-  ~R+~ says whether a chain exists, not which is best. The code ran
-  Dijkstra (rv/chain_floor.rs:31-79). Four inferences and the relRepo
-  default read it. I would make it a builtin with that sentence as its
-  specification, not grow the language to paths as values.

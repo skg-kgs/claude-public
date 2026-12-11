@@ -1,6 +1,0 @@
-title: does the Prolog reading suit you
-pid: 6f5a06b7-3af8-4369-b4b5-49ce2520ddcf
-body: |2-
-  Patterns with commas for "and", several clauses for "or", ~not
-  (...)~ and ~some (...)~: comfortable, or would you rather it looked
-  more like Haskell with explicit quantifiers?

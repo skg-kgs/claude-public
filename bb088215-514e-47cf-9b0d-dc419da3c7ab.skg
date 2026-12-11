@@ -1,9 +1,0 @@
-title: one shape, three outcomes
-pid: bb088215-514e-47cf-9b0d-dc419da3c7ab
-body: |2-
-  An inferred write whose target was foreign was refused in three
-  steps (EI2, EI3, EI4), silently skipped in three (EI1, EI5, EI6),
-  and turned into a fork in one (EI9). Each is sayable, as ~emit ...
-  when ... else refuse~, ~else skip~, or ~replace~. Written side by
-  side, the three look like one policy applied unevenly; that is for
-  you to judge.

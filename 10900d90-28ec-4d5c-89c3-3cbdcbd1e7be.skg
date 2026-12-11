@@ -1,9 +1,0 @@
-title: a suspicion about relRepo in (skgRepos ...)
-pid: 10900d90-28ec-4d5c-89c3-3cbdcbd1e7be
-body: |2-
-  I suspect it behaved as a derived fact standing among the declared
-  parts. The docs said of it that it "is recomputed at every rendering,
-  and the save never reads it as a request", the request being
-  ~(editRequest (relRepo NAME))~. If that was all, its class would be
-  derived and it would print inside ~(view ...)~. I have not checked
-  whether any save read it.

@@ -1,9 +1,0 @@
-title: 'filtering a traversal: two filters'
-pid: f6b84f31-eef3-4c15-9862-ca00e09fd96f
-body: |2-
-  "Filtering a branch traversal" names two different filters.
-  Read the second as "go up only through editable viewnodes", which no
-  filter on the result could say, since it decides what is reached. The
-  three filters this node names (home skgrepo, folder types,
-  write-protection) are all predicates on a viewnode, so a step test
-  with any predicate would cover them.

@@ -1,7 +1,0 @@
-title: a fourth kind, in the diff view
-pid: dc1e7869-d2ce-4d38-b5e4-ffb72a2c47d0
-body: |2-
-  The diff view had one more: a note that exists at HEAD and no longer
-  in the worktree, drawn as a ghost. ~Target~ would gain ~Gone Note~
-  for it. I say more under
-  [[id:24214ead-1db6-47df-98d6-e7c572703224][the language must cover diff mode]].
