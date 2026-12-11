@@ -1,0 +1,24 @@
+title: Does the DSL include tree operations?
+pid: 2e23eaa2-7daa-4927-b972-5e202ffb8a46
+body: |2-
+  I suspect we need something like 'unfold' from recursion-schemes:
+  A way for the user to say how each kind of thing in a view
+  gets built from once evaluation reaches it from its parents ...
+  and probably also the reverse unfold, build the tree from its leaves.
+  I imagine there are two transforms in recursion-schemes that do exactly that.
+  Definitely in at least one direction there is.
+
+  There's surely even a natural expression of the minimal spanning forest.
+
+  Skg currently has some view process(es) that unfold from root to leaf,
+  and others that (fold?) from leaf to root (e.g. pruning tombstones).
+contains:
+- bbb477ea-1fea-4ce2-b43a-70564d85806d
+forks:
+- 38eaaae9-9654-4911-a6ae-7bdc634d2ac7
+attribution:
+  original: 38eaaae9-9654-4911-a6ae-7bdc634d2ac7
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 47b8eb12f5e10f511ca989c54a4888858280207f
+  uncommitted: true

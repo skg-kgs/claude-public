@@ -1,5 +1,8 @@
-title: 'Size: how many hits to draw?'
+title: How many notes should a folder show?
 pid: f056b656-b31e-4f5f-aa89-35a424b12089
 body: |2-
-  My default: at most 'initial_node_limit', as other views are bounded,
-  with a count of the rest.
+  A program could find thousands of notes. Your config already limits
+  how many notes a view draws when it opens ('initial_node_limit'). I
+  would use the same limit for a folder: it would show that many, and
+  say how many more it found. Should a folder have a limit of its own
+  instead?

@@ -1,0 +1,17 @@
+title: Please rewrite the rules for constructing views
+pid: 426352a7-4f80-4178-a2fe-90be44c1650b
+body: |2-
+  to use the ideas about folding, unfolding and other recursion schemes
+  (it's nice that not covering every case when recursing is a type error)
+  to express the dfs, bfs, preorder and postorder operations
+  skg uses to build views.
+contains:
+- 9cf4ba52-07d0-40ea-82c0-9f3bded9812f
+forks:
+- 8dd51865-3d80-4ccb-a0ce-610fecb57dbc
+attribution:
+  original: 8dd51865-3d80-4ccb-a0ce-610fecb57dbc
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 47b8eb12f5e10f511ca989c54a4888858280207f
+  uncommitted: true

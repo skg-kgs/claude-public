@@ -1,5 +1,11 @@
-title: 'Shape: a flat list of hits, or the spanning forest?'
+title: Should a folder show each note it found alone, or where it sits?
 pid: 4af3c430-f403-45ac-88cd-ab36837a6402
 body: |2-
-  My default: the forest, since it shows where each hit lives. A
-  program could return either.
+  Once a folder's program has found its notes, the folder could show
+  them in one of two ways. It could list them, one headline each,
+  directly under the folder. Or it could show each one under the notes
+  that lead to it from the note the folder is on. Suppose the folder is
+  on X, X contains A, and A contains the found note B. The folder would
+  then show A with B under it, and a path that two found notes share
+  would be drawn once. I would do the second, because it shows where
+  each note lives. A program could still ask for the first.

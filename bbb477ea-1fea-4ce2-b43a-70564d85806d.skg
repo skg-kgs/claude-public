@@ -1,0 +1,35 @@
+title: 'Yes: an unfold, a fold, and both together for building from the leaves.'
+pid: bbb477ea-1fea-4ce2-b43a-70564d85806d
+body: |2-
+  Yes. The DSL has had them since 2026-12-10, in dsl/Skg/Core/Buffer.hs.
+  They now cover every walk the server makes to build a view
+  (see my reply under the next question).
+
+  You are right about both directions:
+  - Building a tree from the root down is the unfold (an
+    "anamorphism"): you say what one seed becomes (a headline, and the
+    seeds of its children), and the scheme grows the rest. The server
+    builds views level by level, so the DSL's unfold is
+    'unfoldLevels', which grows a whole level before starting the next.
+    The fresh draw, the refresh and the containerward chain all use it.
+  - Consuming a tree from the leaves up is the fold (a
+    "catamorphism"): you say what one headline makes of what its
+    children made. Pruning tombstones is one. Each headline sees what
+    remained of its children, so a tombstone emptied by the pruning
+    goes too. Turning a saved buffer into save instructions is
+    another.
+  - Building a tree from its leaves, your "reverse unfold", is not a
+    single scheme in recursion-schemes. It is an unfold toward the
+    roots followed by a fold. 'pathsFromRoots' unfolds up a note's
+    containers, then folds back down to the path from each root to
+    the note. 'spanningForest' then folds those paths into one
+    forest, drawing once whatever the paths share. An unfold followed
+    by a fold is called a "hylomorphism".
+  - That forest is the minimal spanning forest you expected: every
+    note in it is on a path from a root to one of the found notes, and
+    no note appears twice under one parent.
+  - Two more are used. Carrying something from the root down (a
+    headline's ancestors, or the home of the nearest note above it) is
+    'inherit', a "downward accumulation". Visiting every headline in
+    order while carrying a state is 'mapAccumL' (depth-first) or
+    'mapAccumLevels' (level by level).

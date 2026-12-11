@@ -1,6 +1,12 @@
-title: Acknowledged by whom?
+title: When have you acknowledged a note?
 pid: b1d85e6a-0688-43b5-b52d-9505550ff007
 body: |2-
-  My default: by any note in one of your own skgrepos that contains,
-  follows or hides the hit, anywhere in the graph. Acknowledging an
-  ancestor of the hit does not count.
+  Your example folder leaves out the notes you have already
+  acknowledged "via a contains, follow or hide from my graph". I would
+  count a note as acknowledged when some note of yours (one homed in a
+  skgrepo you own) contains it, follows it or hides it. It would not
+  matter where in the graph that note of yours stands. Acknowledging a
+  note would not acknowledge what it contains. If your note contains A,
+  and A contains B, then B stays unacknowledged until something of
+  yours contains, follows or hides B itself. Should acknowledging a
+  note also acknowledge everything it contains?
