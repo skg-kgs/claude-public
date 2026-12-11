@@ -1,0 +1,27 @@
+title: 'Fixed: the server now draws the ancestry view, heralds and all.'
+pid: 4f2f02a6-a77f-43ac-9154-5f392ec20452
+body: |2-
+  Fixed in commit d2bb3ab0c, on main. Jeff's server runs it now; in
+  Emacs, run M-x skg-reload to pick it up.
+
+  The cause: C-c v a built the ancestry view in Emacs, from the
+  buffer's text, under a view ID the server never heard of. The server
+  draws heralds only for the views it holds, so none came.
+
+  Now, from a view the server holds, Emacs asks the server for the
+  ancestry (a new request, "ancestry view"). The server copies the
+  headline and its ancestors from its copy of the view, write-protects
+  each, and holds the copy as a view of its own. So its heralds are drawn
+  as any view's are: the same heralds as in the view it came from, with
+  each node's write-protected mark, and the rainbow by depth. Its keys,
+  faces and saving are those of an ordinary view, as before.
+
+  One difference: it shows the ancestry as the server last drew it, so
+  an edit not yet saved is not in it. Where the server cannot draw it
+  (a headline of the chain was typed and not saved, or an unsaved edit
+  moved one, or the buffer is no skg view), the view is built from the
+  text as before, and its heralds are drawn from each headline's
+  metadata alone.
+
+  The docs say so: C-c v a in docs/COMMANDS.org, and "Ancestry view" in
+  docs/api-and-formats.org.

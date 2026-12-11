@@ -1,0 +1,15 @@
+title: BUG ! Ancestor view is not showing heralds.
+pid: ca5ed258-9d4e-42f9-a879-64be062e8dbe
+body: |2-
+  It should be an ordinary view,
+  showing all the same heralds, except all of them write-protected.
+contains:
+- 4f2f02a6-a77f-43ac-9154-5f392ec20452
+forks:
+- bd7c232c-cd27-433a-8d9b-0712f76306ac
+attribution:
+  original: bd7c232c-cd27-433a-8d9b-0712f76306ac
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: 785c7d922f29491773b0a5f84cf78d999b22470c
+  uncommitted: true
