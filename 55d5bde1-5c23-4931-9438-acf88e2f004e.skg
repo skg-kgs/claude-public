@@ -1,0 +1,35 @@
+title: 'Agreed: a node limit that wraps any unfold, and asks it how to end an unfinished part.'
+pid: 55d5bde1-5c23-4931-9438-acf88e2f004e
+body: |2-
+  Agreed. Here is the shape I would give it.
+
+  An unfold says two things about each of its seeds: what the seed
+  becomes when there is room ('grow': a headline, and the seeds of its
+  children), and what it becomes when the limit stops it ('unfinished':
+  a headline with nothing under it). The limit is a combinator,
+  'limited N', that takes any unfold and grows it until N headlines
+  have been drawn. Each seed it reaches after that, it ends as the
+  unfold's 'unfinished' says.
+
+  Your example is exactly the content unfold's 'unfinished': a note
+  the limit stops is drawn write-protected and empty, without its flock
+  folder or its content. A user's folder unfold would say what its own
+  unfinished parts look like. For instance, a found note stopped by the
+  limit is drawn alone, with a count of how many more were found.
+
+  Two details matter:
+  - The limit charges for each grow step whole. A note's step, which
+    draws the note, its flock folder and the folder's members, is drawn
+    in full or not at all, so a note never appears with half a flock
+    folder.
+  - The limit is spent in level order, nearest the root first, so what
+    it cuts off is the deepest part. That is the one place where the
+    level-by-level order shows. As you said in [[id:3dbe9716-860e-461c-83c4-3c5088dfecf5][responding to Claude]], the
+    user need not know it otherwise. They write what happens to each
+    case ('grow' and 'unfinished'), and 'limited' and the engine decide
+    the order.
+
+  The DSL's fresh draw already does this, but inline: once its budget
+  is spent, a note is drawn write-protected with nothing under it. I
+  would pull that out into 'limited', so that a fresh draw is 'limited N
+  contentUnfold' and a user's folder is 'limited N theirUnfold'.

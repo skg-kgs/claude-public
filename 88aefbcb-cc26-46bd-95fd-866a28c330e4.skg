@@ -1,0 +1,14 @@
+title: yes, except "acknowledged" should be a programmable thing
+pid: 88aefbcb-cc26-46bd-95fd-866a28c330e4
+body: |2-
+  The user's DSL should let them define a concept like the acknowledgement example.
+contains:
+- 77d07b4c-aa16-48ee-85c4-8fc8eddeddba
+forks:
+- 8120a29f-bfbc-43e4-be38-23cace3ab81d
+attribution:
+  original: 8120a29f-bfbc-43e4-be38-23cace3ab81d
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 47b8eb12f5e10f511ca989c54a4888858280207f
+  uncommitted: true

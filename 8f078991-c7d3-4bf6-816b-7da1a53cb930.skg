@@ -1,0 +1,17 @@
+title: let's make that a combinator
+pid: 8f078991-c7d3-4bf6-816b-7da1a53cb930
+body: |2-
+  Any unfold can be wrapped in something that applies a node limit to it.
+  The unfold must provide ways of pruning something that was not completed --
+  e.g. "a vognode gets its flock folder and its content, but if the node limit
+  stops it midway, show it empty and write-protected".
+contains:
+- 55d5bde1-5c23-4931-9438-acf88e2f004e
+forks:
+- ae9e27db-1f9f-4201-b467-a9b4722eb14d
+attribution:
+  original: ae9e27db-1f9f-4201-b467-a9b4722eb14d
+  skgrepo: jeff-public
+  remote_hash: b824ebe3b512ce9e8f589b16f0c4573272a0b0a9
+  commit: 785c7d922f29491773b0a5f84cf78d999b22470c
+  uncommitted: true

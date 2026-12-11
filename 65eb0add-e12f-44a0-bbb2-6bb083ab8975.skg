@@ -1,0 +1,15 @@
+title: For all programs; and the shape could be a combinator too.
+pid: 65eb0add-e12f-44a0-bbb2-6bb083ab8975
+body: |2-
+  For all programs. The shape is how a folder draws whatever notes its
+  program found, whichever program found them. The acknowledgment
+  example is just one program.
+
+  Following your idea in [[id:ae9e27db-1f9f-4201-b467-a9b4722eb14d][let's make that a combinator]], the shape could
+  be a combinator as well: a wrapper around the program that says how
+  to draw what it found. 'inContext' would draw each found note under
+  the notes that lead to it from the note the folder is on, drawing
+  once what paths share. 'flat' would list the found notes directly
+  under the folder. A folder would then read 'inContext (myProgram)' or
+  'flat (myProgram)', and a user could write a shape of their own. I
+  would make 'inContext' what a folder uses when it names none.

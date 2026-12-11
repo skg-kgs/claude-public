@@ -1,0 +1,21 @@
+title: 'Agreed: "acknowledged" will be the user''s definition, not the engine''s.'
+pid: 77d07b4c-aa16-48ee-85c4-8fc8eddeddba
+body: |2-
+  That fits the design. The engine will know nothing of acknowledgment.
+  It runs the program and draws the notes the program returns. The
+  program is written in the user's own Haskell file, from questions
+  the script can already ask of any note: what contains it, follows it
+  or hides it, and whether a note is the user's own.
+
+  So "acknowledged" is a definition in that file, like any other. The
+  sketch in dsl/Skg/Lang/MyFolders.hs already defines it there:
+  a note is acknowledged when a note of the user's contains it,
+  follows it or hides it. A user who means something else writes
+  something else. They could count a note as acknowledged when one of
+  its ancestors is, or only count notes of theirs in one skgrepo, or
+  look for a flag.
+
+  The library would offer the building blocks: the relations, the
+  user's ownership, and walks such as "everything this contains,
+  recursively". It could also offer my definition, under a name such
+  as 'acknowledgedByMe', for anyone who wants it as it is.
