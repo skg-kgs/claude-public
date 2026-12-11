@@ -1,0 +1,6 @@
+title: 3. Does the diff view move too?
+pid: 0f309ac6-ed96-481e-a1fa-5807403844e7
+body: |2-
+  My default: last, after content views run in Haskell. It merges two
+  versions of the graph, and its rules are the least settled. Until it
+  moves, it keeps the Rust engine. That means two engines for a while.

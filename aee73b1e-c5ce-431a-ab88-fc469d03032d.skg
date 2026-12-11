@@ -1,0 +1,14 @@
+title: 'Architecture first: the view logic in Haskell'
+pid: aee73b1e-c5ce-431a-ab88-fc469d03032d
+body: |2-
+  You pointed out that the goal is the view logic itself, written in the
+  Haskell DSL, and that user folders are only one part of it. I had
+  narrowed it to user folders and started building them. That work is
+  parked on a branch, unmerged. Below is the architecture I would
+  build toward, with the five choices that are yours. Each has my
+  default; answer under any you want otherwise.
+contains:
+- d9bdf835-6234-4da5-82c3-c83c0f9531d7
+- 8ff31081-07df-4172-a215-45c8e2a8d3a9
+- e4b464af-bc99-44ea-9e09-d24f1061ddea
+- b53e8c64-fd6b-4102-b8c0-6fc1c0f8cbea

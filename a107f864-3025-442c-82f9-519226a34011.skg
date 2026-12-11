@@ -1,0 +1,10 @@
+title: 2. Views only, or also the save and validation?
+pid: a107f864-3025-442c-82f9-519226a34011
+body: |2-
+  My default: views first. The save and validation stay in Rust for now.
+  Rust reads the grammar's tables (what each kind of folder means to a
+  save) from the script, as it reads the herald styles from 'shared/'
+  today. Until the save moves, a position a user defines must be
+  write-protected and claim nothing. A user's folder can show anything,
+  but nothing edited inside it saves. Moving the save is a later
+  mission.

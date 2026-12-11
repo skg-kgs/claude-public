@@ -1,0 +1,17 @@
+title: 'Migration: both engines, compared, until equal'
+pid: e4b464af-bc99-44ea-9e09-d24f1061ddea
+body: |2-
+  Build the Haskell engine beside the Rust refresh, and run both on
+  every view the test suites draw (the refresh tests and the
+  idempotence fixtures), comparing their output. Port the rules one
+  position at a time until the outputs agree. Then switch the server
+  to the Haskell engine, and delete the Rust refresh. The diff view
+  comes last, or never (choice 3).
+
+  Slices, each ending in something you can try:
+  1. The engine and the user-folder positions: the parked branch,
+     finished. You can define folders.
+  2. The fresh content view, drawn by Haskell, compared with Rust's on
+     every fixture.
+  3. The refresh, compared the same way, then switched on.
+  4. Whatever of save and validation you choose to move (choice 2).

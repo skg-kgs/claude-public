@@ -1,0 +1,16 @@
+title: implement view DSL
+pid: 0937b142-46ec-4cf5-9c3c-ed010d2c6f3f
+contains:
+- aee73b1e-c5ce-431a-ab88-fc469d03032d
+- 3dbe9716-860e-461c-83c4-3c5088dfecf5
+- 71abd8cf-4526-4f8d-b5bd-5ab87c38d541
+- 948e059c-2032-4d42-9797-85e39a94669b
+- b4de6be6-0f1b-40b5-8a93-96ed0d429820
+forks:
+- a434eb3e-6b49-4aac-9b14-d0c0b373e3e2
+attribution:
+  original: a434eb3e-6b49-4aac-9b14-d0c0b373e3e2
+  skgrepo: jeff-decid
+  remote_hash: b87b4644cb50bc512743616d6b732816561e4869
+  commit: 47b8eb12f5e10f511ca989c54a4888858280207f
+  uncommitted: true

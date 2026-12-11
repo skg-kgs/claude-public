@@ -1,0 +1,28 @@
+title: 'Proposal: Haskell draws every view; Rust serves'
+pid: 8ff31081-07df-4172-a215-45c8e2a8d3a9
+body: |2-
+  - The Haskell script draws every view: the fresh draw and the refresh,
+    content views first. Rust keeps what it does well: the graph and its
+    files, parsing a buffer, the save, validation, and the connection to
+    the clients. It asks the script for a view as it asks it for
+    heralds now, and answers its questions about the graph.
+  - The view logic is the grammar's positions, each with a program: your
+    'Viewnode -> (Viewnode, [(Viewnode, Program)])'. A position says
+    where a headline may stand. Its program says what the headline
+    becomes and what stands under it, each child with its own program.
+    The stock content view is a set of positions in the library: "a
+    note that follows another gets a flock folder and its members", and
+    so on. A user's folder is one more position in the user's file.
+    Nothing tells the two apart.
+  - One engine runs every program. It unfolds the programs level by
+    level, so that the questions of a level go to the graph together,
+    and spends the node limit nearest the root first. In a refresh it
+    matches what it grows against what the buffer holds, so a headline
+    that stays keeps its folding, its focus and its vnid. The parked
+    branch has the first version of this engine, for folders.
+  - A program sees the headline as it stands in the buffer, not only
+    its note. That is how a refresh keeps the user's folds, requests and
+    unsaved structure. The view also carries state from one headline
+    to another: which occurrence of a note is editable, and how much of
+    the node limit is left. So a program's step runs in a state monad
+    over the walk, not only in 'Query'.

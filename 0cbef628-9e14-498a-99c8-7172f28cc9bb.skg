@@ -1,0 +1,8 @@
+title: 1. Does Haskell draw views, or only describe them?
+pid: 0cbef628-9e14-498a-99c8-7172f28cc9bb
+body: |2-
+  My default: it draws them, as above. The alternative keeps Rust as
+  the engine, with 'dsl/' as the specification the Rust code is checked
+  against, and only user folders run in Haskell. That costs less and
+  risks less, but then the view logic is not written in the DSL. It is
+  only described there.

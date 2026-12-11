@@ -1,0 +1,15 @@
+title: 'Today: Rust draws views; dsl/ only describes'
+pid: d9bdf835-6234-4da5-82c3-c83c0f9531d7
+body: |2-
+  The server draws every view in Rust: a fresh draw, then the refresh at
+  every save, about 5,300 lines in 'server/refresh/'. 'dsl/' is a
+  proposal. It compiles and runs against a graph in memory, but the
+  server never calls it. It says the view, the save and the validation
+  are one grammar read three ways: each place a headline can stand is
+  one 'Position' value.
+
+  Haskell already runs in production in one place: the herald script,
+  which the server builds, reloads when it changes, and asks for each
+  view's heralds, answering its questions about the graph in batches.
+  The parked user-folder work grew that same script a second job: it
+  grows a folder's tree from a program, and the refresh draws it.

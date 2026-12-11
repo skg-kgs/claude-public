@@ -1,0 +1,10 @@
+title: 5. Is speed checked before or after slice 2?
+pid: 1acc5a2c-573d-47bb-b8a5-672411a276d0
+body: |2-
+  Every refresh would ask the script, which asks the graph one level at
+  a time over a pipe. Heralds already work this way at an acceptable
+  speed, but a view does more work than its heralds. My default: in
+  slice 2, time the Haskell fresh draw against Rust's on a copy of your
+  graph, before porting further. If it is too slow, the fallback is to
+  hand the script a copy of the graph in memory instead of answering
+  questions one round at a time.

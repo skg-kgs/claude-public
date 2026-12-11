@@ -1,0 +1,7 @@
+title: 4. What happens when your script breaks?
+pid: 7373c8d5-0399-4243-8073-1a1eec6e9ad4
+body: |2-
+  My default: views are drawn by the last build that worked, and a
+  message says that the new one failed, and why. If no build has ever
+  worked, they are drawn by the stock script in 'heralds/'. A view never
+  fails to open because of a typo in your file.
