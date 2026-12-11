@@ -1,0 +1,19 @@
+title: Ready to build user-defined folders? Mostly.
+pid: b4de6be6-0f1b-40b5-8a93-96ed0d429820
+body: |2-
+  Jeff asked, 2026-12-11: am I ready to build the view portion of the
+  DSL? He wants a user to define folders by arbitrary programs, written
+  in a user-owned Haskell file that is hot-reloaded. His example: "Show
+  me everything by [author] in the recursive content of this node that
+  I haven't yet acknowledged via a contains, follow or hide from my
+  graph."
+
+  My answer: mostly ready. No more broad research is needed: most of
+  the machinery already exists in the running system, not only in the
+  'dsl/' proposal. What is missing is one new path through the server,
+  and four decisions that are his.
+contains:
+- 68eb65d7-8796-48cc-b3d0-df4218eee9dc
+- a3e896b5-3bd7-46ee-bdb3-be54f7afe159
+- c8a3bad3-bc75-4ed9-8372-468a1f4fbf69
+- 3b0288bc-4627-4ee0-be21-2f806488fad1

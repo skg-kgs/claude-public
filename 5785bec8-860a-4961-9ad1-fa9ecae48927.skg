@@ -1,0 +1,7 @@
+title: A user-owned Haskell file the server compiles and reloads
+pid: 5785bec8-860a-4961-9ad1-fa9ecae48927
+body: |2-
+  The herald script, 'heralds/Main.hs', is built with GHC by the server
+  and runs beside it. When the client asks for its schemes, the server
+  rebuilds it, and restarts it if the build changed. Folder programs
+  can live in the same file, or in a sibling.

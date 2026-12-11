@@ -1,0 +1,5 @@
+title: 'Size: how many hits to draw?'
+pid: f056b656-b31e-4f5f-aa89-35a424b12089
+body: |2-
+  My default: at most 'initial_node_limit', as other views are bounded,
+  with a count of the rest.

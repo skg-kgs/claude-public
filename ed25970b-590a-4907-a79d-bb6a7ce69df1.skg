@@ -1,0 +1,7 @@
+title: The library
+pid: ed25970b-590a-4907-a79d-bb6a7ce69df1
+body: |2-
+  The running script's library ('heralds/Skg/Herald/') and 'dsl/' are
+  separate today. I would port 'Path', 'closure' and 'whereP' into the
+  running library, so that there is one library and one user file.
+  'dsl/' stays the design reference.

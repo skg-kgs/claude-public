@@ -1,0 +1,12 @@
+title: The questions such a program needs
+pid: 81120a73-02dd-4779-8b92-db118a07441b
+body: |2-
+  The script can already ask, in batches, for any node's containers,
+  content, follows and followers, hides and hiders, mentions and
+  mentioners, mirrors, home skgrepo, and whether it is the user's
+  ('isMine'), as the view's skgrepo restriction shows them.
+
+  The example needs nothing more. "By author" is the hit's home
+  skgrepo. "Unacknowledged" means none of its containers, followers or
+  hiders is the user's. Recursive content is a loop over 'content', one
+  batched round trip per level.

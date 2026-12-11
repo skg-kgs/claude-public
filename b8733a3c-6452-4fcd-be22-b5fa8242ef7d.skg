@@ -1,0 +1,5 @@
+title: Emacs
+pid: b8733a3c-6452-4fcd-be22-b5fa8242ef7d
+body: |2-
+  A request on a headline that offers the user's folder names and draws
+  the chosen one. Neovim waits, as all its features do for now.

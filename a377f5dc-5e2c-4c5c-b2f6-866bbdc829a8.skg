@@ -1,0 +1,7 @@
+title: The language for it, in the 'dsl/' proposal
+pid: a377f5dc-5e2c-4c5c-b2f6-866bbdc829a8
+body: |2-
+  'Path' has 'closure' (for recursive content), 'whereP' (a filter) and
+  'inverse'. The grammar already reserves a position for "a user's
+  folder": shown on request, write-protected, claiming nothing when
+  saved.

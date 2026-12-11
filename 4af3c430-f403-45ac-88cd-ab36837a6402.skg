@@ -1,0 +1,5 @@
+title: 'Shape: a flat list of hits, or the spanning forest?'
+pid: 4af3c430-f403-45ac-88cd-ab36837a6402
+body: |2-
+  My default: the forest, since it shows where each hit lives. A
+  program could return either.

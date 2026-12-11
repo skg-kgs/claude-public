@@ -1,0 +1,7 @@
+title: The server
+pid: 5a00c0ae-ca78-4e97-8c82-b63d2ef7c7c6
+body: |2-
+  A new request to the script, "the members of folder NAME for note N",
+  answered with a list of IDs. And a generic script-folder kind in the
+  view engine: drawn, given a herald and a description, accepted by
+  validation, and ignored by the save.

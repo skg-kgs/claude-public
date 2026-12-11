@@ -1,0 +1,7 @@
+title: A way to build the subtree
+pid: c5c75fb3-5672-451a-8921-b0ffcc4fa2e2
+body: |2-
+  The diff view's unprocessed buffers already draw the minimal spanning
+  forest that connects a set of hits to their root. A folder could show
+  its hits that way: each hit in context under the note, with the notes
+  between drawn write-protected.
